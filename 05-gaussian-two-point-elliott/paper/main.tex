@@ -1,0 +1,1813 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[hmargin=1.30in,vmargin=1.32in]{geometry}
+\usepackage[hidelinks,pdfauthor={OurGoldbachProofs},pdftitle={Two-point Elliott correlations and local limits in the Gaussian integers}]{hyperref}
+\linespread{1.12}
+\emergencystretch=2em
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\G}{\Z[i]}
+\newcommand{\p}{\mathfrak p}
+\newcommand{\ia}{\mathfrak a}
+\newcommand{\pc}{\mathcal Q}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\dd}{\,d}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\DeclareMathOperator{\HS}{HS}
+\title[Gaussian two-point correlations]{Two-point Elliott correlations and local limits in the Gaussian integers}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\subjclass[2020]{11N37, 11N60, 11R44, 11L07}
+\keywords{Gaussian integers, Elliott correlations, nonbacktracking walks, local limits, divisor functions}
+\begin{document}
+\begin{abstract}
+We study ordinary disk averages of two bounded multiplicative functions
+on the Gaussian integers. We give a quantitative estimate on a residue
+class in terms of the distance of the first function from compatible
+Hecke twists. The allowed shift grows with this distance. The proof
+uses the short-square and local valuation theorems of our companion
+manuscript. We center a family of dilations and control repeated visits
+by a moment estimate for directed walks. The disk allows us to group
+dilations by norm while keeping complex directions in the walk.
+For neighbors at distance one we obtain local laws for the difference
+and the joint values of prime factor counts at every sufficiently large
+scale. We also determine the leading constant for equal divisor counts
+and the four nonzero sign densities for each of Liouville and
+M\"obius.
+\end{abstract}
+\maketitle
+\raggedbottom
+\tableofcontents
+\section{Disk averages and local laws}
+\subsection{What the distance tests}
+Write $G=\G$, $Nz=|z|^2$, $\ell=\log X$, $U=\log\ell$ and
+$R=\sqrt X$. Prime sums are over prime ideals, with $P=N\p$.
+In particular the two primes over a split rational prime count separately.
+Put $e(x)=\exp(2\pi i x)$. An element function here has modulus at most
+one, is multiplicative on coprime nonzero arguments and has value zero
+at zero. Unless identically zero it takes the value one at one.
+Its restriction to the four units is then $u\mapsto u^j$ for some
+$0\le j<4$, since multiplication by a unit preserves coprimality.
+Thus
+\[
+ f^\circ((z))=f(z)\exp(-ij\arg z)
+\]
+is well defined on nonzero ideals. Use $j=0$ for the zero function.
+
+We work with the squared distance itself,
+\begin{equation}\label{dist}
+ D_f=\cD_X(Q,M,T;f)=
+ \inf_{\chi,m,t}\sum_{P\le X}
+ \frac{1-\Re(f^\circ(\p)\overline{\chi(\varpi)}
+                   e^{-im\arg\varpi}P^{-it})}{P},\quad (\varpi)=\p .
+\end{equation}
+Here $\chi$ runs over all multiplicative characters modulo ideals
+$\mathfrak c$ with $N\mathfrak c\le Q$, extended by zero on noninvertible
+classes. The parameters satisfy $m\in\Z$, $|m|\le M$, $t\in\R$,
+$|t|\le T$ and $\chi(u)u^m=1$ for every unit $u$. This last test
+ensures independence of $\varpi$. A restriction to multiples of four
+would lose twists whose two unit characters cancel.
+
+The following constants allow all the inequalities to be checked
+without optimizing the exponents.
+\begin{equation}\label{const}
+\begin{gathered}
+ A=200000,\quad W=e^{1000},\quad \delta_0=1/200,\quad
+ a=\delta_0/(12W),\quad b=\delta_0/(1000W),\\
+ \nu=b/2,\qquad L=\min(\ell^{1/A},e^{D_{f_1}/40}),\qquad
+ c=\nu/40,\quad \delta=\nu/A .
+\end{gathered}
+\end{equation}
+By default $Q=(\log(2X^2))^{1/125}$ and $M=T=X^2$.
+
+\begin{theorem}[A1, ordinary correlations]\label{A1}
+Let $X\ge3$ be real. Both functions may vary with $X$. For every
+$\eta\in G$ with $1\le N\eta\le L^{1/100}$, nonzero integral ideal
+$\lambda$ and $\beta\in G$, put $l=N\lambda$. Then
+\begin{equation}\label{disk}
+ F(X)=\frac{1}{\pi X}\sum_{\substack{Nz\le X\\z\equiv\beta\bmod\lambda}}
+ f_1(z)f_2(z+\eta),\qquad |F(X)|\ll L^{-b}.
+\end{equation}
+For $l\le L^{b/4}$ one has
+\begin{equation}\label{normalized}
+ l|F(X)|\ll e^{-cD_{f_1}}+\ell^{-\delta}.
+\end{equation}
+The constants are absolute. One may instead compute $D_{f_1}$ and $L$
+with any windows satisfying
+\[
+ Q\ge\ell^{4/A},\qquad \min(M,T)\ge4\ell^{30/A}R+20\ell .
+\]
+For fixed $\eta\ne0$ and $\lambda$ the two estimates hold without the
+moving restrictions, with constants depending on $\eta,\lambda$.
+\end{theorem}
+
+No reduced class hypothesis enters this statement. The normalization in
+\eqref{disk} always uses the whole disk. When either fixed datum falls
+outside its moving range, $L$ is bounded in terms of that datum, which
+explains the last assertion. The displayed window suffices. For comparison,
+under polynomial frequency and polylogarithmic modulus caps the shear
+test of \cite[Corollary 6.2]{Four} requires
+$\min(M,T)/R\gg\ell^{(2/3)\min(\delta,c/4)}$
+even at shift one and modulus one for a uniform bound of the form
+\eqref{normalized}. This leaves a range of intermediate windows.
+
+\subsection{The sample at shift one}
+Give each element with $Nz\le X$ and $z(z+1)\ne0$ equal probability.
+For nonzero $z$ set
+\[
+ \Omega(z)=\sum_\p v_\p(z),\quad
+ \omega(z)=\sum_\p\1_{v_\p(z)>0},\quad
+ \tau(z)=\prod_\p(1+v_\p(z)),
+\]
+where $v_\p(z)$ is the exponent in $(z)$. Counting element divisors
+multiplies $\tau$ by four. Write $\lambda_L=(-1)^\Omega$ and
+$\mu=\lambda_L\1_{\text{squarefree}}$.
+
+\begin{theorem}[A2, all scales]\label{A2}
+For each $j=0,1$ choose either prime count $\Omega$ or $\omega$
+and evaluate it at $z+j$ to obtain $F_j$. The choices can differ.
+At every sufficiently large real $X$, uniformly in $m,k_0,k_1\in\Z$,
+\begin{align}
+ \PP(F_1-F_0=m)
+ &=\frac{e^{-m^2/(4U)}}{2\sqrt{\pi U}}+O(U^{-5/8}),\label{diff}\\
+ \PP(F_0=k_0,F_1=k_1)
+ &=\frac{e^{-((k_0-U)^2+(k_1-U)^2)/(2U)}}{2\pi U}
+   +O(U^{-9/8}).\label{joint}
+\end{align}
+Moreover, with $0<c_\tau<1$ given in \eqref{ctau},
+\begin{equation}\label{tau}
+ \PP(\tau(z)=\tau(z+1))=\frac{c_\tau}{2\sqrt{\pi U}}+O(U^{-5/8}).
+\end{equation}
+Put $\sigma=\min(1/A,1/2560)$, $\gamma=\sigma\nu$ and
+$C_{\rm sf}=\prod_\p(1-2/P^2)$. For every $s,t\in\{1,-1\}$,
+\begin{align}
+ \PP((\lambda_L(z),\lambda_L(z+1))=(s,t))&=1/4+O(\ell^{-\gamma}),\label{liou}\\
+ \PP((\mu(z),\mu(z+1))=(s,t))&=C_{\rm sf}/4+O(\ell^{-\gamma}).\label{mob}
+\end{align}
+Conditionally on both entries being squarefree the latter probabilities
+are $1/4+O(\ell^{-\gamma})$.
+\end{theorem}
+
+Taking $m=0$ in \eqref{diff} gives the equal-count analogues of the
+Erd\H{o}s--Pomerance--S\'ark\"ozy problem. The factor in \eqref{mob}
+is forced already in part by $(1+i)^2$. Of the four classes modulo
+this ideal, $0$ and $-1$ force one of the two values to vanish.
+
+\subsection{Inputs and strategy}
+For rational integers see Tao and Ter\"av\"ainen \cite{TT} for
+almost-all-scale equalities, Andreevski \cite{And} for joint local
+limits on a set of logarithmic density one, and the ordinary
+correlation argument \cite{OAI}. The organization by adaptive
+prime ranges also follows the one-dimensional manuscript \cite{One}.
+We adapt the path, rank, forest and spectral arguments of
+\cite[quantitative files 04--07]{OAI}. We give their proofs here in
+the Gaussian setting.
+
+Our companion manuscript \cite{Four} gives upper bounds for full
+counts and asymptotics for truncated ones in Theorem 1.2.
+We use its Theorems 1.1 and 1.3 and Lemma 5.1, stated below in the
+forms needed. Its short-box argument uses the ideal mean theorem of
+Ku\'s \cite[Theorem 1.1]{Kus}. These are manuscript inputs. Section 11
+of \cite{Four} isolates a rough exponential sum estimate but leaves
+the repeated visits in a dilation graph to be handled.
+
+Here a disk gives the same region after division by any element of a
+given norm. This allows a one-dimensional collision estimate for
+the auxiliary divisors. Equal norms need not give equal residues.
+Accordingly each edge keeps its actual direction. First we identify a
+centered sum whose fully divisible term gives $F(X)$. In the other
+terms we divide before opening a short square. We then estimate the
+centered sum on lattice blocks. Coordinates attached to a prime are
+shared throughout the walk. Deleting exceptional sites creates a
+dependence on primes occurring just once. We control that dependence
+by congruences from short paths, then encode the remaining walks
+without recording the auxiliary divisors. This order permits a final
+summation from the last step back to the first.
+
+\section{Divisors and effective mass}
+\subsection{Geometry and the small-modulus reduction}
+For every coset of an ideal of norm $D_0$ a disk of radius $\sqrt Y$
+with arbitrary center contains
+\begin{equation}\label{count}
+ \pi Y/D_0+O(\sqrt{Y/D_0}+1)
+\end{equation}
+points of the coset. Indeed the ideal is a square lattice with cell
+radius $\sqrt{D_0/2}$. The union of the cells lies between the disks
+with that radius subtracted (truncated at zero) and added.
+This argument gives the corresponding perimeter error for squares.
+By \eqref{count} we can assume $l<L^b$ in proving \eqref{disk}.
+Bounded $L$ costs only an absolute constant. Henceforth $L$ is
+sufficiently large and the zero functions are excluded.
+
+We use the following consequences of Mitsui's theorem
+\cite[Theorem 1.2.1]{Kai}, also in \cite[\S5]{Four}. For the full set
+of prime ideals and for the subsets $P\equiv1\bmod5$ and
+$P\not\equiv1\bmod5$, respectively,
+\begin{equation}\label{pnt}
+ \sum_{P\le x}\log P=\kappa x+O(xe^{-c_0\sqrt{\log x}}),
+ \qquad \kappa=1,\ 1/4,\ 3/4 .
+\end{equation}
+Indeed the disk in the prime element theorem has radius $\sqrt x$.
+Divide the count by four for associates. Modulo $(5)$ the invertible
+classes are $(\mathbb F_5^\times)^2$ and the norm is the product of
+the coordinates. Four of sixteen classes have product one. Boundary
+points and primes above five are absorbed in the error. In particular
+partial summation gives reciprocal mass $\kappa\log\log x+C+o(1)$
+and logarithmically weighted reciprocal mass $\kappa\log x+O(1)$.
+
+\subsection{Case 1. A loss in absolute values}
+Write $\Delta_f=\sum_{P\le X}(1-|f(\varpi)|)/P$.
+Suppose either function has $\Delta_f\ge b\log L$. Set
+$g((z))=|f(z)|$ and $x=2X$. Decomposing the logarithm into exact
+prime powers, using multiplicativity before dropping coprimality,
+gives
+\begin{align*}
+ \sum_{N\ia\le x}g(\ia)\log N\ia
+ &\le \sum_{N\mathfrak d\le x}g(\mathfrak d)
+       \sum_{P^h\le x/N\mathfrak d}h\log P\\
+ &\ll x\sum_{N\mathfrak d\le x}g(\mathfrak d)/N\mathfrak d
+ \ll x\log x\,e^{-\Delta_f}.
+\end{align*}
+For the first bound use \eqref{pnt} and
+$O(\sqrt y\log^2(2y))$ for powers $h\ge2$ up to $y$. For the second,
+majorize by the positive Euler product, whose logarithm is at most
+$\sum_{P\le x}g(\p)/P+O(1)$. The ideals below $\sqrt x$ cost
+$O(\sqrt x)$ and on the remainder we divide by $(\log x)/2$.
+Both translated samples lie inside $Nz\le2X$ and each ideal has
+four generators. Thus \eqref{disk} follows in this case.
+
+\subsection{Case 2. Selection of columns}
+Each prime ideal now has a fixed generator $p$ with
+$0\le\arg p<\pi/2$. We use $p$ for the label and $Np$ for its norm.
+All products are actual products, including the empty product one.
+For example $(2+i)(1+2i)=5i$. Replacing the answer by $5$ would
+introduce a unit depending on the factors. In particular the coefficient
+of a variable prime in a step must be independent of that prime.
+
+Put
+\[
+ H_0=\exp(L^{.995}),\quad Y_m=L^{.995}e^{6Wm},\quad
+ M_0=\left\lfloor\frac{\delta_0\log L}{6W}\right\rfloor .
+\]
+For $1\le m\le M_0$ use the range $Y_{m-1}\le\log P<Y_m$ with
+$P\equiv1\bmod5$. The padding set $\pc$ (also denoted $Q_C$) consists
+of primes with $L^{100}<P\le e^L$ and $P\not\equiv1\bmod5$.
+All labels are coprime to $\lambda(\eta)$. The geometric progression
+satisfies $\sum_{m=1}^{M_0}Y_m<2L$. Each range has reciprocal mass
+$3W/2+o(1)$ uniformly by \eqref{pnt}.
+
+Write $r_p=|f_1(p)f_2(p)|$ and $r_h=\prod_{p\mid h}r_p$ for squarefree
+label products. Now $\sum_{P\le e^L}(1-r_p)/P<2b\log L$.
+Discard ranges losing more than $W/100$ of their mass. At most
+$200b\log L/W\le M_0/8$ are discarded. Keep
+$J=\lfloor M_0/2\rfloor=\lfloor a\log L\rfloor$ remaining ranges
+$P_i$, called columns. Put $\cP=\bigcup_iP_i$ and let $\mathcal{D}_{\rm col}$
+denote products $d$ of one prime from each column. Write
+\[
+ V_i=\sum_{p\in P_i}1/Np\in[W,2W],\quad V_*=\prod_iV_i,\quad
+ S=\prod_{p\in\pc}(1+4/Np).
+\]
+A superscript $e$ replaces $1/Np$ by $r_p/Np$. Since each relative
+column loss is at most $.01$, integration of $(1-x)^{-1}$ gives
+\begin{equation}\label{loss}
+ \log(V_*/V_*^e)\le\frac{200b}{99W}\log L,\qquad
+ \log(S/S^e)\le8b\log L .
+\end{equation}
+The second bound uses $\log(1+x)\le x$ on each ratio minus one.
+
+\subsection{Binning by norm}
+Let $q$ run over squarefree products from $\pc$, including one. Set
+\[
+ u(q)=4^{\omega(q)},\quad w(n)=\sum_{q\mid n}u(q)=5^{\omega_{\pc}(n)},
+ \quad \eps=e^{-J},\quad K=e^{4J},\quad T_j=Xe^{j\eps}.
+\]
+Here $\omega_{\mathcal A}$ counts available primes of a finite set,
+including all of them at zero. For $0\le j\le\lfloor100L/\eps\rfloor$
+let $\cS_j$ consist of the pairs $(d,q)$ with
+\[
+ \omega(q)\le100\log L,\qquad j\eps\le\log N(qd)<(j+1)\eps .
+\]
+Give unrestricted pairs mass $u(q)r_{qd}/N(qd)$ divided by $S^eV_*^e$.
+The columns are independent, and the independent padding decisions
+have inclusion probabilities $4r_p/(Np+4r_p)$. By \eqref{pnt}
+the expectations of $\log Nq$ and $\omega(q)$ are at most $4L$
+and $4\log L$, respectively. Since $\log Nd<2L$, Markov's inequality
+and \eqref{loss} yield
+\begin{equation}\label{mass}
+ S_0^e:=\sum_j\sum_{(d,q)\in\cS_j}\frac{u(q)r_{qd}}{N(qd)}
+ \ge (1-4/98-4/100)S^eV_*^e\ge\tfrac12 L^{-11b}SV_* .
+\end{equation}
+
+\section{Padding collisions and the centered identity}
+\subsection{A single site}
+Under the product law, choose independent uniform residues for each
+$p\in\cP\cup\pc$ and for $\lambda$. The notation $p\mid n$ means
+that its residue is zero. A translate adds the specified element to
+every residue. All future visits use this same sample.
+For fixed $d$ put
+\[
+ \rho_j(n,d)=\frac1{w(n)}
+ \sum_{\substack{q\mid n\\j\eps\le\log N(qd)<(j+1)\eps}}u(q).
+\]
+There is no cutoff on $\omega(q)$ here. Denote by $\E^*$ expectation
+after multiplying the product law by $w/S$, a probability density
+since $\E w=S$.
+
+\begin{lemma}[Collision estimate]\label{collision}
+Uniformly in $d$, $\E^*\sum_j\rho_j(n,d)^2\ll L^{-1}$.
+\end{lemma}
+\begin{proof}
+The tilted availability at $p\in\pc$ equals $5/(Np+4)$ independently.
+Given the site, draw two divisors independently with probabilities
+$u(q)/w$. Each available prime is selected with probability $4/5$
+in each draw. The two log norms in the same bin differ by at most
+one. For $Z=\log Nq_1-\log Nq_2$ this gives
+\[
+ \E^*\sum_j\rho_j^2\le\PP^*(|Z|\le1),\qquad
+ \E^*e^{itZ}=\prod_{p\in\pc}
+ \left(1-\frac{8(1-\cos(t\log Np))}{5(Np+4)}\right)=:\phi(t).
+\]
+All factors are nonnegative. On $[-1,1]$ the function
+$(\sin x/x)^2/\sin^2 1$ is at least one by concavity.
+Writing $\sin x/x=\frac12\int_{-1}^1e^{iux}\dd u$ twice bounds
+the probability by a constant times $\int_{-2}^2\phi(t)\dd t$.
+
+Set $B_0=100\log L$. Replacing $Np+4$ by $Np$ in the exponential
+majorant costs a bounded factor. For $|t|\le2$ the derivative of
+$(1-\cos(t\log x))/(x\log x)$ is $O(1/(x^2\log x))$, so
+\eqref{pnt} gives, with an integrable error,
+\[
+ \phi(t)\ll \exp\left(-\frac65
+     \int_{B_0}^{L}(1-\cos(ty))\frac{\dd y}{y}\right).
+\]
+The exponent $6/5$ is $(8/5)(3/4)$. For $|t|\le1/B_0$ extension
+to zero costs at most $t^2B_0^2/4$. Splitting at $|t|y=1$ and
+integrating the cosine tail by parts gives
+$\log(1+L|t|)+O(1)$ for the integral, also at zero.
+Otherwise the cosine integral on $[B_0,L]$ has modulus at most
+$2/(B_0|t|)$. Consequently
+\[
+ \int_{-2}^2\phi(t)\dd t\ll
+ \int_0^{1/B_0}(1+Lt)^{-6/5}\dd t+(B_0/L)^{6/5}\ll L^{-1}.
+\]
+This is an average over sites. A site with no available prime has
+only one possible divisor.
+\end{proof}
+
+\subsection{Centering}
+For nonzero complex $v$ let $\operatorname{sgn}(v)=v/|v|$ and put
+$\operatorname{sgn}(0)=0$. Define
+\[
+ a_h=\overline{\operatorname{sgn}(f_1(h)f_2(h))},\qquad
+ C_d(n)=\prod_{p\mid d}(\1_{p\mid n}-1/Np).
+\]
+The centered quantity is
+\begin{equation}\label{center}
+ C_j=\frac1{\pi T_j}\sum_{Nn\le T_j}
+ \sum_{(d,q)\in\cS_j}
+ \1_{q\mid n}\1_{n\equiv\beta qd\bmod\lambda}
+ u(q)a_{qd} C_d(n)f_1(n)f_2(n+\eta qd).
+\end{equation}
+
+\begin{proposition}\label{identity}
+One has $\left|\sum_j C_j-S_0^e F(X)\right|\ll SV_* L^{-a}$.
+\end{proposition}
+\begin{proof}
+Expand $C_d$ by the set $I$ of columns where the constant was chosen.
+Let $z$ be the product in $I$, $d=d'z$ and $r=qd'$. The coefficient
+is $(-1)^{|I|}/Nz$ and $r\mid n$. Substituting $n=rv$ gives
+\begin{equation}\label{divide}
+ \begin{gathered}
+ Y=T_j/Nr,\qquad Xe^{-\eps}Nz<Y\le XNz,\qquad Nv\le Y,\\
+ v\equiv\beta z\bmod\lambda,\qquad n+\eta qd=r(v+\eta z).
+ \end{gathered}
+\end{equation}
+In the congruence we used that $r$ is a unit modulo $\lambda$.
+For each $p\mid r$ exclude $v\equiv0,-\eta z\bmod p$.
+By \eqref{count} this costs $O(1/Np+Y^{-1/2})$ in the normalized
+$v$ sum. On the remainder ordinary coprime multiplicativity applies
+at both ends, and
+\[
+ a_{rz}f_1(r)f_2(r)=r_r a_z .
+\]
+This holds even at a zero of either product. It is essential that $rz$
+is the very element used on the edge. Restoring the exceptions after
+factoring costs the same bound again. Each pair is in just one bin.
+After summing with weights $u(q)/(Nr\,Nz)$, the total cost is
+\[
+ O\big(SV_*2^J\log L\,(L^{-100}+X^{-1/2})\big).
+\]
+For $I=\varnothing$ the remaining average is $F(Y)$ with the original
+data held fixed. The annulus between $Y$ and $X$ and the change of
+normalization cost $O(\eps+X^{-1/2})$ by \eqref{count}, giving the
+claimed main term.
+
+\subsubsection*{The order of division and localization}
+Suppose $I\ne\varnothing$. Fix $j,q,d',I$ and skip empty ranges.
+The value of $Y$ is now fixed. Take $D$ to be the smallest actual
+$Nz$ in the range before splitting into residue classes. Then
+\begin{equation}\label{D}
+ H_0\le D\le Nz<2D,\quad X\le Y\le Xe^{2L},\quad
+ Xe^{-\eps}<Y/D\le X .
+\end{equation}
+Indeed the ratio of norms is less than $e^\eps$ and \eqref{divide}
+applies in particular to the minimizer. Split $z$ modulo $\lambda$
+into at most $l$ classes. Within one such class the test on $v$ is
+$v\equiv b_0\bmod\lambda$. There are no repeated $z$ by unique
+factorization of ideals and disjoint columns.
+
+Let $B$ be the fixed centered unit square, $\theta\in\C/G$ with
+Haar probability measure, and $v_0$ uniform for planar area in
+$|v_0|\le\sqrt Y$. With $H=1+N\eta$, set
+\begin{align*}
+ B_1(\theta)&=\sum_z\frac{a_z}{Nz}e(\Re(\theta\eta z)),\\
+ F_{v_0}(\theta)&=\sum_{v\in G\cap(v_0+\sqrt D B)}
+       \1_{v\equiv b_0\bmod\lambda}f_1(v)e(\Re(\theta v)),\\
+ G_{v_0}(\theta)&=\sum_{\substack{w\in G\\ |w-v_0|\le4\sqrt{HD}}}
+                   f_2(w)e(-\Re(\theta w)).
+\end{align*}
+Orthogonality enforces $w=v+\eta z$, which always lies in the indicated
+larger disk. The area of centers covering an interior $v$ is $D$.
+The discrepancy is supported in an annulus of width $O(\sqrt D)$
+on both sides of the circle. Since $\sum_z1/Nz\ll1$, \eqref{count}
+therefore gives
+\begin{align}
+ &\frac1{\pi Y}\sum_{Nv\le Y}\1_{v\equiv b_0\bmod\lambda}f_1(v)
+                  \sum_z\frac{a_z}{Nz} f_2(v+\eta z)\notag\\
+ &\hspace{20mm}=D^{-1}\E_{v_0}\int B_1 F_{v_0}G_{v_0}\dd\theta
+                   +O(\sqrt{D/Y}).\label{triple}
+\end{align}
+Division first has removed the rotation of the disk. A rotated
+square has the same area and satisfies the same translation bound
+$|(sB+h)\triangle sB|\ll s|h|$ by perimeter strips for $|h|\le s$
+and the area bound otherwise. We need only the fixed square. Arbitrary
+rotations do not preserve $G$.
+
+\subsubsection*{The precise short-box input}
+Theorem 1.3 of \cite{Four}, with disk parameter $Y$, gives
+\[
+ \sup_\theta \E_{v_0}\left|\sum_{v\in G\cap(v_0+\sqrt D B)}
+          f_1(v)e(\Re(\theta v))\right|\ll D L^{-.91}
+\]
+for $L\le(\log Y)^{1/100000}$, $\exp(L^{.995})\le D\le Y$ and
+distance at least $40\log L$ at $(L^4,M_*,M_*)$. All these conditions
+hold. In fact \eqref{D} and \eqref{const} imply
+\[
+ M_*=2L^{30}\sqrt{Y/D}+10\log Y
+ \le 2\ell^{30/A}R+20\ell\le\min(M,T),\qquad L^4\le Q .
+\]
+Shrinking the test family and extending the nonnegative prime sum
+gives
+\[
+ \cD_Y(L^4,M_*,M_*;f_1)\ge D_{f_1}\ge40\log L .
+\]
+In this range the minor-arc estimate of that theorem is
+$O(L^{-.99}\log L)$ after normalization, outside disks of radius
+$L^4/\sqrt D$ about Gaussian fractions with denominator norm at most
+$L^4$. The extension down to $\exp(L^{.99})$ has the weaker
+$O(L^{-.97}\log L)$ minor-arc estimate. We use the first range.
+The congruence indicator is an average of additive characters of
+$G/\lambda$, each a shift of $\theta$ times a unit phase, with absolute
+coefficient sum one. Thus the bound holds for $F_{v_0}$, with the
+frequency fixed before averaging in $v_0$.
+
+\subsubsection*{Rough labels}
+Here is the argument of \cite[\S11, (11.1)]{Four} for this application.
+No $z$ has a prime divisor of norm at most $w_0=\exp(L^{.99})$.
+Consequently
+\begin{equation}\label{rough}
+ \|B_1\|_\infty\ll L^{-.99},\qquad
+ \int |B_1|^4\dd\theta\ll D^{-1}L^{-3.96}.
+\end{equation}
+For the first bound count rough elements in a square of side $O(\sqrt D)$.
+For the second, orthogonality cancels the nonzero multiplier $\eta$
+and costs $D^{-4}$ times the count of rough triples $x,y,z$ in such
+squares with $x+y-z$ rough. For the four forms any pair has a unit
+minor. The forbidden local proportion is $4/P+O(P^{-2})$ by the
+first two inclusion-exclusion bounds, and $(1,1,1)$ survives even
+at the smallest prime. For one form the proportion is $1/P$.
+Truncate inclusion-exclusion at even order $h=2\lceil500\log L\rceil$.
+The excess above the independent product in its volume term is
+at most
+\[
+ \frac{(5\log L)^{h+1}}{(h+1)!}
+ \le\left(\frac{5e\log L}{h+1}\right)^{h+1}
+\]
+by the adjacent odd bound and \eqref{pnt}. By taking logarithms,
+the products for one and four forms are bounded respectively by
+$O((\log w_0)^{-1})$ and $O((\log w_0)^{-4})$.
+There are $\exp(O(h\log w_0))=D^{o(1)}$ terms including all
+residues, by allowing $O(w_0)$ primes and at most $w_0^3$ local
+residues at each choice. Multiplying the square counts from
+\eqref{count} gives errors $O(\sqrt D)$ or $O(D^{5/2})$ per term.
+This proves \eqref{rough}.
+
+On $|B_1|\le L^{-1.05}$ use the $L^2$ bounds $O(\sqrt D)$ and
+$O(\sqrt{HD})$ for the other two sums by orthogonality. The complement
+has measure $O(D^{-1}L^{.24})$ by the fourth moment. There use
+$\|G_{v_0}\|_\infty\ll HD$ and the center mean for $F_{v_0}$.
+Including the boundary, \eqref{triple} is
+\[
+ \ll\sqrt H L^{-1.05}+H L^{.24-.99-.91}+X^{-1/2}.
+\]
+For fixed $I,j$ the remaining weights $u(q)r_r/Nr$ sum to at most
+$S\prod_{i\notin I} V_i\le SV_*$. There are $O(L/\eps)$ bins,
+$2^J$ choices of $I$ and at most $l<L^b$ classes. Since
+$H\le2L^{.01}$ and $(2+\log 2)a+b+.005<.05$, their total
+is $O(SV_*L^{-a})$. The empty-set error also fits since
+$\eps\le eL^{-a}$.
+\end{proof}
+
+\section{Residue tests and short forbidden paths}
+\subsection{A finite comparison}
+A block will have a uniformly random origin $t$ in $Nt\le T_j$.
+For a specified translate $t+h$, the true residues of the origin
+are translated by $h$. In the comparison law we translate the same
+independent coordinates for every $h$. The full vector of actual
+residues need not be close in total variation to the full product law.
+
+\begin{lemma}\label{circuit}
+Consider an unbounded fan-in Boolean circuit of depth at most $20$
+and size at most $\exp(L^6)$, with literals testing membership of
+a single residue in a specified subset. Translates and subsets are
+fixed before sampling. Its probabilities under the two laws differ
+by at most $e^{-L^{10}}$. In particular, for any collection of linear
+combinations with total absolute coefficient sum $\le\exp(O(L^5))$,
+the sum of the absolute expectation errors is at most $e^{-L^9}$.
+\end{lemma}
+\begin{proof}
+Take $r=\lceil L^{50000}\rceil$. Up to $r$ different coordinates
+have combined modulus norm
+\[
+ D_0\le e^{(r+1)L}\le X^{1/4}.
+\]
+The Chinese remainder theorem applies since the labels avoid
+$\lambda$. Summing the coset errors in \eqref{count} and normalizing
+gives total variation $O(\sqrt{D_0/X}+D_0/X)=O(X^{-3/8})$.
+Multiple uses of the same coordinate count once.
+
+Number each residue set of size $n$ from $0$ to $n-1$. Add independent
+uniform jitter in $[0,1)$ to its index, divide by $n$ and keep
+$h=\lceil L^{15}\rceil$ binary digits. Decode from the left endpoint
+of the dyadic cell. For each starting index an error requires proximity
+within $2^{-h}$ of the upper boundary after scaling, hence has probability
+at most $n2^{-h}$. Even after summing over all coordinates the cost
+is at most $e^{3L}2^{-h}$. The product law gives uniform independent
+bits. There are at most $e^{2L}$ bits in total.
+
+On the uniform cube let $f$ be the density of the jittered true bits.
+Each nonconstant Walsh monomial of degree at most $r$ involves at
+most $r$ original coordinates. Its expectation is $O(X^{-3/8})$ by
+the preceding comparison and independent jitter. Thus the sum of the
+absolute values of these coefficients is at most
+$e^{O(rL)}X^{-3/8}\le h_0=e^{-L^{11}}$.
+Let $H_r$ be this nonconstant part of degree at most $r$.
+The density
+\[
+ (f-H_r+h_0)/(1+h_0)
+\]
+is nonnegative, integrates to one, and changes total variation by
+$O(h_0)$. Its low degree nonconstant coefficients vanish, so expanding
+any assignment of up to $r$ bits as a product of indicators proves
+exact $r$-wise independence.
+
+Tabulate each decoded literal by an OR of ANDs of bits or complements,
+increasing depth by at most two and size to at most $m=\lceil e^{L^{17}}\rceil$.
+Negations may be pushed to the inputs. Braverman's theorem
+\cite[Corollary 2]{Brav} for depth $d\le22$ and error
+$\epsilon_0=e^{-2L^{10}}$ requires independence order at most
+\[
+ C_d(\log(15m/\epsilon_0))^{(2d+1)(d+3)}.
+\]
+This fits since $17\cdot45\cdot25=19125<50000$. Adding both decoding
+errors and the density adjustment proves the first assertion. The
+second follows by the triangle inequality, including when absolute
+values are taken separately for different words.
+\end{proof}
+
+\subsection{Paths and the cost of one congruence}
+Fix a bin. Set
+\[
+ s=\lfloor L^{1/10}\rfloor,\qquad k=\lfloor L\rfloor .
+\]
+A directed word consists of signs and pairs $(d_i,q_i)\in\cS_j$.
+Its steps are $D_i=\pm\eta q_i d_i$, its departure offsets
+$\xi_i=\sum_{v<i}D_v$. A path from $n$ is positive if
+$q_i d_i\mid n+\xi_i$ for every $i$, interpreted coordinatewise.
+Both endpoints of an edge give the same such test, so reversal and
+restriction to subpaths preserve positivity.
+
+A word of length $3\le m\le s$ is forbidden in its given direction
+if all three conditions below hold.
+\begin{enumerate}
+\item $d_i\ne d_{i+1}$ at each internal junction.
+\item For each column prime the steps containing it form an interval
+or the empty set.
+\item For some $p\mid d_1$ with $p\nmid d_m$, and $1<h<m$,
+one has $p\mid\sum_{i=h}^m D_i$.
+\end{enumerate}
+Call it minimal if no shorter consecutive subword is forbidden in
+either direction. A witness is a positive path of a minimal forbidden
+word. Let $\sigma_j(n)$ indicate that no witness starts at $n$.
+This definition ignores block boundaries. A positive forbidden path
+contains a witness, possibly after reversing a subpath, by descent
+on the length.
+
+\begin{lemma}[Counting and elimination]\label{elim}
+For at most $R'\le4L$ steps, the number of patterns recording prime
+equalities, step lengths, signs and a bounded number of polynomially
+many choices per prime position is $\exp(O(R'\log^2 L))$.
+The same bound holds for the resulting sum with one reciprocal norm
+per distinct prime and factors $Lu(q_i)$ at the steps.
+For a column variable $x$, a constraint
+\[
+ Ax+B\equiv0\bmod p,\qquad p\nmid A,
+\]
+where $p$ is a column prime and $A,B,p$ are independent of $x$,
+permits the replacement of its reciprocal sum by $O((1+L)/H_0)$.
+\end{lemma}
+\begin{proof}
+Order the padding primes in each step in a fixed order. There are
+$O(R'\log L)$ positions including the columns. Give each position
+the index of its first occurrence. Each index has polynomially many
+possibilities. After dropping distinctness, the sum at a free index
+is $O(\log L)$ by \eqref{pnt}, and
+$Lu(q_i)\le L^{1+100\log4}$. For the constraint there is one
+residue in the field $G/(p)$. Enlarge the range to all elements
+of this residue with $H_0\le Nx\le e^L$.
+In $D\le Nx<2D$ the contribution by \eqref{count} is
+\[
+ \ll 1/Np+1/\sqrt{D Np}+1/D\ll1/Np+1/D .
+\]
+Sum over $O(1+L)$ dyadic ranges. In a triangular system, where each
+equation uses only its own variable, earlier variables and fixed data,
+apply this bound in reverse order, retaining the nonvanishing test
+until the corresponding summation.
+\end{proof}
+
+\begin{corollary}\label{rare}
+Under the product law, $\PP(\sigma_j(n)=0)\le e^{-L^{.995}/2}$.
+\end{corollary}
+\begin{proof}
+Every distinct prime in a positive word forces one origin residue
+or gives incompatible demands. In the last step some column changes.
+Its new prime occurs only there by the interval condition. The
+forbidden suffix is linear in this prime, and the coefficient is
+nonzero modulo the controlling $p$ since $p\nmid\eta q_m d_m$.
+Lemma~\ref{elim} bounds the union by
+$\exp(O(s\log^2 L))(1+L)/H_0$, which suffices.
+\end{proof}
+
+There are at most $\exp(O(sL))$ numerical words of length at most $s$
+since the product $qd$ determines its factorization and $N(qd)<e^{101L}$.
+Minimality, signs, and the numerical relations can be tabulated
+in advance. Witness existence is an OR over these words of ANDs
+of translated residue tests. It fits Lemma~\ref{circuit}.
+
+\subsection{Deleting edges}
+Define a test $\tau_j(n,d)$ by requiring all three conditions
+\[
+ \omega_{\pc}(n)\le400\log L,\qquad
+ \rho_j(n,d)\le K/L,\qquad \sigma_j(n)=1 .
+\]
+Let $E$ be multiplication by $\1_{\omega_{\cP}(n)\le6WJ}$.
+Write $C_j^\circ$ for \eqref{center} with both endpoints required to
+pass $\tau_j(\cdot,d)$ and $E$. We separate $E$ because it depends
+on the column coordinates even in the absence of witnesses.
+
+\begin{proposition}\label{delete}
+One has $\sum_j|C_j-C_j^\circ|\ll SV_*L^{-a}$.
+For any fixed translate of the random origin, the expectation of
+$w\1_{\omega_{\pc}\le400\log L}$ is at most $2S$.
+\end{proposition}
+\begin{proof}
+Remove the progression and the bounded functions in an absolute
+majorant. Replace $|C_d(n)|$ by
+\[
+ A_d^0(n)=\prod_{p\mid d}(\1_{p\mid n}+1/Np).
+\]
+Both $A_d^0$ and $\1_{q\mid n}$ are unchanged across this edge.
+We compare the resulting tests for each endpoint separately with
+the product law. Under that law translation preserves the distribution,
+so twice a single-endpoint bound suffices. The true disk count divided
+by $\pi T_j$ is $1+O(X^{-1/2})$.
+
+For clarity, the comparison applies before taking any unbounded
+moment. Expand $A_d^0$ into $2^J$ terms. A degree above a threshold
+is detected by an OR over subsets just larger than the threshold.
+For low padding degree, specify exactly the available set by one
+conjunction, including the absence of every other prime. There are
+$\exp(O(L\log L))$ choices and each determines $\rho_j$ and $w$.
+The witness test was described above. All the conjunctions, disjunctions
+and their complements have depth below 20 and size below $\exp(L^6)$.
+There are $\exp(O(L))$ numerical pairs per bin. Coefficients from
+$u(q)$ and the truncated $w$ are polynomial in $L$, so the total
+comparison cost is at most $e^{-L^9}$. This also proves the second
+assertion since the product expectation of the truncated variable
+is at most $S$.
+
+Now $\E A_d^0=2^J/Nd$. Summing eligible $q$ at fixed $d$ in one
+bin gives at most $w\rho_j$, and $\sum_j\rho_j\le1$. Under the
+$w/S$ tilt, $\omega_{\pc}$ has mean at most $4\log L$ by \eqref{pnt}.
+For a sum $Z$ of independent indicators,
+$\E e^Z\le\exp((e-1)\E Z)$. The tail above $400\log L$ therefore
+costs $O(L^{-100})$. The density failure costs at most
+\[
+ \E^*\sum_j\rho_j\1_{\rho_j>K/L}
+ \le (L/K)\E^*\sum_j\rho_j^2\ll 1/K
+\]
+by Lemma~\ref{collision}. Under the $A_d^0$ tilt at most $J$ primes
+come from $d$, while the others remain independent of mean sum
+at most $2WJ$. The same exponential bound gives a tail at most
+$e^{-2WJ}$ for failure of $E$.
+
+For $\sigma_j=0$ apply Cauchy--Schwarz separately in each bin.
+The whole unsigned row is majorized by
+$w\prod_i(\omega_{P_i}+V_i)$, of second moment at most
+\[
+ \prod_{p\in\pc}(1+24/Np)\prod_i(4V_i^2+V_i)=L^{O(1)}.
+\]
+Indeed the column variances are at most the respective means.
+Corollary~\ref{rare} absorbs this bound and the number of bins.
+The resulting cost relative to $SV_*$ is
+\[
+ \ll 2^J(K^{-1}+L^{-100}+e^{-2WJ})+e^{-L^{.9}}\ll L^{-a}.
+\]
+\end{proof}
+
+\section{The directed operator and its moment}
+\subsection{Two Hermitian components}
+Fix $j$, let $B=\lceil e^{55L}\rceil$ and use the block
+$t+\{1,\ldots,B\}^2$ in $G$ with the origin law of
+Section~4. For each $d\in\mathcal{D}_{\rm col}$ let $U_d$ have entries
+on $n'=n+\eta qd$ for $(d,q)\in\cS_j$ with both endpoints in the block,
+\begin{equation}\label{entry}
+ (U_d)_{n,n'}=
+ \frac{Lu(q)a_{qd}}{\sqrt{w(n)w(n')}}
+ \1_{q\mid n}\1_{n\equiv\beta qd\bmod\lambda}
+ \tau_j(n,d)\tau_j(n',d)C_d(n).
+\end{equation}
+Other entries vanish. The nonzero shift makes $q$ unique at a fixed
+entry and $d$. Put
+\[
+ A_d^+=U_d+U_d^*,\qquad A_d^-=i(U_d-U_d^*),\qquad
+ \cH_{d,d'}=\1_{d\ne d'}A_{d'}^\pm
+\]
+for either fixed sign, where $\cH$ acts on a direct sum indexed by
+$\mathcal{D}_{\rm col}$. The projection $E$ is absent from this operator.
+The exclusion concerns the entire column tuple, irrespective of
+the padding or direction.
+
+\begin{proposition}[Moment bound]\label{moment}
+Let $\mathcal W_j$ be formed by expanding the squared Hilbert--Schmidt
+norm of $\cH^k$ entry by entry. For each pair of directed words omit
+the scalar phases $a_{qd}$, their conjugates and the factors $\pm i$,
+then take the absolute value of the expectation of the remaining
+product before summing. With $C_2=e^{200}$, for either sign,
+\begin{equation}\label{HS}
+ \E_t\|\cH^k\|_{\HS}^2\le\mathcal W_j
+ \le [K(C_2\sqrt W)^J]^{2k}.
+\end{equation}
+\end{proposition}
+
+We prove this in stages through Section~\ref{forestsec}. In every
+entry of $\cH^k$ multiply the expansion by its conjugate. Each omitted
+scalar is constant as the origin varies and has modulus at most one.
+The triangle inequality after expectation gives the first inequality.
+It would generally fail to give a useful bound if applied before
+expectation to the centered factors.
+
+\subsection{One environment per word}
+Concatenate the first half with the reverse of the second. This gives
+a closed word of length $2k$ with $d_i\ne d_{i+1}$ inside each half.
+We impose no such restriction at the two seams. When traversing a
+negative edge, test the progression at its original forward source.
+Divisibility by $q_i$ and each factor of $C_{d_i}$ can be read at
+either endpoint. The two external tuple indices and the starting
+position relative to $t$ cost at most
+$|\mathcal{D}_{\rm col}|^2 B^2\le e^{116L}$ by $\log Nd<2L$ and \eqref{count}.
+The first half determines the other position.
+
+For the comparison of Lemma~\ref{circuit} fix a numerical word and
+the external data. Block containment is deterministic. Enumerate the
+exact low padding sets at the $2k$ visits, now determining all real
+denominators, and expand the centered factors into at most $2^{2kJ}$
+terms. The coefficients are bounded in modulus by $\prod_i Lu(q_i)$.
+There are $\exp(O(kL))$ numerical words and the total absolute
+coefficient sum is $\exp(O(kL\log L))$ including the external cost.
+The tests are conjunctions of residue literals and the complements
+of witness tests. Thus $\mathcal W_j$ is bounded by the corresponding
+sum in the product law plus $e^{-L^9}$. The expansion for this
+comparison can now be recombined exactly.
+
+Write $n_i=n+\xi_i$ for the visits. The closing equality
+$n_{2k+1}=n_1$ makes the product of the square root denominators
+exactly $\prod_i w(n_i)$, with multiplicities. The resulting integrand
+is
+\begin{equation}\label{integrand}
+ R_0G_0\prod_{i=1}^{2k}\prod_{p\mid d_i}
+                 (\1_{p\mid n_i}-1/Np),\qquad
+ G_0=\prod_i\sigma_j(n_i).
+\end{equation}
+Here $R_0\ge0$ contains $\prod_i Lu(q_i)/w(n_i)$, all padding
+divisibilities, the progression, block restrictions and remaining
+site conditions at both endpoints. Once labels are fixed, $R_0$
+uses no random column coordinate. This is why inserting $E$ in
+\eqref{entry} would change the proof.
+
+\subsection{Repeats and singletons}
+Let $S_1$ count column labels occurring just once. For each occurrence
+of a repeated label, choose the indicator (a lit occurrence) or the
+constant (an unlit occurrence). Let $U_0$ count the latter.
+If the lit offsets at the same prime $p$ disagree modulo $p$, the
+term vanishes. Otherwise condition on the common residue demanded
+by all lit occurrences and pay $1/Np$ once if any are lit. Each unlit
+occurrence costs a further $1/Np$ in absolute value. For example
+a repeated centered indicator in the same class has second moment
+$P^{-1}(1-P^{-1})$.
+
+At a singleton use, for uniform $Z$ in a set of size $P$,
+\[
+ \E[(\1_{Z=c}-1/P)g(Z)]=P^{-1}\E[g(c)-g(Z)] .
+\]
+For distinct singletons these difference operators commute. Denote
+their product by $\Delta$, with forced value given by the single
+occurrence. The bound for each choice is the above reciprocal factors,
+one further reciprocal for each singleton, and
+\begin{equation}\label{mixed}
+ \E[R_0|\Delta G_0|],\qquad |\Delta G_0|\le2^{S_1}.
+\end{equation}
+Lit coordinates remain fixed throughout. The original and forced
+choices for each singleton are shared across all evaluations in a
+given corner of the difference.
+
+For a coarse bound, omit the denominators and site cutoffs after
+\eqref{mixed}, retaining the padding divisibilities. Each different
+padding prime forces one residue at most. Lemma~\ref{elim} gives
+$\exp(O(L\log^2 L))$ including all patterns, signs, external data,
+choices of lit positions and the factor $2^{S_1}$. We next show
+that three families have savings exceeding this entire cost.
+
+\section{Three exceptional families}
+\subsection{Too many unlit occurrences}
+After reserving one reciprocal norm for each distinct column prime,
+at least $U_0/2$ extra reciprocals remain. Indeed a label with no
+lit occurrence has multiplicity at least two, and a partly lit label
+retains all its unlit reciprocals. For $U_0>L^{1/50}$ the saving is
+at least a factor
+\[
+ H_0^{-U_0/2}\le\exp(-L^{203/200}/2).
+\]
+The total from this family tends to zero.
+
+\subsection{Many independent differences}
+Fix one column, the equality pattern, the signs, all other columns
+and the numerical padding. Label the abstract primes in this column
+by $z$, with values $\varpi_z$. Let $e_z$ be the coordinate basis
+over $\Q(i)$ and put
+\begin{equation}\label{lift}
+ t_i=D_i/\varpi_{z_i},\qquad
+ v(i)=\sum_{a<i} t_a e_{z_a}.
+\end{equation}
+The $t_i$ are Gaussian integers independent of all values in the
+chosen column. Evaluation $e_z\mapsto\varpi_z$ sends $v(i)$ to $\xi_i$.
+Set $r_0=\lfloor L^{1/50}\rfloor$. Call the column high rank if
+there are $r_0$ pairs
+\[
+  (e_z,v(i)-v(i')),\qquad i,i'\text{ lit visits to }z,
+\]
+whose $2r_0$ vectors are jointly independent.
+
+\begin{lemma}\label{rank}
+The total contribution of words with any high rank column is $o(1)$
+in \eqref{HS}.
+\end{lemma}
+\begin{proof}
+Choose the pairs and write $c_i$ for their controlling primes,
+which are distinct. Deleting the controlling columns from the matrix
+of differences leaves full row rank by joint independence. Choose an
+invertible $r_0$ by $r_0$ minor $B_1'$ and call its variables $y$.
+Fix the other noncontrolling values. Consistency of the lit visits
+requires
+\begin{equation}\label{congs}
+ c_i\mid (B_1'y+f(c))_i,\qquad 1\le i\le r_0 ,
+\end{equation}
+where $f(c)$ is independent of $y$. Neither the minor nor its
+choice needs to be invertible in any residue field.
+
+Keep a reciprocal for each abstract label and drop distinctness,
+closure and bin restrictions on this column. In column $P_h$ the
+normalized measure then makes $c_i,y_i$ independent with maximum
+atom $\alpha=1/(V_h H_0)$ as an upper bound. The normalization factors
+$V_h$ are included in the coarse cost. In the fixed data we still have
+$Nq_i\le e^{101L}$ and the other column product has norm at most
+$e^{2L}$. Since $N\eta\le L^{.01}$, $|\varpi_z|\le e^{L/2}$ and
+there are only polynomially many summands,
+\[
+ |(B_1'(y-y'))_i|\le e^{105L}
+\]
+for any two selections. A nonzero such entry has at most
+$d_M=\lfloor210L/\log 2\rfloor$ distinct prime ideal factors, using
+the logarithm of its norm.
+
+Let $p_0$ be the probability of \eqref{congs}. Cauchy--Schwarz in
+$c$ bounds $p_0^2$ by the probability that both $y$ and an independent
+copy $y'$ satisfy the conditions with the same $c$. Subtraction leaves
+$c_i\mid (B_1'(y-y'))_i$. For a specified set of $h'$ zero rows,
+condition on $y'$ and all but $h'$ suitably chosen variables of $y$.
+Those rows have an invertible minor, hence at most one solution and
+probability at most $\alpha^{h'}$. For the exact zero set, condition
+next on $y,y'$. Each other row costs at most $d_M\alpha$, independently
+in the controlling variables. Thus
+\[
+ p_0^2\le\sum_{h'=0}^{r_0}\binom{r_0}{h'}
+         \alpha^{h'}(d_M\alpha)^{r_0-h'}
+       =[\alpha(1+d_M)]^{r_0}.
+\]
+There are at most $J(2k)^{O(r_0)}$ choices of the column, pairs and
+minor. After taking the square root the saving is
+$\exp(-(\tfrac12+o(1))L^{203/200})$, sufficient even with the
+coarse cost.
+\end{proof}
+
+\subsection{Single occurrences and witnesses}
+Assume $S_1>L^{1/4}$. The mixed difference in \eqref{mixed} can
+detect a deleted path even when a singleton has no other occurrence
+in the main word. We need many constraints that can be summed in a
+definite order.
+
+For each possible numerical witness at any main departure let $I_w$
+be its positivity indicator. Then $G_0=\prod_w(1-I_w)$.
+If $\Delta G_0\ne0$, some intersection in the finite formal expansion
+has nonzero mixed difference. This observation is used only for
+existence. No bound by the number of expansion terms is taken.
+An intersection missing any singleton coordinate has zero difference
+in that coordinate. Thus its witnesses cover all singleton labels,
+and at one common corner of the difference all those witnesses are
+positive. Choose an inclusion-minimal subcover. Each witness has a
+private singleton used by none of the other witnesses of the subcover.
+Since a witness covers at most $sJ$ singletons we may retain
+\[
+ T_0=\lfloor L^{1/12}\rfloor < S_1/(sJ)
+\]
+of them, still with private singletons. The combined length is
+$2k+sT_0\le4L$. The following argument concerns column primes only.
+
+\begin{lemma}[An active variable]\label{active}
+Within a minimal forbidden word with signed steps $D_i$, call $x$
+active if there are a column prime $c$ of the word and an interval $I$
+such that
+\[
+ c\mid\sum_{i\in I}D_i,\qquad
+ c\nmid\sum_{\substack{i\in I\\x\mid d_i}}D_i .
+\]
+Every column prime $y$ of the word is active or there is a departure
+at an occurrence of an active prime $z$ at which the sum of all
+preceding steps containing $y$ is nonzero modulo $z$.
+\end{lemma}
+\begin{proof}
+Any prime $z$ newly entering at the last step $m$ occurs only there.
+It is active by the forbidden suffix, since its contribution to that
+suffix is $D_m$, nonzero modulo the controlling prime.
+If $y$ occurs only at $m$ this already suffices.
+
+Otherwise write $[a,b']$ for its occurrences intersected with
+$[1,m-1]$, even if it continues through step $m$. If the sum on
+$[a,b']$ is nonzero modulo $z$, take the last departure. Suppose
+the sum vanishes modulo $z$. Then $b'>a$ because none of the earlier
+steps is divisible by $z$. Reverse the subword from $m$ through $a$.
+Its first step contains $z$, its last does not, and the reversed
+interval $[a,b']$ supplies a proper suffix of length at least two.
+This is forbidden, so minimality forces $a=1$.
+
+Choose a prime $z'$ entering at step two. Its contribution on
+$[1,b']$ is the sum on $[2,\min(b',\operatorname{last}(z'))]$.
+If this were zero modulo $z$, it would have length at least two
+and reversing $m$ through $2$ would give a shorter forbidden word.
+Thus $z'$ is active with controller $z$. Before the second departure
+the contribution of $y$ is $D_1$, nonzero modulo $z'$.
+\end{proof}
+
+In an activity relation $x\ne c$. The sum is $Ax+B$ with coefficient
+$A$ independent of $x$, since every step uses $x$ at most once.
+The second test implies $c\nmid A$. The same reasoning applies to
+the nonzero contribution in a departure prefix.
+
+\begin{lemma}[Triangular constraints]\label{triangular}
+For the retained witnesses there exist at least $\lfloor T_0/8\rfloor$
+different column variables with congruences of Lemma~\ref{elim},
+ordered so that no equation or its nonvanishing test uses any later
+selected variable.
+\end{lemma}
+\begin{proof}
+Index the witnesses by nondecreasing main departure position $a_j$,
+breaking ties arbitrarily. If at least $T_0/8$ witnesses have an
+active variable absent from every earlier witness, select one such
+variable and its internal relation at each. The order just chosen
+works because a later selected variable cannot occur in an earlier
+word. The reverse order works if as many have an active variable
+absent from every later witness.
+
+Otherwise more than $3T_0/4$ witnesses have every active prime used
+both earlier and later. For each such $j$ its private singleton $y_j$
+is inactive. By Lemma~\ref{active} choose an active $z_j$ and a
+departure prefix of displacement $\beta'_j$ with nonzero contribution
+from $y_j$ modulo $z_j$. Let $t(y_j)$ be the unique step of the main
+word using $y_j$.
+
+If $t(y_j)\ge a_j$, take an earlier witness $h$ using $z_j$, with
+prefix $\beta'_h$ at such a use. The two departures read the same
+$z_j$ coordinate at the common positive corner. Subtracting gives
+\begin{equation}\label{early}
+ z_j\mid\sum_{a_h\le v<a_j}D_v+\beta'_j-\beta'_h ,
+\end{equation}
+where $D_v$ now denotes a main step. The main interval and the
+partner prefix omit $y_j$, so the coefficient is nonzero modulo $z_j$.
+Order this group by increasing index. A later selected $y_i$ has
+$t(y_i)\ge a_i\ge a_j$, so it is absent from the main interval.
+Privacy excludes it from both prefixes and the controller, as $h<j<i$.
+
+If $t(y_j)<a_j$, choose a later partner $h$ and use
+\[
+ z_j\mid \beta'_j-\beta'_h-\sum_{a_j\le v<a_h}D_v .
+\]
+Order this group by decreasing index. Any later selected variable
+in this order has its main use strictly before $a_j$, and its witness
+index is smaller than $j$, distinct also from $h$. The same exclusions
+follow. Empty intervals at tied attachments cause no change.
+Choose the larger group. This provides more than enough equations.
+\end{proof}
+
+\begin{corollary}\label{single}
+The contribution of $S_1>L^{1/4}$ is $o(1)$.
+\end{corollary}
+\begin{proof}
+Use $2^{S_1}$ times the indicator that the selected collection exists
+to bound the mixed difference. Take a union bound over collections
+of the indicated length and over the choices of relations. Attachments,
+partners, interval endpoints, selected variables and order require
+only polynomially many choices per position. All padding coordinates
+and all column coordinates new to the main word are unmodified.
+Each distinct such prime must meet one definite residue condition
+from positivity or main padding divisibility. This gives one reciprocal
+per such prime in the product law. Every main column label already
+has a reciprocal in \eqref{mixed}, whether forced or left random.
+We may discard the other conditions after retaining the numerical
+congruences of Lemma~\ref{triangular}. No independence between the
+different witness events has been used.
+
+Lemma~\ref{elim} applied backwards to the selected variables bounds
+the total by
+\[
+ \exp(O(L\log^2 L))
+ \left(\frac{C(1+L)}{H_0}\right)^{\lfloor T_0/8\rfloor}
+ \le \exp(-L^{21/20}).
+\]
+Here $.995+1/12=647/600>21/20$. This proves the claim.
+\end{proof}
+
+\section{A forest for each column}\label{forestsec}
+We have reduced to
+\begin{equation}\label{small}
+ U_0\le L^{1/50},\qquad S_1\le L^{1/4},\qquad
+ \text{no high rank column}.
+\end{equation}
+For a nonzero term of \eqref{mixed}, there is a corner where $G_0=1$
+and $R_0>0$, with the lit repeated coordinates still fixed.
+Call a step perfect if every column occurrence is lit and repeated.
+At this corner any consecutive perfect steps give a positive path.
+There are at most $S_1+U_0$ imperfect steps. Cut each half separately
+into maximal perfect stretches and subdivide them into blocks of
+length at most $s$, using full blocks except possibly the last.
+Their number is
+\[
+ B'\ll1+k/s+S_1+U_0=O(L^{.9}).
+\]
+These are blocks of step indices, distinct from the lattice block.
+
+\begin{lemma}[Local structure]\label{interval}
+Within a perfect block every column label occupies an interval and
+every nonempty consecutive subpath has nonzero displacement.
+\end{lemma}
+\begin{proof}
+If some prime disappears and returns, choose the shortest nonempty
+gap over all columns. Write $i,i'$ for the old last and new first
+occurrences of $p$. Every prime on $[i,i'-1]$ occurs in an interval,
+since a violation supplies a shorter gap. Positivity at $i,i'$ and
+$p\mid D_i$ give $p\mid\sum_{i<v<i'}D_v$. A one-step gap is
+impossible since $p$ divides neither $\eta$ nor padding nor any
+other column. A longer gap makes $[i,i'-1]$ forbidden. A witness
+would start at one of the main vertices, contrary to $G_0=1$.
+All endpoints, including the one at closure, are main departures.
+
+One step has nonzero displacement. In a subpath of length at least
+two the extreme tuples differ, since equal extremes and the interval
+property would force a constant tuple throughout. Choose a prime of
+the first tuple absent at the last. If the displacement vanished,
+this prime would divide the sum after the first step. For length
+two it cannot divide the last step. For greater length the subpath
+is forbidden, again impossible.
+\end{proof}
+
+\subsection{Projection of the lifted walk}
+Fix a column and use \eqref{lift}. Take a maximal jointly independent
+family of pairs from the high rank test and let $D_*$ be its span.
+By \eqref{small} it has dimension less than $2r_0$. In the quotient
+choose a basis among the images $\bar e_z$ of the coordinate vectors.
+Call these labels regular and the remaining fewer than $2r_0$ omitted.
+For a regular label $z$ with lit visits all projected lit starts lie
+on a single affine line of direction $\bar e_z$. Otherwise some
+difference of starts would be independent of $\bar e_z$ modulo $D_*$
+and allow another pair. A single visit also defines this line.
+
+Compress successive equal labels of this column in each perfect block
+into runs. By Lemma~\ref{interval} there is at most one run of each
+label per block. A regular run has projected increment
+\[
+ \left(\sum_{i\ {\rm in\ run}}D_i/\varpi_z\right)\bar e_z\ne0
+\]
+and lies on its label's line, including its terminal point.
+Cut at the omitted runs and block boundaries. At most $2r_0B'$
+runs are omitted, leaving at most $(2r_0+1)B'=O(L^{.92})$
+nonempty strings of regular runs.
+
+\begin{lemma}[Encoding]\label{code}
+For one column the number of possible partitions of the $2k$ positions
+by equality of labels among contributing words in \eqref{small} is
+at most $e^{30k}$ for sufficiently large $L$. This bounds the union
+over the other data, including padding.
+\end{lemma}
+\begin{proof}
+Construct a simple bipartite graph with one line vertex for each
+regular label used in a perfect block, including isolated lines.
+For each turn between consecutive runs of a regular string insert
+a point vertex at the projected turn and join it to both lines.
+Identify equal points and repeated incidences.
+A simple cycle would have two distinct adjacent points on each of
+its distinct lines. Summing the displacements between these points
+around the cycle would give a relation of independent basis directions
+with every coefficient nonzero. Hence the graph is a forest.
+
+Each string gives a walk from its first line to its last. At a point
+the two adjacent lines differ. At an internal line the adjacent points
+differ by the nonzero run increment. Thus there is no immediate
+reversal, and the unique simple path between the two line vertices
+recovers the entire string. A one-run string has identical endpoint
+indices. Equality of projected points is taken in the quotient over
+$\Q(i)$, independently of equality of actual lattice sites.
+
+Here are explicit bounds for recording this construction.
+\begin{enumerate}
+\item Four masks of length $2k$ mark imperfect positions, block starts,
+run starts and omitted run starts. For each omitted run record the
+index of its first equal omitted run. This costs at most
+$2^{8k}(2k)^{2r_0B'}$ choices.
+\item There are at most $2k$ line vertices and $2k$ turns. Root and
+order the trees arbitrarily, order the children, and number vertices
+in traversal order. A parenthesis pair and one type bit per vertex
+encode the forest in $12k+O(\log k)$ bits, with its size.
+\item Record the two line numbers for each string. For each imperfect
+position point to its first equal perfect position if one exists,
+and otherwise to its first equal imperfect position, possibly itself.
+The cost is at most
+$(4k)^{2(2r_0+1)B'+S_1+U_0}$.
+\end{enumerate}
+The extra logarithmic costs in the exponent are $o(k)$ since
+$L^{.92}\log L=o(k)$. The masks give the run lengths. The paths
+give the regular equalities, the first indices give the omitted
+equalities and the pointers attach all remaining occurrences.
+A regular and an omitted run cannot have equal labels. Thus the code
+determines the partition without reading the quotient, signs, prime
+values or padding. This proves the asserted bound for the union.
+\end{proof}
+
+\subsection{Summing from the end}
+For each coded partition keep just one reciprocal per distinct column
+label, discard lit consistency and bound the difference by $2^{S_1}$.
+The product of denominators was already combined on closed words.
+Only now drop closure, block restrictions, the progression, padding
+degree and arrival restrictions. Keep the departure test on $\rho_j$.
+For a reversed edge this is available because both endpoints were
+tested in \eqref{entry}.
+
+Fix the signs, column values and one realization of the noncolumn
+coordinates. At any departure state $n$ the remaining positive
+weight satisfies
+\begin{equation}\label{back}
+ \sum_{q:(d,q)\in\cS_j}
+ \frac{Lu(q)}{w(n)}\1_{q\mid n}\1_{\rho_j(n,d)\le K/L}
+ \le L\rho_j(n,d)\1_{\rho_j(n,d)\le K/L}\le K.
+\end{equation}
+The empty suffix has weight one. If a suffix of length $h$ has sum
+at most $K^h$ for every starting state, this applies at
+$n\pm\eta qd$ for each current choice. Equation~\eqref{back} gives
+$K^{h+1}$ for the longer suffix. Thus all padding costs at most
+$K^{2k}$ before any further averaging. No site is resampled.
+
+\begin{proof}[Completion of Proposition~\ref{moment}]
+There are at most $Jk+S_1/2$ distinct column labels since every
+nonsingleton occurs at least twice. Their reciprocal sums cost at
+most $(2W)^{Jk+L^{1/4}/2}$. With the external indices, codes, signs,
+lit choices and mixed differences, the upper bound is
+\[
+ e^{116L+30Jk}2^{2k+2kJ+L^{1/4}}K^{2k}
+             (2W)^{Jk+L^{1/4}/2}+o(1).
+\]
+For $k\ge L/2$, $J\ge1$ and fixed $W$, the factor
+$(2W)^{L^{1/4}/2}$ is at most $e^k$ eventually. After removal of
+$K^{2k}W^{Jk}$ the logarithm is less than $400Jk$. This gives
+\eqref{HS}, including all three exceptional families and the comparison
+error.
+\end{proof}
+
+\section{Spectral transfer and the disk boundary}
+\subsection{Local bounds for the compressed sum}
+Return to the actual lattice block. Set
+\[
+ a_d^0(n)=|C_d(n)|,\qquad h(n)=\sqrt{w(n)} .
+\]
+For either direction the absolute row sum weighted by $h(n')/h(n)$
+is at most $K a_d^0(n)$ by \eqref{back}. In the reverse direction
+$q$-divisibility and $C_d$ can be moved across the edge, and the
+progression may be discarded. For either Hermitian component $A_d$,
+\begin{equation}\label{schur}
+ \|A_d\|\le2K,\qquad
+ \sum_d\|A_d v\|^2\le4K^2(8W)^J\|v\|^2\quad(v=Ev).
+\end{equation}
+Indeed $a_d^0$ is constant across every edge of this component.
+On the subspace supported on any level $a_d^0=\alpha$ the norm is
+at most $2K\alpha$. To see this, in the absolute quadratic form use
+\[
+ 2|v_n v_{n'}|\le \frac{h(n')}{h(n)}|v_n|^2+
+                    \frac{h(n)}{h(n')}|v_{n'}|^2
+\]
+and Hermitian symmetry. The levels are invariant, so squaring and
+adding gives $\|A_d v\|^2\le4K^2\sum_n a_d^0(n)^2|v_n|^2$.
+Finally
+\[
+ \sum_d a_d^0(n)^2\le \sum_d A_d^0(n)=
+ \prod_i(\omega_{P_i}(n)+V_i)\le(8W)^J
+\]
+on $E$, using the arithmetic-geometric mean and
+$\sum_i\omega_{P_i}\le6WJ$. We did not commute $E$ past an edge.
+
+\begin{lemma}[From the lifted operator to the sum]\label{transfer}
+For either sign let $\rho(\cH)$ be the spectral radius and put
+$m=\max(2K,2K(8W)^{J/2},\rho(\cH))$. Then
+$\|E\sum_d A_d E\|\le3m$.
+\end{lemma}
+\begin{proof}
+For real $|u|\le1/(2m)$ every $I+uA_d$ is positive definite, and
+\[
+ P(u)=I-\sum_d uA_d(I+uA_d)^{-1}
+\]
+is Hermitian. If $P(u)v=0$ with $v\ne0$, set
+$z_d=(I+uA_d)^{-1}v$. Then $\sum_{d'}uA_{d'}z_{d'}=v$ and removal
+of the $d$ term gives $z_d$. Thus $u\cH z=z$, impossible since
+$|u|\rho(\cH)\le1/2$. Continuity from $P(0)=I$ proves positivity.
+Expanding each individual inverse gives
+\[
+ P(u)=I-u\sum_d A_d+u^2\sum_d A_d^2(I+uA_d)^{-1}.
+\]
+For $v=Ev$ the last term in the form is at most
+$2u^2\sum_d\|A_d v\|^2\le2u^2m^2\|v\|^2$ by \eqref{schur}.
+The two endpoints $u=\pm1/(2m)$ give the claimed two-sided bound.
+Only a matrix and its own resolvent were commuted.
+\end{proof}
+
+Since $\rho(\cH)^{2k}\le\|\cH^k\|_{\HS}^2$ even for a nonnormal
+matrix, Proposition~\ref{moment} and Markov give a set of bad origins
+of probability at most $2e^{-2k}$. Outside it both spectral radii
+are at most $eK(C_2\sqrt W)^J$. The exact recombination
+\[
+ U_d=\tfrac12(A_d^+-iA_d^-)
+\]
+and Lemma~\ref{transfer} imply on the good blocks
+\begin{equation}\label{good}
+ \left\|E\sum_d U_d E\right\|\le K(C_3\sqrt W)^J,\qquad
+ C_3=3\max(eC_2,2\sqrt8).
+\end{equation}
+Controlling only $U_d+U_d^*$ would discard the other component of a
+complex directed correlation.
+
+\subsection{Testing and averaging the blocks}
+Use the inner product conjugate linear in its first variable.
+Test the sum of \eqref{entry} on
+\[
+ v_1(n)=\sqrt{w(n)}\,\overline{f_1(n)},\qquad
+ v_2(n)=\sqrt{w(n)}\,f_2(n),
+\]
+each restricted to $E$ and $\omega_{\pc}\le400\log L$.
+By Proposition~\ref{delete}, $\E_t\|v_i\|^2\le2B^2S$.
+In the resulting form both square roots cancel and the remaining
+summands are precisely those of $C_j^\circ$ in the block with the
+extra factor $L$. Divide the form by $LB^2$. Cauchy--Schwarz and
+\eqref{good} bound its expectation on good origins in modulus by
+$2SK(C_3\sqrt W)^J/L$.
+
+For any origin the absolute row sum after cancellation and removal
+of $L$ is bounded by
+\[
+ D_L=5^{400\log L}(K/L)(8W)^J=L^{O(1)} .
+\]
+This follows from \eqref{back} after multiplication by $w(n)/L$
+and the product majorant on $E$. Hence bad origins cost $O(e^{-L})$.
+
+For a fixed step $h'=\eta qd$ one has $|h'|\le e^{51L}$.
+If $n$ is more than $2B$ inside the circle of radius $\sqrt{T_j}$,
+all block origins covering $n$ are in the origin disk. Exactly
+\[
+ (B-|\Re h'|)(B-|\Im h'|)
+\]
+of them cover both $n$ and $n+h'$. Relative to $B^2$ the loss is
+$O(e^{-4L})$. Points more than $2B$ outside are never covered.
+The remaining annular fraction is $O(B/\sqrt{T_j})$ by
+\eqref{count}. Multiplying these errors and the normalization error
+$O(T_j^{-1/2})$ by $D_L$ costs $O(e^{-L})$. All tests were defined
+independently of the block origin except for the two endpoint
+restrictions to the block. Thus
+\[
+ |C_j^\circ|\le 2SK(C_3\sqrt W)^J/L+O(e^{-L}).
+\]
+
+\begin{proof}[Conclusion of Theorem~\ref{A1}]
+Using $V_*\ge W^J$ and summing the $O(L/\eps)$ bins gives
+\[
+ \frac{\sum_j |C_j^\circ|}{SV_*}
+ \ll \frac K\eps(C_3/\sqrt W)^J+e^{-L/2}
+ \ll e^{-J}\ll L^{-a},
+\]
+because $K/\eps=e^{5J}$ and $e^5 C_3/\sqrt W\le e^{-1}$.
+Propositions~\ref{identity} and \ref{delete} and \eqref{mass}
+give $|F(X)|\ll L^{-a+11b}\ll L^{-b}$ in Case 2.
+Together with Case 1 and the initial reductions this proves
+\eqref{disk}. For $l\le L^{b/4}$ multiply by $l$ and use
+\[
+ L^{-3b/4}\le L^{-\nu}
+ =\max(e^{-\nu D_{f_1}/40},\ell^{-\nu/A}).
+\]
+The default windows meet the sufficient bounds for large $X$.
+All remaining bounded scales are absorbed by \eqref{count}.
+\end{proof}
+
+\section{Repulsion of a constant prime phase}
+\begin{lemma}\label{phase}
+Suppose the unit type of $f$ is zero and $f(p)=e^{i\theta}$,
+$|\theta|\le\pi$, except on primes of total reciprocal mass at most
+$C_0$. For $1\le Q\le\ell^C$ and $M,T\le X^2$,
+\begin{equation}\label{repel}
+ \cD_X(Q,M,T;f)\ge\frac{\theta^2}{4\pi^2}U-O_{C,C_0}(1).
+\end{equation}
+\end{lemma}
+\begin{proof}
+We specify the large frequency input, as pointwise estimates for a
+fixed Hecke character would not be uniform enough here. For a compatible
+$\xi((z))=\chi(z)e^{im\arg z}$ put $\delta_\xi=1$ if $m=0$ and
+$\chi$ is principal, and zero otherwise. Lemma 5.1 of \cite{Four}
+with $(a',h')=(.75,.02)$ gives for $e^{\ell^{.75}}\le x\le X$
+\begin{equation}\label{prime}
+ \sum_{P\le x}\xi(\p)P^{it}\log P
+ =\delta_\xi\int_1^x u^{it}\dd u+O_C(xe^{-\ell^{.02}}).
+\end{equation}
+The exponent called $C$ in that lemma can be increased to include
+the bound $X^2$. We detail the window check.
+
+Put $H'=\exp(10\ell^{.02})$. For $|m|,|t|\le10H'$ use the sector
+form of Mitsui's theorem \cite[Theorem 1.2.1]{Kai} on $[\sqrt x,x]$.
+Indeed the modulus norm is at most a fixed power of $\log x$.
+Split sectors to make them convex and use radius $2\sqrt x$ for the
+ambient bound. Summing over reduced classes, integrating by parts
+in angle and norm and dividing by four for the associates costs
+at most $\ell^{O_C(1)}(1+|m|)(1+|t|)$ in the error. This is absorbed
+by $\exp(-c_C\sqrt{\log x})$. Orthogonality in the classes and
+integration in angle leave the main integral precisely for
+$\delta_\xi=1$. Initial ranges contribute $O(\sqrt x\log x)$.
+
+For the complementary range use Coleman's region
+\cite[Theorem 2]{Coleman} in the formulation of
+\cite[Theorem 2.5, p.~10]{Khale}. Let $g$ be the number of units
+congruent to one modulo $\mathfrak c$. Compatibility gives $g\mid m$.
+The character $u\mapsto u^{-g}$ on the image of the units extends
+to the finite invertible group by adjoining generators and taking
+roots. Multiplying this extension by $e^{ig\arg z}$ gives a generator
+of the compatible angular types modulo finite characters, since
+division by its $(m/g)$-th power removes the angular type.
+For $L(s-it,\xi)$ at imaginary part $\tau'$ of $s$ take
+$V=\max(|m|/g,|\tau'-t|)$, using conjugation at negative ordinates.
+Throughout $|\tau'|\le H'+1$ we have $H'\ll V\le X^2+H'+1$.
+The zero-free width is at least a positive field constant divided by
+\[
+ \max\{\log(2N\mathfrak c),(\log V)^{2/3}(\log\log V)^{1/3}\}.
+\]
+When the angular index is zero, translation places the possible
+exceptional real zero and the principal pole outside the rectangle.
+Omitted Euler factors have no zeros in positive real part.
+Hence a width $4d$ is available with
+$d\asymp_C\ell^{-2/3}U^{-1/3}$. In particular
+$d\log x\gg_C\ell^{1/12}U^{-1/3}\gg\ell^{.02}$.
+
+For completeness, the size estimates entering the contour argument
+of \cite[Lemma 5.1]{Four} can be seen directly. Counting all ideals
+in sectors and residue classes by the cell argument of \eqref{count},
+then summing the angular weight by parts gives
+\[
+ \sum_{N\ia\le u}\xi(\ia)=c_\xi u+
+ O((1+|m|)N\mathfrak c\sqrt u),
+ \qquad |c_\xi|\ll1,\quad c_\xi=0\ \text{if }\delta_\xi=0 .
+\]
+Partial summation continues the series to $\Re w>1/2$ with main
+part $c_\xi w/(w-1)$ and error
+$O(|w|(1+|m|)N\mathfrak c/(\Re w-1/2))$. Thus
+$\log|L(s-it,\xi)|\ll_C\ell$ on each disk of radius $4d$ centered
+at $1+2d+i\tau'$, $|\tau'|\le H'$. At its center the Euler product
+bounds the analytic logarithm by $O(\log(2/d))$. Subtract the center
+value to get $G_1$ and choose $B_2\gg_C\ell$ bounding its real
+part. The function $G_1/(2B_2-G_1)$ has modulus at most one and
+vanishes at the center, hence has modulus at most $7/8$ at radius
+$7d/2$ by the maximum principle applied after division by the
+centered variable. Cauchy's formula gives $|L'/L|\ll_C\ell/d$
+on the disk of radius $3d$.
+
+Smooth the cutoff at $x$ with relative transition width
+$\rho=e^{-3\ell^{.02}}$. A smooth scaled cutoff with $j$-th derivative
+$O_j(\rho^{-j})$ has Mellin transform
+$O((1+|s|)^{-1}(1+\rho|s|)^{-4})$ in this strip by integration by
+parts. Mellin inversion of $-L'/L(s-it,\xi)$ starts at
+$1+1/\log x$ with absolute series bound $O(\log^2 x)$.
+Move to $1-d$ at height $H'$. The new vertical costs
+$O_C(x\ell^{O(1)}e^{-d\log x})$, and the horizontal segments and
+tails cost $O_C(x\ell^{O(1)}(\rho H')^{-4})$. Removing the smoothing
+and prime powers costs $O((\rho x+\sqrt x)\log^2 x)$ by lattice
+counting. Any principal main integral in this large range is
+$O(x/H')$. This verifies the margin in \eqref{prime} without a
+hypothesis on zeros. Constants need not be effective.
+
+Restrict the nonnegative distance to $e^{\ell^{.75}}<P\le X$,
+of harmonic mass $U/4+O(1)$. Partial summation with $1/(x\log x)$
+in \eqref{prime} gives
+\[
+ \sum_{e^{\ell^{.75}}<P\le X}\frac{\xi(\p)P^{it}}P
+ =\delta_\xi\int_{\ell^{.75}}^\ell e^{ity}\frac{\dd y}{y}+O_C(1).
+\]
+On $|t|y\le1$ replacing the exponential by one costs at most one.
+The remaining integral is bounded by parts. Thus the sum is a real
+number in $[0,U/4]$ plus bounded complex error, also for $t=0$.
+Conjugate and multiply by $e^{i\theta}$. The real part is at most
+$(U/4)\max(0,\cos\theta)+O_C(1)$. Prime exceptions cost at most
+$2C_0$. Now $1-\max(0,\cos\theta)\ge\theta^2/\pi^2$ by the chord
+bound for sine on the first quadrant and the trivial bound elsewhere.
+Taking the infimum proves \eqref{repel}.
+\end{proof}
+
+For fixed $C_0$ and the default windows, Theorem~\ref{A1} now bounds
+the ordinary correlation with any other admissible function, at shift
+$1$ or $-1$ and modulus one, by
+\begin{equation}\label{large}
+ O_{C_0}(\exp(-c_1 U\theta^2))
+\end{equation}
+for some absolute $c_1>0$. Indeed the logarithmic term in
+\eqref{normalized} is $e^{-\delta U}$ and $|\theta|\le\pi$.
+If the phase is at the second endpoint put $z'=z+1$ and replace
+the shifted disk by the centered disk, costing $O(X^{-1/2})$ by
+\eqref{count}. The sample normalization changes the answer by the
+same order. This error is absorbed in \eqref{large}.
+
+\section{Inversion for the two counts}
+\subsection{Local law and the omitted primes}
+Put
+\[
+ y=X^{1/(2\cdot10^5 U)},\qquad U_y=\log\log y=U-\log(2\cdot10^5 U).
+\]
+Theorem 1.1 of \cite{Four} for degree two, unit disk, modulus one and
+shift one supplies the following input. The array of valuation pairs
+at $P\le y$ in our sample is within $O(\ell^{-10})$ in total variation
+of independent pairs $(V_{p,0},V_{p,1})$ with law
+\begin{align}
+ \PP((V_{p,0},V_{p,1})=(0,0))&=1-2/P,\notag\\
+ \PP((V_{p,0},V_{p,1})=(h,0))
+ =\PP((V_{p,0},V_{p,1})=(0,h))&=(1-1/P)P^{-h},\quad h\ge1.\label{local}
+\end{align}
+Indeed the two divisibility classes modulo $p$ are disjoint and
+the probability of each valuation tail $h\ge1$ is $P^{-h}$. There
+is no cutoff on $h$. A disk boundary convention changes the law
+by $O(X^{-1/2})$.
+
+Let $F_{j,y}$ keep the primes up to $y$ with their full exponents.
+Because $z+j\ne0$, a divisibility by $p^h$ requires $P^h\le4X$.
+For these powers \eqref{count} bounds the probability by $O(P^{-h})$,
+since $(XP^h)^{-1/2}+X^{-1}\ll P^{-h}$. Hence
+\begin{equation}\label{tail}
+ \E|F_j-F_{j,y}|\ll
+ \sum_{y<P\le4X}\frac1P+\sum_{P>y}\sum_{h\ge2}P^{-h}
+ \ll\log U.
+\end{equation}
+The second sum is $O(1/y)$ by ideal counting and dyadic summation.
+
+\subsection{The characteristic function of the product law}
+With angles $(s,t)\in[-\pi,\pi]^2$ let $\phi_p(s,t)$ denote
+the expectation of $e^{i(sF_0+tF_1)}$ using just the contribution
+of the pair \eqref{local} at $p$. Write $\theta=(s,t)$ and
+$\Phi_y=\prod_{P\le y}\phi_p$. Both counting rules give a contribution
+one at valuation one, and at most $h$ at valuation $h$. Thus
+\[
+ \phi_p=1+\frac{e^{is}+e^{it}-2}{P}+O(|\theta|/P^2).
+\]
+For $P\ge5$ take two independent copies of the local pair and
+compute $1-|\phi_p|^2$ as the mean of one minus the cosine of the
+phase difference. Keeping only the zero vector against a single
+valuation one at either end gives
+\[
+ 1-|\phi_p|^2\gg (s^2+t^2)/P,\qquad
+ |\Phi_y(\theta)|\le C e^{-c_2 U_y|\theta|^2}.
+\]
+Small primes can be omitted for this inequality. In a fixed
+neighborhood of zero all local logarithms can be taken continuously
+from zero. Squaring the first-order perturbation costs
+$O(|\theta|^2/P^2)$, so \eqref{pnt} and Taylor expansion give
+\begin{equation}\label{gauss}
+ \log\Phi_y=iU_y(s+t)-\tfrac12 U_y|\theta|^2+
+ O(|\theta|+U_y|\theta|^3).
+\end{equation}
+On the line $(-t,t)$ the linear term cancels and the quadratic is
+$-U_y t^2$. This gives difference variance $2U_y$.
+
+For $d=1$ on that line or $d=2$ on the plane, the integral error from
+replacing the model by the exponential of the leading terms is
+$O(U^{-(d+1)/2})$. Indeed for the two exponents $z,w$ integrate
+$(z-w)e^{w+v(z-w)}$ for $0\le v\le1$. Both real parts have a
+negative quadratic upper bound near zero by the preceding estimates.
+After the change of variable $\sqrt{U_y}\theta$ the integral of
+$(|\theta|+U_y|\theta|^3)e^{-c_3U_y|\theta|^2}$ has the stated size.
+Farther away the previous envelope makes the error exponentially
+small, as is the Gaussian tail outside the inversion domain.
+
+\subsection{Passing to complete counts}
+Let $\Phi$ be the true joint characteristic function. For either
+dimension the difference from the local product on a box of radius
+$r$ is bounded pointwise by
+\[
+ |\Phi-\Phi_y|\ll |\theta|\log U+\ell^{-10}
+\]
+using $|e^{iu}-e^{iv}|\le|u-v|$, \eqref{tail} and the total variation
+input. Outside the box, apply \eqref{large} at an endpoint of largest
+absolute frequency. Both endpoint functions are multiplicative,
+with constant prime phase. Thus both the true and model tails have
+integral $O(e^{-c_4Ur^2})$. We use a smaller radius in dimension two.
+\[
+\begin{array}{c|c|c|c}
+ d & r & \text{low frequency error apart from }O(\ell^{-10})
+                     & Ur^2\\ \hline
+ 1&U^{-3/8}&O(U^{-3/4}\log U)&U^{1/4}\\
+ 2&U^{-2/5}&O(U^{-6/5}\log U)&U^{1/5}
+\end{array}
+\]
+Indeed the low frequency cost is $O(r^{d+1}\log U)$. Using the first
+radius in dimension two would leave an unwanted logarithm at the
+claimed exponent.
+
+Fourier inversion multiplies by a target phase of modulus one and
+integrates against $(2\pi)^{-d}$ times Lebesgue measure. The
+one-variable identity
+\[
+ \frac1{2\pi}\int_{\R}e^{-itx-vt^2/2}\dd t
+  =(2\pi v)^{-1/2}e^{-x^2/(2v)},\qquad v>0,
+\]
+follows by differentiating in $x$ and integrating by parts, with the
+value at zero from the Gaussian integral. This gives \eqref{diff}
+and \eqref{joint} first with $U_y$ in the main terms. For the
+difference the derivative with respect to $U_y$ is uniformly
+$O(U^{-3/2})$ since $(1+x^2)e^{-x^2/4}$ is bounded. For the joint
+density differentiation of the moving means contributes
+$O(U^{-3/2})$, and differentiation of the variances $O(U^{-2})$,
+by scaling both deviations by $\sqrt{U_y}$. Replacing $U_y$ by $U$
+therefore costs $O(U^{-3/2}\log U)$ uniformly. The errors in the
+table and in \eqref{gauss} imply the two stated exponents.
+
+The same reasoning permits $\Omega_{\Z}(N(z+j))$ for either count.
+Inert primes have weight two in place of one and reciprocal mass
+$\sum_{p\equiv3\bmod4,\ p\ {\rm rational}}p^{-2}<\infty$.
+They add $O(|\theta|)$ to the logarithmic expansion near zero, can
+be omitted from the envelope and are allowed as exceptions in
+Lemma~\ref{phase}. Points are still counted by representation.
+
+\section{Signs and the divisor constant}
+\subsection{The four nonzero patterns}
+At $\theta=\pi$ Lemma~\ref{phase} gives $D_f\ge U/4-O(1)$, as
+also follows from \cite[Lemma 5.2]{Four}. In particular
+$D_f\ge U/64$ eventually and $L\ge\ell^\sigma$.
+For Liouville expand the product of the two indicators
+$(1+s\lambda_L)/2$ and $(1+t\lambda_L)/2$. Each nonconstant term
+has an endpoint to which Theorem~\ref{A1} applies, after exchanging
+endpoints if necessary. This proves \eqref{liou}. For M\"obius
+the correct single indicator is $(\mu^2+s\mu)/2$. Terms involving
+a signed factor again cost $O(\ell^{-\gamma})$. The remaining
+expectation is one fourth of
+\[
+ \E\mu^2(z)\mu^2(z+1)
+ =\prod_{P\le y}(1-2/P^2)+O(\ell^{-10}+1/y)
+ = C_{\rm sf}+O(\ell^{-10}+1/y).
+\]
+Here \eqref{local} excludes both square events and \eqref{tail}
+bounds the omitted square probability. The product is positive
+since every factor is positive and $\sum P^{-2}<\infty$.
+This proves \eqref{mob} and justifies division for the conditional law.
+
+\subsection{Separating the odd part}
+Put $b(h)=v_2(h+1)$ and $o(h)=(h+1)2^{-b(h)}$ for $h\ge0$.
+In this subsection write
+\[
+ B(z)=\sum_\p b(v_\p(z)),\qquad O(z)=\prod_\p o(v_\p(z)).
+\]
+Then $\tau(z)=2^{B(z)}O(z)$ with $O(z)$ odd. Give the odd rational
+primes independent Haar phases and extend completely multiplicatively
+to a function $\chi$ on positive odd integers. This $\chi$ is
+independent of the sample. Orthogonality of each prime exponent gives
+\begin{align}
+ \1_{\tau(z)=\tau(z+1)}
+ &=\frac1{2\pi}\int_{-\pi}^{\pi}\E_\chi
+  e^{it(B(z+1)-B(z))}
+  \chi(O(z+1))\overline{\chi(O(z))}\dd t .\label{orth}
+\end{align}
+Only finitely many coordinates are needed at any fixed sample size.
+For each $\chi$, $e^{itB(z)}\chi(O(z))$ is multiplicative on
+coprime arguments with prime value $e^{it}$, since $b(1)=1$ and
+$o(1)=1$. The large frequency bound \eqref{large} is uniform in
+$\chi$. On $|t|\le r=U^{-3/8}$ omission of large primes in the
+exponent costs $O(r^2\log U)$ after integration since $b(h)\le h$.
+The odd part can change only at a missed square, of probability
+$O(1/y)$. The comparison with \eqref{local} adds $O(\ell^{-10})$.
+
+\subsection{A convergent product without division by local factors}
+At prime $p$ symmetry gives the real local factor
+\[
+ \psi_p(t,\chi)=1-\frac2P+
+  2(1-1/P)\sum_{h\ge1}P^{-h}
+       \Re(e^{it b(h)}\chi(o(h))).
+\]
+It equals $1+2(\cos t-1)/P+O(P^{-2})$ with the same bound on
+the derivative of the error, since $\sum_{h\ge2}hP^{-h}\ll P^{-2}$.
+Write
+\[
+ H_y(t,\chi)=\prod_{P\le y}
+      \left[\psi_p(t,\chi)\exp(-2(\cos t-1)/P)\right].
+\]
+Each factor is $1+O(P^{-2})$ with derivative $O(P^{-2})$ uniformly.
+The product rule and telescoping the tail give
+\[
+ |H_y(t,\chi)-H_\infty(0,\chi)|\ll |t|+1/y .
+\]
+This works even at zeros of individual factors.
+
+Put $M_y=\sum_{P\le y}1/P=U+O(\log U)$. The extracted exponential
+$\exp(2(\cos t-1)M_y)$ is bounded by $\exp(-c_5Ut^2)$ on the whole
+integration interval. Replacing $H_y$ by $H_\infty(0,\chi)$ thus
+costs $O(U^{-1}+1/y)$ in the integral. Replacing the exponential
+by $\exp(-Ut^2)$ costs at most a constant times
+\[
+ \int_\R (Ut^4+t^2\log U)e^{-c_6Ut^2}\dd t
+ \ll U^{-3/2}\log U,
+\]
+by the same interpolation as in \eqref{gauss}. Extending the Gaussian
+beyond $r$ has exponentially small error in $U^{1/4}$. Hence
+\eqref{orth} gives \eqref{tau} with
+\begin{equation}\label{ctau}
+ c_\tau=\E_\chi H_\infty(0,\chi)
+ =\PP_{\rm local}\left(\prod_\p o(V_{p,0})
+                         =\prod_\p o(V_{p,1})\right).
+\end{equation}
+Indeed use \eqref{local} independently over all primes. The probability
+of any square beyond a cutoff tends to zero by summability of
+$2/P^2$, so almost surely only finitely many odd factors differ from
+one. Finite orthogonality passes to the limit. No squares at either
+end has probability $C_{\rm sf}>0$. At the prime of norm two the
+pair $(2,0)$ has probability $1/8$ and gives odd parts $3,1$.
+Requiring no other squares still has positive probability. This proves
+$0<c_\tau<1$ and completes Theorem~\ref{A2}.
+
+\section{Consequences and finite checks}
+\subsection{Some uniform consequences}
+In the moving range of \eqref{normalized}, a lower bound
+$l|F(X)|\ge\rho>0$ forces $D_{f_1}\ll\log(C/\rho)$.
+Indeed either the exponential term suffices or $U\ll\log(C/\rho)$,
+in which case use $D_{f_1}\le2U+O(1)$ by \eqref{pnt}.
+For Liouville or M\"obius at the first endpoint and an arbitrary
+second function we obtain $l|F(X)|\ll\ell^{-\gamma}$ for
+$1\le N\eta\le\ell^{\sigma/100}$ and $l\le\ell^{\sigma b/4}$.
+Subtracting two such disk sums gives the bound $O(\ell^{-\gamma/2})$
+after normalization by $\pi H/l$ on $X<Nz\le X+H$ for
+$X\ell^{-\gamma/2}\le H\le X$ with the same data.
+
+If both functions are restricted to elements free of primes of norm
+at most $w\ge2$, they remain multiplicative. For the signed first
+endpoint this costs at most $\sum_{P\le w}1/P$ in distance. For
+$\log w\le\ell^{\gamma/8}$ the remaining distance is still at least
+$U/64$ for large $X$. Even after multiplying the last disk estimate
+by $(\log w)^2$ there is a saving $\ell^{-3\gamma/4}$.
+Finally for fixed positive integers $q_0,q_1$, finite Fourier inversion
+in the sample of Theorem~\ref{A2} gives probability
+$1/(q_0q_1)+O_{q_0,q_1}(\ell^{-c(q_0,q_1)})$ for each prescribed
+pair of count residues. Every nontrivial frequency has an endpoint
+at distance at least $2\pi/\max(q_0,q_1)$ from $2\pi\Z$, so
+\eqref{large} applies. We make no claim of the same local Gaussian
+centering on arbitrary moving progressions, which can force prime
+powers at an endpoint.
+
+\subsection{Finite checks and their limits}
+The accompanying standard-library Python program enumerates pairs
+of halves using column primes $2+i,1+2i,3+2i$, padding $1$ or $1+i$
+and shift $1+4i$. It compares signed sums over a full period of
+$650$ origins with products of local sums. The halves have a common
+endpoint and terminal column label. Reversal is allowed at the seams.
+\[
+\begin{array}{c|r|r|r|r}
+ \text{length}&\text{pairs}&\text{with singleton}&
+ \text{consistent if all lit}&\text{forest checks}\\ \hline
+ 4&104&8&100&100\\
+ 6&2240&512&344&344
+\end{array}
+\]
+The singleton cancellation in this particular test precedes witness
+deletion. The code also tests a mixed difference after a site restriction,
+both directed components, a fixed-environment padding recursion and
+a two-row minor. The small examples do not exhaust the multicolumn
+witness argument. Padding divisor probabilities for finite supplies
+are summed with rational weights. Quadrature on smaller windows and
+width margins for the prime estimate are floating-point diagnostics.
+Two large inert primes at the literal lower cutoff form a sparse
+subset only. None of these computations measures a zero-free region
+or establishes the supply estimate in Lemma~\ref{collision}.
+
+For the disk check the exponent at an inert rational prime in $Nz$
+is twice its ideal exponent. At split primes the norm exponent is the
+sum of the two ideal exponents. For $z=a+ib\ne0$ set $g=\gcd(a,b)$.
+Squarefreeness requires $g$ odd and squarefree, $Nz/g^2$ squarefree,
+and $\gcd(g,Nz/g^2)=1$. These conditions also suffice. A split
+factor in $g$ removes one copy of both conjugate primes, an inert
+one removes one inert prime, and an even $g$ already forces $(1+i)^2$.
+The primitive quotient contains no inert prime and at most one
+direction of any split pair. At $X=10^6$ the program finds $448830$
+equal $\Omega$ pairs among $3141547$ sample points. The fraction
+$0.1428691$ is still visibly different from the leading $0.1740864$.
+The double squarefree fraction is $0.3901536$.
+
+\section*{Evidence and attribution}
+This is a paper proof using the stated companion manuscript and
+external results, without GRH. The computations check finite identities
+and normalizations. No peer review, Lean compilation or formal axiom
+audit is claimed. OurGoldbachProofs supplied the project derivations
+and regression material. OpenAI Codex assisted with the mathematical
+audit, writing and computational checks.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{And} J. Andreevski,
+A joint local limit theorem for prime divisor counting functions,
+\arx{2610.28328}.
+\bibitem{Brav} M. Braverman,
+\href{https://www.cs.toronto.edu/~mbraverm/FoolAC0v7.pdf}{Poly-logarithmic independence fools AC$^0$ circuits},
+author's version, Corollary 2.
+\bibitem{Coleman} M. D. Coleman, A zero-free region for the Hecke
+$L$-functions, \emph{Mathematika} 37 (1990), 287--304,
+\doi{10.1112/S0025579300013000}.
+\bibitem{Kai} W. Kai, Notes on Mitsui's prime number theorem with
+Siegel zeros, \arx{2209.11816}.
+\bibitem{Khale} T. Khale, C. O'Kuhn, A. Panidapu, A. Sun and S. Zhang,
+A Bombieri--Vinogradov theorem for primes in short intervals and small
+sectors, \arx{2008.09677v3}, \doi{10.1016/j.jnt.2021.04.004}.
+\bibitem{Kus} J. Ku\'s, Hal\'asz theorems for Gaussian ideals in sectors
+and short intervals, preprint, \arx{2605.19105v2}.
+\bibitem{OAI} OpenAI, Ordinary two-point correlations of multiplicative
+functions, \href{https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/build/quantitative}{quantitative source files},
+revision \texttt{231fff3d}, files 02 and 04--07.
+\bibitem{Four} OurGoldbachProofs,
+Two-point Kubilius laws in number fields and short exponential sums
+over the Gaussian integers, companion manuscript, December 2026,
+\href{https://github.com/OurGoldbachProofs/anon-manuscript/tree/main/04-numberfield-kubilius-and-2d-mrt}{\texttt{04-numberfield-kubilius-and-2d-mrt}}.
+\bibitem{One} Anon., Uniform quantitative binary Elliott correlations
+and unconditional all-scales Erd\H{o}s--Pomerance--S\'ark\"ozy
+asymptotics, project manuscript, Sections 2--6 and Appendix A.
+\bibitem{TT} T. Tao and J. Ter\"av\"ainen, Quantitative correlations
+and some problems on prime factors of consecutive integers,
+\arx{2512.01739v2}.
+\end{thebibliography}
+\end{document}

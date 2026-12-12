@@ -1,0 +1,1421 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs}
+\usepackage[margin=1.37in,a4paper]{geometry}
+\linespread{1.12}
+\setcounter{tocdepth}{1}
+\emergencystretch=1.5em
+\usepackage[unicode,hidelinks,pdfauthor={OurGoldbachProofs},pdftitle={Multiplicative functions on polynomial progressions and a uniform joint Erdos-Kac local law}]{hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\E}{\mathbb E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\bP}{\mathbf P}
+\newcommand{\bA}{\mathbf A}
+\newcommand{\ba}{\mathbf a}
+\newcommand{\bt}{\mathbf t}
+\newcommand{\bu}{\mathbf u}
+\newcommand{\calD}{\mathcal D}
+\newcommand{\calQ}{\mathcal Q}
+\newcommand{\AP}{\mathrm{AP}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\llp}{\ll_{\bP}}
+\newcommand{\PPV}{\mathbb P_V}
+\newcommand{\EV}{\mathbb E_V}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\title[Multiplicative functions on polynomial progressions]{Multiplicative functions on polynomial progressions and a uniform joint Erd\H{o}s--Kac local law}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\subjclass[2020]{Primary 11N37, 11K65. Secondary 11B30, 11N60}
+\keywords{Multiplicative functions, polynomial progressions, local limit theorem, prime factors, short intervals}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+We study products of bounded functions at the integers $x+P_j(y)$
+with $x\le N$ and $y\le N^{1/D}$, where $D$ is the largest degree.
+A multiplicative input admits uniform cancellation in terms of a
+short search for character twists precisely when its coefficient of
+degree $D$ occurs once. The same criterion governs substitution of
+a global model. If the positive degrees are distinct after a change
+of base, a longer search gives exponential cancellation at every
+position, uniformly in an arbitrary bounded weight on the step.
+For this class and for systems with pairwise distinct coefficients
+of degree $D$, we prove a joint local law for prime factor counts.
+The scaled absolute error is $O((\log\log N)^{-1/3})$ throughout
+the lattice. We allow signed displacements by conditioning on
+positivity. We specify where we use the higher uniformity estimates
+of a companion preprint.
+\end{abstract}
+\maketitle
+\tableofcontents
+
+\section{Two scales in one progression}\label{intro}
+
+Take the three integers
+\[
+                   x,\qquad x+y,\qquad x+y^2
+\]
+with $1\le x\le N$ and $1\le y\le\sqrt N$. A function turning
+slowly on the scale $\sqrt N$ may complete many turns over $[N]$.
+The first two positions then see nearly the same value for most
+$x$. Placing conjugate multiplicative functions there can defeat
+a cancellation test that works perfectly well at the third position.
+Yet even the first two positions must be accessible if one wants a
+local law. A Fourier frequency can vanish in the last coordinate
+and be large in either of the others.
+
+We formulate the distinction in terms of a single designated
+position, called a slot. The other functions will be arbitrary
+contractions, meaning complex functions of modulus at most one.
+This freedom will also let us change several functions successively
+without requiring the new ones to be multiplicative.
+
+\subsection{Sample space and distances}
+Fix $k\ge1$, $h=k+1$ and pairwise distinct
+$P_0=0,P_1,\ldots,P_k\in\Z[y]$ with zero constant terms.
+Let $D=\max_{i\ge1}\deg P_i$ and write $[H]=\{1,\ldots,\lfloor H\rfloor\}$.
+For a sufficiently large positive integer $N$ put
+\[
+ M=\lfloor N^{1/D}\rfloor,\quad L=\log\log N,\quad
+ C_0=16+2\sum_{i,a}|[y^a]P_i|,\quad X=C_0N .
+\]
+All logarithms are natural. In the uniform box $[N]\times[M]$ put
+\[
+ n_i=x+P_i(y),\quad V=\{\min_i n_i\ge1\},\quad \nu=\Pr(V).
+\]
+Write $\PPV$ and $\EV$ for the conditional probability and expectation
+on $V$. Each $|n_i|\le X$. Unless otherwise indicated, functions on the
+positive integers are extended by zero elsewhere and used on $[X]$
+only. Our basic object is
+\begin{equation}\label{avg}
+ A_w(v)=\frac1{NM}\sum_{x\in[N],\,y\in[M]} w(y)\prod_{i=0}^k v_i(n_i).
+\end{equation}
+Every input, including $w$, is a contraction and may vary with $N$.
+We write $A_1$ for constant weight one. A multiplicative function
+has $f(1)=1$ and $f(ab)=f(a)f(b)$ for coprime $a,b$.
+For $Q_X=(\log(2X^2))^{1/125}$ set
+\begin{equation}\label{distance}
+ m_T(f;X)=\min_{\substack{q\le Q_X,\ \chi\bmod q\\ |t|\le T}}
+ \sum_{p\le X/2}\frac{1-\Re(f(p)\overline{\chi(p)}p^{-it})}{p}.
+\end{equation}
+Here $p$ always denotes a prime. We include imprimitive characters
+and the character modulo one. We abbreviate
+\[
+ m_0=m_{\log X}(f;X),\qquad m=m_{X^2}(f;X).
+\]
+The zero subscript is a label. Both quantities are squared distances.
+By Mertens' theorem \cite{Ten},
+$0\le m\le m_0\le 2L+O_{\bP}(1)$.
+Write $e(u)=\exp(2\pi i u)$, with $u$ often viewed in $\T=\R/\Z$.
+
+\subsection{Geometry and statements}
+Call $j$ \emph{full scale} if $\deg(P_j-P_i)=D$ for all $i\ne j$.
+Equivalently, $[y^D]P_j$ occurs exactly once, counting zeros.
+Consider the following two classes.
+\begin{itemize}
+\item In class $\mathcal F$ every slot is full scale.
+\item In class $\mathcal D$ there is a base $b$ such that the
+$k$ polynomials $P_i-P_b$ for $i\ne b$ have distinct degrees.
+\end{itemize}
+Thus $(0,y^2,2y^2)$ belongs to $\mathcal F$ and $(0,y,y^2)$
+belongs to $\mathcal D$. Every pair $(0,P)$ belongs to both.
+The model $F(f;X)$ and exponents $E_s\ge1$ below are specified
+in Section~\ref{input}. All implicit constants and positive decay
+constants may depend on the fixed family.
+
+\begin{theorem}[F1a and F2a]\label{full}
+In any family, if $j$ is full scale and $v_j=f$ is multiplicative,
+then for a fixed $s\ge2$ depending only on $D,k$,
+\begin{equation}\label{f1a}
+              |A_w(v)|\llp \exp(-c m_0^{1/E_s}).
+\end{equation}
+For any collection of full-scale slots with multiplicative inputs,
+substituting $F(f_i;X)$ in all of them changes the average by
+$O_{\bP}(\exp(-c L^{1/E_s}))$, using the largest exponent $E_s$
+needed in these applications.
+
+If $j$ is not full scale, no uniform bound tending to zero with
+$m_0(f;X)$ holds there. Even substitution at $j$ alone need not
+give an $o(1)$ error. Simultaneous substitution in \emph{all}
+multiplicative slots for all inputs works precisely in $\mathcal F$.
+The failures already occur for $w=1$.
+\end{theorem}
+
+\begin{theorem}[F1b and F2b]\label{different}
+Suppose $\bP\in\mathcal D$. For any slot $j$ with multiplicative
+input $f$ and any weight $w$ as above,
+\begin{equation}\label{f1b}
+                  |A_w(v)|\llp \exp(-c_* m).
+\end{equation}
+At full-scale slots one can use $\exp(-c_*'m_0)$ instead.
+The error in simultaneous substitution of the global models at
+any full-scale slots is $O_{\bP}(\exp(-c_*''L))$.
+
+For $w=1$ we can in addition replace all remaining inputs by the
+local averages of Section~\ref{blocks}. The combined error is
+\[
+         O_{\bP}\big((\log X)^{-1/(8B)}+\exp(-c_*''L)\big)
+\]
+with $B$ from the inverse theorem in Section~\ref{inverse}.
+The inputs replaced by local averages can be arbitrary contractions.
+\end{theorem}
+
+In particular \eqref{f1b} also bounds
+$\E_{y\in[M]}|\E_{x\in[N]}\prod_i v_i(n_i)|$.
+Indeed one can choose the weight to remove the argument of each
+inner sum separately. The same duality works for \eqref{f1a}.
+
+For a positive integer $n$ write $\omega(n)=\sum_{p\mid n}1$
+and $\Omega(n)=\sum_{p^a\mid n,\,a\ge1}1$. Choose independently
+at each slot a function $A_i\in\{\omega,\Omega\}$ and write
+$\bA=(A_i(n_i))_{0\le i\le k}$ on $V$.
+
+\begin{theorem}[F3]\label{local}
+Let $\bP\in\mathcal D\cup\mathcal F$. Take $E=1$ in $\mathcal D$
+and otherwise the largest $E_s$ from Theorem~\ref{full}.
+Uniformly in $\ba\in\Z^h$,
+\begin{equation}\label{llt}
+ L^{h/2}\PPV(\bA=\ba)=
+ \frac{\exp\big(-\sum_i(a_i-L)^2/(2L)\big)}{(2\pi)^{h/2}}
+ +O_{\bP}(L^{-1/3}).
+\end{equation}
+For each fixed $b\ge2$ and every residue vector $\mathbf r$ modulo $b$,
+\begin{equation}\label{residue}
+ \EV[w(y)\one_{\bA\equiv\mathbf r\bmod b}]
+ = b^{-h}\EV w(y)+O_{\bP,b}(\exp(-c_b L^{1/E})).
+\end{equation}
+In particular each of the $2^h$ patterns of
+$\lambda(n_i)=(-1)^{\Omega(n_i)}$ has conditional probability
+$2^{-h}+O_{\bP}(\exp(-c L^{1/E}))$.
+\end{theorem}
+
+If $P_i(y)\ge0$ for positive $y$, the probability is simply the
+uniform box probability. For signed shifts, counting valid points
+with denominator $NM$ multiplies the conditional formulas by $\nu$.
+The error in \eqref{llt} is absolute after scaling. It gives no relative
+approximation in the far tails. Both variables are averaged. In
+particular the theorem gives no result for a prescribed step.
+
+\subsection{Relation to the literature and dependence on inputs}
+Matthiesen, Ter\"av\"ainen and Wang (MTW) \cite[Theorem 1.2 and
+remarks]{MTW} obtain arbitrary logarithmic savings for full
+M\"obius and Liouville products with a full-scale slot.
+Their Theorem 1.3(1) includes an absolute value on the inner
+M\"obius average. For nonnegative shifts the change from $M^D$
+to $N$ in the $x$ range costs $O_D(M^{-1})$ by the binomial theorem.
+Their even extension convention for M\"obius requires care for signed
+shifts. We use their Proposition 3.1 with our own supported functions.
+In the overlapping full-product cases their saving is stronger.
+A sign pattern involves subproducts as well. Deleting the only
+highest-degree term need not leave a system at its natural side length.
+
+Ter\"av\"ainen \cite[Theorem 4.1]{Ter} controls the weight by
+correlation with polynomial phases. Shao and Wang
+\cite[Theorem 1.3]{SW} detect slowly varying tests on the nonbase
+functions of an unweighted average. We connect the two results
+by completing the list of degrees. This produces fixed linear
+frequencies, which allows the use of Matom\"aki, Radziwi\l\l\
+and Tao (MRT) \cite[Theorem 1.7]{MRT} with its supremum outside the
+short-interval average. These three inputs give \eqref{f1b} and the
+local replacement argument independently of the higher-order theory.
+
+The companion manuscript \cite{Comp} proves estimates for general
+multiplicative functions and treats linear progressions in its
+Corollaries 3--6. We use its Theorems A and C and Corollary 2
+as stated inputs. In particular the $\mathcal F$ route to the
+local law depends on the higher-order estimate in that preprint.
+The $\mathcal D$ route to Theorem~\ref{local} does not use it.
+The analysis below requires no hypothesis on zeros of $L$-functions.
+Our comparison concerns these specified texts as of December 2026.
+We make no assertion of historical priority.
+
+\section{Normalization and the companion estimates}\label{input}
+
+\subsection{Support travels with the function}
+Put $I_0=[N]$ and $I_i=[X]$ for $i>0$, and let
+$u_i=v_i\one_{I_i}$. We can sum over $x\in\Z$ in \eqref{avg}
+with these functions. For each fixed $y$, translation by $P_b(y)$ is
+a bijection of $\Z$. Thus with $Q_i=P_i-P_b$,
+\begin{equation}\label{rebase}
+ NM A_w(v)=\sum_{y\in[M]}w(y)\sum_{x'\in\Z}
+                 u_b(x')\prod_{i\ne b}u_i(x'+Q_i(y)).
+\end{equation}
+For each $y$ the inner sum has at most $N$ contributing terms,
+since one factor still restricts the original $x$ to $[N]$.
+An additional cutoff $x'\in[N]$ would in general alter the average.
+We will repeatedly use
+\begin{equation}\label{sizes}
+               M^D\le N<(M+1)^D\le 2^D M^D.
+\end{equation}
+
+\begin{lemma}\label{base}
+If an admissible base for $\mathcal D$ exists, then exactly two
+bases are admissible. For any target $j$ one may choose such a base
+$b\ne j$ so that $\ell_j=\deg(P_j-P_b)$ equals $D$ precisely when
+$j$ is full scale.
+\end{lemma}
+\begin{proof}
+Write the rebased list as $0,Q_1,\ldots,Q_k$ with
+$d_1<\cdots<d_k$. The largest degree stays $D$ since pairwise
+differences are unchanged. On subtracting $Q_1$ we get $-Q_1$
+and the polynomials $Q_i-Q_1$ of degrees $d_i$ for $i>1$.
+Subtracting $Q_a$ for $a\ge2$ gives at least two terms of degree
+$d_a$, from $0$ and $Q_1$. This proves the first assertion.
+For $k\ge2$ only $Q_k$ has a unique degree-$D$ coefficient.
+For $k=1$ both slots do. Either way choose an admissible base
+different from the target.
+\end{proof}
+
+\subsection{The global model}
+For a function $a$ let
+\[
+ \Delta_X(a)=\frac1X\max_{J\subset[X]\ \AP}\left|\sum_{n\in J}a(n)\right|.
+\]
+The progressions are finite with positive common difference, including
+singletons. The denominator is always $X$. We spell out the choices
+from \cite[Theorem C, Lemma 4.1 and Section 5]{Comp}. Put
+$Y=(\log X)^{10^{-6}}$, $z_0=4Y$. Use $F=0$ if
+$\Delta_X(f)\le Y^{-1}$. Otherwise minimize
+\[
+ \sum_{p\le X}\frac{1-\Re(f(p)\overline{\chi_0(p)}p^{-it_0})}{p}
+ \quad(q_0\le2Y,\quad\chi_0\bmod q_0,\quad |t_0|\le Y^{10}).
+\]
+The upper prime cutoff in this minimization is $X$, whereas
+\eqref{distance} stops at $X/2$. Define $R(n)=\one_{P^-(n)>z_0}$
+and the completely multiplicative function $g$ by
+$g(p)=R(p)f(p)\overline{\chi_0(p)}$. Choose $\tau$ maximizing
+\[
+ \left|\sum_{n\ge1}g(n)n^{-1-1/\log X-it}\right|
+                       \quad (|t|\le\log X).
+\]
+Uniform absolute convergence gives a maximum. Fix any minimizer
+above and take the smallest maximizing time in a tie. Set
+\begin{align}
+ B_f&=\frac{\sum_{a\le X} R(a)f(a)\overline{\chi_0(a)}a^{-i\tau}}
+             {\sum_{a\le X} R(a)},\label{cal}\\
+ F(da)&=f(d) B_f\chi_0(a)a^{i\tau},\qquad P^+(d)\le z_0<P^-(a).
+ \label{model}
+\end{align}
+Here $P^+,P^-$ are the largest and smallest prime factors, with
+$P^+(1)=1$, $P^-(1)=\infty$. The split is unique, $|B_f|\le1$,
+and \cite[Section 5]{Comp} gives $|\tau|\le2Y^{10}$.
+In particular $F$ is a contraction. Construct the model at $X$
+even for slot zero and then apply the appropriate support cutoff.
+
+\subsection{Exact consequences needed}
+Write $\mathfrak C$ for complex conjugation. For an interval $I$
+of consecutive integers define
+\[
+ \calQ_s(I)=\{(n,\mathbf d)\in\Z^{s+1}:
+         n+\epsilon\cdot\mathbf d\in I\quad(\epsilon\in\{0,1\}^s)\},
+\]
+\[
+ \|a\|_{U^s(I)}^{2^s}=
+ \frac1{|\calQ_s(I)|}\sum_{(n,\mathbf d)\in\calQ_s(I)}
+       \prod_{\epsilon\in\{0,1\}^s}\mathfrak C^{|\epsilon|}
+                          a(n+\epsilon\cdot\mathbf d).
+\]
+Both signs and zero increments occur. For $a=f$ take $d(a)=m_0$,
+and for $a=(f-F)/2$ take $d(a)=L$. The following statements are
+used only for these two choices:
+\begin{align}
+ \|a\|_{U^s(I)}&\ll_{s,\bP}\exp(-c_s d(a)^{1/E_s})
+                   &&(I=[X]\text{ or }[N]),\label{compnorm}\\
+ \sup_{\beta\in\T,\ J\subset[X]\ \AP}
+ \frac1X\left|\sum_{n\in J}a(n)e(\beta n)\right|
+   &\ll \exp(-c(a)d(a)).\label{compphase}
+\end{align}
+Use $c(a)=c_A$ or $c_C$ respectively. Theorems A and C of
+\cite{Comp} give the $[X]$ norm and \eqref{compphase}, since the
+linear phase is a fixed-complexity circle test with variable orbit.
+Also $\log\log X=L+O_{\bP}(1/\log N)$.
+
+For $[N]$ apply Corollary 2 of \cite{Comp} to $0+1[N]$.
+If the norm is at least $\eta$, put $u=\log(2/\eta)$ and
+$J_0=1+\log(X/N)$. The bound for $s>2$ reads
+\[
+ d(a)\ll_{s,\bP} u^{A_s b_s}(u^{A_s}+J_0)+O_{\bP}(1).
+\]
+As $J_0=O_{\bP}(1)$, inversion yields \eqref{compnorm} with
+$E_s=A_s(1+b_s)$, where $b_s=(s-1)(v+c+w_{\rm geom})$ in
+the notation of the budget in \cite[Section 3]{Comp}.
+Order two uses $d(a)\ll u+J_0+O_{\bP}(1)$ and $E_2=1$.
+This step avoids any monotonicity assumption under restriction
+of an arbitrary function to a shorter interval.
+
+\section{The obstruction at a short difference}\label{obstruction}
+
+\subsection{A uniform Euler comparison}
+We first record two elementary bounds used again for prime factor
+phases. Write $\sigma=1+1/\log X$. For every character $\psi$
+and real $v$,
+\begin{equation}\label{euler}
+ \log|L(\sigma+iv,\psi)|=
+          \Re\sum_{p\le X/2}\frac{\psi(p)p^{-iv}}p+O(1).
+\end{equation}
+Indeed the prime powers of exponent at least two in the Euler
+logarithm have total absolute contribution $O(1)$. The change of
+weight on the remaining initial segment is bounded by
+$(\log X)^{-1}\sum_{p\le X}(\log p)/p\ll1$. By the Chebyshev
+bound \cite{Ten} and partial summation the tail is
+\[
+ \ll 1+\int_{X/2}^{\infty}\frac{u^{-1-1/\log X}}{\log u}\,du
+ \ll 1,
+\]
+on putting $z=\log u/\log X$. The estimate concerns a real part.
+It gives no bound on the imaginary part of the prime sum.
+
+For $1\le\sigma'\le2$, $|v|\ge1$ and $\psi\bmod q$,
+\begin{equation}\label{period}
+ |L(\sigma'+iv,\psi)|\ll \log(2q(2+|v|)).
+\end{equation}
+To see this, truncate at $U=\lceil q(2+|v|)\rceil$. The finite
+part is at most $1+\log U$. Let $\gamma$ be the period mean.
+The partial sums of $\psi-\gamma$ are $O(q)$, so their tail at
+$s=\sigma'+iv$ costs $O(q(1+|s|)U^{-\sigma'})$. The constant
+part has integral $\gamma U^{1-s}/(s-1)$ and error
+$O((1+|s|)U^{-\sigma'})$ by summation on unit intervals.
+The argument extends to the boundary by continuity. Separating
+the mean is essential for the principal character.
+
+\subsection{A pair of conjugate rotations}
+Suppose $d=\deg(P_i-P_j)<D$. Take $t=(\log X)^2$,
+\[
+ v_i(n)=n^{it},\qquad v_j(n)=n^{-it},\qquad
+ v_l(n)=1\ (l\notin\{i,j\}),\qquad w(y)=1 .
+\]
+The two functions are completely multiplicative. Each has $m=0$
+by the character modulo one. For any candidate $(\chi,u)$ in
+$m_0$, $|u\mp t|\asymp(\log X)^2$. Applying \eqref{euler} and
+\eqref{period} to $\overline\chi$ gives
+\begin{equation}\label{largem}
+ m_0(n^{\pm it};X)\ge L-O_{\bP}(\log(2+L)).
+\end{equation}
+In fact $\log(2q(2+|u\mp t|))=O(1+L)$, and taking one more
+logarithm bounds the real part needed in \eqref{distance}.
+
+We check which model is actually selected. For a progression of
+difference $a>2Y$, its length divided by $X$ is at most
+$1/(2Y)+1/X$. For $a\le2Y$, the count on any initial segment of
+the progression's spanning interval differs from length divided
+by $a$ by at most two. Integration by parts against this discrepancy
+gives, with either sign,
+\[
+ \left|\sum_{n\in J}n^{\pm it}\right|
+ \le\frac{2X}{a\sqrt{1+t^2}}+O(1+t\log X).
+\]
+Here the antiderivative is $u^{1\pm it}/(1\pm it)$ and the total
+variation is at most $t\log X$. Thus both $\Delta_X$ are below
+$Y^{-1}$ for large $X$, so both models are zero.
+
+Set $\kappa=(1-d/D)/2>0$. For a fixed $y$ there are at most
+$2N^{1-\kappa}$ points of $V$ in its row at which one of
+$n_i,n_j$ is less than $N^{1-\kappa}$. Elsewhere in $V$,
+\[
+ |t\log(n_i/n_j)|\le t\frac{|P_i(y)-P_j(y)|}{\min(n_i,n_j)}
+                         \llp t N^{-\kappa}.
+\]
+Since the omitted points contribute $O(N^{-\kappa})$ in box
+normalization, we obtain
+\begin{equation}\label{typea}
+              A_1(v)=\nu+O_{\bP}((1+t)N^{-\kappa}).
+\end{equation}
+There is a fixed $\epsilon>0$ such that for all $y\le\epsilon M$
+every $|P_i(y)|\le N/4$, by the zero constant terms. Taking
+$x>N/2$ proves $\nu\gg_{\bP}1$. The model average vanishes even
+if just one of the two slots is changed. For nonnegative shifts
+the actual average tends to one.
+
+This proves the negative part of Theorem~\ref{full}. It also excludes
+an estimate controlled by a positive power of any fixed global
+$U^s$ norm of either target, by \eqref{compnorm} and \eqref{largem}.
+For example $y^2$ and $y^2+y$ are linearly independent, yet in the
+list $(0,y^2,y^2+y)$ they have a short difference. Rebasing puts
+this list in $\mathcal D$ and leaves the short difference intact.
+
+\subsection{Why an arbitrary weight needs a frequency}
+A different failure occurs even for a pair. Fix an irrational
+$\alpha$ and let
+\[
+ v_0(n)=e(-\alpha n),\qquad v_1(n)=e(\alpha n),\qquad
+ w(y)=e(-\alpha P_1(y)).
+\]
+The product equals one on $V$ and zero outside, so the average is
+$\nu$, exactly one for nonnegative $P_1$. Yet for each fixed
+difference $q$ the sums of either input on any progression of that
+difference are bounded by $2/|1-e(\alpha q)|$. More generally, on
+a fixed residue class modulo $q$, a test of modulus at most one
+and total variation $O(1)$ gives $O_{\alpha,q}(1)$ by summation
+by parts. Thus at full scale no inverse assertion forcing correlation
+with such a test alone can hold for arbitrary step weights.
+This example concerns general contractions. The previous
+counterexample works within the multiplicative class itself.
+
+\section{A full-scale target in an arbitrary family}\label{all}
+
+\subsection{Comparing the cube normalizations}
+For an interval $I$ of length $H$, $|\calQ_s(I)|\asymp_s H^{s+1}$.
+The upper bound follows by choosing a base and its $s$ neighbors.
+For the lower bound start in the first half and take every step
+between zero and $H/(2s)$, treating bounded lengths by zero steps.
+If $I\subset J$ and $a$ on $I$ is extended by zero, then exactly
+\begin{equation}\label{zeroext}
+ \|a\one_I\|_{U^s(J)}^{2^s}
+ =\frac{|\calQ_s(I)|}{|\calQ_s(J)|}\|a\|_{U^s(I)}^{2^s}.
+\end{equation}
+Any term with a vertex outside $I$ has product zero. This is an
+identity for a supported function and does not compare the two
+restrictions of a general function.
+
+For clarity, translate $J$ to $[H']$ and embed it into
+$G=\Z/R\Z$ with $R=2^{s+3}H'+1$. Use normalized group averages.
+For every group cube with all vertices in $J$, parallel edges
+have the same lift as integer differences in $[-H'+1,H'-1]$,
+since they agree modulo $R$ and $R>2H'$. Following a path from
+the base gives the integer cube. Conversely reduction gives a
+unique group cube from each such integer tuple. For the zero extension
+$\widetilde a$ of an input on $I$ this proves
+\begin{equation}\label{cyclic}
+ \|\widetilde a\|_{U^s(G)}^{2^s}
+   =R^{-s-1}|\calQ_s(I)|\,\|a\|_{U^s(I)}^{2^s}.
+\end{equation}
+Dividing by the corresponding expression for $\one_I$ recovers
+the interval norm. In particular if an input theorem uses order
+one, we can pass to order two with a constant loss by group norm
+monotonicity \cite{TV} on the same group, with $R\asymp |J|$
+and $I=J$ in this comparison. The integer sums in \eqref{rebase}
+themselves are never evaluated with modular wraparound.
+
+\subsection{The weighted integer estimate}
+Here is the form of \cite[Proposition 3.1, (3.1)]{MTW} we use.
+Order nonconstant integer polynomials $Q_1,\ldots,Q_k$ by weakly
+increasing degree with $\deg Q_k=D$, and set $Q_0=0$.
+Require $\deg(Q_k-Q_i)=D$ for $1\le i<k$. Write $c_i$ for their
+leading coefficients. For $C\ge2$ assume that every coefficient
+has modulus at most $C|c_k|$, that $|c_i|\ge |c_k|/C$ at degree
+$D$, and that $|c_k|\le M^{\eta}$ for sufficiently small
+$\eta=\eta(D)>0$. For contractions supported on
+$J=[-CM^D,CM^D]\cap\Z$ and a contraction $\theta$ on $[M]$,
+\begin{multline}\label{mtw}
+ \left|M^{-D-1}\sum_{x\in\Z,\,y\in[M]}
+             \theta(y)\prod_{i=0}^k u_i(x+Q_i(y))\right|\\
+ \ll_{C,D,k}|c_k|^{K_0}
+       \left(M^{-1}+\|u_k\|_{U^s(J)}\right)^{1/K_0},
+ \qquad 1\le s,K_0\ll_{D,k}1 .
+\end{multline}
+The step weight is part of this estimate. In the reduction of MTW,
+Cauchy--Schwarz in $y$ removes it and opens two copies of the
+$x$ sum. Grouping by the difference of the copies produces
+multiplicative differences of the functions, which accounts for
+an additional uniformity order.
+
+\begin{proof}[Proof of the positive part of Theorem~\ref{full}]
+Choose any $b\ne j$ in \eqref{rebase}. The target $P_j-P_b$
+has degree $D$ and its difference with $P_i-P_b$ is $P_j-P_i$.
+Thus we can label the target last in \eqref{mtw}. Every other
+difference from the base is nonconstant by distinctness and the
+zero constant terms. All coefficient hypotheses hold for a fixed
+large $C$ and large $M$. Enlarge $C$ so that $[X]\subset J$
+by \eqref{sizes}. The normalization factor converting the left
+side of \eqref{mtw} to $|A_w|$ is $M^D/N$.
+
+Choose $s\ge2$ as above and take the target to be $a\one_{I_j}$
+from \eqref{compnorm}. Combining \eqref{zeroext} and
+\eqref{compnorm} gives
+\[
+ |A_w|\llp M^{-1/K_0}
+     +\exp\big(-c_s d(a)^{1/E_s}/K_0\big).
+\]
+The first term can be absorbed because $d(a)\le 2L+O_{\bP}(1)$.
+This proves \eqref{f1a}. To compare two products replace slots
+one at a time. Each difference has a single target
+$2a=f_i-F_i$ and all other factors have modulus at most one.
+The total cost is at most $2h$ times the largest bound. One may
+use the largest $E_s$ among these finitely many orders, increasing
+the implicit constant for distances below one.
+\end{proof}
+
+\section{Distinct degrees with an arbitrary step weight}\label{inverse}
+
+We now work in $\mathcal D$. Select the base by Lemma~\ref{base}
+\emph{before} adjoining any auxiliary functions. In particular,
+for a pair whose target is the original zero slot, base the system
+at the other slot. If one first adjoined a linear term and then
+based the system there, the old zero slot could be reduced to
+degree one even when the original difference had degree $D$.
+
+\subsection{Dualizing the parameter estimate}
+Use the notation of \eqref{rebase}, with indices now ordered as
+$0,Q_1,\ldots,Q_k$ and degrees strictly increasing. Write $H(y)$
+for the inner sum in \eqref{rebase} divided by $N$, so $|H|\le1$.
+For $0<\delta<1/2$, if $|A_w|\ge\delta$ then
+$\E_y|H(y)|^2\ge\delta^2$.
+
+By \cite[Theorem 4.1 and (3.3)]{Ter}, for these fixed polynomials
+and contractions supported on $[-CM^D,CM^D]$,
+\begin{multline}\label{ter}
+ \left|M^{-D-1}\sum_{x\in\Z,\,y\in[M]}
+      \theta(y)u_0(x)\prod_{i=1}^k u_i(x+Q_i(y))\right|\\
+ \ll_{\bP,C}\left(M^{-1}+
+     \sup_{\deg R\le D}\left|\E_{y\in[M]}\theta(y)e(-R(y))\right|
+                                                \right)^{1/K}
+\end{multline}
+for $\theta$ a contraction and $R\in\R[y]$, with $1\le K\ll_D1$.
+Here $u_0$ denotes the rebased function. Choose
+$\theta=\overline H$, which gives $(N/M^D)\E_y|H|^2$ on the
+left. It follows that either $M\llp\delta^{-2K}$ or some real
+polynomial $R$ satisfies
+\begin{equation}\label{poly}
+                  |\E_y H(y)e(R(y))|\gg_{\bP}\delta^{2K}.
+\end{equation}
+Applying the theorem to $w$ itself would merely give a phase
+correlating with $w$. The use of $\overline H$ gives correlation
+with the progression sum.
+
+\subsection{Filling the degree gaps}
+Let $Z=X+N$. For each missing degree $a$ in $1,\ldots,D$ insert
+a polynomial $y^a$ and the function $\one_{[Z]}$. On the support
+of the original product the rebased $x$ is in $[X]$ and
+$1\le y^a\le M^D\le N$. Thus no nonzero summand changes.
+Renumber the nonbase polynomials so that $\deg Q_i=i$ for
+$1\le i\le D$. Subtracting the top coefficient of $R$ divided by
+the leading coefficient of $Q_D$, times $Q_D$, lowers its degree.
+Iterating gives real constants $\beta_i$ with
+\[
+ R(y)-R(0)=\sum_{i=1}^D\beta_i Q_i(y),\qquad
+ \beta_0=-\sum_{i=1}^D\beta_i .
+\]
+Consequently
+\[
+ \prod_{i=0}^D e(\beta_i(x+Q_i(y)))=e(R(y)-R(0)).
+\]
+Absorb these factors into their functions, including the auxiliary
+ones. We have obtained an unweighted sum of contractions supported
+on $[Z]$. With denominator $ZM$ its magnitude is at least
+$\rho=c_{\bP}\delta^{2K}$ by \eqref{poly} and $N/Z=1/(C_0+1)$.
+Choose the constant small enough that $\rho<1/2$.
+
+\begin{example}
+For $0,y^2$ a phase $e(ay^2+by)$ cannot always be generated by
+twisting the two existing functions. Inserting the function
+$\one_{[Z]}(x+y)$ gives the three frequencies $-a-b,b,a$ in
+degree order. If the initial target was $x$, the rebased quadratic
+polynomial is $-y^2$ and its frequency is $-a$. In both cases
+the degree seen by the target is two.
+\end{example}
+
+\subsection{The unweighted inverse statement}
+We use \cite[Theorem 1.3 and Definition 2.1]{SW}. For integer
+polynomials of distinct positive degrees with coefficients bounded
+by $C$, largest degree $D$, $M\asymp_C Z^{1/D}$, and contractions
+$g_i$ supported on $[Z]$, assume
+\[
+ \frac1{ZM}\left|\sum_{x\in\Z,\,y\in[M]}g_0(x)
+                    \prod_{i>0}g_i(x+Q_i(y))\right|\ge\rho .
+\]
+Either $M\ll_{C,D}\rho^{-B}$ or there is a positive integer
+$q\ll_{C,D}\rho^{-B}$ and for each nonbase slot a contraction
+$\phi_i$ on $\Z$ satisfying
+\begin{align*}
+ |\phi_i(n+qa)-\phi_i(n)|&\ll_{C,D}\rho^{-B}M^{-\deg Q_i}|a|,
+                                  \qquad n,a\in\Z,\\
+ \left|\sum_n g_i(n)\phi_i(n)\right|&\gg_{C,D} Z\rho^B .
+\end{align*}
+A single $B\ge1$ can dominate the finitely many exponents in the
+theorem. We can enlarge $C$ for all the bases and lists in use,
+by \eqref{sizes}. The Lipschitz estimate measures steps along
+$q\Z$ in units of $q$.
+
+Put $R_*=2KB$. Combining the two possible small-size alternatives
+above gives $\delta\llp M^{-1/R_*}$ in either case. Otherwise,
+returning to original slot names, some $\beta\in\T$ and contraction
+$\phi$ satisfy
+\begin{align}
+ q&\llp\delta^{-R_*},&
+ |\phi(n+qa)-\phi(n)|&\llp\delta^{-R_*}M^{-\ell_j}|a|,\label{lip}\\
+ \frac1X\left|\sum_{n\in I_j}v_j(n)e(\beta n)\phi(n)\right|
+   &\gg_{\bP}\delta^{R_*}.\label{corr}
+\end{align}
+The phase is independent of $n$ apart from its fixed linear
+argument. For $w=1$ we can omit both \eqref{ter} and the
+augmentation, apply the inverse theorem with $\rho=N\delta/Z$
+and obtain \eqref{lip}--\eqref{corr} with $B$ replacing $R_*$
+and $\beta=0$.
+
+\section{From slow variation to cancellation and replacement}\label{transfer}
+
+\subsection{Short sums at a fixed frequency}
+We record the input from \cite[v3, Theorem 1.7]{MRT}. If
+$10\le H\le X$ and $f$ is a multiplicative contraction, then
+\begin{multline}\label{mrt}
+ \sup_{\alpha\in\T}\frac1{HX}\int_0^X
+   \left|\sum_{u<n\le u+H}f(n)e(\alpha n)\right|\,du\\
+ \ll e^{-\mathcal M/20}+
+             \frac{\log\log H}{\log H}+(\log X)^{-1/700}.
+\end{multline}
+Endpoint conventions have no effect on the integral.
+Here $\mathcal M$ minimizes the sum in \eqref{distance} with
+$p\le X$, $|t|\le X$ and $q\le\min((\log X)^{1/125},(\log H)^5)$.
+The allowed set of twists is smaller than in $m$ and the extra
+prime terms are nonnegative. Hence $\mathcal M\ge m$.
+Set $H=\lfloor M^{1/2}\rfloor$. Since
+$\log H\asymp_D\log X$ and $m\le 2\log\log X+O(1)$, the whole
+right side is $O_{\bP}(\exp(-m/2000))$. The choice $2000$
+allows slack even for the last term.
+
+\begin{proof}[Proof of \eqref{f1b}]
+Take $v_j=f$ in \eqref{lip} and \eqref{corr}. Set
+$U=|I_j|$. Write $a_n=f(n)e(\beta n)\phi(n)$. For $H<U$,
+\begin{equation}\label{sliding}
+ \frac1X\sum_{n\le U}a_n
+ =\frac1{HX}\int_{0}^{U-H}\sum_{u<n\le u+H}a_n\,du+O(H/X).
+\end{equation}
+Indeed the set of admissible starting points for each interior
+integer has length $H$, and the two boundary strips together
+contain at most $2H$ integers. This arrangement keeps every
+window inside the original support.
+
+For each $u$ choose one integer from each represented class
+modulo $q$ in the window, for example the first one. Freeze
+$\phi$ to its value there and assign zero to unrepresented
+classes. The pointwise error is
+$O_{\bP}(\delta^{-R_*}H/M^{\ell_j})$ by \eqref{lip}.
+The frozen function has an exact finite expansion
+\[
+              \sum_{b=0}^{q-1}\gamma_b(u)e(bn/q),
+                 \qquad |\gamma_b(u)|\le1 .
+\]
+The coefficients may change with the window. The only frequencies
+needed in the inner sum are $\beta+b/q$, fixed throughout the
+integration. After the triangle inequality we enlarge each integral
+of an absolute value to $[0,X]$ and apply \eqref{mrt} separately.
+This gives
+\[
+ \delta^{R_*}\llp H/X+\delta^{-R_*}H/M^{\ell_j}
+                          +q\exp(-m/2000).
+\]
+Since $\ell_j\ge1$, multiplication by $\delta^{R_*}$ yields
+\[
+ \delta^{2R_*}\llp M^{-1/2}+\exp(-m/2000).
+\]
+The first term and the discarded small-size branch are absorbed
+by $m\le2L+O_{\bP}(1)$. Taking, for example,
+$\delta=|A_w|/3$ when the average is nonzero proves the result with
+\begin{equation}\label{cstar}
+                         c_*=\frac1{4000R_*}.
+\end{equation}
+The integrand has never been maximized over frequency. Such a
+maximization could choose different maximizing frequencies in
+different windows and would require a stronger input.
+\end{proof}
+
+\subsection{The full-scale improvement}
+When $\ell_j=D$, order the points of $I_j$ in each residue class
+modulo $q$. The variation of $\phi$ in any one class is at most
+\[
+ \llp\delta^{-R_*}X/M^D\llp\delta^{-R_*}.
+\]
+For the target $a=f$ or $(f-F)/2$, discrete summation by parts
+costs one plus this variation times the largest partial sum of
+$a(n)e(\beta n)$ along the class. Each prefix is an AP in $[X]$.
+Using \eqref{compphase} with denominator $X$ and summing over
+the at most $q$ classes in \eqref{corr} yields
+\[
+ \delta^{R_*}\llp\delta^{-2R_*}\exp(-c(a)d(a)).
+\]
+We may therefore take $c_*'=c_A/(3R_*)$ and
+$c_*''=c_C/(3R_*)$. The dichotomy for a small $M$ again has a
+power saving. Telescoping proves the simultaneous version.
+These constants are given in terms of the cited exponents.
+No numerical value for a hidden inverse-theorem exponent is needed.
+
+\subsection{A local substitute for the remaining slots}\label{blocks}
+For $w=1$ partition $I_i$ from the left into successive intervals
+of length $H=\lfloor M^{1/2}\rfloor$, keeping the possible shorter
+last block. Set
+\[
+          W=\operatorname{lcm}(1,\ldots,\lfloor(\log X)^{1/4}\rfloor).
+\]
+Its logarithm is $O((\log X)^{1/4}\log\log X)$ by comparison
+with a factorial. Intersect each block with residue classes
+modulo $W$ and discard empty cells. For $n$ in a cell $C_n$ set
+\[
+      \mathcal L_i v_i(n)=\frac1{|C_n|}\sum_{a\in C_n}v_i(a)
+\]
+and set it to zero off $I_i$. This contraction is defined in the
+original integer coordinate of its slot.
+
+\begin{proof}[Completion of Theorem~\ref{different}]
+Fix a replacement and let $g=(u_i-\mathcal L_i v_i)/2$. It sums
+to zero on every cell. Suppose the unweighted average with this
+target has magnitude at least $\delta=(\log X)^{-1/(8B)}$.
+Select the base by Lemma~\ref{base}. In the direct unweighted
+inverse theorem $M\llp\delta^{-B}$ is impossible for large $N$.
+Otherwise $q\llp(\log X)^{1/8}$, whence $q\mid W$ for all large
+$X$, and
+\[
+          X^{-1}\left|\sum_n g(n)\phi(n)\right|
+                            \gg_{\bP}(\log X)^{-1/8}.
+\]
+Within a cell of diameter at most $H$ all differences belong to
+$q\Z$. Subtracting one representative value of $\phi$ on each
+cell leaves the sum unchanged and bounds the left side by
+\[
+             \llp(\log X)^{1/8}H/M^{\ell_i}
+                         \llp(\log X)^{1/8}M^{-1/2}.
+\]
+This contradicts the lower bound. Summing the individual errors
+and the preceding full-scale errors proves the stated result.
+\end{proof}
+
+For general step weights the extra factor $e(\beta n)$ in
+\eqref{corr} can vary rapidly even within a cell. Our argument
+for the local replacement is accordingly limited to $w=1$.
+In contrast the global-model assertion at a full-scale position
+has already been proved with the arbitrary phase present.
+
+\section{An effective lower bound for prime phases}\label{phases}
+
+\begin{lemma}\label{phase}
+Suppose $v$ is a multiplicative contraction with $v(p)=e(\alpha)$
+at all primes and $|\alpha|\le1/2$. Then
+\begin{equation}\label{phasebound}
+            m_0(v;X)\ge m(v;X)
+            \ge 10^{-4}\alpha^2\log\log X-O(1)
+\end{equation}
+with an effective absolute constant.
+\end{lemma}
+
+We include the short-time argument of \cite[Lemma 7.1]{Comp}
+for completeness. Its extension to the long time range is needed
+for the low-degree slots of Theorem~\ref{different}.
+Fix a candidate $\chi\bmod q$, $q\le Q_X$, $|u|\le X^2$,
+write $z_p=\chi(p)p^{iu}$ and denote the candidate sum by
+\[
+     \mathfrak D=\sum_{p\le X/2}\frac{1-\Re(e(\alpha)\overline{z_p})}{p}.
+\]
+In the following proof $\mathfrak D$ is already a squared distance.
+
+\subsection{Controlling the possible exceptional term}
+Let $L_X=\log\log X$ and $V_0=\exp(\sqrt{\log X})$.
+For $v_0\ge V_0$ we have $\log q\ll\log\log v_0$.
+The classical prime number theorem for characters, retaining a
+possible exceptional real zero \cite[Chapters 14 and 20]{Dav},
+gives
+\begin{equation}\label{pnt}
+ \sum_{p\le v_0}\overline{\chi(p)}\log p
+ =\one_{\chi\ {\rm principal}}v_0
+    +O(v_0 e^{-c\sqrt{\log v_0}})
+\end{equation}
+after accounting for that zero as follows. Prime powers cost
+$O(\sqrt{v_0}\log^2 v_0)$ and inducing a character removes a
+prime weight at most $\log q$.
+
+The only additional term to consider is $-v_0^\beta/\beta$ for
+a real zero near one of a primitive real nonprincipal character
+$\chi^*$ of conductor $r_0\le Q_X$. The quadratic class number
+formula \cite{Dav} gives $L(1,\chi^*)\gg r_0^{-1/2}$ effectively:
+in the imaginary case the number of units is bounded, and in the
+real case the regulator is bounded below by an absolute positive
+constant. On $1-1/\log(2r_0)\le s\le1$ the derivative is
+$O(\log^2(2r_0))$. Indeed the terms to $r_0$ are bounded by
+a constant times $\sum_{n\le r_0}(\log n)/n$. Period sums are
+bounded by $r_0$ and integrating the derivative of
+$(\log t)t^{-s}$ bounds the tail by
+$O(r_0^{1-s}\log(2r_0))$. The mean value theorem thus gives
+\[
+ 1-\beta\gg r_0^{-1/2}/\log^2(2r_0),
+ \qquad
+ (1-\beta)\sqrt{\log v_0}\gg
+        \frac{(\log X)^{1/4-1/250}}{(1+L_X)^2}.
+\]
+The first inequality also holds if $\beta$ is below this short
+interval. The second bound absorbs the exceptional term into
+\eqref{pnt} effectively.
+
+\subsection{Short times}
+For $|u|\le\log X$ partial summation in \eqref{pnt} against
+$t^{-1-iu}/\log t$ shows that
+\begin{multline*}
+ \sum_{V_0<p\le X/2}\frac{\overline{\chi(p)}}{p^{1+iu}}
+ =\one_{\chi\ {\rm principal}}
+      \int_{\log V_0}^{\log(X/2)}e^{-iuz}\,\frac{dz}{z}\\
+ +O\big((1+|u|)(1+\log X)^2e^{-c\sqrt{\log V_0}}\big).
+\end{multline*}
+The error is $O(1)$. The integral is $O(1)$ by integration by
+parts when $|u|\ge1/\log V_0$. Except for a principal character
+at a smaller time, Mertens' theorem on the same band now gives
+$\mathfrak D\ge L_X/2-O(1)$ by nonnegativity on its complement.
+
+In the remaining case restrict to
+\[
+       \exp((\log X)^{1/8})<p\le\exp((\log X)^{1/4}).
+\]
+Every such prime exceeds $q$ and $|u|\log p\le(\log X)^{-1/4}$.
+The harmonic mass is $L_X/8+O(1)$, so replacing the twist there
+by one costs $o(1)$. The inequality
+$1-\cos(2\pi\alpha)\ge8\alpha^2$ finishes this range.
+
+\subsection{A bound at large heights}
+For any character $\psi\bmod q$ and $|v|\ge6$ we use
+\begin{equation}\label{ford}
+ |L(1+1/\log X+iv,\psi)|
+              \ll\log(2q)+(\log |v|)^{2/3}.
+\end{equation}
+For $|t|\ge3$ Ford's Hurwitz estimate \cite[Theorem 1]{Ford}
+in the form \cite[(2.4)]{Khale} gives
+\[
+ \left|\zeta(1+it,a/q)-(a/q)^{-1-it}\right|
+                  \ll(\log |t|)^{2/3},\qquad 1\le a\le q .
+\]
+Use conjugation for negative heights. The expansion into residue
+classes $L(s,\psi)=q^{-s}\sum_{a=1}^q\psi(a)\zeta(s,a/q)$
+follows by continuation from $\Re s>1$. At real part one, the
+removed terms contribute at most $\sum_{a\le q}1/a$.
+To move to the right apply the maximum modulus principle to
+\[
+     L(s,\psi)\exp((s-1-iv)^2),\qquad
+          1\le\Re s\le2,\quad |\Im s-v|\le |v|/2 .
+\]
+There is no pole in the rectangle. On the left edge all heights
+have modulus at least three. On the right the bound is
+$e\zeta(2)$. On the horizontal edges \eqref{period} is multiplied
+by at most $\exp(1-v^2/4)$. The Gaussian factor at the evaluation
+point has modulus at least one. This proves \eqref{ford} uniformly
+for imprimitive characters as well.
+
+\subsection{Long times and the powering step}
+For $\log X<|u|\le X^2$, partition the circle into $32$ equal
+arcs and consider $0,\alpha,\ldots,32\alpha$. Two in the same
+arc give $1\le a\le32$ with $\|a\alpha\|_{\T}\le1/32$.
+For $|z_p|=1$ use the triangle inequality through $e(a\alpha)$
+and $|z_p^a-e(a\alpha)|\le a|z_p-e(\alpha)|$. Squaring and using
+$|1-z|^2=2(1-\Re z)$ on the circle yields
+\begin{equation}\label{power}
+ \sum_{p\le X/2}\frac{1-\Re z_p^a}{p}
+ \le 2a^2\mathfrak D+
+       2(1-\cos(2\pi a\alpha))\sum_{p\le X/2}\frac1p .
+\end{equation}
+At a prime dividing $q$ the left numerator is one and the
+corresponding first term on the right is $2a^2$, so these terms
+are included.
+
+On applying \eqref{euler} with $\psi=\chi^a$ modulo $q$ and
+$v=-au$, \eqref{ford} gives
+\[
+ \Re\sum_{p\le X/2}\frac{z_p^a}{p}
+ \le\log\!\big(C(\log(2q)+(\log |au|)^{2/3})\big)+O(1)
+ \le\tfrac23 L_X+O(1).
+\]
+It is the powered sum whose real part is needed. A bound on the
+real part of the original sum would not control its modulus.
+The left side of \eqref{power} is at least $L_X/3-O(1)$.
+Since $2(1-\cos(\pi/16))<0.04$, we find
+\[
+       \mathfrak D\ge\frac{1/3-0.04}{2048}L_X-O(1).
+\]
+This coefficient exceeds $10^{-4}$. Together with the short-time
+analysis this proves Lemma~\ref{phase}.\qed
+
+\section{Positive values, periodic tests and sign patterns}\label{valid}
+
+\subsection{The shape of the valid domain}
+Negative polynomial values can exclude a positive proportion of
+the box. For example $P_1(y)=-2y^2$ excludes every $x$ when
+$2y^2\ge N$. Defining a prime factor count at zero or taking
+absolute values would change the problem. Instead, the valid
+$x$ in row $y$ form a final segment of length
+\[
+ l_y=N-\min(N,\max(0,-P_1(y),\ldots,-P_k(y))).
+\]
+We proved $\nu\gg_{\bP}1$ after \eqref{typea} by an
+argument using only the size of the coefficients. In particular
+$\sum_y l_y=\nu NM\asymp_{\bP} NM$. The maximum map is
+Lipschitz in the maximum norm and clipping to $[0,N]$ does not
+increase distances. Therefore
+\begin{equation}\label{variation}
+ \sum_{y<M}|l_{y+1}-l_y|
+  \le \sum_i\sum_{y<M}|P_i(y+1)-P_i(y)|
+  \llp M^D\le N\cdot O_{\bP}(1).
+\end{equation}
+Each individual finite difference is $O_{\bP}(M^{D-1})$.
+If negative values occur only for finitely many $y$, then
+$1-\nu=O_{\bP}(1/M)$.
+
+\begin{lemma}[Periodic comparison]\label{periodic}
+For a function $G$ periodic modulo $q$ in both variables, write
+$\overline G$ for its mean on $(\Z/q\Z)^2$. Then
+\[
+ |\EV G(x,y)-\overline G|\llp \|G\|_\infty q/M.
+\]
+Also, for every slot and every positive integer $d$,
+$\PPV(d\mid n_i)\llp 1/d$.
+\end{lemma}
+\begin{proof}
+Normalize $G$ to be a contraction and write $g(y)$ for its mean
+over $x\bmod q$. Complete periods in the valid part of a row
+leave a discrepancy at most $2q$ from $l_y g(y)$.
+The partial sums of $g(y)-\overline G$ have modulus at most $2q$,
+so summation by parts bounds the remaining error by
+$2q(l_M+\sum_{y<M}|l_{y+1}-l_y|)$. Divide by $\nu NM$ and use
+\eqref{variation} and $M\le N$. For the second assertion each
+positive integer at most $X$ has at most $M$ preimages, since $y$
+determines $x$ once the value is fixed. Thus the count is at most
+$M\lfloor X/d\rfloor$. Division by $\nu NM$ proves the claim
+even for large $d$.
+\end{proof}
+
+\subsection{Fourier decay at one nonzero coordinate}
+For frequencies $\alpha_i\in[-1/2,1/2]$ the functions
+$v_i(n)=e(\alpha_i A_i(n))$ are multiplicative contractions.
+This also holds for $\omega$, which is additive on coprime
+arguments. All have prime value $e(\alpha_i)$. On extending by
+zero, \eqref{avg} divided by $\nu$ is precisely the conditional
+weighted characteristic function. Choose $j$ attaining
+$\|\boldsymbol\alpha\|_\infty$. By Lemma~\ref{phase} and
+Theorems~\ref{full} and \ref{different}, in the respective classes,
+\begin{equation}\label{decay}
+ \left|\EV w(y)e\left(\sum_i\alpha_i A_i(n_i)\right)\right|
+    \llp \exp\big(-c(L\|\boldsymbol\alpha\|_\infty^2)^{1/E}\big).
+\end{equation}
+When $L\|\boldsymbol\alpha\|_\infty^2$ is bounded by a sufficiently
+large constant use the trivial estimate and increase the prefactor.
+Otherwise the additive constant of Lemma~\ref{phase} can be
+absorbed into its main term.
+
+Use the exact identity
+\[
+ \one_{a\equiv r\bmod b}
+   =b^{-1}\sum_{l=0}^{b-1}e(l(a-r)/b).
+\]
+After multiplying these identities and averaging, the zero
+frequency gives $b^{-h}\EV w$. A nonzero frequency vector has
+some coordinate at distance at least $1/b$ from the integers.
+Estimate \eqref{decay} proves \eqref{residue}. For $b=2$ and
+all $A_i=\Omega$ this gives every Liouville pattern, including
+those whose expansion involves no top-degree slot in some terms.
+For signed shifts the zero-frequency weight is explicitly
+\[
+                   \EV w=\frac{\sum_y l_y w(y)}{\sum_y l_y}.
+\]
+It need not equal the unweighted row average.
+
+\subsection{A squarefree variant}
+We give another application in which a local density survives.
+Let $\mu$ be the M\"obius function and
+$\boldsymbol\epsilon\in\{-1,1\}^h$. Under the same family
+hypotheses as Theorem~\ref{local},
+\begin{equation}\label{sqfree}
+ \PPV(\mu(n_i)=\epsilon_i\ \forall i)
+ =2^{-h}\prod_p\beta_p+O_{\bP}(\exp(-c L^{1/E})),
+\end{equation}
+where
+\[
+ \beta_p=p^{-4}\#\{(a,b)\bmod p^2:
+                   p^2\nmid a+P_i(b)\ \text{for all } i\}.
+\]
+Indeed $\one_{\mu(n)=\epsilon}=(\mu(n)^2+\epsilon\mu(n))/2$.
+Any term containing $\mu$ has a target with prime value $-1$,
+so \eqref{phasebound} and the slot estimates apply.
+For the remaining product of squarefree indicators, sieve first
+at $p\le U=(\log N)^{1/2}$. Its period in both variables is
+$q=\prod_{p\le U}p^2\le e^{O(U)}$ by Chebyshev's bound.
+Lemma~\ref{periodic} and the Chinese remainder theorem give
+the finite product with error $O_{\bP}(q/M)$. The probability of
+a missed square divisor is
+$\llp\sum_{p>U}p^{-2}\ll U^{-1}$ by the same lemma. For the
+infinite product $1-\beta_p\le h/p^2$ by counting one $x$ class
+per row per slot. All factors are positive by $(a,b)=(1,0)$.
+The resulting errors are absorbed in \eqref{sqfree}. For $0,y^2$
+the two excluded classes coincide just when $p\mid b$, so
+$\beta_p=1-2/p^2+1/p^3$.
+
+\section{The inner Fourier box and a growing moment cutoff}\label{moments}
+
+\subsection{Inversion and the outer integral}
+Let $\bu=(\ba-L\mathbf 1)/\sqrt L$ and
+\[
+ \Phi(\bt)=\EV\exp\left(\frac{i}{\sqrt L}\sum_j t_j(A_j(n_j)-L)\right).
+\]
+Lattice orthogonality with the change of variables
+$t_j=2\pi\sqrt L\,\alpha_j$ yields
+\begin{equation}\label{inversion}
+ L^{h/2}\PPV(\bA=\ba)
+  =(2\pi)^{-h}\int_{[-\pi\sqrt L,\pi\sqrt L]^h}
+                    \Phi(\bt)e^{-i\bt\cdot\bu}\,d\bt .
+\end{equation}
+Throughout this region \eqref{decay} with $w=1$ gives
+\[
+           |\Phi(\bt)|\llp\exp(-c\|\bt\|_\infty^{2/E}).
+\]
+In particular only large frequency in a single coordinate is
+required. This explains why a bound for the last slot alone
+would not suffice. Put
+\begin{equation}\label{params}
+       T=(\log L)^{2E+2},\qquad r=\lfloor L^{1/8}\rfloor,\qquad
+       z=N^{1/(10Dr)}.
+\end{equation}
+For large $N$, $T<\pi\sqrt L$. The integral outside $[-T,T]^h$
+within \eqref{inversion} has modulus
+\[
+ \llp L^{h/2}\exp\big(-c(\log L)^{4+4/E}\big)\llp L^{-10h}.
+\]
+The integral of $\exp(-\|\bt\|_2^2/2)$ outside the inner box in
+all of $\R^h$ is also $O_{\bP}(L^{-10h})$, by the one-dimensional
+tail bound and the union bound. It remains to compare characteristic
+functions for $\|\bt\|_\infty\le T$.
+
+\subsection{Truncation in mean}
+On $V$ define
+\[
+ Z_p=\frac1{\sqrt L}\sum_j t_j\left(\one_{p\mid n_j}-\frac1p\right),
+       \qquad S_z=\sum_{p\le z}Z_p .
+\]
+The terms are centered with respect to the complete residue model.
+They may have nonzero means in the box. For each slot the expected
+number of omitted distinct primes is bounded by
+\[
+ \sum_{z<p\le X}\PPV(p\mid n_j)
+     \llp\sum_{z<p\le X}1/p
+     =\log(10Dr)+O_{\bP}(1)
+\]
+by Lemma~\ref{periodic} and Mertens' theorem, since
+$\log\log z=L-\log(10Dr)$. For $\Omega$ also omit the higher
+powers. Their expected contribution is bounded by
+\[
+ \sum_p\sum_{a\ge2}\PPV(p^a\mid n_j)
+                    \llp\sum_p\frac1{p(p-1)}<\infty .
+\]
+Finally $|\sum_{p\le z}1/p-L|\llp\log L$.
+Applying $|e^{iu}-e^{iv}|\le|u-v|$ before taking expectations gives
+\begin{equation}\label{trim}
+             |\Phi(\bt)-\EV e^{iS_z}|\llp T\log L/\sqrt L.
+\end{equation}
+The use of expected losses avoids any pointwise assumption about
+the size of $\Omega$ on a rare set.
+
+\subsection{A comparison through order twice the cutoff}
+For each $p\le z$ draw one uniform pair $(x_p,y_p)$ modulo $p$,
+independently across primes. Define $Z_p^*$ by replacing the
+indicator in $Z_p$ by
+$\one_{x_p+P_j(y_p)\equiv0\bmod p}$, using the \emph{same} pair
+for all slots at $p$. Let $S_z^*=\sum_{p\le z} Z_p^*$ and denote
+expectation for this model by $\E_*$. The prime variables here
+are centered and independent. This construction does not assert
+independence of the original divisibility tests.
+
+\begin{lemma}\label{match}
+For $1\le a\le2r$, uniformly in the inner box,
+\begin{equation}\label{crterr}
+        \left|\EV S_z^a-\E_*(S_z^*)^a\right|\llp N^{-1/(2D)}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Expand the power into ordered tuples $(p_1,\ldots,p_a)$ with
+repetitions allowed. A term is periodic in $x,y$ modulo
+$q=\prod_{p\in\{p_1,\ldots,p_a\}}p$, where each distinct prime
+is counted once. Its complete mean is exactly the corresponding
+model mean by the Chinese remainder theorem, including when a
+prime is repeated. We have
+\[
+       q\le z^a\le N^{1/(5D)},\qquad |Z_p|\le hT/\sqrt L.
+\]
+Apply Lemma~\ref{periodic} term by term. There are at most $z^a$
+tuples. Their combined discrepancy is
+\begin{align*}
+ &\llp M^{-1}z^{2a}(hT/\sqrt L)^a\\
+ &\llp M^{-1}z^{4r}(2hT)^{2r}
+     \llp N^{-3/(5D)}(2hT)^{2r}
+     \llp N^{-1/(2D)} .
+\end{align*}
+In the last step $2r\log(2hT)=o(\log N)$ allows expenditure of
+$1/(10D)$ in the exponent of $N$. The two factors of $z^{2r}$
+pay separately for the period and the number of tuples.
+An error normalized by $N$ alone would overlook the shorter
+$y$ direction.
+\end{proof}
+
+\subsection{Bernstein's inequality and the Taylor remainder}
+Put $B_0=hT/\sqrt L$, $v_p=\E_*(Z_p^*)^2$ and $V_1=\sum_{p\le z}v_p$.
+The individual Bernoulli variables have variance at most $1/p$,
+so Cauchy--Schwarz gives
+\[
+       |Z_p^*|\le B_0,\qquad v_p\le h^2T^2/(pL),\qquad
+       V_1\le2h^2T^2
+\]
+for large $N$. We record a derivation of the requisite Bernstein
+bound to track constants. For $0<s<3/B_0$, each centered variable
+satisfies
+\[
+ \E_*e^{s Z_p^*}\le
+  1+\sum_{j\ge2}\frac{s^j B_0^{j-2}v_p}{j!}
+ \le \exp\left(\frac{s^2v_p}{2(1-sB_0/3)}\right)
+\]
+by $j!\ge2\cdot3^{j-2}$. Multiply over primes and use Markov's
+inequality with $s=v/(V_1+B_0v/3)$ for $v>0$. Repeating with
+the negatives gives
+\begin{align}
+ \Pr_*(|S_z^*|\ge v)
+ &\le 2\exp\left(-\frac{v^2}{2(V_1+B_0v/3)}\right)\notag\\
+ &\le 2e^{-v^2/(4V_1)}+2e^{-v/(4B_0)}.\label{bern}
+\end{align}
+The last step splits according as $V_1$ or $B_0v/3$ is larger.
+If $V_1=0$ the variable is zero almost surely.
+
+Integrating \eqref{bern} against $2r v^{2r-1}\,dv$ and substituting
+$v^2/(4V_1)$ and $v/(4B_0)$ respectively gives
+\[
+ \E_* |S_z^*|^{2r}\le
+             2(4V_1)^r r!+2(4B_0)^{2r}(2r)!.
+\]
+In particular $r!/(2r)!\le r^{-r}$ and $r\le L$ imply
+\begin{equation}\label{factorial}
+ \frac{\E_*|S_z^*|^{2r}}{(2r)!}
+ \le 2(8h^2T^2/r)^r+2(16h^2T^2/L)^r
+ \le4(16h^2T^2/r)^r .
+\end{equation}
+For real $v$ the Taylor polynomial of $\exp(iv)$ through degree
+$2r-1$ has error bounded by $|v|^{2r}/(2r)!$, by the integral
+remainder. Since $2r$ is even, \eqref{crterr} at the last order
+transfers \eqref{factorial} to the true variable with an additional
+$O_{\bP}(N^{-1/(2D)})$ error. At the lower orders sum
+\eqref{crterr} with the weights $1/a!$, whose sum is bounded by
+$e$. It follows that
+\begin{equation}\label{expcompare}
+ |\EV e^{iS_z}-\E_*e^{iS_z^*}|
+          \llp N^{-1/(2D)}+(16h^2T^2/r)^r .
+\end{equation}
+Here $r/T^2\to\infty$ and
+$r\log(r/(16h^2T^2))\gg_{\bP}L^{1/8}\log L$.
+Even after multiplying by $(2T)^h$, both errors are smaller
+than every fixed negative power of $L$ for sufficiently large $N$.
+
+\section{Polynomial collisions and the Gaussian limit}\label{gauss}
+
+\subsection{Counting roots at a common prime}
+For $i\ne j$ write
+$\rho_{ij}(p)=\#\{b\bmod p:P_i(b)=P_j(b)\bmod p\}$ and let
+$D_{p,i}$ denote the model indicator at slot $i$. For each fixed
+$b$ the condition on $x_p$ specifies one residue class. Two
+conditions on the same $x_p$ agree precisely at the roots of the
+difference. Thus
+\begin{equation}\label{cov}
+ \E_*D_{p,i}=\frac1p,\qquad
+ \E_*D_{p,i}D_{p,j}=\frac{\rho_{ij}(p)}{p^2},\qquad
+ \operatorname{Cov}_*(D_{p,i},D_{p,j})=\frac{\rho_{ij}(p)-1}{p^2}.
+\end{equation}
+If $p$ does not divide the content of $P_i-P_j$, a nonzero
+polynomial over a field has at most its degree many roots.
+Consequently the absolute covariance is at most $D/p^2$.
+At a prime dividing all coefficients, $\rho_{ij}(p)=p$ and
+the covariance is $(p-1)/p^2$. There are finitely many such
+primes since the difference is nonzero. This exception is
+necessary, for example for $5y$ at $p=5$ with $D=1$.
+In particular every off-diagonal covariance series converges
+absolutely.
+
+For $0,y,y^2$, the first two pairs involving zero have one
+root each at every prime, whereas $y^2-y$ has two, even at
+$p=2$. The off-diagonal contribution from the last two slots is
+therefore proportional to $\sum_{p\le z}p^{-2}$ and survives
+before normalization. For $0,y^2,2y^2$ the difference $2y^2$
+is identically zero modulo two. These examples explain why a
+model with separate pairs for separate slots would give incorrect
+finite moments.
+
+\subsection{Variance and replacement by normal variables}
+By \eqref{cov},
+\begin{align*}
+ V_1
+ &=\frac1L\sum_i t_i^2\sum_{p\le z}(1/p-1/p^2)
+    +\frac2L\sum_{i<j}t_it_j\sum_{p\le z}
+                          \frac{\rho_{ij}(p)-1}{p^2}\\
+ &=\|\bt\|_2^2+O_{\bP}(T^2\log L/L).
+\end{align*}
+We also have $\sum_{p\le z}\E_*|Z_p^*|^3\le B_0 V_1
+\llp T^3/\sqrt L$. For each prime compare $Z_p^*$ with a centered
+Gaussian $G_p$ of variance $v_p$, interpreted as zero if $v_p=0$.
+The expectations of the first three Taylor terms of $\exp(iu)$
+agree. The difference of characteristic functions at argument
+one has modulus at most
+\[
+ \frac{\E_*|Z_p^*|^3+\E|G_p|^3}{6}\ll\E_*|Z_p^*|^3
+\]
+because $\E|G_p|^3\ll v_p^{3/2}\le\E_*|Z_p^*|^3$ by H\"older's
+inequality. Telescope the product over primes using independence
+and the bound one on every characteristic function. As
+$|e^{-a/2}-e^{-b/2}|\le |a-b|/2$ for $a,b\ge0$, this proves
+\begin{equation}\label{normal}
+ |\E_*e^{iS_z^*}-e^{-\|\bt\|_2^2/2}|
+              \llp T^3/\sqrt L+T^2\log L/L .
+\end{equation}
+
+\begin{proof}[Completion of Theorem~\ref{local}]
+Combine \eqref{trim}, \eqref{expcompare} and \eqref{normal}.
+In \eqref{inversion} the integral of the absolute error on the
+inner box is at most a constant depending on $\bP$ times
+\[
+ (2T)^h\left(\frac{T\log L+T^3}{\sqrt L}
+          +\frac{T^2\log L}L\right)+O_{\bP}(L^{-10h}).
+\]
+The first expression is $L^{-1/2}(\log L)^{O_{\bP}(1)}$.
+For example take $\epsilon=1/(24(h+3))$ and use $T,\log L\le
+L^\epsilon$ eventually. The terms with denominator $\sqrt L$
+are $O_{\bP}(L^{-11/24})$, and the other term is smaller.
+Thus $O_{\bP}(L^{-1/3})$ suffices. Add the outer errors and use
+the Gaussian Fourier integral
+\[
+ (2\pi)^{-h}\int_{\R^h} e^{-\|\bt\|_2^2/2}e^{-i\bt\cdot\bu}\,d\bt
+           =(2\pi)^{-h/2}e^{-\|\bu\|_2^2/2}.
+\]
+This identity follows by completing the one-dimensional transform
+via differentiation in the frequency and taking products.
+All error bounds ignored the factor $e^{-i\bt\cdot\bu}$ of modulus
+one. This gives uniformity over the entire lattice, as asserted.
+\end{proof}
+
+\section{Mixed systems and the scope of the argument}\label{mixed}
+
+The local calculation from Lemma~\ref{periodic} through
+\eqref{normal} required only distinct polynomials. The unresolved
+part for a general family is cancellation on the outer Fourier
+region. For instance consider
+\begin{equation}\label{mixedexample}
+                 0,\quad y^3,\quad y^3+y^2,\quad y^3+2y^2+y .
+\end{equation}
+The last three polynomials are linearly independent over $\mathbb Q$
+by comparing coefficients from the lowest degree upward.
+Their mutual differences are quadratic. The possible degree lists
+after a change of base are $(3,3,3)$ and permutations of $(2,2,3)$.
+Only slot zero is full scale. Section~\ref{obstruction} settles the
+failure of global replacement at the other slots, but its rotations
+are not the fixed-prime-value phases of Lemma~\ref{phase}.
+
+For precision we give a sufficient estimate for an unweighted
+extension. For a target $j$ put $d_{ji}=\deg(P_j-P_i)$ and
+$c_{ji}=\operatorname{lc}(P_j-P_i)$. Form a list of $kt$ directions
+by repeating $t$ times the list
+\[
+            c_{ji}[-M^{d_{ji}},M^{d_{ji}}]\quad (i\ne j)
+\]
+of dilated integer intervals. For each entry $Q_l$ choose $a_l,b_l$
+independently uniformly in that entry, and set $h_l=a_l-b_l$.
+Write the normalized box moment of a supported $g$ as
+\[
+ \mathcal B_j(g)=\frac1X\sum_{n\in\Z}\E_{\mathbf a,\mathbf b}
+     \prod_{\epsilon\in\{0,1\}^{kt}}\mathfrak C^{|\epsilon|}
+                        g(n+\epsilon\cdot\mathbf h).
+\]
+This is a power of a box norm divided by $X$. The equivalent
+convention with $a_l,b_l$ at the two ends of each edge follows
+by translating the summation variable.
+
+In \cite[Theorem 1.6, (10)]{KKL} take ambient dimension one,
+side length $X$, step length $M$ and coefficient bound fixed.
+The upper restriction on the step holds by choosing the fixed
+comparison constant sufficiently large. The lower restriction at
+threshold $\delta=|A_1|N/X$ either holds or gives
+$|A_1|\llp M^{-1/C}$, after increasing a fixed $C$.
+The theorem gives, for some fixed $t,C$ in the former case,
+$\mathcal B_j(u_j)\gg_{\bP}\delta^C$ for every slot.
+Consequently it would suffice to show for some $\eta>0$
+\[
+ \mathcal B_j\big(\one_{I_j} e(\alpha A_j)\big)
+      \llp\exp(-c(\alpha^2L)^\eta),
+ \qquad |\alpha|\le1/2 ,
+\]
+at every slot requiring new control. Together with the known
+full-scale bounds, this would recover \eqref{decay} for $w=1$
+with a suitably enlarged $E$. The last three slots of
+\eqref{mixedexample} involve both $M^2$ and $M^3$. A global
+cube estimate does not supply this mixed estimate. Freezing a
+single linear phase on short intervals also gives no estimate for
+all the higher-order tests in these box moments. We leave the
+general mixed case open.
+
+\section{Finite checks and evidence}\label{checks}
+The accompanying \texttt{scripts/verify.py} uses integers and
+rational numbers. It checks the base choices for six explicit lists
+and then for the families consisting of zero and between one and
+four different nonzero polynomials with coefficients of $y,y^2,y^3$
+in $\{-1,0,1\}$. Of the $17\,901$ unordered choices, $692$ have a
+distinct-degree base. For all of these the two-base assertion is
+checked. For the interval $[5]$ the integer and cyclic counts in
+orders two and three are respectively $85$ and $225$, with signed
+cube sums $45$ and $161$ for the test negative at $2,5$.
+For shifts $0,y,-2y^2$ on $[997]\times[31]$ the script checks the
+row calculation and residue discrepancies on $14\,344$ valid points.
+
+For each prime through $500$ the program compares direct pair counts
+for $0,y,y^2$ with the independent root count in \eqref{cov}.
+It includes a content-prime test, squarefree local densities,
+and a comparison of the convolution of complete laws at $2,3,5$
+with the law on a full period. On $[997]\times[31]$ the moments
+through degree six for a centered linear combination are compared
+to the complete law with an explicit periodic error allowance.
+This finite experiment uses deliberately chosen primes. It does
+not assert that they satisfy the asymptotic cutoff at that size.
+
+The inequalities for the powers of $N$ in Lemma~\ref{match}
+and the factorial bounds in \eqref{factorial} are tested for
+sample parameters with exact arithmetic. Finally a prime-power
+sieve for $\Omega$ is checked by trial division up to $200\,000$.
+The script enumerates the triples and projects them to the first
+and last slots. At $N=100\,000$, $M=316$, the common denominator
+is $31\,600\,000$. The following columns give the sum of the
+Liouville product and the number of occupied $\Omega$ cells.
+\[
+\begin{array}{lrr}
+\toprule
+ \text{Shifts}&\text{Product sum}&\text{Cells}\\
+\midrule
+ 0,y^2&856&275\\
+ 0,y,y^2&-1270&2776\\
+\bottomrule
+\end{array}
+\]
+The full log lists the integer numerators of all nonempty cells.
+These are finite consistency checks. They do not verify a limiting
+rate, an inverse-theorem constant or the upstream proofs. The
+arguments here are paper proofs using the cited results, including
+the companion preprint where indicated. No formal verification
+or independent peer review is claimed.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{Dav} H. Davenport, \emph{Multiplicative Number Theory},
+third ed., revised by H. L. Montgomery, Springer, 2000.
+\bibitem{Ford} K. Ford, \emph{Vinogradov's integral and bounds for
+the Riemann zeta function}, Proc. London Math. Soc. (3) 85 (2002),
+565--633.
+\bibitem{Khale} T. Khale, \emph{An explicit Vinogradov--Korobov
+zero-free region for Dirichlet $L$-functions}, \arx{2210.06457}.
+\bibitem{KKL} N. Kravitz, B. Kuca and J. Leng, \emph{Quantitative
+concatenation for polynomial box norms}, \arx{2407.08636}.
+\bibitem{MRT} K. Matom\"aki, M. Radziwi\l\l\ and T. Tao,
+\emph{An averaged form of Chowla's conjecture}, \arx{1503.05121v3}.
+\bibitem{MTW} L. Matthiesen, J. Ter\"av\"ainen and M. Wang,
+\emph{Quantitative asymptotics for polynomial patterns in the primes},
+\arx{2405.12190}.
+\bibitem{Comp} OurGoldbachProofs, \emph{Quasipolynomial Higher-Order
+Uniformity and Explicit Pretentious Model Subtraction for General
+1-Bounded Multiplicative Functions}, companion preprint 02,
+December 2026, \href{https://github.com/OurGoldbachProofs/anon-manuscript/tree/main/02-quasipolynomial-us-multiplicative}{\texttt{anon-manuscript/02-quasipolynomial-us-multiplicative}}.
+\bibitem{SW} X. Shao and M. Wang, \emph{Quantitative bounds in a
+popular polynomial Szemer\'edi theorem}, \arx{2505.16822}.
+\bibitem{TV} T. Tao and V. Vu, \emph{Additive Combinatorics},
+Cambridge University Press, 2006.
+\bibitem{Ten} G. Tenenbaum, \emph{Introduction to Analytic and
+Probabilistic Number Theory}, third ed., American Mathematical
+Society, 2015.
+\bibitem{Ter} J. Ter\"av\"ainen, \emph{Pointwise convergence of
+ergodic averages with M\"obius weight}, \arx{2401.03174}.
+\end{thebibliography}
+\end{document}
