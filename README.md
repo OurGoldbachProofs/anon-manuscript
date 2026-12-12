@@ -1,8 +1,8 @@
 # 中间工具手稿集：无条件解析与乘性数论通用引擎 / Anon Manuscript Collection: Unconditional Analytic and Multiplicative Number Theory Tool Engines
 
-本仓库归档 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 在解析数论与乘性数论研究中产出的**独立通用中间工具手稿**。完整论文工具（01–07）提供四类产物：遵循 [OurGoldbachProofs 数学成果仓库规范](https://github.com/OurGoldbachProofs/math-repository-standard) 的双语 `README.md`、自包含中文**纸笔推理手稿 `MANUSCRIPT.md`**、以 `OurGoldbachProofs` 署名的英文 AMS LaTeX 论文 `paper/main.tex` 与零报错编译 `paper/main.pdf`，以及零随机性的确定性核验脚本 `scripts/verify.py` 与逐字节回放日志 `scripts/verify.log`。**01–07 的结论均为无 GRH 的纸面证明稿与有限数值核验，尚未经独立同行评议或 Lean 4 形式化编译。** 轻量工具 08、09 提供双语说明与经 Lean 4.36.0 编译核验的证明。
+本仓库归档 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 在解析数论与乘性数论研究中产出的**独立通用中间工具手稿**。完整论文工具（01–07）提供四类产物：遵循 [OurGoldbachProofs 数学成果仓库规范](https://github.com/OurGoldbachProofs/math-repository-standard) 的双语 `README.md`、自包含中文**纸笔推理手稿 `MANUSCRIPT.md`**、以 `OurGoldbachProofs` 署名的英文 AMS LaTeX 论文 `paper/main.tex` 与零报错编译 `paper/main.pdf`，以及零随机性的确定性核验脚本 `scripts/verify.py` 与逐字节回放日志 `scripts/verify.log`。**01–07 的结论均为无 GRH 的纸面证明稿与有限数值核验，尚未经独立同行评议或 Lean 4 形式化编译。** 轻量工具 08–10 提供双语说明与经 Lean 4.36.0 编译核验的证明。
 
-This repository archives standalone, reusable **unconditional analytic and multiplicative number theory tool manuscripts** produced by [OurGoldbachProofs](https://github.com/OurGoldbachProofs). Each full paper tool (01–07) is self-contained and adheres to [OurGoldbachProofs/math-repository-standard](https://github.com/OurGoldbachProofs/math-repository-standard), providing four artifacts: a bilingual `README.md`, a standalone Chinese pen-and-paper derivation notebook (`MANUSCRIPT.md`), a publication-grade English AMS LaTeX preprint (`paper/main.tex` and compiled `paper/main.pdf`, author `OurGoldbachProofs`), and a deterministic verification script (`scripts/verify.py` and byte-for-byte verified `scripts/verify.log`). **Results in 01–07 are unconditional (GRH-free) paper proof manuscripts with finite deterministic numerical checks; they have not yet undergone independent peer review or Lean 4 formal compilation.** Lightweight tools 08 and 09 include a bilingual README and proofs checked with Lean 4.36.0.
+This repository archives standalone, reusable **unconditional analytic and multiplicative number theory tool manuscripts** produced by [OurGoldbachProofs](https://github.com/OurGoldbachProofs). Each full paper tool (01–07) is self-contained and adheres to [OurGoldbachProofs/math-repository-standard](https://github.com/OurGoldbachProofs/math-repository-standard), providing four artifacts: a bilingual `README.md`, a standalone Chinese pen-and-paper derivation notebook (`MANUSCRIPT.md`), a publication-grade English AMS LaTeX preprint (`paper/main.tex` and compiled `paper/main.pdf`, author `OurGoldbachProofs`), and a deterministic verification script (`scripts/verify.py` and byte-for-byte verified `scripts/verify.log`). **Results in 01–07 are unconditional (GRH-free) paper proof manuscripts with finite deterministic numerical checks; they have not yet undergone independent peer review or Lean 4 formal compilation.** Lightweight tools 08–10 include a bilingual README and proofs checked with Lean 4.36.0.
 
 [![Standard](https://img.shields.io/badge/Standard-math--repository--standard-blue)](https://github.com/OurGoldbachProofs/math-repository-standard)
 [![Manuscripts](https://img.shields.io/badge/Tools-7%20complete%20manuscripts%20(173%20pp%20PDF)-brightgreen)](#主要结果--main-results)
@@ -23,12 +23,13 @@ This repository archives standalone, reusable **unconditional analytic and multi
 | [`07-nonlinear-polynomial-multiplicative-llt/`](07-nonlinear-polynomial-multiplicative-llt/) | **非线性多项式位移 $\{x+P_i(y)\}$ 的满尺度槽位精确二分法、全局替换与 $(k+1)$ 维联合 Erdős–Kac LLT**：满尺度槽拟多项式界 $e^{-cm_0^{1/E_s}}$ 与任意多槽同时全局替换（并证明短差槽 $n^{\pm i(\log X)^2}$ 精确反例，故全槽全局替换当且仅当 $\mathbf{P}\in\mathcal{F}$）；互异次数族 $\mathcal{D}$ 全槽纯指数界 $e^{-c_*m}$ 与任意步权 $w(y)$ 兼容；$\mathcal{D}\cup\mathcal{F}$ 全格点一致 $(k+1)$ 维联合 LLT（$O_{\mathbf{P}}(L^{-1/3})$）与全部 $2^{k+1}$ 种 Liouville 符号模式 | 任意固定零常数项互异整系数多项式族 $\mathbf{P}$，支持负位移（条件于全正域 $V$）；$\mathcal{D}$ 族独立于 `02`，$\mathcal{F}$ 族调用伴随稿 `02` 定理 A/C 与推论 2；混合同次族（如 $0,y^3,y^3+y^2,y^3+2y^2+y$）显式列为开放情形 | [README](07-nonlinear-polynomial-multiplicative-llt/README.md) · [纸笔手稿](07-nonlinear-polynomial-multiplicative-llt/MANUSCRIPT.md) · [PDF (22 pp)](07-nonlinear-polynomial-multiplicative-llt/paper/main.pdf) · [脚本](07-nonlinear-polynomial-multiplicative-llt/scripts/verify.py)（纸面证明 + 31,600,000 对全枚举核验） |
 | [`08-walsh-dirichlet-two-unitary-dichotomy/`](08-walsh-dirichlet-two-unitary-dichotomy/) | **Walsh–Dirichlet 顶层重排 / Top-shell reshaping** $V_1^*V_1=(D_2/D_1)I$，$\operatorname{rank} V_2=D_2$ | $k\ge7$，$D_1=2^{\lfloor(k-3)/2\rfloor}$，$D_2=2^{\lceil(k-3)/2\rceil}$ | [README](08-walsh-dirichlet-two-unitary-dichotomy/README.md) · [Lean 4.36.0](08-walsh-dirichlet-two-unitary-dichotomy/lean/VerifyAll.lean) |
 | [`09-char3-resultant-collapse-and-cartier-vanishing/`](09-char3-resultant-collapse-and-cartier-vanishing/) | **特征 3 结式降维 / Characteristic-three resultant collapse**，对称 V 式与 Cartier 消失反例 | 约化环上按实际次数降维，整环上给出一般位置的判别式符号。固定次数时 $r<(p-1)M$ 保证消失 | [README](09-char3-resultant-collapse-and-cartier-vanishing/README.md) · [Lean 4.36.0](09-char3-resultant-collapse-and-cartier-vanishing/lean/VerifyAll.lean) |
+| [`10-char3-top-reciprocity-and-kloosterman-collapse/`](10-char3-top-reciprocity-and-kloosterman-collapse/) | **特征 3 顶次互反 / Top-degree reciprocity in characteristic three** | $r=3M-2$ 时的符号与加性互反，奇有限域上的 Bessel–Kloosterman 恒等式及有限 Poisson 求和 | [README](10-char3-top-reciprocity-and-kloosterman-collapse/README.md) · [Lean 4.36.0](10-char3-top-reciprocity-and-kloosterman-collapse/lean/VerifyAll.lean) |
 
 ---
 
 ## 研究背景与证明方法 / Context and proof method
 
-本合集定位为与 `all-scales-eps-elliott` 并行的通用工具库，覆盖以下九个方向：
+本合集定位为与 `all-scales-eps-elliott` 并行的通用工具库，覆盖以下十个方向：
 1. **自守形式维度 (`01`)**：超越 Jiang–Lü（*IMRN* 2024）满级无 AP 的 $L^{-1}$ 界，借助勘误后的 Harcos 移位卷积与二维上界筛，在任意固定级/特征与移动等差数列上达到匹配下界的最优指数 $L^{a-2+\eta}$，并建立非 CM 形式的几乎所有移位联合 Sato–Tate × Erdős–Kac LLT。
 2. **高阶非交换傅里叶维度 (`02`)**：将 Teräväinen（`2610.03707v2`，针对素数 $\Lambda$）的非交换四角 Type-II 逆定理与自适应素数带 Ramaré 分解结合，把此前纯定性的高阶乘性一致性（MRTTZ / Frantzikinakis–Host）升级为全区间 100% 有效拟多项式界与显式减模定理，同时以 $n^{2iX^2}$ 刻画短窗时间截断壁垒。
 3. **短区间与移动参数局部化维度 (`03`)**：突破前缀相减的 $X/L^{1-\varepsilon}$ 天花板，通过直接局部化重审 Lichtman（`2611.28392v1`）与 Hughes（`2612.15815v1`）的行列式-圆法引擎并引入加权偶数阶 Bonferroni 筛，将有效窗口延拓至任意 $H\ge X/L^D$ 与移动 $|h|,\ell\le L^B$。
@@ -38,6 +39,7 @@ This repository archives standalone, reusable **unconditional analytic and multi
 7. **非线性多项式结构与联合 LLT 维度 (`07`)**：刻画非线性多槽构型 $\{x+P_i(y)\}$ 中“满尺度槽”与“短差槽”的精确相变（$n^{\pm i(\log X)^2}$ 否决一般短差槽全局替换），在互异次数族 $\mathcal{D}$ 与全满尺度族 $\mathcal{F}$ 上建立任意步权相关界、全局/局部模型替换以及全格点一致 $(k+1)$ 维联合 Erdős–Kac LLT。
 8. **二进调和分析 (`08`)** 由离散对数线性化和字符正交性证明两种重排的精确秩与等距性质。奇数 $k$ 时 V1 为酉矩阵，偶数 $k$ 时须除以 $\sqrt{2}$ 才是等距映射。
 9. **正特征多项式与结式 (`09`)** 通过 Frobenius 映射将 $T$ 降至 $u=T^3$，区分固定次数与实际次数的 Sylvester 结式，并给出否定一般 Cartier 消失猜想的九项反例。
+10. **有限域调和分析 (`10`)** 用多项式余式计算无穷处留数，消去对偶相位中的模逆元，再将有限 Poisson 求和化为局部 Kloosterman 因子的乘积。
 
 论文工具 01–07 的文献检索与基线核对截止 **2026-12-13**，各子目录 `README.md` 均逐项列明了具体引用版本、检索范围、已解决范围与剩余开放问题，不作绝对历史首创声明。
 
@@ -63,7 +65,7 @@ python3 -B scripts/verify.py | cmp - scripts/verify.log
 各子目录的验证状态：
 - **纸面证明**：全部 7 篇英文论文（共 173 页 PDF）与 7 份中文纸笔推理手稿（共 341.0 KiB）均已完成逐行审稿核对与零报错编译；
 - **确定性有限核验**：7 份 `scripts/verify.py` 均已在独立进程双回放通过 `cmp`，SHA-256 见各子目录 `README.md`；
-- **Lean 4 形式化**：08、09 已在 `moark` 完成 Lean 4.36.0 编译与公理审计，见 [09 远端复现步骤](09-char3-resultant-collapse-and-cartier-vanishing/#构建与核验--build-and-verification) 和 [08 远端复现步骤](08-walsh-dirichlet-two-unitary-dichotomy/#构建与核验--build-and-verification)。根目录脚本只做静态检查。01–07 的 Lean 规划仍是未编译蓝图。
+- **Lean 4 形式化**：08–10 已在 `moark` 完成 Lean 4.36.0 编译与公理审计，见 [10 远端复现步骤](10-char3-top-reciprocity-and-kloosterman-collapse/#构建与核验--build-and-verification)、[09 远端复现步骤](09-char3-resultant-collapse-and-cartier-vanishing/#构建与核验--build-and-verification) 和 [08 远端复现步骤](08-walsh-dirichlet-two-unitary-dichotomy/#构建与核验--build-and-verification)。根目录脚本只做静态检查。01–07 的 Lean 规划仍是未编译蓝图。
 
 ---
 
