@@ -1,0 +1,76 @@
+[1] Lichtman (4.1)-(4.8), exact finite CRT law, NOT an asymptotic test
+L=256 X=floor(exp L) endpoints floors 3 10 116 13543
+band 1 2 V=0.342857143 miss=0.685714286 both_miss=0.428571429
+band 2 26 V=0.673606117 miss=0.502118934 both_miss=0.243819574
+band 3 1573 V=0.665272447 miss=0.513780485 both_miss=0.263605956
+k=1 E=0.923917874 EE=0.851067295
+ideal independent half-hit B=6 E=63/64 EE=3969/4096
+ideal independent half-hit B=12 E=793/2048 EE=628849/4194304
+ideal independent half-hit B=32 E=242825/4294967296 EE=58963980625/18446744073709551616
+ideal independent half-hit B=128 E=275584033/340282366920938463463374607431768211456 EE=75946559244545089/115792089237316195423570985008687907853269984665640564039457584007913129639936
+[2] exact Ramare weights, determinant, phase transport
+M 10000000018 m,r 10000000019 10000000033 N digits 102 q digits 111 det -6
+h 1 moment 114 shared 120 coprime -6
+h -3 moment 117 shared 115 coprime 2
+h 11 moment 136 shared 140 coprime -4
+h 30 moment 130 shared 130 coprime 0
+Hughes Lemma 31 primitive vectors and projective masses OK
+[3] symbolic exponent budgets, not numerical evidence of cancellation
+eps 1/4 Lichtman gamma,2gamma,slack 7/16 7/8 3/128 Hughes t,gamma,2gamma,path exponent,K 48 59/136 59/68 123/128 10497
+eps 1/10 Lichtman gamma,2gamma,slack 19/40 19/20 3/320 Hughes t,gamma,2gamma,path exponent,K 120 155/328 155/164 63/64 26241
+eps 1/100 Lichtman gamma,2gamma,slack 199/400 199/200 3/3200 Hughes t,gamma,2gamma,path exponent,K 1200 1595/3208 1595/1604 639/640 262401
+log2 L 320 B 152 log2 J,2R 1 160 log2(J L^beta/(2R)) -3
+log2 L 3200 B 1520 log2 J,2R 10 1600 log2(J L^beta/(2R)) -30
+log2 L 32000 B 15200 log2 J,2R 100 16000 log2(J L^beta/(2R)) -300
+alpha  1-cos(2pi alpha)  cap=min(1,d)  mixed/double method limits=1/2,1
+0.00000000 0.000000000 0.000000000
+0.01562500 0.004815273 0.004815273
+0.06250000 0.076120467 0.076120467
+0.12500000 0.292893219 0.292893219
+0.16666667 0.500000000 0.500000000
+0.25000000 1.000000000 1.000000000
+0.33333333 1.500000000 1.000000000
+0.49000000 1.998026728 1.000000000
+0.50000000 2.000000000 1.000000000
+U 16 alpha 0.05 principal cost main 0.78309574 model modulus 0.45698910
+U 64 alpha 0.025 principal cost main 0.78794620 model modulus 0.45477786
+U 256 alpha 0.0125 principal cost main 0.78916256 model modulus 0.45422502
+U 1024 alpha 0.00625 principal cost main 0.78946689 model modulus 0.45408681
+M*/U 0 normalized Stage2 exponent / beta = min(1/A, 0 )
+M*/U 1/100 normalized Stage2 exponent / beta = min(1/A, 1/4000 )
+M*/U 1/25 normalized Stage2 exponent / beta = min(1/A, 1/1000 )
+M*/U 1/2 normalized Stage2 exponent / beta = min(1/A, 1/80 )
+M*/U 1 normalized Stage2 exponent / beta = min(1/A, 1/40 )
+[4] amplitude, shift and AP adversaries
+z 7 rough 91428 smooth 1011 rough M* 1.17619048
+z 31 rough 61144 smooth 11884 rough M* 1.56569684
+z 97 rough 48157 smooth 41646 rough M* 1.80281720
+z 397 rough 35338 smooth 112072 rough M* 2.05877653
+single zero band 11 113 survivors 5178 marked survivors 0
+r 5 h=1 -1/5 h=r twisted -4/15 AP b=1 mod r: 1
+r 11 h=1 -1/11 h=r twisted -10/33 AP b=1 mod r: 1
+r 17 h=1 -1/17 h=r twisted -16/51 AP b=1 mod r: 1
+r 47 h=1 -1/47 h=r twisted -46/141 AP b=1 mod r: 1
+r 101 h=1 -1/101 h=r twisted -100/303 AP b=1 mod r: 1
+primorial 30 correlation 1
+primorial 2310 correlation 1
+primorial 30030 correlation 1
+lambda start,H,h,l,b 200000 3000 7 1 0 isolated 1403 of 3000 sums 1402 -1404
+lambda start,H,h,l,b 0 200000 1 97 2 isolated 890 of 2062 sums 858 -922
+lambda start,H,h,l,b 0 5000 350000 1 0 isolated 2251 of 5000 sums 2312 -2190
+lambda start,H,h,l,b 100000 100000 1 1 0 isolated 8392 of 100000 sums 7788 -8996
+mu start,H,h,l,b 200000 3000 7 1 0 isolated 800 of 3000 sums 790 -810
+mu start,H,h,l,b 0 200000 1 97 2 isolated 514 of 2062 sums 472 -556
+mu start,H,h,l,b 0 5000 350000 1 0 isolated 1505 of 5000 sums 1582 -1428
+mu start,H,h,l,b 100000 100000 1 1 0 isolated 3160 of 100000 sums 2589 -3731
+[5] matched M* and amplitude, exactly rational
+z 3 common amplitude 5/6 M*=harmonic primes minus amplitude smooth sum 69 upper-prime sum 1112.148804
+z 7 common amplitude 247/210 M*=harmonic primes minus amplitude smooth sum 359 upper-prime sum 1882.980914
+z 19 common amplitude 14117683/9699690 M*=harmonic primes minus amplitude smooth sum 1278 upper-prime sum 2759.514034
+[6] non-unit AP and weighted even-order sieve
+h -3 AP 4 mod 8 period 5005 product 46/105 order 2 1819/4004
+h 1 AP 4 mod 8 period 5005 product 46/105 order 2 1819/4004
+h 3 AP 4 mod 8 period 5005 product 46/105 order 2 1819/4004
+[7] rough convolution identity and shared-prime obstruction
+rough identity through 1024 shared-prime false positive excluded
+PASS

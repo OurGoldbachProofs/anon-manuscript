@@ -1,0 +1,1576 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Optimal GL(2) automorphic--multiplicative correlations and joint local laws},pdfauthor={OurGoldbachProofs}}
+\emergencystretch=1.5em
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem*{thma}{Theorem A}
+\newtheorem*{thmm}{Theorem A-Maass}
+\newtheorem*{thmb}{Theorem B-Comparison}
+\newtheorem*{thms}{Sharpness theorem}
+\newtheorem*{thmc}{Theorem C1}
+\newtheorem*{thmd}{Theorem C2}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb R/\mathbb Z}
+\newcommand{\ST}{\mu_{\rm ST}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Liou}{\lambda_{\rm L}}
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\title[Automorphic correlations and joint local laws]{Optimal GL(2) automorphic--multiplicative two-point Elliott bounds and joint Sato--Tate and Erd\H os--Kac local laws}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+For a fixed holomorphic newform of weight at least two, we bound the correlation of its normalized coefficients with a shifted multiplicative function of fixed divisor growth. The estimate saves two powers of the logarithm less the prime mean of the absolute eigenvalue, up to an arbitrarily small loss. It retains the progression density even for non-reduced classes of polylogarithmic modulus. We separate a shifted convolution from a positive two-dimensional sieve and give a weight-zero Maass variant. A comparison theorem of Hughes gives sharpness in the logarithmic exponent already at shift $-2$ and a bound for shifted primes with arbitrary nebentypus. For non-CM forms we also prove a joint local limit law for prime angles and the number of prime factors of a shifted prime, counted with multiplicity. The full statistic is treated simultaneously over intervals and lattice points for almost all shifts. At each fixed nonzero shift we prove a quantitative law for the contribution of small prime factors.
+\end{abstract}
+\maketitle
+\section{Introduction and results}
+At a prime the phase of a multiplicative function is free. At an integer
+with several distinct prime factors, the same phase choices recur in many
+other terms of the sum. We exploit this distinction for a Hecke coefficient
+at distance $h$. Comparing two primes $p,p'$ against the same cofactor
+produces the equation
+\[
+ p'u-pv=(p-p')h.
+\]
+The term on the right forces cancellation through a cuspidal shifted
+convolution. For integers missed by this comparison the correct positive
+estimate must see both linear forms. A sieve applied only to the shifted
+integer would miss the dependence on the prime distribution of the form.
+
+\subsection{Conventions}
+Throughout $X$ is sufficiently large, $L=\log X$, $y=\log L$ and
+$e(t)=\exp(2\pi i t)$. Omit terms with nonpositive arithmetic arguments.
+A star on a prime sum excludes primes dividing the level $N$.
+Fix a primitive holomorphic cuspidal Hecke eigenform $\phi$ of integral
+weight $\kappa\ge2$, level $N$ and Dirichlet nebentypus $\eps$.
+Write $\phi(z)=\sum_{n\ge1}a(n)e(nz)$,
+$\lambda(n)=a(n)n^{-(\kappa-1)/2}$, $\lambda(1)=1$, and $F=|\lambda|$.
+Set
+\begin{equation}\label{a}
+ a=a_\phi=\begin{cases}8/(3\pi)&\phi\text{ non-CM},\\2/\pi&\phi\text{ CM}.\end{cases}
+\end{equation}
+Weight one is excluded throughout the holomorphic assertions. The prime
+distributions used below require $\kappa-1>0$.
+For each value $v$ in the image of $\eps$ on units choose one square root
+$\zeta(v)$ once and for all. At a good prime put
+\[
+ 2\cos\theta_p=\lambda(p)/\zeta(\eps(p)),\quad
+ 0\le\theta_p\le\pi,\qquad d\ST(t)=\tfrac2\pi\sin^2 t\,dt .
+\]
+Choosing signs separately at individual primes could put every angle in
+one half of the interval.
+
+Multiplicativity refers to coprime arguments and the function may
+depend on $X$. For real $C\ge1$ define $d_C$ by $\zeta(s)^C$ on $\Re s>1$
+(here $\zeta(s)$ denotes the Riemann zeta function). Its value at $p^j$ is
+$\binom{C+j-1}{j}$. We can increase $C$ to an integer in majorizations.
+Write
+\[
+ S(g)=\sum_{\substack{n\in I,\ n+h>0\\ n\equiv b\pmod\ell}}
+         \lambda(n)g(n+h).
+\]
+\begin{thma}
+Fix $B\ge0$, $C\ge1$, $\eta>0$. Uniformly in intervals $I\subset[1,X]$,
+integers $0<|h|\le X$, $1\le\ell\le L^B$, every $b\bmod\ell$, and
+multiplicative $|g|\le d_C$, we have
+\begin{equation}\label{A}
+ |S(g)|\ll_{\phi,B,C,\eta} R,\qquad R=(X/\ell)L^{a-2+\eta}.
+\end{equation}
+There is no restriction on $(b(b+h),\ell)$.
+\end{thma}
+\begin{thmm}
+For a fixed weight-zero Hecke--Maass cuspidal newform with normalized
+coefficients and arbitrary level and nebentypus, in the same ranges,
+$|S(g)|\ll_{\phi,B,C,\eta} XL^{-1+\eta}$.
+\end{thmm}
+Both allow $|h|\le cX$ for fixed $c>0$ with a constant depending on $c$,
+by increasing the reference length to $\max(1,c)X$.
+No density gain in $\ell$ is asserted in the Maass case.
+
+\subsection{Prime comparison and optimality}
+Put $V(W)=\prod_{p\le W}(1-1/p)$ and
+$\Lambda_W(n)=V(W)^{-1}\1_{(n,\prod_{p\le W}p)=1}$.
+\begin{thmb}
+For the holomorphic form, a fixed integer $h\ne0$ and every $\eta>0$,
+take $W=L^{B_0}$ with $B_0$ sufficiently large and fixed.
+Uniformly for multiplicative $|f|\le F$,
+\begin{equation}\label{B}
+ \sum_{p\le X}(\log p)f(p+h)
+ =\sum_{n\le X}\Lambda_W(n)f(n+h)
+ +O_{\phi,h,\eta}(XL^{a/2-1+\eta}).
+\end{equation}
+For $f=\lambda$ the model sum is $O_{\phi,h,A}(XL^{-A})$ for every
+fixed $A>0$ (with $B_0$ fixed). Thus the left side satisfies the error
+bound alone. In the trivial-character setting of Assing--Blomer--Li
+one has the stronger $O_\phi(X^{1-\delta})$ for $f=\lambda$ and
+$0<|h|\le X$, for some $\delta>0$, also for their Maass forms.
+\end{thmb}
+\begin{thms}
+For the same holomorphic forms,
+\begin{equation}\label{mass}
+ \sum_{X/2<p\le X}(\log p)F(p+2)\gg_\phi XL^{a-1}y^{-2}.
+\end{equation}
+In particular, at $h=-2$, $I=[1,X]$, $\ell=1$,
+\begin{equation}\label{sharp}
+ \sup_{g\ {\rm multiplicative},\ |g|\le1}|S(g)|
+       \gg_\phi XL^{a-2}y^{-2}.
+\end{equation}
+\end{thms}
+Optimality concerns the exponent of $L$ in the uniform holomorphic
+problem. Neither an asymptotic constant nor sharp dependence on every
+modulus follows. The fixed-shift lower bound and \eqref{B} use the
+preprint theorem of Hughes \cite{Hughes}. Both upper bounds for $S(g)$
+and both local laws below are independent of that input.
+
+\subsection{Angles at primes}
+Write $\Omega(n)=\sum_q v_q(n)$, where $q$ denotes a prime, and set
+\[
+ D_v(k)=\frac1{\sqrt{2\pi v}}\exp\bigl(-(k-v)^2/(2v)\bigr),\qquad
+ \mathcal P_h(J,k;u)=\frac1X
+ \sum_{\substack{p\le X,\ \theta_p\in J\\p+h>0,\ u(p+h)=k}}^*\log p .
+\]
+\begin{thmc}
+Suppose $\phi$ is non-CM. With at most $O_\phi(Xy^{-1/3})$ exceptions
+among the integers $1\le h\le X$, simultaneously for all intervals
+$J\subset[0,\pi]$ and all $k\in\Z$,
+\begin{equation}\label{C1}
+ \mathcal P_h(J,k;\Omega)=\ST(J)D_y(k)+O_\phi(y^{-3/4}).
+\end{equation}
+For any one multiplicative $|g|\le1$ and $1\le m\le y^2$,
+\begin{equation}\label{rms}
+ \sum_{1\le h\le X}\left|\sum_{p\le X}^*(\log p)
+ U_m(\cos\theta_p)g(p+h)\right|^2\ll_\phi (m+1)^2X^3/L ,
+\end{equation}
+where $U_m(\cos t)=\sin((m+1)t)/\sin t$ by continuity. The same $g$
+is used for all $h$ in this mean square.
+\end{thmc}
+\begin{thmd}
+Suppose $\phi$ is non-CM. For every fixed nonzero integer $h$, put
+$Z_0=\exp(L^{1/4})$, $u_0(n)=\sum_{q\le Z_0}v_q(n)$ and
+$v=\log\log Z_0=y/4$. Uniformly in the same $J,k$,
+\begin{equation}\label{C2}
+ \mathcal P_h(J,k;u_0)=\ST(J)D_v(k)+O_{\phi,h}(1/y).
+\end{equation}
+\end{thmd}
+Both distribution statements hold also with weight $1/\pi(X)$ in place
+of $(\log p)/X$. Neither yields \eqref{C1} at every prescribed $h$.
+Section~\ref{consequences} records eight consequences, including simultaneous
+lattice restrictions and a conditional angular law.
+
+\subsection{Comparison with earlier results}
+Dates for Harcos and Assing--Blomer--Li include the preprint year.
+\begin{center}\small
+\begin{tabular}{@{}p{.25\linewidth}p{.69\linewidth}@{}}
+\toprule
+Source & Range and conclusion\\\midrule
+Jiang--L\"u \cite[Thm.~1.1]{JL}, IMRN 2024 &
+Level one, holomorphic or Maass. For $\sum_{n\le X}f(n)\lambda(n+h)$
+the bound is $Xy^{(\gamma+1)/2}/L$ under the moment conditions below.\\[4pt]
+Harcos \cite{Harcos,Err}, 2001/2003, corrected 2023 &
+A smooth two-form estimate for arbitrary fixed level and character.
+The cost in coprime dilations is $(ab)^{1/10}$. This controls each
+off-diagonal pair in our proof.\\[4pt]
+\raggedright Assing--Blomer--Li \cite[Thm.~1.3]{ABL}, 2020/2021 &
+Power saving for $\Lambda(n)\lambda(\sigma n+f)$ under the endpoint
+conditions in Section~\ref{comparison}. We use the trivial-character case.
+There is no arbitrary additional weight at $\sigma n+f$.\\[4pt]
+Hughes \cite[Thms.~3, 5, 7]{Hughes}, 2026 &
+Fixed shift. The prime model comparison costs $XL^{C/2-1+\eta}$ for
+$d_C$ growth after renaming $\eta$. The majorant refinement gives
+\eqref{B}. The angle at the input prime is absent.\\[4pt]
+Present bounds & Arbitrary level and character in \eqref{A}, with
+progression density. The joint laws use either a mean square over shifts
+or a truncation of the prime factors.\\
+\bottomrule
+\end{tabular}
+\end{center}
+Jiang--L\"u require $\sum_{n\le X}|f(n)|^2\ll XL^c$
+and a bound $Xy^\gamma/L$ up to a constant for the same second moment
+on integers free of primes in $[L^{16(c+2)},X^\delta]$, $0<\delta<1/22$,
+with $0<|h|\ll X$ in their preprint. For integral $C$ the divisor
+calculation below gives $c=C^2-1,\ \gamma=C^2$. Their Theorem~2.1
+includes an $Xy/L$ estimate with a fixed cuspidal coefficient sequence
+of rank at least two, optionally multiplied by M\"obius, on the other side.
+One cannot infer a prime estimate by setting $g=\Lambda$, which is not multiplicative.
+
+Pitt \cite{Pitt} treated the level-one holomorphic predecessor problem.
+Walsh \cite[Thm.~1.1 and \S1.2.4]{Walsh} studies shifted divisor products
+and discusses products of squared Hecke coefficients as a further
+problem. For complex coefficients a square differs from an absolute
+square. The local formula for $\Omega$ in \cite[Cor.~11]{Hughes}
+concerns shift $2$ without an angular restriction. The comparisons here
+make no claim of priority.
+
+\section{Analytic inputs and normalizations}
+\subsection{Local parameters and prime means}
+Deligne's bound and the newform Euler factors \cite{Deligne,Miyake}
+give $F(p^j)\le j+1$ at all primes. Indeed at a good prime the two
+unitary roots are $\zeta(\eps(p))e^{\pm i\theta_p}$. At a bad prime
+the factor is either one or has just one root of modulus at most one.
+Consequently $F\le d_2$. For $p\nmid N$,
+\[
+ \lambda(pm)=\lambda(p)\lambda(m)-
+ \eps(p)\1_{p\mid m}\lambda(m/p)
+\]
+with the second term omitted if $p\nmid m$. Our method factors the
+other argument instead.
+
+\begin{lemma}\label{means}
+For $t\ge3$,
+\begin{equation}\label{prmean}
+ \sum_{p\le t}F(p)=a\pi(t)+
+ O_\phi\left(\pi(t)\frac{\sqrt{\log\log(3t)}}{(\log t)^{1/4}}\right),
+ \qquad
+ \sum_{p\le t}\frac{F(p)}p=a\log\log t+O_\phi(1).
+\end{equation}
+For $0<\rho\le1$, the number of good primes up to $t$ with $F(p)<\rho$,
+restricted to split primes in the CM case, is at most a constant times
+$\pi(t)(\rho+\sqrt{\log\log(3t)}\,(\log t)^{-1/4})$.
+\end{lemma}
+\begin{proof}
+In the non-CM case use Newton--Thorne \cite[Thm.~A]{NT} for symmetric
+power functoriality and the effective Sato--Tate theorem of Thorner
+\cite[Thm.~2.1(1), (1.3)]{Thorner} on each central-character fiber.
+Each fiber occurs with positive density by the prime number theorem in
+fixed progressions. The relative interval error there is bounded by a
+constant times
+$(\log(C_\phi\log t)/\sqrt{\log t})^{2/(2+y_\phi)}$ for large $t$,
+where $y_\phi\le2$ in that theorem. We use the worst exponent.
+Integrating the level sets of $|2\cos u|$ gives the same order of error
+and mean
+\[
+ \frac8\pi\int_0^{\pi/2}\cos u\sin^2u\,du=\frac8{3\pi}.
+\]
+The arc $|2\cos u|<\rho$ has length $O(\rho)$.
+
+In the CM case write $K$ for the imaginary quadratic field, $c$ for
+conjugation and $\psi$ for the inducing Hecke character in unitary
+normalization \cite[Thm.~3.2.5 and discussion after (3.10)]{CM}.
+Inert good primes give zero. At a split prime with a prime ideal
+$\mathfrak p$ above it,
+\[
+ F(p)=|1+\xi(\mathfrak p)|,\qquad \xi=\psi/\psi^c .
+\]
+The infinity type of $\xi$ has nonzero angular frequency $2(\kappa-1)$
+up to sign. The prime-ideal angular theorem \cite[Thm.~3.2.3(a)]{CM}
+gives uniform arc error $O_\phi(t\exp(-c_\phi\sqrt{\log t}))$.
+Discard $O(\sqrt t)$ degree-two ideals and finitely many exceptional
+primes. Conjugate ideals give the same absolute value, hence divide the
+count by two. The fixed quadratic progression theorem gives
+$\pi_K(t)=\pi(t)+O_K(t\exp(-c_K\sqrt{\log t}))$. Thus the mean is
+\[
+ \frac12\cdot\frac1{2\pi}\int_{-\pi}^{\pi}|1+e^{iu}|\,du=\frac2\pi.
+\]
+The small-value arcs have length $O(\rho)$, including any split zeros.
+This argument allows arbitrary nebentypus. Finally the discrepancy in
+the first formula is integrable against $dt/t^2$, by the prime number
+theorem. Partial summation and Mertens' theorem give the second formula.
+\end{proof}
+
+We use the classical prime number theorem, Mertens estimates,
+Siegel--Walfisz and Bombieri--Vinogradov in their usual rational versions
+as in \cite{IK,MVbook}. In particular, for every $A,B'>0$ and
+$q\le(\log t)^{B'}$, uniformly in reduced $r\bmod q$,
+\[
+ \sum_{\substack{p\le t\\p\equiv r\bmod q}}\log p
+   =t/\varphi(q)+O_{A,B'}(t(\log t)^{-A}).
+\]
+An unweighted version with $\operatorname{Li}(t)$ follows by partial
+summation. Implied constants need not be effective.
+
+For later use, Wirsing's nonnegative mean theorem \cite{Wirsing} gives
+\begin{equation}\label{wirsing}
+ \sum_{n\le X} F(n)\sim c_\phi XL^{a-1},\qquad c_\phi>0.
+\end{equation}
+Indeed $\sum_{p\le t}F(p)\log p\sim at$, and $F(p^j)\le j+1\ll(3/2)^j$
+makes the higher-power series with weights $j\log p/p^j$ convergent.
+In the Euler product in Wirsing's formula the log is
+$\sum_{p\le X}F(p)/p$ plus a convergent correction. The proof of
+Lemma~\ref{means} gives convergence of the remainder after subtraction
+of $a\log\log X$, by the same integrable discrepancy. This supplies a
+positive limiting constant.
+
+\subsection{Twisted prime sums}
+The absence of exceptional zeros for standard cuspidal GL(2) functions
+is due to Hoffstein--Ramakrishnan \cite{HR}. Dirichlet twisting preserves
+cuspidality. For growing degrees we need the uniform result of Thorner
+\cite[Thm.~1.1 and (5.1)]{Thorner}. In the non-CM case, taking the other
+degree zero and absorbing the height in the twist gives, for $m\ge1$ and
+primitive $\chi$ of conductor $q$, a zero-free width at height $\tau$ at least
+\[
+ \frac{c_\phi}{m^2\{m^2\log(2m)+\log(q(3+|\tau|))\}}
+\]
+for $L(s,\sym^m\phi\otimes\chi)$. This makes no assertion about a
+degree-one factor extracted from an equal-degree tensor product.
+We use the associated prime theorem directly.
+
+
+\begin{lemma}\label{twists}
+Suppose $\phi$ is non-CM, $1\le m\le y^2$, $q\le\exp(L^{1/3})$,
+$(r,q)=1$. For $\sqrt X\le t\le X$ one has
+\begin{equation}\label{AP}
+ \sum_{\substack{p\le t\\p\equiv r\bmod q}}^*(\log p)U_m(\cos\theta_p)
+ \ll_\phi t\exp(-c_\phi\sqrt L/y^2).
+\end{equation}
+\end{lemma}
+\begin{proof}
+At good primes the trace of the symmetric power is
+$\zeta(\eps(p))^m U_m(\cos\theta_p)$. Expand the function
+$v\mapsto\zeta(v)^{-m}$ on the finite image of $\eps$ in group
+characters. Its coefficients have absolute value at most one. Compose
+with $\eps$ and multiply each resulting character by the characters
+modulo $q$ detecting the progression. The primitive characters thereby
+obtained have conductor $\le Nq$. The primes lost in primitive induction
+or deletion have total logarithmic weight $O(\log(2Nq))$ before the
+factor $m+1$. Orthogonality divides by $\varphi(q)$.
+
+Apply \cite[Prop.~6.2]{Thorner} over $\mathbb Q$ with degrees $(m,0)$.
+For the auxiliary twist-inequivalent non-CM form in that section one can
+choose a level-one form of weight 12 or 16 distinct in weight from $\phi$
+(the forms $\Delta$ and $E_4\Delta$, see \cite{Miyake}). A twist
+preserves the weight and level one precludes a CM field discriminant.
+In the notation there $Q$ is the fixed product of the two analytic
+conductors and $Y\le2$. For $X^{1/4}\le u\le X$ the unweighted twisted
+sum is bounded by
+\[
+ \ll_\phi u\left(m^4\log(2Nqmu)\right)^6
+ \exp\left(\frac{-c_\phi\log u}
+ {m^4\log(2Nqm)+m\sqrt{\log u}}\right).
+\]
+Indeed the conductor of a primitive rational finite-order twist is
+$O(Nq)$. The denominator is $O_\phi(y^8 L^{1/3}+y^2\sqrt L)
+=O_\phi(y^2\sqrt L)$. Logarithmic factors are absorbed by reducing $c_\phi$.
+Partial summation inserts $\log p$, and the initial segment up to
+$X^{1/4}$ costs $O((m+1)X^{1/4}L)$. This proves \eqref{AP}.
+\end{proof}
+
+\subsection{Shifted convolution and elementary estimates}
+We record the exact input of Harcos \cite[Thm.~1 and (2)]{Harcos}
+with \cite{Err}. For the fixed forms $\phi,\psi$, positive coprime
+integers $a',b'$ and $H'>0$, suppose that for $x,t>0$ and integers
+$i,j\ge0$,
+\[
+ x^it^j|\partial_x^i\partial_t^j f(x,t)|
+ \ll_{i,j}\frac{M^{i+j}}{(1+x/U)(1+t/V)},\qquad M,U,V\ge1 .
+\]
+Then, for any $\epsilon>0$,
+\begin{equation}\label{harcos}
+ \sum_{a'u-b'v=H'}\lambda_\phi(u)\lambda_\psi(v)f(a'u,b'v)
+ \ll M^{11/10}(a'b')^{1/10}(U+V)^{1/10}(UV)^{2/5+\epsilon}.
+\end{equation}
+The implied constant may depend on the forms, $\epsilon$ and the
+derivative constants. Both variables in the sum are positive. The
+2023 correction changes the exponent $-1/10$ of $a'b'$ to $+1/10$.
+
+We shall use the fundamental lemma of the combinatorial sieve in fixed
+dimension \cite{FI}. Here is the form needed below. For a nonnegative
+sequence supported on a finite set, prescribe bad local events indexed
+by primes up to $z$. Suppose simultaneous events at squarefree $d$
+have mass $A g(d)+r_d$ with multiplicative $g$, $0\le g(p)<1$, and
+\[
+ \prod_{u\le p\le v}(1-g(p))^{-1}
+ \ll (\log v/\log u)^\nu\quad(2\le u\le v).
+\]
+For a sufficiently large fixed $s$ depending on this bound, the sifted
+mass lies between two positive constant multiples of
+$A\prod_{p\le z}(1-g(p))$ up to additive errors
+$O(\sum_{d\le D}|r_d|)$ over the squarefree products concerned, whenever
+$D\ge z^s$. This is the upper and lower fundamental lemma with the
+relative error made less than $1/2$. Omitting primes means $g(p)=0$
+there. We check the product condition by Mertens in each application.
+
+For integers $C,j\ge1$ we use
+\begin{equation}\label{mom}
+ d_C(n)^j\le d_{C^j}(n),\qquad
+ \sum_{n\le 3X}d_C(n)^j\ll_{C,j} XL^{C^j-1}.
+\end{equation}
+At $p^k$ each of $j$ weak compositions of $k$ into $C$ parts gives
+a sorted list of $k$ symbols. Read the lists in columns and count each
+of the $C^j$ possible columns. The original lists are recovered from
+the marginals, proving injectivity. Sum the last factor of the ordered
+$C^j$-fold divisor representation trivially, then bound the remaining
+harmonic sums. We also use Shiu's theorem \cite{Shiu} in the full-length
+case
+\begin{equation}\label{shiu}
+ \sum_{n\le t}f(n)\ll \frac{t}{\log t}
+                  \exp\left(\sum_{p\le t}\frac{f(p)}p\right)
+ \qquad(0\le f\le d_j,\ f\text{ multiplicative}).
+\end{equation}
+Here $j$ is fixed. The prime-power bound is at most $j^k$ at $p^k$
+and $d_j(n)\ll_{j,\epsilon} n^\epsilon$ by separating finitely many
+small primes. These give uniformity under deleting primes. For the
+Jiang--L\"u comparison the remaining inverse-prime sum for the deleted
+interval is $\log y+O_{c,\delta}(1)$, giving the stated $\gamma$.
+
+\section{Second and fourth moments}
+We give details for the Maass case because the shift can meet the level
+and the form may admit self-twists. In this section $\pi$ denotes the
+unitary cuspidal representation, and $\phi$ may be of either type.
+Put $\vartheta=7/64$. The Kim--Sarnak bound in the all-place form
+of Blomer--Brumley \cite[Thm.~1]{BB} gives
+\[
+ |\lambda(p^j)|\le(j+1)p^{j\vartheta}.
+\]
+The same envelope holds for holomorphic forms with $\vartheta=0$.
+
+\begin{lemma}\label{second}
+Let $\Phi$ be smooth of compact support on $[0,\infty)$ and constant near
+zero. For squarefree $d$ with $(d,N)=1$ and $(b,d)=1$, write $D_p(s)=\sum_{j\ge0}|\lambda(p^j)|^2p^{-js}$.
+There are constants $c_\pi>0$ and $A_\pi>0$ such that
+\begin{align}
+ \sum_{n\equiv b\bmod d}|\lambda(n)|^2\Phi(n/X)
+ &= c_\pi X\widehat\Phi(1)
+       \prod_{p\mid d}\frac{D_p(1)^{-1}}{p-1}
+       +O_{\pi,\Phi}(X^{3/4}d^{A_\pi}),\label{RS}\\
+ \widehat\Phi(s)&=\int_0^\infty\Phi(t)t^{s-1}\,dt .\notag
+\end{align}
+In particular $\sum_{n\le 3X}|\lambda(n)|^2\ll_\pi X$.
+\end{lemma}
+\begin{proof}
+Expand the progression by characters modulo $d$ and let $\chi^*$ induce
+$\chi$. Away from $dN$, the local identity for the series with
+coefficients $|\lambda(n)|^2\chi(n)$ is that of
+\[
+ \frac{L(s,\pi\times(\widetilde\pi\otimes\chi^*))}
+      {L(2s,(\chi^*)^2)} .
+\]
+Indeed for two roots $\alpha,\beta$ and $t=\chi^*(p)p^{-s}$ the
+generating series of the squares in modulus of the complete homogeneous
+polynomials equals
+$(1-t^2)/\prod_{u,v\in\{\alpha,\beta\}}(1-u\bar v t)$,
+with roots counted with multiplicity. Expand the geometric sums using
+$(\alpha^{j+1}-\beta^{j+1})/(\alpha-\beta)$ and use $|\alpha\beta|=1$,
+then pass to equal roots by continuity.
+
+Use the Rankin--Selberg continuation, pole criterion, conductor bounds
+and convexity estimates in \cite[\S\S2.2--2.3]{HT} and \cite{IK}.
+For fixed $\pi$ the conductor is polynomial in $d$ (at new ramified
+primes a character twist has conductor exponent at most four times the
+character exponent for this degree-four product). On $\Re s\ge3/4$
+the reciprocal denominator is absolutely convergent. Remove the local
+quotient at $p\mid dN$, restoring the actual series only at $p\mid N$.
+The numerator inverse is a bounded polynomial there, using the bound
+$p^{2\vartheta}$ on local product roots, and the other correction costs
+at most $(1-p^{-3/2})^{-1}$. The restored series converge absolutely
+since $2\vartheta<3/4$. Together the corrections cost $d^{O_\pi(1)}$.
+
+A pole can occur only for a self-twist, allowing a norm power if the
+pole has nonzero height. Comparing central characters rules out a
+nonzero height for finite-order $\chi^*$. A nontrivial primitive twist
+ramifies at a prime outside $N$, where twisting an unramified parameter
+makes it ramified. This excludes self-twists here even for dihedral
+forms. For $d=1$ the pole at 1 is simple with positive residue $c_\pi$
+by Rankin--Selberg and the positive real local factors. The principal
+character removes $D_p(1)$ for $p\mid d$ from this residue.
+
+Apply Mellin inversion on $\Re s=2$ and shift to $3/4$. Integration by
+parts gives rapid decay of $\widehat\Phi$ on this strip, as the boundary
+term at zero vanishes. Polynomial growth in $d(2+|\Im s|)$ off the pole
+then gives the stated remainder, unchanged in order after character
+averaging. The residue includes $1/\varphi(d)$, proving \eqref{RS}.
+A nonnegative majorant of $[0,3]$ gives the final assertion.
+\end{proof}
+
+
+\begin{lemma}\label{fourth}
+For either type of form, $\sum_{n\le 3X}|\lambda(n)|^4\ll_\pi XL^{O_\pi(1)}$.
+\end{lemma}
+\begin{proof}
+For holomorphic forms use \eqref{mom}. In the Maass case take
+$\sigma=1+1/L$. The Gelbart--Jacquet lift \cite{GJ} gives the
+unitary isobaric adjoint representation $\Pi=\sym^2\pi\otimes\bar\eps$,
+including the decomposable case. For $p\nmid N$,
+$|\lambda(p)|^2=1+\lambda_\Pi(p)$ by the local roots. Hence
+$|\lambda(p)|^4\le2+2|\lambda_\Pi(p)|^2$. The prime terms
+$\sum_{p\nmid N}|\lambda_\Pi(p)|^2p^{-\sigma}$ are bounded by the log
+of the incomplete $L(\sigma,\Pi\times\widetilde\Pi)$, since every
+higher term in its logarithm is a squared modulus divided by the power
+index and the corresponding power of $p^\sigma$. This incomplete product
+has at most a finite order pole at 1 by applying Rankin--Selberg to
+each pair of constituents. Its log is $O_\pi(\log L)$.
+The sum of the $j\ge2$ terms in the local fourth moment series is
+$O(p^{-2(1-4\vartheta)})$ uniformly, and
+$2(1-4\vartheta)=9/8>1$. The finitely many bad factors are bounded
+too. Taking the product and using $n^\sigma\ll X$ on the interval proves
+the claim.
+\end{proof}
+
+\section{The marked part of the correlation}
+Fix $H>B+5$. Take large fixed $J$ and then $D$ as specified below. Put
+\[
+ w=L^D,\quad z=\exp(L/y^2),\quad
+ \mathcal Q=\{p:w<p\le z\},\quad r(t)=\sum_{\substack{p\mid t\\p\in\mathcal Q}}1,
+ \quad E=\{t\ge1:r(t)=0\}.
+\]
+In particular $z=X^{o(1)}$ but $\log z=L^{1-o(1)}$.
+We prove
+\begin{equation}\label{marked}
+ S(g\1_{E^c})\ll_{\phi,B,C,H} XL^{-H}.
+\end{equation}
+Here the sum notation is extended by linearity to all weights. In this
+section both types of forms are allowed.
+
+\subsection{Endpoints and multiple prime factors}
+For any set $\mathcal D$ of admissible $n$, H\"older, \eqref{mom} and
+Lemma~\ref{fourth} give, for a fixed constant $K_1$,
+\[
+ \sum_{n\in\mathcal D}|\lambda(n)|d_C(n+h)
+ \ll |\mathcal D|^{1/2}X^{1/2}L^{K_1}.
+\]
+Intersect $I$ with $n+h>0$ before smoothing. At cost
+$O(XL^{K_1-J/2})$ we can replace the resulting interval by a smooth
+function $W_1$ supported in its interior, between 0 and 1, equal to 1
+outside boundary strips of width $XL^{-J}$ within the interval, and
+satisfying $\|W_1^{(i)}\|_\infty\ll_i(L^J/X)^i$. Use a fixed smooth
+step at each end. If the strips overlap discard the interval.
+Choose $J>2(H+K_1+1)$.
+
+For $t=n+h$ replace the marked weight by
+\begin{equation}\label{mark}
+ g(t)\1_{r(t)>0}\quad\longmapsto\quad
+ \sum_{\substack{pm=t\\p\in\mathcal Q}}\frac{g(p)g(m)}{1+r(m)} .
+\end{equation}
+If no $p\in\mathcal Q$ has $p^2\mid t$, each marked summand is
+$g(t)/r(t)$ when $r(t)>0$, and the empty sum is zero. In all cases
+$1+r(t/p)\ge r(t)$ and $d_C(t/p)\le d_C(t)$, so the replacement
+has modulus at most $C d_C(t)$. At most $\sum_{p>w}2X/p^2\ll X/w$
+positive $t\le2X$ are exceptional. The same H\"older bound handles
+these for $D>2(H+K_1+1)$. This step avoids assuming complete
+multiplicativity.
+
+\subsection{Removing the progression before convolution}
+Group $p$ into dyadic intervals $P<p\le2P$ cut by $\mathcal Q$ and
+into classes $p\equiv c\bmod\ell$. We may start at $P=w$.
+Take $D>B+2$. Each occupied class is a unit, so
+$m\equiv(b+h)c^{-1}\bmod\ell$, even when $b+h$ is a nonunit.
+Write $\mathcal B$ for such a prime block. Cauchy's inequality in $m$
+bounds the squared modulus of its contribution by
+\begin{equation}\label{CS}
+ \ll (X/P)L^{O_C(1)}
+ \sum_{m\ge1}\left|\sum_{p\in\mathcal B}
+   g(p)\lambda(pm-h)W_1(pm-h)\right|^2 .
+\end{equation}
+Indeed $m\le2X/P$, and \eqref{mom} bounds the sum of
+$|g(m)/(1+r(m))|^2$. Only after squaring do we enlarge the second
+sum to all $m$. The summand is defined to vanish outside the support.
+
+For each diagonal prime there are $O(X/P)$ points, with distinct
+arguments $pm-h$. Cauchy and the fourth moment give
+$O(XP^{-1/2}L^{O_\phi(1)})$. There are $O(P)$ primes.
+For distinct $p,p'$ write
+\[
+ u=pm-h,\quad v=p'm-h,\qquad p'u-pv=(p-p')h\ne0 .
+\]
+Conversely $p'(u+h)=p(v+h)$ implies $p\mid u+h$ and $p'\mid v+h$,
+so $m=(u+h)/p=(v+h)/p'$ is integral. The support guarantees $m>0$.
+Thus we have exactly the full convolution. Swap the variables if the
+shift is negative and take the conjugate coefficient sequence on the
+appropriate side (the dual newform).
+
+For the displayed order take $a'=p'$, $b'=p$, $U=V=2PX$ and
+$f(x,t)=W_1(x/p')\overline{W_1(t/p)}$. On the support $x/p',t/p\le X$,
+so the scaled derivatives in \eqref{harcos} have $M=L^J$ up to a
+constant. Each pair costs
+\[
+ \ll_\epsilon L^{11J/10}P^{1/5}(PX)^{9/10+2\epsilon}.
+\]
+Including $O(P^2)$ pairs, the bounds $|g(p)|\le C$, and the prefactor
+of \eqref{CS}, gives a squared block bound
+\[
+ \ll L^{K_2}\left(X^2P^{-1/2}
+         +X^{19/10+2\epsilon}P^{21/10+2\epsilon}\right),
+\]
+where $K_2$ is independent of $D$. With $\epsilon=1/100$ the second
+term inside parentheses is $O(X^{1.96})$ eventually. The first saves
+$P^{1/4}$ after taking a square root. There are $O(L\ell)$ blocks,
+so $D/4>H+K_2/2+B+2$ together with the previous conditions proves
+\eqref{marked}. A negative dilation exponent is unnecessary.
+
+\section{The unmarked part}
+\subsection{Moments on the omitted set}
+For each fixed integer $j\ge1$,
+\begin{equation}\label{E}
+ \sum_{\substack{t\le2X\\t\in E}}d_C(t)^j
+ \ll_{C,j,D} XL^{-1}y^{O_{C,j,D}(1)} .
+\end{equation}
+Indeed apply \eqref{shiu} to $d_{C^j}\1_E$. The sum of $1/p$ still
+available is
+\[
+ \log\log w+\log(\log(2X)/\log z)+O(1)=O_D(\log y).
+\]
+In particular fixed high moments retain an entire inverse logarithm.
+This fact will allow us to restore the divisor weight after a positive
+estimate.
+
+\subsection{Two forbidden classes}
+Return to a holomorphic form. We claim
+\begin{equation}\label{pos}
+ \sum_{\substack{n\in I,\ n\equiv b\bmod\ell\\n+h>0}}
+ F(n)\1_E(n+h)\ll_{\phi,B,D}
+ (X/\ell)L^{a-2+o(1)} .
+\end{equation}
+Write $n=rm$ uniquely with $r$ the full part supported on primes
+$\le z$ and $P^-(m)>z$, taking $P^-(1)=\infty$ and $P^+(1)=1$.
+This $r$ denotes an integer, independent of the marking count.
+If $r>X^{1/10}$ use $F\le d_2$ and insert $(r/X^{1/10})^\alpha$,
+$\alpha=1/\log z$. The sum is at most
+\begin{equation}\label{rank}
+ \ll XL\exp(-y^2/10)\prod_{p\le z}(1-p^{-1+\alpha})^{-2}
+ \ll XL^{O(1)}\exp(-y^2/10).
+\end{equation}
+Here the inner $m$ sum is $O((X/r)L)$, and
+$\sum_{p\le z}(p^\alpha-1)/p\ll\alpha\sum_{p\le z}(\log p)/p\ll1$.
+Higher powers in the logarithm converge uniformly for large $X$.
+
+For $r\le X^{1/10}$ use $F(n)=F(r)F(m)\le F(r)d_2(m)$. In every
+factorization $m=uv$ one factor is $\le\sqrt{X/r}$. Pay a factor two
+to take $u$ in that range. Both $u,v$ are $z$-rough. For fixed $r,u$
+let $d=(r,\ell)$. Since $(u,\ell)=1$, the congruence $ruv\equiv b$
+is soluble precisely when $d\mid b$, and then $v$ occupies one class
+modulo $\ell/d$. On extending $v$ to $1\le v\le X/(ru)$ the class
+parameter has length
+\[
+ T=\frac{Xd}{ru\ell}\ge X^{9/20}L^{-B}\ge X^{0.44}.
+\]
+The extension only enlarges a positive count. We keep the necessary
+local exclusions for $v$ and $ruv+h$.
+
+
+For $w<p\le z$ with $p\nmid rh$, we have $p\nmid u\ell$.
+The class parameter runs bijectively modulo $p$ through all residues of
+$v$, and $0,-h(ru)^{-1}$ are distinct. Exclude both. For squarefree
+products $k$ of these primes the simultaneous count is
+$2^{\omega(k)}(T/k+O(1))$ by the Chinese remainder theorem.
+The dimension is two since $1-2/p=(1-1/p)^2(1+O(p^{-2}))$.
+Take level $T^{1/3}$, whose log divided by $\log z$ tends to infinity.
+The remainder sum is $O(T^{1/3}\log(2T))$ by \eqref{mom}.
+The upper sieve therefore leaves at most
+\[
+ \ll T\left(\frac{\log w}{\log z}\right)^2
+ \prod_{\substack{p\mid rh\\p>w}}(1-2/p)^{-1}
+ \ll T L^{-2}y^{O_D(1)} .
+\]
+The last product is bounded since $1\le r|h|\le X^2$ and the sum
+of $1/p$ there is $O(L/(w\log w))$. This explains both the exclusion
+of $p\mid rh$ and the need for a nonzero controlled shift.
+
+We sum $1/u$ over the rough integers up to $X$ by
+$\prod_{z<p\le X}(1-1/p)^{-1}\ll L/\log z=y^2$. For the remaining sum,
+\begin{align*}
+ \sum_{P^+(r)\le z}\frac{F(r)(r,\ell)}r
+ &\le \prod_{p\le z}\left(1+\frac{F(p)}p+O(p^{-2})\right)
+       \prod_{p^e\parallel\ell}O((e+1)^2)\\
+ &\ll_\phi (\log z)^a L^{o(1)} .
+\end{align*}
+Indeed the new local factor for $p^e\parallel\ell$ is at most
+$\sum_{j=0}^e(j+1)+\sum_{j>e}(j+1)p^{e-j}\ll(e+1)^2$.
+We can bound the product of these costs by $d_2(\ell)^{O(1)}
+\ll_\epsilon \ell^\epsilon$ for every $\epsilon>0$.
+The other product uses \eqref{prmean}. Inserting $T$ proves \eqref{pos},
+including the negligible tail \eqref{rank}.
+
+\subsection{Restoring the weight}
+Let $\nu(n)$ be the positive summand in \eqref{pos}, including all
+restrictions. For fixed integral $K\ge2$,
+\[
+ \sum_n\nu(n)d_C(n+h)^K
+ \le\left(\sum_{n\le X}F(n)^2\right)^{1/2}
+     \left(\sum_{t\le2X,\ t\in E}d_C(t)^{2K}\right)^{1/2}
+ \ll XL^{-1/2}y^{O_K(1)}
+\]
+by \eqref{RS} and \eqref{E}, suppressing fixed parameters.
+H\"older with respect to $\nu$ now gives
+\begin{align*}
+ |S(g\1_E)|
+ &\le \left(\sum\nu\right)^{1-1/K}
+       \left(\sum\nu(n)d_C(n+h)^K\right)^{1/K}\\
+ &\ll (X/\ell)L^{a-2+(B+3/2-a)/K+o(1)} .
+\end{align*}
+Take $K$ with $(B+3/2-a)/K<\eta/2$. All fixed powers of $y$ are
+absorbed for large $X$. Together with \eqref{marked} this proves Theorem A.
+
+\subsection{The Maass sieve}
+Discard the progression and cover $[0,1]$ by a fixed nonnegative smooth
+$\Phi$ as in Lemma~\ref{second}. Sieve $|\lambda(n)|^2\Phi(n/X)$ by
+the events $p\mid n+h$, $p\in\mathcal Q$, $p\nmid hN$. The progression
+$-h\bmod d$ is reduced for every resulting squarefree $d$.
+By \eqref{RS} its multiplicative density has prime values
+\[
+ g_0(p)=D_p(1)^{-1}/(p-1)=1/p+O(p^{-2+2\vartheta}).
+\]
+Indeed $D_p(1)=1+O(p^{-1+2\vartheta})$ by summing the geometric
+majorant. This gives dimension one. The product over omitted primes
+dividing $hN$ costs $O_\phi(1)$ as above. Take level $X^\xi$ with
+$0<\xi<1/(8(A_\pi+1))$. The remainder sum is
+$O(X^{3/4+\xi(A_\pi+1)})$ while $\xi L/\log z\to\infty$.
+Hence
+\[
+ \sum_{\substack{n\le X,\ n+h>0\\ n+h\in E}}|\lambda(n)|^2
+ \ll_\phi X(\log w)/\log z\ll_{\phi,D} XL^{-1}y^3 .
+\]
+Cauchy with \eqref{E} at $j=2$ proves the unmarked estimate
+$XL^{-1}y^{O(1)}$. This and \eqref{marked} prove Theorem A-Maass
+without any prime equidistribution hypothesis for Maass forms.
+
+\section{Prime comparison}\label{comparison}
+\subsection{Two different prime estimates}
+Assing--Blomer--Li \cite[Thm.~1.3]{ABL} give, in their
+$\Gamma_0(N)$ setting,
+\[
+ \sum_{Y<n\le T}\Lambda(n)\lambda(\sigma n+f)\ll_\phi T^{1-\delta}
+\]
+for $\sigma=\pm1$, $f\ne0$, $\max(-f,0)\le Y<T$, $T+f\asymp T$,
+and also $f>T$ when $\sigma=-1$. Take $\sigma=1,f=h,T=2X$ and
+subtract the estimates with lower endpoints $\max(-h,0)$ and $X$.
+This keeps $T+h\asymp T$ even when $h$ approaches $-X$.
+The target at $h=-X$ is empty. Prime powers of exponent at least two
+cost $O_\phi(X^{1/2+\vartheta+o(1)})$ by the local bounds and
+$d_2(n)=n^{o(1)}$. Decreasing $\delta$ gives the assertion for primes.
+
+For arbitrary character we use Hughes \cite[Thms.~3, 5, 7]{Hughes}
+with leading coefficient one. Theorem~5 alone has log exponent
+$C(1/2+\eta)-1$, which gives no saving at $C=2$.
+Theorem~7 requires a multiplicative majorant $0\le F\le d_C$ and
+some $0\le\delta_0\le C$ with
+\begin{equation}\label{hug}
+ \sum_{s<p\le t}F(p)/p\ge
+ \delta_0\log(\log t/\log s)-E_0\qquad(2\le s<t\le X).
+\end{equation}
+Its error for \eqref{B} is
+$O(XL^{-1-\delta_0/2+\eta}\exp(\sum_{p\le X}F(p)/p))$
+for $L^{B_0(C)}\le W\le\exp(\sqrt L)$ and fixed $h\ne0$,
+$0<\eta<1/2$. Subtract \eqref{prmean} at the two endpoints to get
+\eqref{hug} with $C=2,\delta_0=a,E_0=O_\phi(1)$. Apply the upper
+direction of \eqref{prmean} to the exponential. This proves \eqref{B},
+also for larger $\eta$ by weakening. A comparison of integer second
+moments alone would not give the two-ended hypothesis \eqref{hug}.
+
+
+\subsection{Evaluation of the signed model}
+For a holomorphic cusp form we first prove
+\begin{equation}\label{wilton}
+ \sup_{\alpha\in\R}\left|\sum_{j\le T}\lambda(j)e(j\alpha)\right|
+ \ll_\phi \sqrt T\log(2T).
+\end{equation}
+The function $v^{\kappa/2}|\phi(u+iv)|$ is bounded by modularity and
+decay at every cusp. At height $1/M$, integrate the Fourier series
+against $\sum_{M<j\le t}e(-ju)$ after translating the real coordinate
+by $\alpha$, with $M<t\le2M$. The kernel has $L^1$ norm $O(\log(2M))$
+by the geometric progression bound $\min(2M,1/\|u\|)$, with $\|u\|$
+distance to the nearest integer. Hence the weighted partial sum with
+factor $j^{(\kappa-1)/2}e^{-2\pi j/M}$ is
+$O_\phi(M^{\kappa/2}\log(2M))$. The reciprocal weight has supremum
+and total variation $O_\kappa(M^{-(\kappa-1)/2})$ on the block.
+Abel summation and a geometric sum of dyadic bounds prove \eqref{wilton}.
+
+Write $j_0=\lceil y^2\rceil$ and $t(n)=\#\{p\le W:p\mid n\}$.
+Truncate inclusion-exclusion through $j_0-1$ primes. The error at $n$
+is at most $\binom{t(n)}{j_0}\le d_2(n)$, zero unless $t(n)\ge j_0$,
+by the alternating binomial identity. The exceptional count is at most
+\[
+ \frac X{j_0!}\left(\sum_{p\le W}1/p\right)^{j_0}
+ \le X\left(\frac{O(\log(2y))}{j_0}\right)^{j_0}
+ \ll_A XL^{-A}
+\]
+for every fixed $A$. H\"older with the two fourth moments in \eqref{mom}
+handles $d_2(n)d_2(n+h)$ there, including $V(W)^{-1}\ll\log W$,
+by increasing $A$. Every retained modulus satisfies
+$d\le W^{j_0}=X^{o(1)}$. Translate to $j=n+h\equiv h\bmod d$ and
+use $\1_{j\equiv h}=d^{-1}\sum_{a\bmod d}e(a(j-h)/d)$. Equation
+\eqref{wilton} costs $O_\phi(\sqrt X L)$ per modulus on the translated
+positive interval. There are at most $W^{j_0}$ such moduli. This proves
+the model assertion and finishes Theorem B-Comparison.
+
+\section{Sharpness and failures of stronger quantifiers}
+\subsection{Selecting a large prime after shifting}
+We first build mass in the model, without distributing $F$ in large
+progressions. Take $W=L^{B_0}$ as above, increasing $B_0$ if needed.
+This same $W$ lies in the permitted range of Hughes at both $X$ and
+$X/2$, since $L^{B_0}\le\exp(\sqrt{\log(X/2)})$ eventually. It suffices
+to prove
+\begin{equation}\label{lower}
+ \sum_{X/2<n\le X}\Lambda_W(n)F(n+2)\gg_\phi XL^{a-1}y^{-2},
+\end{equation}
+since the two errors in \eqref{B} with $f=F$ are smaller for $\eta<a/2$.
+
+Let $M_K=|\Delta_K|$ in the CM case, $M_K=1$ otherwise.
+Take odd squarefree $r\le X^{1/4}$ coprime to $NM_K$, using only split
+prime factors in the CM case. The allowed primes $\mathcal R$ satisfy
+the same inverse-prime estimate \eqref{prmean}, since omitted inert
+primes contribute zero and the other omissions are finite. We have
+\begin{equation}\label{rsmall}
+ \sum_{r\ {\rm as\ above}}F(r)/r\gg_\phi L^a .
+\end{equation}
+Indeed, in the expansion of $\prod_{q\le X^{1/32},\ q\in\mathcal R}
+(1+F(q)/q)\asymp_\phi L^a$, normalize the weights to probabilities.
+The expected $\log r$ is
+$\sum F(q)\log q/(q+F(q))\le L/16+O(1)$ by Mertens.
+Thus the proportion with $\log r>L/4$ is at most $1/4+o(1)$.
+
+For each such $r$ set $T=X/r$. Select primes $P$ satisfying
+\[
+ 0.6T<P<0.9T,\qquad P\equiv r^{-1}\pmod{M_K},\qquad n=rP-2 .
+\]
+Then $X/2<n\le X$, $P>r$, and $P$ is the unique prime factor of
+$n+2$ larger than $\sqrt{X+2}$ for large $X$. Thus no $n$ is counted
+twice. In the CM case $\chi_K(r)=1$ for the quadratic field character,
+so $P$ splits. Also $rP-2\equiv-1\bmod M_K$.
+In particular for $\Delta_K=-3$ both $r$ and $P$ are $1\bmod3$.
+A choice of an arbitrary odd $r$ would have missed this compatibility.
+
+The number $n$ is odd, and no odd prime dividing $r$ divides $n$.
+For each remaining $2<q\le W$, $q\nmid rM_K$, exclude
+$P\equiv2r^{-1}\bmod q$. This is one unit class. For a squarefree
+product $d$ of these primes the joint count, including the condition
+modulo $M_K$, is
+\[
+ \frac{\operatorname{Li}(0.9T)-\operatorname{Li}(0.6T)}
+      {\varphi(M_K)\varphi(d)}+O_A(TL^{-A})\qquad(d\le W^s)
+\]
+by Siegel--Walfisz for any fixed $s$, since $\log T\asymp L$.
+The dimension is one by $1/(q-1)=1/q+O(q^{-2})$ for $q>2$.
+The sieve product is $\gg1/\log W$, uniformly since omitted factors
+can only increase it. Take $s$ sufficiently large and then
+$A>B_0s+4$. The lower sieve yields $\gg_\phi T/(L\log W)$ choices.
+
+Remove $F(P)<y^{-2}$. Lemma~\ref{means}, even before imposing the
+progression on the appropriate split or unrestricted primes, costs
+\[
+ \ll_\phi (T/L)(y^{-2}+y^{1/2}L^{-1/4})=o(T/(L\log W)).
+\]
+This use of the absolute discrepancy avoids a uniform Sato--Tate
+theorem for the sieve moduli. For every remaining $P$ we have
+$F(n+2)=F(r)F(P)\ge F(r)y^{-2}$. Multiply by $V(W)^{-1}\asymp\log W$,
+sum over $r$ using \eqref{rsmall}, and obtain \eqref{lower}, hence
+\eqref{mass}.
+
+\subsection{Free phases}
+Apply \eqref{mass} at $X-2$ and define
+$s(j)=\overline{\lambda(j)}/F(j)$ if $F(j)>0$, zero otherwise.
+Set $g_X(1)=1$, give $p\in((X-2)/2,X-2]$ value $s(p+2)$, and give
+every other prime and every higher prime power value zero. Extend
+multiplicatively. No two of the selected primes can occur together in an
+argument at most $X-2$. At $h=-2$ the sum is therefore
+$\lambda(3)+\sum_{(X-2)/2<p\le X-2}F(p+2)$. Removing the log weight
+costs at most $L$. The bounded unit term cannot change the lower order
+of magnitude. This proves \eqref{sharp}.
+
+There is also a moving-shift check independent of Hughes.
+For $X/2<p\le3X/4$, \eqref{wirsing} uniformly gives
+$\sum_{1\le u\le X/4}F(p+u)\gg_\phi XL^{a-1}$ by subtraction at
+endpoints comparable with $X$. Sum over these primes and average in
+$u$. For some $u$ the prime sum is $\gg_\phi XL^{a-2}$. At $h=-u$
+select phases on these primes as before and restrict $I$ to
+$(X/2+u,3X/4+u]$ to avoid the unit term. This argument does not
+specify the shift.
+
+\subsection{Type A: disproved extensions}
+Here Type A means an actual counterexample. We distinguish these from
+the limitation of a proof in Section~\ref{barrier}.
+\begin{enumerate}
+\item For integer $X$, take $\ell=X$, $b=1$, $I=[1,X]$, $h=1$, $g=1$.
+Then $(\ell/X)S(g)=1$. One cannot keep the normalized saving over all
+moduli.
+\item For arbitrary positive shifts take distinct primes $q_j>X$ and
+impose $h+j\equiv q_j\bmod q_j^2$ for $1\le j\le X$. The Chinese
+remainder theorem allows an arbitrarily large solution. Each $q_j$
+appears exactly once in its own entry and nowhere else. With all other
+prime values one, assign unit phases at these primes to align every
+nonzero coefficient. This completely multiplicative function gives
+$\sum_{n\le X}F(n)$ in Theorem A. In the inner sum of \eqref{rms} one may
+likewise attain $\sum_{p\le X}^*(\log p)|U_m(\cos\theta_p)|\asymp_m X$
+for fixed $m$ by non-CM Sato--Tate. Thus an unrestricted individual
+shift cannot even give $o(X)$ there. For a full local law, prescribe
+$q_p^{\lceil3y\rceil}\mid p+h$ instead. The central layer is empty,
+whereas $D_y(\lfloor y\rfloor)\asymp y^{-1/2}$.
+\item A same-point weight changes the signed prime problem. The function
+$s$ above is multiplicative, including at zeros by coprime
+multiplicativity. Hence $\lambda(j)s(j)=F(j)$. At shift $+2$ the
+log-weighted prime sum is at least the quantity in \eqref{mass}.
+Since $a>1/2$, even $XL^{-1/2+\eta}$ fails for sufficiently small
+$\eta>0$. The upper bound $XL^{a-1+o(1)}$ follows from \eqref{pos}
+at shift $-2$ with reference length $X+2$, after multiplying by $L$.
+Primes up to the corresponding $z$ cost $X^{o(1)}$.
+\end{enumerate}
+
+
+Even the signed prime problem without an extra weight has unbounded
+supremum over all $h$ for each fixed $X\ge2$, for the level-one
+discriminant form $\Delta$. Choose a squarefree $D$ made of arbitrarily
+many primes $q>X$ with $F(q)>3/2$ and $\sum_{q\mid D}1/q<1/10$.
+This is possible by Sato--Tate, taking successive primes sufficiently
+large. Put $h=Dk-2$. For a sequence indexed by $k$ let its norm be
+$(T^{-1}\sum_{k\le T}|\cdot|^2)^{1/2}$. Keep $D$ fixed as $T\to\infty$.
+
+For $p=2$ restrict to $(k,D)=1$ and use $\lambda(Dk)=\lambda(D)\lambda(k)$.
+Sum \eqref{RS} over all reduced classes modulo $D$ with a nonnegative
+smooth minorant of $\1_{(0,1)}$ of positive integral. The lower limit
+of the squared norm of $\lambda(Dk)$ is at least
+\[
+ c F(D)^2\prod_{q\mid D}D_q(1)^{-1}\gg F(D)^2 ,
+\]
+since $D_q(1)=1+O(1/q)$. For $2<p\le X$ the class $p-2\bmod D$ is a
+unit. Use a smooth majorant of $[0,2]$ at scale $DT$ in \eqref{RS}.
+The upper limit of the squared norm of $\lambda(Dk+p-2)$ is
+$O(D/\varphi(D))=O(1)$ by the same inverse-prime condition.
+The reverse triangle inequality with weights $\log p$ now gives lower
+limit at least $c'F(D)-O(X)$ for the norm of the whole sum.
+Since $F(D)>(3/2)^{\omega(D)}$, letting the number of primes grow
+proves the assertion. No uniform remainder in growing $D$ was used.
+
+\section{From angular moments to local probabilities}
+\subsection{Prime traces versus integer coefficients}
+For the rest of the local-law proofs assume $\phi$ non-CM. At a good
+prime the roots of the symmetric power are
+$\alpha_p^{m-j}\beta_p^j$ for $0\le j\le m$, where
+$\alpha_p,\beta_p$ are the two original roots. The trace at $p$ is
+$\zeta(\eps(p))^m U_m(\cos\theta_p)$, whereas the coefficient at $p^r$
+is the complete homogeneous polynomial of degree $r$ in these $m+1$
+roots. For example, for trivial character and $x=\lambda(p)$,
+the degree-two coefficient for $\sym^2$ is
+\[
+ \alpha_p^4+\beta_p^4+\alpha_p^2+\beta_p^2+2=x^4-3x^2+2,
+ \qquad U_2(\lambda(p^2)/2)=x^4-2x^2 .
+\]
+Also two distinct primes with $F(p)>3/2$ give a product argument
+with $F>2$, while \eqref{wirsing} implies $F(n)\to0$ in probability
+under uniform integer sampling.
+
+For clarity, at fixed $m\ge1$ the integer coefficients $A_m$ of the
+symmetric power satisfy
+\[
+ \sum_{n\le X}|A_m(n)|\ll_{\phi,m} XL^{a_m-1},\qquad
+ a_m=\int_0^\pi |U_m(\cos t)|\,d\ST(t)<1 .
+\]
+Indeed the local bound $|A_m|\le d_{m+1}$ follows from temperedness
+(the local symmetric-power parameters from \cite{NT} have roots of
+modulus at most one, with ramified invariants of dimension at most
+$m+1$). Equivalently one can first delete bad factors and sum their
+absolutely convergent local tails. Bounded variation for fixed $m$
+gives the inverse-prime mean as in Lemma~\ref{means}, and \eqref{shiu}
+applies. Orthogonality follows by integrating the sine products against
+$2\,dt/\pi$ after cancellation of $\sin^2t$. Strict Cauchy holds since
+$|U_m|$ is nonconstant. This positive bound cannot supply a prime
+angular estimate.
+
+The CM exclusion has a concrete explanation. Take a CM form with
+trivial character, $m=2$ and $h$ a nonzero multiple of $|\Delta_K|$.
+Then $\chi_K(p+h)=\chi_K(p)$, and inert primes contribute
+$(-1)(-1)=1$ to $U_2(\cos\theta_p)\chi_K(p+h)$. On split primes
+$U_2=F(p)^2-1=1+2\Re\xi(\mathfrak p)$ has mean one by the same
+angular theorem as before. Thus the log-weighted sum is asymptotic
+to $X$. A non-CM-type cancellation statement would fail.
+
+\subsection{Two uniform approximation facts}
+For $t\in[-1/2,1/2]$ put $z_t=e(t)$ and $E_v(t)=\exp(v(z_t-1))$.
+Its $k$-th Fourier coefficient, with kernel $e(-kt)$, is the
+Poisson mass $e^{-v}v^k/k!$ at $k\ge0$ and zero for $k<0$.
+
+\begin{lemma}\label{gauss}
+Uniformly in $k\in\Z$ and $v\ge1$ this coefficient differs from $D_v(k)$
+by $O(v^{-1})$.
+\end{lemma}
+\begin{proof}
+We have $|E_v(t)|\le e^{-cvt^2}$. For $|t|\le1/10$ compare with
+$\exp(2\pi ivt-2\pi^2vt^2)$. Taylor's formula bounds the difference
+of the exponents by $O(v|t|^3)$ and both real parts by $-cvt^2$.
+Integrating along the segment between exponents bounds the integrated
+error by $O(\int_\R v|t|^3e^{-cvt^2}dt)=O(1/v)$. The remaining tails
+of $E_v$ on the period and of the comparison Gaussian on the line
+are exponentially small. Fourier transformation of the latter gives
+$D_v(k)$. The kernel has modulus one throughout.
+\end{proof}
+
+\begin{lemma}\label{sel}
+For each interval $J\subset[0,\pi]$ with any endpoints and $M\ge2$
+there are polynomials
+$T^\pm(t)=\sum_{m=0}^M b_m^\pm U_m(\cos t)$ with
+\[
+ T^-\le\1_J\le T^+,\quad |b_m^\pm|\ll1,\qquad
+ b_0^\pm=\ST(J)+O(1/M).
+\]
+\end{lemma}
+\begin{proof}
+Reflect the indicator evenly onto the circle of length $2\pi$,
+merging touching arcs where appropriate. For an upper bound enlarge
+the arcs by $1/M$ at the endpoints and for a lower bound shrink
+them, dropping empty interiors. This handles isolated endpoints,
+including $0,\pi$. Use the Selberg trigonometric majorants and
+minorants of degree $M$ for each of the at most two disjoint arcs
+\cite{Vaaler}, of integrated excess or deficit $O(1/M)$ per arc.
+Take constants for the empty and full circle. Sum and symmetrize.
+Both polynomials have bounded $L^1$ norm by the one-sided bounds
+and the integrated error, hence bounded Fourier coefficients.
+Use $2\cos(jt)=U_j(\cos t)-U_{j-2}(\cos t)$ for $j\ge1$ with
+$U_{-1}=0$. Each new coefficient involves at most two old ones.
+The constant in this basis is the $\ST$ integral by orthogonality,
+and bounded density gives the stated error.
+\end{proof}
+
+In particular if a positive measure on angles at layer $k$ has
+mass $D_v(k)+O(\epsilon_0)$ and moments of degrees $1$ through $M$
+bounded by $\epsilon_m$, the interval error is
+\begin{equation}\label{transfer}
+ O\left(\epsilon_0+M^{-1}+\sum_{m=1}^M\epsilon_m\right).
+\end{equation}
+This follows by integrating the two polynomials separately, using
+$D_v(k)\le1$. No union over a continuum of intervals is required.
+
+
+\section{Full multiplicity for almost all shifts}
+Define, for $\alpha\in\T$,
+\[
+ P_m(\alpha)=\sum_{p\le X}^*(\log p)U_m(\cos\theta_p)e(p\alpha),
+ \qquad G(\alpha)=\sum_{n\le2X}g(n)e(n\alpha).
+\]
+The coefficient at $h$ of $G\overline{P_m}$ gives the correlation
+in \eqref{rms} since $n-p=h$ and $p+h\le2X$. Parseval gives
+\begin{equation}\label{parse}
+ \sum_{1\le h\le X}\left|\sum_{p\le X}^*(\log p)U_m(\cos\theta_p)g(p+h)\right|^2
+ \le\int_{\T}|P_mG|^2\,d\alpha .
+\end{equation}
+Also $\int|G|^2\le2X$ for $|g|\le1$ and
+$\int|P_m|^2\ll(m+1)^2 XL$, by $|U_m|\le m+1$ and the prime number theorem.
+
+\subsection{The arcs}
+Take major arcs $\alpha=a'/q+\beta$, $(a',q)=1$,
+$q\le L^4$, $|\beta|\le2L^4/X$, interpreted on the circle.
+They are disjoint for large $X$ by spacing of reduced fractions.
+Off them Dirichlet approximation with bound $\lfloor X/L^4\rfloor$
+gives a reduced approximation with $L^4<q\le X/L^4$ and
+$|\alpha-a'/q|\le1/q^2$. Montgomery--Vaughan
+\cite[Cor.~1]{MV} for a multiplicative function of modulus at most one
+bounds the sum of length $T$ by
+\[
+ \ll T/\log T+T(\log R_0)^{3/2}/\sqrt{R_0}
+ \quad(2\le R_0\le q\le T/R_0).
+\]
+Use $T=2X$, $R_0=L^4/2$ to obtain $G\ll X/L$.
+The same holds for $g=1$ and hence for any difference of these two
+sums with a scalar of modulus at most one.
+
+On major arcs, for $1\le m\le y^2$, use \eqref{AP} in each reduced
+class, summing the $q$ costs and inserting $e(p\beta)$ by partial
+summation with loss $1+2\pi X|\beta|$. The initial segment below
+$\sqrt X$ and primes dividing $q$ cost $O((m+1)(\sqrt X L+\log(2q)))$
+before that loss. Thus $P_m\ll_{\phi,A}XL^{-A}$ there for every $A$.
+With \eqref{parse} the two regions give respectively
+$O((m+1)^2X^3/L)$ and $O_A(X^3 L^{-2A})$, proving \eqref{rms}.
+
+Write $\|b\|_2=(X^{-1}\sum_{1\le h\le X}|b(h)|^2)^{1/2}$ for shift
+averages. Let $B_m(h,k)$ be the $m$-th $U$ moment of the positive
+angular measure defining $\mathcal P_h(J,k;\Omega)$ before restricting
+to $J$. Put $g_t(n)=z_t^{\Omega(n)}$. By Fourier inversion the
+supremum in $k$ is bounded by integrating absolute values of the
+corresponding correlations divided by $X$. Minkowski and \eqref{rms}
+give
+\begin{equation}\label{positive}
+ \left\|\sup_k |B_m(h,k)|\right\|_2\ll_\phi(m+1)/\sqrt L
+ \qquad(1\le m\le y^2).
+\end{equation}
+
+\subsection{Centering the zeroth moment}
+Here the major arcs have a main term. Define
+\[
+ G_t^0(\alpha)=\sum_{n\le2X}(z_t^{\Omega(n)}-E_y(t))e(n\alpha).
+\]
+We show
+\begin{equation}\label{zero}
+ \int_{-1/2}^{1/2}
+ \left(X^{-3}\int_{\T}|P_0(\alpha)G_t^0(\alpha)|^2\,d\alpha\right)^{1/2}dt
+ \ll_\phi y^{-1}(\log(2y))^{O(1)} .
+\end{equation}
+The minor arcs contribute $O(L^{-1/2})$ as above. On major arcs
+Siegel--Walfisz and partial summation give
+\begin{equation}\label{Pzero}
+ P_0(\alpha)=\frac{\mu(q)}{\varphi(q)}\int_0^X e(s\beta)\,ds
+              +O_{\phi,A}(XL^{-A}).
+\end{equation}
+Indeed the sum over units of $e(a'r/q)$ is $\mu(q)$ by
+inclusion-exclusion. Apply the prime theorem from $\sqrt X$ onward,
+increasing the log saving to cover the number of classes and
+$1+X|\beta|$. The integral is $O(X/(1+X|\beta|))$. On arcs with
+$q>y^6$ or $X|\beta|>y^6$, the resulting bound is $O(Xy^{-3})$
+using $\varphi(q)\gg\sqrt q$ from its product formula.
+Since $\int|G_t^0|^2\le8X$, their contribution is acceptable.
+On the remaining arcs $\mathfrak S$,
+\begin{equation}\label{smallarcs}
+ \int_{\mathfrak S}|P_0|^2\ll X\sum_{q\le y^6}1/\varphi(q)\ll X\log(2y).
+\end{equation}
+For the first inequality integrate $(1+X|\beta|)^{-2}$ and count
+$\varphi(q)$ arcs, including the negligible squared error on their
+total length $O(y^{18}/X)$. For the second, expand
+$q/\varphi(q)=\sum_{d\mid q}\mu^2(d)/\varphi(d)$ and use convergence
+of $\sum_d 1/(d\varphi(d))$.
+
+\begin{lemma}\label{center}
+On $\mathfrak S$ one has uniformly for $|t|\le1/2$
+\[
+ G_t^0(\alpha)\ll X\left(|t|e^{-cyt^2}(\log(2y))^{O(1)}+y^{-10}\right).
+\]
+\end{lemma}
+\begin{proof}
+Put $z=z_t$ locally. First consider a prefix of length $s\le2X$ at
+$a'/q$ without $\beta$. For $s\ge X/y^{30}$ split by $d=(n,q)$,
+$n=dj$, $Q=q/d$, $(j,Q)=1$. On these units expand $e(a'j/Q)$
+in characters modulo $Q$. Each coefficient has modulus at most one.
+Complete multiplicativity gives $z^{\Omega(n)}=z^{\Omega(d)}z^{\Omega(j)}$.
+
+For a nonprincipal $\chi\bmod Q$ we need
+\begin{equation}\label{nonprincipal}
+ \sum_{j\le s/d}\chi(j)z^{\Omega(j)}\ll_A XL^{-A}.
+\end{equation}
+Let $Z=\exp(L/y^2)$. The count of $j\le2X$ with $P^+(j)\le Z$
+is bounded by
+\[
+ (2X)^{1-1/\log Z}\prod_{p\le Z}(1-p^{-1+1/\log Z})^{-1}
+ \ll XL^{O(1)}e^{-y^2}
+\]
+as in \eqref{rank}. Repetitions of a prime $>Z$ cost $O(X/Z)$.
+Every remaining $j$ is uniquely $rP$ with prime
+$\max(Z,P^+(r))<P\le s/(dr)$. For fixed $r$ the weight is
+$\chi(r)z^{\Omega(r)+1}\chi(P)$. The character sum over $P$ is
+$\ll_A(s/(dr))L^{-A-2}$ by Siegel--Walfisz at both endpoints:
+their logs are at least $L/y^2$ and $Q\le y^6$. Summing $1/r$ proves
+\eqref{nonprincipal}, also for $z=1$, and arbitrary log savings absorb
+all the character and divisor counts.
+
+The principal coefficient is $c_Q(a')/\varphi(Q)$, where
+$c_Q(a')=\sum_{r\bmod Q,\ (r,Q)=1}e(a'r/Q)$, interpreted as one
+for $Q=1$. Use $\1_{(j,Q)=1}=\sum_{e'\mid(j,Q)}\mu(e')$.
+The uniform Selberg--Delange theorem \cite[Ch.~II.5]{Ten} gives
+\begin{align}
+ \sum_{j\le u}z^{\Omega(j)}
+ &=u(\log u)^{z-1}H(z)+O(u(\log u)^{\Re z-2}),\label{SD}\\
+ H(z)&=\frac1{\Gamma(z)}\prod_p\frac{(1-1/p)^z}{1-z/p}.\notag
+\end{align}
+The Dirichlet series divided by $\zeta(s)^z$ has local factors
+$1+O(p^{-2\Re s})$ for $\Re s\ge3/4$ uniformly on a small neighborhood
+of the closed unit disk. This verifies the analytic factor hypothesis
+there (choose radius less than $2^{3/4}$). Thus $H(1)=1$ and $H,H'$
+are bounded on the disk, including the zeros of $1/\Gamma$.
+For $u=s/(de')$ we have $de'\le q\le y^6$, so replacing
+$(\log u)^{z-1}$ by $E_y(t)$ costs $O(\log(2y)/L)$ by the mean
+value bound on the real log variable.
+
+Subtracting the constant sequence $E_y(t)$ now gives a prefix
+$sE_y(t)C_q(z)+O(Xy^{-29})$, where
+\[
+ C_q(z)=\sum_{d\mid q}\frac{c_Q(a')}{d\varphi(Q)}
+ \sum_{e'\mid Q}\frac{\mu(e')}{e'}
+      \bigl(z^{\Omega(de')}H(z)-1\bigr),\qquad Q=q/d .
+\]
+Indeed even a fixed power of $y$ times $X\log(2y)/L$ fits the error.
+The bracket is $O(|t|(1+\Omega(de')))$ by telescoping, and
+$\Omega(de')\le\log q/\log2$. Two harmonic sums and
+$|c_Q(a')|\le\varphi(Q)$ give $C_q(z)\ll|t|(\log(2y))^{O(1)}$.
+For $s<X/y^{30}$ both the prefix and the proposed main term fit
+$O(Xy^{-29})$. Partial summation against $e(s\beta)$ turns the linear
+main term into $E_y(t)C_q(z)\int_0^{2X}e(s\beta)\,ds$.
+Only the remainder incurs the factor $O(1+X|\beta|)=O(y^6)$.
+This proves the lemma.
+\end{proof}
+
+
+\subsection{Simultaneous exceptional set}
+Apply Lemma~\ref{center} on the arcs in \eqref{smallarcs}. The remaining integral satisfies
+$\int |t|e^{-cyt^2}dt\ll1/y$. Together with the earlier arc estimates
+this proves \eqref{zero}. By \eqref{parse} applied to the centered
+sequence and Minkowski, the left side of \eqref{zero} bounds the
+shift norm of the supremum over $k$ of the absolute centered local
+coefficient. For $1\le h\le X$ the constant sequence contributes
+exactly the Poisson mass times $X^{-1}\sum_{p\le X}^*\log p$,
+which differs from that mass by $O_{\phi,A}(L^{-A})$. Thus
+Lemma~\ref{gauss} gives
+\[
+ \left\|\sup_k|B_0(h,k)-D_y(k)|\right\|_2
+ \ll_\phi y^{-1}(\log(2y))^{O(1)}.
+\]
+Chebyshev's inequality at threshold $y^{-3/4}$ costs
+$O_\phi(Xy^{-1/2}(\log(2y))^{O(1)})$ shifts. For $1\le m\le M=\lfloor
+y^2\rfloor$, \eqref{positive} at threshold $y^{-5}$ costs in total
+\[
+ \ll_\phi Xy^{10}L^{-1}\sum_{m=1}^M(m+1)^2\ll_\phi Xy^{16}/L .
+\]
+The combined count is $O_\phi(Xy^{-1/3})$. On all remaining shifts
+\eqref{transfer} gives error $O_\phi(y^{-3/4}+y^{-2}+y^{-3})$
+simultaneously in $J,k$. This proves \eqref{C1}.
+
+For either local law the difference between log and counting
+normalizations on any subset of primes is bounded by
+\[
+ \frac1X\sum_{p\le X}\log(X/p)
+   +\left|\frac{L\pi(X)}X-1\right|\ll 1/L .
+\]
+The sum equals $\int_2^X\pi(t)\,dt/t$ and the other term uses the
+prime number theorem with its usual remainder. Restricting to good
+primes or to positive shifted arguments only reduces the first bound.
+
+\section{The truncated statistic at a prescribed shift}
+Fix $h\ne0$ throughout. Put $z=e(t)$, $Z_0=\exp(L^{1/4})$,
+$D_0=\exp(L^{1/3})$ and $v=y/4$. The multiplicative difference
+$b_z$ defined by $z^{u_0}=1*b_z$ has $b_z(1)=1$ and
+\begin{equation}\label{bz}
+ b_z(q^j)=
+ \begin{cases}(z-1)z^{j-1}&q\le Z_0,\\0&q>Z_0,\end{cases}
+ \qquad j\ge1 .
+\end{equation}
+Here $*$ is Dirichlet convolution. Summing differences at one prime
+telescopes and proves the identity. In particular $|b_z|\le d_2$.
+
+\subsection{The truncation and positive degrees}
+Consider the $m$-th log-weighted angular sum divided by $X$ with
+additional factor $z^{u_0(p+h)}$, $0\le m\le y^2$. On expanding the
+convolution we can discard $d>D_0$ at cost
+\begin{align}
+ &\ll (m+1)L\sum_{d>D_0}\frac{|b_z(d)|}d
+ \ll (m+1)L^{O(1)}\exp(-L^{1/12}).\label{tail}
+\end{align}
+Indeed positive $p+h\le2X$ contribute at most $2X/d$ multiples.
+Insert $(d/D_0)^\alpha$ with $\alpha=1/\log Z_0$.
+The weighted Euler product is bounded by
+$\prod_{q\le Z_0}(1+2/(q^{1-\alpha}-1))\le L^{O(1)}$
+by the same calculation as \eqref{rank}. Replacing $d$ by $\varphi(d)$
+in the denominator of the tail works as well, since each positive
+prime-power term gains just $(1-1/q)^{-1}$.
+
+If $(d,h)>1$, the congruence $p\equiv-h\bmod d$ requires $p\mid h$.
+For such primes with $p+h>0$ the sum of the absolute divisor weights
+is at most $d_3(p+h)$, bounded in terms of $h$. For the remaining
+$d\le D_0$ the class is reduced. In using \eqref{AP} we can subtract
+the finitely many $p$ with $p+h\le0$ at total normalized cost
+$O_h((m+1)D_0\log(2D_0)/X)$, even when $p+h=0$.
+For $m\ge1$ we thus obtain a normalized bound
+\[
+ \ll_\phi D_0\log(2D_0)\exp(-c_\phi\sqrt L/y^2)
+\]
+apart from the preceding errors. Since $L^{1/3}=o(\sqrt L/y^2)$,
+the total is $O_{\phi,h,A}(L^{-A})$ for every fixed $A$.
+
+\subsection{The zeroth degree and the small primes dividing the shift}
+Let $E(d)$ be the maximum over reduced classes of the absolute
+difference of the log-weighted prime count up to $X$ from
+$X/\varphi(d)$. The Bombieri--Vinogradov theorem \cite{IK} gives
+$\sum_{d\le D_0}E(d)\ll_A XL^{-A}$ since $D_0\le X^{1/2}L^{-B(A)}$.
+Passing from von Mangoldt weights costs $O(D_0 X^{1/2}L^2)$ in total.
+For the required weighted sum use
+\begin{align*}
+ \sum_{d\le D_0}|b_z(d)|E(d)
+ &\le\left(\sum_{d\le D_0}E(d)\right)^{1/2}
+       \left(\sum_{d\le D_0}d_2(d)^2 E(d)\right)^{1/2},\\
+ \sum_{d\le D_0}d_2(d)^2 E(d)
+ &\ll XL\sum_{d\le D_0}d_4(d)/\varphi(d)\ll XL^{O(1)} .
+\end{align*}
+Here the elementary count $X/d+1$ gives $E(d)\ll XL/\varphi(d)$.
+The last sum is bounded by the product of
+$1+4/q+O(q^{-2})$ for $q\le D_0$. Thus any log saving survives by
+increasing $A$. Omitting the bad primes and nonpositive shifts costs
+$O_{\phi,h}(D_0\log(2D_0))$ before normalization. No individual
+Siegel--Walfisz estimate at modulus $D_0$ is assumed.
+
+Extending the main term using \eqref{tail}, we have, with normalized
+error $O_{\phi,h,A}(L^{-A})$,
+\begin{align*}
+ \sum_{(d,h)=1}\frac{b_z(d)}{\varphi(d)}
+ &=\prod_{\substack{q\le Z_0\\q\nmid h}}
+ \left(1+\frac{z-1}{(q-1)(1-z/q)}\right)\\
+ &=\exp(v(z-1))H_{h,Z_0}(z).
+\end{align*}
+The first equality sums the geometric series with
+$\varphi(q^j)=(q-1)q^{j-1}$. In the second equality remove
+$\exp((z-1)/q)$ from each factor. For $|z|\le1$ each residual factor
+is $1+O(q^{-2})$ with derivative $O(q^{-2})$, by expansion of
+$(1-z/q)^{-1}$ and the exponential. Product differentiation directly
+gives bounded value and derivative even if a small factor vanishes.
+The remaining exponent uses
+$\sum_{q\le Z_0,\ q\nmid h}1/q-v=O_h(1)$ by Mertens.
+Hence $H_{h,Z_0}(1)=1$ and $|H_{h,Z_0}(z)-1|\ll_h|z-1|$.
+The integrated difference from $E_v(t)$ is
+$O_h(\int_{-1/2}^{1/2}|t|e^{-cvt^2}dt)=O_h(1/v)$.
+Take Fourier coefficients, apply Lemma~\ref{gauss}, then
+\eqref{transfer} with $M=\lfloor y^2\rfloor$ and the positive-degree
+bounds. This proves \eqref{C2} with no exceptional shifts.
+
+
+\section{Type B: the fixed-shift obstruction}\label{barrier}
+\begin{remark}[Scope of the obstruction]
+The full multiplicity law at each prescribed shift remains outside the
+argument. This is a limitation of the proof. The omitted prime harmonic
+mass $\sum_{Z_0<q\le X}1/q=3y/4+O(1)$ is large, and the exceptional
+set of Theorem C1 could contain any specified shift.
+\end{remark}
+More precisely a sufficient collection of inputs for the same error in
+\eqref{C1} at one $h$ would be a zeroth local law to error $O(y^{-3/4})$
+and, for example,
+\begin{equation}\label{missing}
+ \sup_{|z|=1}\left|\sum_{p\le X}^*(\log p)
+ U_m(\cos\theta_p)z^{\Omega(p+h)}\right|\ll_{\phi,h} X y^{-3}
+ \qquad(1\le m\le y^2).
+\end{equation}
+Indeed Fourier inversion and \eqref{transfer} then suffice. For a
+qualitative error $o(1/\sqrt y)$ one can instead first use fixed
+degrees with errors $o_m(1/\sqrt y)$ and a corresponding zeroth law,
+then let the degree tend to infinity. In that argument keep the actual
+$O(D_y(k)/M)$ in the constant term of Lemma~\ref{sel}. An unspecified
+$o(X)$ at each fixed degree does not reach the local scale.
+
+Here is the precise issue with inserting the symmetric-power trace
+into a prime comparison. On each finite character component write
+$A$ for the corresponding twisted $L$-series coefficients, $M=A^{*-1}$
+for the Dirichlet inverse, $B(n)=A(n)\log n$ and $\Lambda_\pi=M*B$.
+At good primes $\Lambda_\pi(p)=(\log p)A(p)$. Prime powers cost
+$O((m+1)\sqrt X L^2)$ for the unramified logarithmic derivative by
+the root bound. Put $f_{\le U}(n)=f(n)\1_{n\le U}$ and $f_{>U}=f-f_{\le U}$.
+Then the exact Vaughan decomposition is
+\begin{align*}
+ \Lambda_\pi={}& M_{\le U}*B-M_{\le U}*A*(\Lambda_\pi)_{\le V}\\
+       &+(\Lambda_\pi)_{\le V}+M_{>U}*A*(\Lambda_\pi)_{>V}.
+\end{align*}
+To verify it split $M*B$ at $U$, replace $B$ by $A*\Lambda_\pi$ in the
+long part, split at $V$, and use $M_{>U}*A=\1_{n=1}-M_{\le U}*A$.
+
+Marking factors of $n+h$ as in \cite[\S2, Lemma~14]{Hughes} does not
+remove $A$. For an amplifier weight $a(N')$ on $N'=n+h$, the first
+Type I sum already contains
+\[
+ \sum_{d\le U}M(d)
+ \sum_{\substack{N'\equiv h\bmod d\\1\le N'-h\le X,\ N'>0}}
+ a(N') A((N'-h)/d)\log((N'-h)/d).
+\]
+The second Type I sum has the same coefficient without the logarithm,
+with a short convolution in $d$. In the classical situation $A=1$,
+the inner progression sum is of the kind in
+\cite[\S3, Lemma~22]{Hughes}. Here if $N'=pr$ the factor
+$A((pr-h)/d)$ depends on both variables. It cannot be absorbed as a
+function of $r$ alone, even at $d=1$. Lemma~\ref{twists} only treats
+a prime sum in a progression. Theorem A controls a degree-one Hecke
+coefficient on integers but supplies no corresponding shifted
+convolution in every symmetric-power degree.
+
+There is a second uniformity issue in attempts to transfer bilinear
+bounds such as \cite[\S8, (8.15)]{Hughes}. A general multiplicative
+weight can carry a factor $n^{i\tau}$ at heights as large as $X^2$.
+At such heights the quoted zero-free width for fixed $m$ gives only
+a displacement of order $1/L$. Moving a sum of length $X^c$ by
+$c'/L$ saves a constant factor $e^{-cc'}$, insufficient for arbitrary
+logarithmic savings. Even a separate resolution for the special weights
+$z^\Omega$ would leave the displayed Type I coefficient. We infer
+no counterexample to a fixed-shift local law from these observations.
+
+\section{Eight consequences}\label{consequences}
+In the first six corollaries all the restrictions in $S$ and the
+constant convention of Theorem A apply. Write $\Liou(n)=(-1)^{\Omega(n)}$.
+\begin{corollary}
+$|S(\mu)|+|S(\Liou)|\ll R$.
+\end{corollary}
+\begin{proof}
+Both functions are multiplicative of modulus at most one. Apply
+\eqref{A} twice with $C=1$.
+\end{proof}
+\begin{corollary}
+For every Dirichlet character $\chi$, $|S(\chi)|\ll R$ uniformly
+without a conductor bound.
+\end{corollary}
+\begin{proof}
+Extend by zero on nonunits. This preserves multiplicativity and the
+unit bound, the only requirements on the weight in \eqref{A}.
+\end{proof}
+\begin{corollary}
+Let $u$ take values in $\Z^d$, $d$ finite, and satisfy
+$u(rs)=u(r)+u(s)$ for $(r,s)=1$. For every $j\in\Z^d$,
+$|S(\1_{u=j})|\ll R$ with constant independent of $u,d,j$.
+\end{corollary}
+\begin{proof}
+Write $\1_{u(t)=j}=\int_{(\T)^d}e(\alpha\cdot(u(t)-j))\,d\alpha$
+using probability measure. The factor $e(\alpha\cdot u(t))$ is
+multiplicative of modulus one for each $\alpha$. Apply \eqref{A}
+inside this integral.
+\end{proof}
+\begin{corollary}
+$|S(d_C\1_{u=j})|\ll R$, including $|S(d_C)|\ll R$.
+\end{corollary}
+\begin{proof}
+In the same integral insert $d_C(t)$ into the multiplicative factor.
+The majorant is exactly $d_C$. Use the zero statistic for the last claim.
+\end{proof}
+\begin{corollary}
+Uniformly for $Y\ge1$ the indicators of $P^+(t)\le Y$ and
+$P^-(t)>Y$ each give $|S|\ll R$.
+\end{corollary}
+\begin{proof}
+Each property holds for a coprime product exactly when it holds for both
+factors, including 1 by our conventions. Apply \eqref{A}.
+\end{proof}
+\begin{corollary}
+For any second normalized holomorphic newform $\psi$ of weight at least
+two, $|S(\lambda_\psi)|+|S(|\lambda_\psi|^2)|\ll R$, uniformly in $\psi$.
+\end{corollary}
+\begin{proof}
+The local bounds give the absolute majorants $d_2$ and $d_2^2\le d_4$.
+Apply \eqref{A} with order four. The first factor remains $\lambda_\phi$.
+\end{proof}
+\begin{corollary}
+At $h=2$, \eqref{B} holds with $f=\lambda g$ for every multiplicative
+$|g|\le1$. For trivial nebentypus each sign of $\lambda(p+2)$ accounts
+for log-weighted absolute mass $\gg_\phi XL^{a-1}/y^2$ on $X/2<p\le X$.
+\end{corollary}
+\begin{proof}
+The product is multiplicative and bounded by $F$. For the second claim
+the coefficients are real. If $T_\pm$ are the two absolute masses,
+$T_++T_-$ satisfies \eqref{mass}, while $T_+-T_-=O_\phi(X^{1-\delta})$
+by the power saving at the two endpoints. Add and subtract.
+\end{proof}
+\begin{corollary}
+For every good shift of Theorem C1 and $|k-y|\le M_0\sqrt y$ with
+$M_0$ fixed, the conditional law of the good-prime angle given
+$\Omega(p+h)=k$ differs from $\ST$ on every interval by
+$O_{\phi,M_0}(y^{-1/4})$, for either normalization.
+\end{corollary}
+\begin{proof}
+With $J=[0,\pi]$ the mass is $D_y(k)+O_\phi(y^{-3/4})\gg_{M_0}y^{-1/2}$.
+Subtract $\ST(J)$ times the full mass from the interval mass and divide
+by the full mass. The exceptional set was chosen independently of $k,J$.
+\end{proof}
+
+
+\appendix
+\section{Deterministic finite checks}
+The companion \texttt{scripts/verify.py} contains its entire input.
+It uses integers for polynomial identities and a 55-digit decimal context
+for the printed real-valued sums and scales. Run from the tool directory
+with Python 3.13.5 as follows.
+\begin{verbatim}
+python3 -B scripts/verify.py | cmp - scripts/verify.log
+\end{verbatim}
+The two test series are $q\prod_{j\ge1}(1-q^j)^{24}$ and
+$\eta(4z)^2\eta(8z)^2$ with $q=e(z)$. We check the coefficient identities
+themselves, without using finite data to infer modularity.
+For $E=\prod_{j\ge1}(1-q^j)$ use Euler's pentagonal expansion for $E$
+and Jacobi's expansion for $E^3$ \cite{Andrews}:
+\[
+ E=\sum_{j\in\Z}(-1)^j q^{j(3j-1)/2},\qquad
+ E^3=\sum_{j\ge0}(-1)^j(2j+1)q^{j(j+1)/2}.
+\]
+For $F_0=B^k$, $B(0)=1$, the identity $BF_0'=kB'F_0$ gives
+$n f_n=\sum_{j=1}^n((k+1)j-n)b_j f_{n-j}$ in coefficient notation.
+The choices $(B,k)=(E,24),(E^3,8)$ agree through the required order,
+with every division exact. For the second series we multiply the four
+sparse factors in $qE(q^4)^2 E(q^8)^2$ and check the following rule at
+each prime through 50002. At $2$ and at $p\equiv3\bmod4$ the coefficient
+is zero. At $p\equiv1\bmod4$ it is $2a$ with $p=a^2+b^2$, $b$ even
+positive and $a+b\equiv1\bmod4$.
+
+For each series the script tests all 129960 pairs $(p,r)$ with
+$pr\le50002$ against
+$a(pr)=a(p)a(r)-\1_{p\nmid N,\ p\mid r}p^{\kappa-1}a(r/p)$,
+omitting the correction when inapplicable. The envelope is tested
+as the integer inequality $a(n)^2\le d_2(n)^2n^{\kappa-1}$.
+The prime angular recurrence uses integer numerators $w_0=1,w_1=a(p)$,
+$w_{j+1}=a(p)w_j-p^{\kappa-1}w_{j-1}$ divided by
+$p^{j(\kappa-1)/2}$ at good primes. At $X=50000$ the recorded values
+rounded to six decimals are
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & $\Delta$ & CM32\\\midrule
+$\sum_{n\le X}F(n)$ &22816.031527&7629.063925\\
+$X^{-1}\sum_{n\le X}F(n)^2$ &0.384484&0.273580\\
+$\sum_{n\le X}\lambda(n)\mu(n+1)$ &55.101223&64.853048\\
+$\sum_{n\le X}\lambda(n)\Liou(n+1)$ &$-90.187281$&53.614337\\
+$\sum_{p\le X}^*U_2(\cos\theta_p)\mu(p+2)$ &$-54.257488$&68.142211\\
+\bottomrule
+\end{tabular}
+\end{center}
+Other checks enumerate shifted pairs with both signs of the shift,
+progression periods, the discriminant $-3$ congruence, the alternating
+truncation and the divisor expansion \eqref{bz}. The finite checks do
+not test the asserted asymptotic rates. The argument is an unconditional
+paper proof using the referenced results, including preprint inputs.
+It has not undergone peer review or Lean formalization.
+
+\paragraph{Authorship and data.}
+OurGoldbachProofs provides the mathematical manuscript and computation.
+AI assistance was used in drafting, checking and coding. The script and
+its text log supply the numerical data. There are no human subjects.
+No funding or conflict information was supplied for this manuscript.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{Andrews} G. E. Andrews, \emph{The Theory of Partitions},
+Cambridge University Press, 1998, Ch.~2.
+\bibitem{CM} S. Arias-de-Reyna, I. Inam and G. Wiese,
+On conjectures of Sato--Tate and Bruinier--Kohnen,
+\arx{1305.5443}, \doi{10.1007/s11139-013-9547-2}.
+\bibitem{ABL} E. Assing, V. Blomer and J. Li, Uniform Titchmarsh
+divisor problems, Adv. Math. \textbf{393} (2021), 108076,
+\arx{2005.13915}, \doi{10.1016/j.aim.2021.108076}.
+\bibitem{BB} V. Blomer and F. Brumley, On the Ramanujan conjecture
+over number fields, \arx{1003.0559},
+\doi{10.4007/annals.2011.174.1.18}.
+\bibitem{Deligne} P. Deligne, La conjecture de Weil. I,
+Publ. Math. IHES \textbf{43} (1974), 273--307,
+\doi{10.1007/BF02684373}.
+\bibitem{FI} J. Friedlander and H. Iwaniec, \emph{Opera de Cribro},
+AMS Colloquium Publications 57, 2010, fundamental lemma of sieve theory, \doi{10.1090/coll/057}.
+\bibitem{GJ} S. Gelbart and H. Jacquet, A relation between automorphic
+representations of $\mathrm{GL}(2)$ and $\mathrm{GL}(3)$,
+\doi{10.24033/asens.1355}.
+\bibitem{Harcos} G. Harcos, An additive problem in the Fourier
+coefficients of cusp forms, Math. Ann. \textbf{326} (2003), 347--365,
+\arx{math/0101096}, \doi{10.1007/s00208-003-0421-1}.
+\bibitem{Err} G. Harcos, \href{https://www.renyi.hu/~gharcos/additive_erratum.pdf}{Erratum to An additive problem in the Fourier coefficients of cusp forms}, 15 August 2023.
+\bibitem{HT} G. Harcos and J. Thorner, Tatuzawa's theorem for
+Rankin--Selberg $L$-functions, \arx{2508.10844}.
+\bibitem{HR} J. Hoffstein and D. Ramakrishnan, Siegel zeros and cusp
+forms, IMRN (1995), 279--308, Theorem C(3), \doi{10.1155/S1073792895000225}.
+\bibitem{Hughes} S. D. Hughes, Two-point Chowla and multiplicative
+functions at shifted primes, preprint, \arx{2612.15815v1}, 9 December 2026.
+\bibitem{IK} H. Iwaniec and E. Kowalski, \emph{Analytic Number Theory},
+AMS Colloquium Publications 53, 2004, \doi{10.1090/coll/053}.
+\bibitem{JL} Y. Jiang and G. L\"u, Correlations of multiplicative functions
+with coefficients of automorphic $L$-functions, IMRN \textbf{2024},
+1733--1770, \doi{10.1093/imrn/rnad059}. Theorem numbers refer to
+\arx{2204.08215}.
+\bibitem{Miyake} T. Miyake, \emph{Modular Forms}, Springer,
+\doi{10.1007/3-540-29593-3}.
+\bibitem{MV} H. L. Montgomery and R. C. Vaughan, Exponential sums with
+multiplicative coefficients, Invent. Math. \textbf{43} (1977),
+69--82, \doi{10.1007/BF01390204}.
+\bibitem{MVbook} H. L. Montgomery and R. C. Vaughan,
+\emph{Multiplicative Number Theory I. Classical Theory},
+\doi{10.1017/CBO9780511618314}.
+\bibitem{NT} J. Newton and J. A. Thorne, Symmetric power functoriality
+for holomorphic modular forms, II, \arx{2009.07180},
+\doi{10.1007/s10240-021-00126-4}.
+\bibitem{Pitt} N. J. E. Pitt, On an analogue of Titchmarsh's divisor
+problem for holomorphic cusp forms, \doi{10.1090/S0894-0347-2012-00750-4}.
+\bibitem{Shiu} P. Shiu, A Brun--Titchmarsh theorem for multiplicative
+functions, \doi{10.1515/crll.1980.313.161}.
+\bibitem{Ten} G. Tenenbaum, \emph{Introduction to Analytic and
+Probabilistic Number Theory}, 3rd ed., AMS, 2015, \doi{10.1090/gsm/163}.
+\bibitem{Thorner} J. Thorner, Exceptional zeros of Rankin--Selberg
+$L$-functions and joint Sato--Tate distributions, \arx{2404.06482v2},
+\doi{10.1093/imrn/rnaf307}.
+\bibitem{Vaaler} J. D. Vaaler, Some extremal functions in Fourier
+analysis, \doi{10.1090/S0273-0979-1985-15349-2}.
+\bibitem{Walsh} M. N. Walsh, Shifted convolutions of divisor functions,
+preprint, \arx{2610.40439v2}.
+\bibitem{Wirsing} E. Wirsing, Das asymptotische Verhalten von Summen
+\"uber multiplikative Funktionen, Math. Ann. \textbf{143} (1961),
+75--102, \doi{10.1007/BF01351892}.
+\end{thebibliography}
+\end{document}

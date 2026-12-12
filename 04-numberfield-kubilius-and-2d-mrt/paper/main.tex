@@ -1,0 +1,1747 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[hmargin=1.12in,vmargin=1.24in]{geometry}
+\usepackage[hidelinks,pdfauthor={OurGoldbachProofs},pdftitle={Two-point Kubilius laws in number fields and short exponential sums over the Gaussian integers}]{hyperref}
+\linespread{1.06}
+\emergencystretch=2em
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\G}{\Z[i]}
+\newcommand{\OK}{\mathcal O_K}
+\newcommand{\p}{\mathfrak p}
+\newcommand{\qa}{\mathfrak q}
+\newcommand{\aaI}{\mathfrak a}
+\newcommand{\bbI}{\mathfrak b}
+\newcommand{\di}{\mathfrak d}
+\newcommand{\B}{\mathcal B}
+\newcommand{\D}{\mathcal D}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\dd}{\,d}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\DeclareMathOperator{\vol}{vol}
+\DeclareMathOperator{\Lip}{Lip}
+\title[Two-point laws and short Gaussian sums]{Two-point Kubilius laws in number fields and short exponential sums over the Gaussian integers}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\subjclass[2020]{11N37, 11N60, 11R44, 11L07}
+\keywords{Gaussian integers, multiplicative functions, local limit theorem, sieve, Hecke characters, short sums}
+\begin{document}
+\begin{abstract}
+We compare the small prime ideal valuations of two translates in a growing
+Minkowski domain with independent local pairs, allowing the progression
+and the shift to vary. At shift one we obtain local central limit
+formulae for the truncated counts and all-scale concentration bounds
+for the full counts, including the ordinary number of prime factors
+of two adjacent sums of squares counted by representations.
+For Gaussian integers we prove a short-box exponential sum estimate
+with the supremum over additive frequencies outside the spatial mean.
+The hypothesis is a lower bound on distance from compatible finite,
+angular and radial characters. Two-dimensional hybrid mean values,
+a sequence of prime ideal decompositions and two sparse mean squares
+control the major arcs. A translation estimate treats the minor arcs
+without a distance condition. We also determine the Bessel profile of
+a translated Archimedean character, prove a necessary window bound
+and give squarefree applications. These arguments leave the general
+fixed-shift correlation of two multiplicative functions unresolved.
+\end{abstract}
+\maketitle
+\raggedbottom
+\tableofcontents
+
+\section{Introduction and main statements}
+Write $\ell=\log X$, $U=\log\log X$, $R=\sqrt X$ and
+$e(x)=\exp(2\pi i x)$. All asymptotic estimates concern sufficiently
+large real $X$. Functions and permitted congruence data can vary with
+$X$. An ideal means a nonzero integral ideal unless qualified. Write
+$P=N\p$ for a prime ideal norm. Multiplicativity means multiplicativity
+on coprime arguments, with value one at the identity.
+
+\subsection{Two different questions about two translates}
+How much information about a translate is visible at small primes?
+Determining the distribution of this information and bounding the
+concentration of an \emph{untruncated} additive function require different
+arguments. For the former question we can let the translate be arbitrarily
+large, and even zero. For the latter we take the two points one unit
+apart. At zero shift, equal functions would have difference zero with
+probability one.
+
+Fix a number field $K$ of degree $n$ and a bounded Lipschitz domain
+$\B$ of positive volume in $\R^{r_1}\times\C^{r_2}$, using one embedding
+from each conjugate pair. Use ordinary planar measure in each complex
+coordinate. Let $z$ be uniform on
+\[
+ \{z\in\OK\cap X^{1/n}\B:z\equiv\beta\bmod\aaI,\quad
+                         z(z+\eta)\ne0\}.
+\]
+Write $z_j=z+j\eta$ for $j=0,1$ and put
+\begin{equation}\label{eq:fieldcut}
+ A=N\aaI,\qquad y=X^{1/(10^5 nU)},\qquad U_y=\log\log y .
+\end{equation}
+All implicit constants in the number field results may depend on
+$K,\B$. Write $v_\p(z)$ for the exponent of $\p$ in $(z)$.
+
+\begin{theorem}[Moving progressions]\label{th:tv}
+For $A\le X^{1/4}$ and arbitrary $\beta,\eta\in\OK$, the law of
+\[
+ \big((v_\p(z_0),v_\p(z_1))\big)_{P\le y}
+\]
+has total variation distance $O(\ell^{-10})$ from the following product
+law. Independently for each $\p$, sample $u_\p$ from additive Haar
+probability on $\beta+\aaI\widehat{\OK}_{\p}$ in the completed local
+ring, and read off the valuations of $u_\p$ and $u_\p+\eta$.
+The valuations have no upper cutoff.
+\end{theorem}
+
+In particular the expectation of a product of local tests bounded by
+one differs from the product of their local expectations by
+$O(\ell^{-10})$. Inside a local pair the dependence can be exact.
+This distinguishes the statement from independence of the two translates.
+
+For $A=1$ and $\eta=1$, let $F_j$ be either
+$\Omega_K(z_j)=\sum_\p v_\p(z_j)$ or
+$\omega_K(z_j)=\sum_\p\1_{v_\p(z_j)>0}$, independently chosen at each
+end. A subscript $y$ restricts the sum to $P\le y$ and keeps the
+entire contribution there.
+
+\begin{theorem}[Concentration and local limits]\label{th:eps}
+Uniformly in $a,b,m\in\Z$, on every sufficiently large real scale,
+\begin{equation}\label{eq:epsfull}
+ \PP(F_1-F_0=m)\ll U^{-1/2},\qquad
+ \PP(F_0=a,F_1=b)\ll U^{-1}.
+\end{equation}
+For the truncated variables we have
+\begin{align}
+ \PP(F_{0,y}=a,F_{1,y}=b)
+ &=\frac{\exp(-((a-U_y)^2+(b-U_y)^2)/(2U_y))}{2\pi U_y}
+   +O(U^{-3/2}),\label{eq:fieldjoint}\\
+ \PP(F_{1,y}-F_{0,y}=m)
+ &=\frac{\exp(-m^2/(4U_y))}{2\sqrt{\pi U_y}}+O(U^{-1}).
+ \label{eq:fielddiff}
+\end{align}
+In $\G$, either count may also be the ordinary rational
+$\Omega_{\Z}(N z_j)$, with its truncation by prime \emph{ideal} norm.
+Thus \eqref{eq:epsfull} includes the two unmodified rational counts on
+$x^2+v^2$ and $(x+1)^2+v^2$, with points $z=x+iv$ counted separately.
+\end{theorem}
+
+The equality problem of Erd\H{o}s, Pomerance and S\'ark\"ozy (EPS)
+corresponds here to $m=0$ and the same counting rule at both ends.
+An upper bound at the Gaussian scale leaves the leading constant for
+the full counts undetermined.
+
+\subsection{Gaussian distances and short boxes}
+Put $Nz=|z|^2$ in $\G$. A multiplicative element function $f$ with
+$|f|\le1$ has $f(uz)=u^j f(z)$ on the four units, with $0\le j<4$.
+Thus $f^\circ((z))=f(z)e^{-ij\arg z}$ is an ideal function.
+Set $f(0)=0$. Finite multiplicative characters are extended by zero
+on nonunits modulo their modulus. Define the \emph{squared} distance
+\begin{equation}\label{eq:D}
+ \D_X(Q,M,T;f)=\inf_{\chi,m,t}\sum_{P\le X}
+ \frac{1-\Re\{f^\circ(\p)\overline{\chi(\varpi)}
+                     e^{-im\arg\varpi}P^{-it}\}}P,
+ \qquad(\varpi)=\p .
+\end{equation}
+Here $\chi$ runs over characters modulo $\qa$ with $N\qa\le Q$,
+$m\in\Z$, $|m|\le M$, $|t|\le T$, and
+$\chi(u)u^m=1$ for all units. The latter condition makes the summand
+independent of the choice of $\varpi$. Restricting to $4\mid m$
+would miss mixed twists.
+
+Let $B$ be a fixed bounded Lipschitz domain of area one, for example
+the unit square. For $Y=\sqrt D$ define
+\begin{equation}\label{eq:E}
+ A_\gamma(v)=D^{-1}\sum_{z\in(v+YB)\cap\G}f(z)e(\Re(\gamma z)),
+ \qquad
+ \cE=\sup_{\gamma\in\C/\G}\frac1{\pi X}
+          \int_{|v|\le R}|A_\gamma(v)|\dd^2v .
+\end{equation}
+A disk of radius $Y$ instead of area $D$ merely changes the constant
+in an upper bound. For a comparison with a constant mean, one must
+divide by the actual area.
+
+\begin{theorem}[Gaussian short exponential sums]\label{th:mrt}
+Let $f$ be multiplicative with $|f|\le1$. Let $L$ be sufficiently large, $L\le\ell^{1/100000}$ and
+$\exp(L^{.995})\le D\le X$. Put
+\[
+ W=L^{30}R/Y,\qquad M_*=2W+10\ell .
+\]
+If $\D_X(L^4,M_*,M_*;f)\ge40\log L$, then
+\begin{equation}\label{eq:goal}
+ \cE\ll_B L^{-.91}.
+\end{equation}
+For a single frequency outside the union
+\begin{equation}\label{eq:arcs}
+ |\gamma-a/q|\le L^4/Y,\qquad a,q\in\G,\quad 1\le Nq\le L^4
+\end{equation}
+the corresponding bound $O_B(L^{-.99}\log L)$ holds for every
+multiplicative $f$ with $|f|\le1$, without a distance restriction.
+At $\gamma=0$ it suffices to take $Q=1$ in the distance.
+The estimate \eqref{eq:goal} still holds for $D\ge\exp(L^{.99})$
+with the same upper bound $D\le X$, using $O_B(L^{-.97}\log L)$
+on the minor arcs in this extended range.
+\end{theorem}
+
+\begin{corollary}[Zero phase]\label{cor:zero}
+Assume the hypotheses for zero phase and write the disk mean as
+$c_X=(\pi X)^{-1}\sum_{Nz\le X}f(z)$. Then
+\[
+ \frac1{\pi X}\int_{|v|\le R}|A_0(v)-c_X|^2\dd^2v
+ \ll_B L^{-.91}.
+\]
+For Gaussian ideal Liouville and M\"obius functions, \eqref{eq:goal}
+and this assertion hold throughout the stated size range. In particular
+they give $o(1)$ for every $D\to\infty$, $D\le X$.
+\end{corollary}
+
+Indeed the short averages are bounded. The bound $c_X\ll L^{-18}$
+follows from the ideal mean estimate in Section~\ref{sec:analytic}
+after summing units (for nontrivial unit type the sum vanishes).
+For the last assertion use Lemma~\ref{lem:repel} and let $L$ grow
+slowly enough. More generally one may test more twists, for example
+$M=T=X$, and choose a slowly increasing $L$ whenever the corresponding
+distance and the permissible conductor bound tend to infinity.
+
+There is no such unqualified comparison for all multiplicative functions.
+For $f(z)=e^{4i\arg z}$ the disk mean is $O(1/R)$ by angular lattice
+counting. On $\epsilon R\le|v|\le R$ one has
+$A_0(v)=f(v)+O_B(Y/(\epsilon R)+1/Y)$ by the gradient bound
+and the lattice boundary error. Thus the mean square tends to one
+if $Y\to\infty$, $Y=o(R)$, by first fixing and then shrinking
+$\epsilon$. Also $f=1$ rules out decay of \eqref{eq:E} in general.
+A radial character $N^{it}$ with fixed $t\ne0$ has limiting disk
+mean after division by $X^{it}$ equal to $1/(1+it)$ by partial summation,
+whereas its local values on this annulus have modulus near one.
+Removing just the constant Fourier mode cannot repair these examples.
+
+\subsection{Relation to earlier methods}
+Matom\"aki and Radziwi\l\l\ \cite{MR} use several prime ranges and
+separate mean squares for integers and primes. Matom\"aki,
+Radziwi\l\l\ and Tao \cite[Theorem 1.7 and Appendix A]{MRT} put the
+additive supremum outside the spatial integral on the line. We use
+that order of operations. The modulus of the polar transform has two
+frequency variables. Angular estimates alone, such as those for
+Gaussian almost primes in \cite[Lemmas 3.2--3.3]{JT}, leave the
+radial localization unaccounted for. Ku\'s \cite{Kus} gives an ideal
+mean theorem and sectorial results with additional hypotheses.
+We invoke only his Theorem 1.1. The simultaneous shrinking of both
+polar widths in our proof comes from a hybrid estimate and a sparse
+Gram matrix argument. Sections~\ref{sec:hybrid}--\ref{sec:arcs}
+give the details, including a polar-cell version.
+
+The translated-character calculation in Section~\ref{sec:shear}
+concerns a different necessary frequency range for ordinary two-point
+bounds. Section~\ref{sec:period} treats periodic weights times a
+squarefree indicator. Neither statement requires the short-box theorem.
+We make no historical priority claim.
+
+
+
+\section{Lattice counting and a product law for local pairs}
+\label{sec:fieldtv}
+\subsection{Geometric and prime ideal estimates}
+Set $c_K=2^{-r_2}\sqrt{|\operatorname{disc}K|}$ and
+$V=X\vol(\B)/c_K$. For any coset modulo an ideal $\di$ of norm $D_0$,
+the number of its points in $X^{1/n}\B$ is
+\begin{equation}\label{eq:fieldlattice}
+ \frac{V}{D_0}+O\big(1+(X/D_0)^{1-1/n}\big).
+\end{equation}
+Indeed the embedding matrix of an integral basis has determinant of
+absolute value $c_K$ after replacing each conjugate pair by real and
+imaginary parts. Passing to $\di$ multiplies this by $D_0$. Each
+nonzero lattice vector $\alpha$ has $|N_{K/\Q}\alpha|\ge D_0$ and thus
+length at least $D_0^{1/n}$. Minkowski's second theorem
+\cite{Cassels} bounds the product of successive minima by $O_K(D_0)$.
+Consequently there are $n$ independent vectors of length
+$O_K(D_0^{1/n})$. Their parallelepiped bounds the covering radius,
+even if they generate only a sublattice. The nearest-point cells of
+the full lattice have volume $c_KD_0$ and diameter $O_K(D_0^{1/n})$.
+Only cells meeting the boundary can give an error. For
+$D_0\le X$, subdivision of finitely many Lipschitz boundary charts
+into parameter cubes of side comparable to $(D_0/X)^{1/n}$ covers
+the boundary by $O((X/D_0)^{1-1/n})$ balls of radius $O(D_0^{1/n})$.
+By separation each meets boundedly many cells. For $D_0>X$ use
+separation directly. Deleting at most two exceptional points costs
+$O(1)$. In particular, for a subcoset of the given progression with
+$A\le D_0\le X$, its probability equals
+\begin{equation}\label{eq:fieldcoset}
+ A/D_0+O((A/X)^{1/n}),
+\end{equation}
+by division by the count for the original progression.
+
+We use the prime ideal Mertens estimate of Garcia and Lee \cite{GL},
+in the form
+\begin{equation}\label{eq:fieldmertens}
+ \sum_{P\le w}P^{-1}=\log\log w+O_K(1)\qquad(w\ge2).
+\end{equation}
+Norms in these sums recur according to their prime ideal multiplicities.
+The bound $\sum_{P\le w}(\log P)/P\ll_K\log(2w)$ follows also by
+grouping above rational primes $p$. Indeed $\sum_{\p\mid p}\log P
+\le n\log p$ and $\sum_{p\le w}(\log p)/p\ll\log(2w)$ by counting
+multiples in $\log(\lfloor w\rfloor!)$ using $\lfloor w/p\rfloor\ge w/(2p)$.
+There are $O_K(w)$ prime ideals of norm at most $w$, and for all
+ideals the crude bound $O_K(w\log^n(2w))$ follows by evaluating the
+Euler product at $s=1+1/\log(2w)$ and bounding it by $\zeta(s)^n$.
+The estimate $\sum_{P\le w}\log P\ll_K w$ follows by grouping above rational primes and summing $\prod_{m<p\le 2m}p\le\binom{2m}{m}\le4^m$ dyadically. In $\G$, Euclidean division by rounding both coordinates gives
+principality. Counting four generators per ideal in the punctured disk
+by \eqref{eq:fieldlattice} gives $\pi w/4+O(\sqrt w+1)$ ideals.
+
+\subsection{Random digits after forced divisibility}
+Write $b_\p=v_\p(\aaI)$, $e_\p=\lfloor\log y/\log P\rfloor$.
+At end $j$, if $v_\p(\beta+j\eta)<b_\p$, the valuation is fixed
+(use $v_\p(0)=+\infty$ here). Otherwise take $b_\p$ as the default
+and record the excess capped at $e_\p$. In this way the default pair
+includes all forced divisibility. It can be used as a formal base
+point even if its probability is zero. The probability of departing
+from it is at most $2/P$ locally.
+
+Each capped pair is a function of $e_\p$ further residue digits, with
+at most $P^{e_\p}\le y$ choices. The local chance that the cap
+changes an actual valuation is at most $2P^{-e_\p-1}$. The sum is
+$O_K(y^{-1/2})$ by using $1/y$ for $P\le\sqrt y$ and $1/P^2$
+above $\sqrt y$. In the sample each such test involves at most two
+subcosets of index $P^{e_\p+1}\le y^2$ in the progression.
+Equation \eqref{eq:fieldcoset} adds $O_K(y(A/X)^{1/n})$ to the
+total. These errors are $o(\ell^{-10})$.
+
+\subsection{Truncating differences of an arbitrary test}
+Let $H$ be a test of the capped configuration with $|H|\le1$. For a
+set $S$ of primes put
+\[
+ H_S(u)=\sum_{T\subseteq S}(-1)^{|S|-|T|}H(u_T),
+\]
+where $u_T$ agrees with $u$ on $T$ and is default elsewhere.
+Binomial cancellation gives $H(u)=\sum_S H_S(u)$, and
+$|H_S|\le 2^{|S|}$ with support where all positions in $S$ depart
+from default. Retain $|S|<r=\lceil100U\rceil$. If $m$ positions
+depart, the error vanishes for $m<r$. Otherwise it is at most
+\[
+ 1+\sum_{j<r}2^j\binom mj\le 2\cdot3^r\binom mr ,
+\]
+since $\binom mj\le\binom mr\binom rj$ for $j\le r\le m$.
+By independence the model expectation of $\binom mr$ is at most
+$(2U+O_K(1))^r/r!$ by \eqref{eq:fieldmertens}. Even multiplied
+by $2\cdot3^r$ this is $O(\ell^{-10})$, using $r!\ge(r/e)^r$.
+
+For $j\le r$ fixed positions, specifying all extra digits gives one
+coset by ideal CRT, of modulus norm $A\prod_{\p\in S}P^{e_\p}\le
+Ay^r\le X$. Its main probability in \eqref{eq:fieldcoset} is exactly
+the product digit probability. There are at most $(C_Ky)^j$ sets and
+$y^j$ digit assignments per set. Thus for the retained sum and for
+$2\cdot3^r\binom mr$ together the error in transferring expectations is
+\[
+ \ll (C'_K y^2)^r(A/X)^{1/n}\ll X^{-1/(2n)} .
+\]
+Here $2r\log y\le0.003\ell/n$ eventually. This controls the
+discarded terms in the sample as well. Taking indicators and undoing
+the caps proves Theorem~\ref{th:tv}.
+
+\section{Local inversion at shift one}\label{sec:fieldllt}
+From now through the concentration proof $A=1$, $\eta=1$. The local
+probabilities for $(v_\p(z),v_\p(z+1))$ are
+\[
+ q(0,0)=1-2/P,\qquad q(k,0)=q(0,k)=(1-1/P)P^{-k}\quad(k\ge1),
+\]
+since the two divisibility classes are disjoint. No other pair is
+possible. For the rational count in $\G$, each exponent has weight
+the residue degree, two at inert primes and one elsewhere, by taking
+the ideal norm. The inert ideals have summable reciprocal norms.
+
+\subsection{Characteristic functions}
+Let $\theta=(s,t)\in[-\pi,\pi]^2$ and $\phi_\p(\theta)$ be the
+characteristic function of the local contributions to the counts.
+At degree-one primes, and at all primes for the ordinary ideal counts,
+\[
+ \phi_\p=1+(e^{is}+e^{it}-2)/P+O(P^{-2}).
+\]
+The remainder vanishes at zero and its first derivatives are
+$O(P^{-2})$ by summing $\sum_{k\ge2}kP^{-k}$. At inert primes when
+using a rational count the derivative loss is $O(1/P)$, summable
+over this exceptional family. For $P\ge5$ outside that family, use
+independent copies $V,V'$ of the local vector. In
+$1-|\phi_\p|^2=\E(1-\cos(\theta\cdot(V-V')))$ retain only the
+pairs of the zero vector with the two unit vectors. This gives
+$\gg(s^2+t^2)/P$. Hence for $\Phi_y=\prod_{P\le y}\phi_\p$,
+\begin{align*}
+ |\Phi_y(\theta)|&\ll \exp(-c U_y|\theta|^2),\\
+ \log\Phi_y(\theta)&=iU_y(s+t)-U_y|\theta|^2/2+
+ O(|\theta|+U_y|\theta|^3)\qquad (|\theta|\le c_0).
+\end{align*}
+For the second line choose $c_0$ small enough that all local
+logarithms continue from zero, using the bounded first moments.
+The quadratic errors from expanding the logarithms are summable
+since $|\phi_\p-1|\ll|\theta|/P$.
+
+On that neighborhood subtract the Gaussian by integrating the
+exponential along the segment joining the two logarithms. Both
+endpoints have real part at most $O(1)-cU_y|\theta|^2$. In dimension
+$d=2$, or $d=1$ along $\theta=(-t,t)$, the integrated difference is
+\[
+ \ll \int_{\R^d} (|u|+U_y|u|^3)e^{-cU_y|u|^2}\dd u
+ \ll U_y^{-(d+1)/2}.
+\]
+Outside, the local product and the extended Gaussian tails cost
+$O(e^{-c' U_y})$. Fourier inversion, with factor $(2\pi)^{-d}$,
+and Theorem~\ref{th:tv} prove \eqref{eq:fieldjoint} and
+\eqref{eq:fielddiff}. The line restriction gives variance $2U_y$
+directly, avoiding any summation of uniform pointwise errors.
+
+\begin{corollary}\label{cor:fieldpatterns}
+For $\lambda_y(z)=(-1)^{\Omega_{K,y}(z)}$ each of the four sign
+pairs at $z,z+1$ has probability $1/4+O(\ell^{-1})$. The probability
+that both principal ideals are squarefree is
+\[
+ \prod_{\p}(1-2/P^2)+O(\ell^{-10}).
+\]
+\end{corollary}
+\begin{proof}
+For a single sign and for the product the local expectations are
+$1-2/P+O(P^{-2})$ and $1-4/P+O(P^{-2})$. By Mertens and the
+coupling, both types of correlations are $O((\log y)^{-2}+\ell^{-10})$.
+Expand each sign indicator as $(1\pm\lambda_y)/2$. For squarefreeness
+there are two forbidden classes modulo $\p^2$. Each nonzero endpoint
+has absolute norm $\ll X$ by boundedness. For $P^2\ll X$ its
+probability of divisibility by $\p^2$ is $O(P^{-2})$ by
+\eqref{eq:fieldlattice}. Thus the omitted tail in the probability
+and in the product is $O(1/y)$.
+\end{proof}
+
+\section{Concentration of the complete counts}\label{sec:fieldeps}
+Replacing $y$ by a fixed power of $X$ makes the number of omitted
+factors bounded, but the product approximation above then loses
+precision. We use an upper sieve on exact small-prime configurations
+and charge the change of scale to the same configuration.
+
+\subsection{A block upper sieve}
+Set $\delta=1/(1000n)$.
+\begin{lemma}\label{lem:sift}
+Let $2\le w$ with $w^{12}\le X^\delta$. For every $P\le w$
+specify the valuations at both ends, with associated product
+$S=\prod_{P\le w}\p^{k_{\p,0}+k_{\p,1}}$ of norm at most $X^\delta$.
+Let $\di$ be supported above $w$, with $N\di\le X^\delta$.
+The probability of this pattern and $\di\mid(z(z+1))$ is at most
+\begin{equation}\label{eq:fieldpattern}
+ C_{K,\B}\prod_{P\le w}q(k_{\p,0},k_{\p,1})\,
+ \frac{2^{\omega_K(\di)}}{N\di}.
+\end{equation}
+Also, in $\G$ for $x\ge X^{0.8}$ and $1\le a\le b\le\ell^{0.96}$,
+the number of $z$ with $x\le Nz\le2x$ divisible by no prime ideal
+with $e^a\le P\le e^b$ is $O(xa/b)$. The same bound holds on
+$0<Nz\le Cx$ for fixed $C$ with implied constant depending on $C$.
+\end{lemma}
+\begin{proof}
+Discard impossible patterns, including a zero pair at $P=2$.
+Impose only the required positive powers first. Each prime power of
+$\di$ divides one endpoint, so there are $2^{\omega_K(\di)}$ starting
+classes modulo $S\di$. In each such class the next digit has one
+forbidden residue at a positive valuation and two at a zero pair.
+Denote the forbidden proportion by $g_\p$ ($1/P$ or $2/P$).
+For the Gaussian assertion start with the whole lattice and forbid
+one class at each prime in the indicated interval, setting $w=e^b$.
+Ignore primes with no restrictions. In all cases $g_\p\le 2/3$.
+
+Partition the primes into blocks $(w^{2^{-l-1}},w^{2^{-l}}]$ for
+$l\ge0$. By \eqref{eq:fieldmertens} each has $\sum g_\p\le C_K$
+and survival product at least $c_K'>0$. If $h$ forbidden events
+occur in a block, majorize its survival indicator by
+$\sum_{j=0}^{r_l}(-1)^j\binom hj$ for $r_l=2(l+2)$. This is
+nonnegative, equal to $\binom{h-1}{r_l}$ for $h>0$. Its excess
+is bounded by $\binom h{r_l+1}$. Thus the product majorizes the
+joint indicator. For independent digits its mean is at most
+\[
+ \prod_\p(1-g_\p)
+ \prod_{l\ge0}\left(1+\frac{C_K^{r_l+1}}{c_K'(r_l+1)!}\right)
+ \ll_K\prod_\p(1-g_\p).
+\]
+Each expanded term adds a squarefree modulus of norm at most
+$w^{\sum_l r_l2^{-l}}=w^{12}$, determined uniquely by its primes,
+with at most that many residue choices. CRT gives exactly the
+independent probabilities in the volume terms relative to a starting
+class. By the crude ideal bound the number of class terms per start
+is $O_K(X^{2\delta}\log^n(2X))$. The total lattice error divided by
+$V$ per start is $O(X^{2\delta-1/n}\log^n(2X))$. This is negligible
+against
+\[
+ \frac{\prod_\p(1-g_\p)}{N(S\di)}\gg_K
+ X^{-2\delta}(\log(2w))^{-2},
+\]
+by Mertens and $\sum_\p P^{-2}<\infty$. Multiplying by the number
+of starts and observing that $\prod_\p(1-g_\p)/NS$ is the exact
+pattern probability proves \eqref{eq:fieldpattern}.
+For Gaussian disks use $x$ as scale in the same argument, since
+$e^{12b}\le x^\delta$ eventually. The product is $\ll a/b$ by
+\eqref{eq:fieldmertens}, and the annulus is contained in such a disk.
+\end{proof}
+
+\subsection{Selecting a scale}
+Put $y_j=X^{2^{-j}}$ and
+$S_j=\prod_{P\le y_j}\p^{v_\p(z(z+1))}$. Choose a fixed $j_0$
+with $12\cdot2^{-j_0}<\delta$. Stop at the first
+$j_0\le j\le J=\lceil\log_2(U^2)\rceil$ with $NS_j\le X^\delta$.
+Throughout this range $\log\log y_j=U-O(\log U)$.
+
+In the independent model up to $w=y_j$, multiply the probability
+by $(NS_j)^s$ with $s=1/\log w$. The normalizing constant is $O_K(1)$.
+Indeed $s\le1/4$ eventually, and at each prime the excess over one is
+\[
+ 2(1-1/P)\sum_{k\ge1}P^{-k}(P^{ks}-1)
+ \ll (P^s-1)/P\ll s(\log P)/P.
+\]
+After normalization the variables are still independent. For
+$P\ge5$ the zero pair has mass $\gg1$ and the two first powers
+each have mass $\gg1/P$. Thus the Fourier modulus argument in
+Section~\ref{sec:fieldllt} bounds the probability of a prescribed
+truncated difference ($d=1$) or joint target ($d=2$) by $O(U^{-d/2})$
+under either law. Call this event $E$.
+
+For a stop at $j_0$, summing \eqref{eq:fieldpattern} with $\di=(1)$
+gives the same upper bound for $E$ together with that stop.
+For $j>j_0$ and $NS_j>X^{\delta/2}$, insert
+$(NS_j)^s X^{-s\delta/2}$ as a majorant of one before summing.
+The tilted estimate gives $O(e^{-\delta 2^j/2}U^{-d/2})$.
+
+If instead $NS_j\le X^{\delta/2}$, the preceding scale failed.
+The factors with $y_j<P\le y_{j-1}$ therefore have product norm
+exceeding $X^{\delta/2}$. Multiply them, with repetitions, just
+until crossing that threshold. Each is at most $X^{\delta/2}$, so
+this produces a divisor $\di$ of norm in $(X^{\delta/2},X^\delta]$.
+Sum \eqref{eq:fieldpattern} over all such witnesses. With
+$s'=1/\log y_{j-1}$ the extra factor is at most
+\[
+ e^{-\delta 2^{j-1}/2}
+ \prod_{y_j<P\le y_{j-1}}\left(1+\frac{2}{P^{1-s'}-1}\right)
+ \ll_K e^{-\delta 2^{j-1}/2}
+\]
+by the bounded reciprocal mass of the band. This cost multiplies the
+bound for $E$ since the witness uses disjoint primes.
+
+If every scale failed, the same crossing at $P\le y_J$ gives a
+witness without any prescribed pattern. By \eqref{eq:fieldlattice}
+its divisibility probability is $\ll2^{\omega_K(\di)}/N\di$. The
+preceding Euler product over $P\le y_J$, now with $s=1/\log y_J$,
+is $\ll_K(\log y_J)^2$ since its logarithm is at most
+$2\sum_{P\le y_J}1/P+O_K(1)$ by the tilt estimate. Thus failure
+costs $\ll e^{-\delta 2^J/2}(\log y_J)^2=o(U^{-2})$.
+
+At a stop each endpoint has absolute norm $O(X)$ and hence at most
+$O(2^j)$ further factors with multiplicity. Rational weights at most
+double this. A full target allows $O(2^{jd})$ truncated targets.
+Summing the first-scale estimate and using
+$\sum_{j>j_0}2^{jd}\exp(-\delta 2^{j-1}/2)<\infty$
+proves \eqref{eq:epsfull}, completing Theorem~\ref{th:eps}.
+
+\subsection{What is lost at high frequencies}
+At the cutoff \eqref{eq:fieldcut}, the expected omitted count is
+$O(\log U)$ at either end. Indeed \eqref{eq:fieldlattice} gives
+probability $O(P^{-k})$ for divisibility by $\p^k$ when $P^k\ll X$,
+and larger powers cannot occur beyond a fixed multiple of $X$.
+Sum over $P>y$ by Mertens. The full and truncated characteristic
+functions therefore differ by $O((|s|+|t|)\log U)$. By the expansion
+in Section~\ref{sec:fieldllt} the pair $((F_j-U)/\sqrt U)_{j=0,1}$
+has characteristic function tending to that of two independent
+standard normals with error $O_{s,t}(\log U/\sqrt U)$ at each fixed
+normalized frequency. This implies joint convergence in distribution.
+Indeed Fourier inversion against any smooth compactly supported test
+passes to the limit by dominated convergence, since its transform is
+integrable. Taking tests between zero and one equal to one on increasing
+balls bounds the escaping mass by the corresponding Gaussian tails.
+Uniform approximation on compact sets then gives convergence for all
+bounded continuous tests.
+
+For the difference, replacing the full function on $|t|\le U^{-3/8}$
+in the inversion integral costs $O(U^{-3/4}\log U)$. The truncated
+integral outside costs $O(e^{-c U^{1/4}}+\ell^{-10})$. To obtain
+\eqref{eq:fielddiff} for the full counts with error $O(U^{-5/8})$
+one still needs
+\[
+ \sup_m\left|\int_{U^{-3/8}<|t|\le\pi}
+ e^{-imt}\E e^{it(F_1-F_0)}\dd t\right|\ll U^{-5/8}.
+\]
+At $\pi$ the integrand for the ideal $\Omega_K$ counts contains
+the full Liouville correlation. A bound for the integral would
+not itself bound the value at a point. The upper sieve has discarded
+the signs needed to control this integral.
+\section{Analytic inputs over the Gaussian integers}\label{sec:analytic}
+From now on $K=\Q(i)$. We specify the uniformity needed of three
+external theorems. For a multiplicative ideal function $g$ with $|g|\le1$,
+Ku\'s \cite[Theorem 1.1]{Kus} gives
+\begin{equation}\label{eq:kus}
+ \frac1x\left|\sum_{N\aaI\le x}g(\aaI)\right|
+ \ll (1+d)e^{-d}+\frac{\log\log x}{\log x},\qquad
+ d=\min_{|v|\le\log x}\sum_{P\le x}\frac{1-\Re(g(\p)P^{-iv})}{P}
+\end{equation}
+for $x\ge3$. This is a preprint input. All uses below allow arbitrary
+values on prime powers consistent with the stated hypotheses.
+
+For $N\qa\le(\log x)^C$, $(a,\qa)=1$, and a sector $I$,
+Mitsui's theorem as stated by Kai \cite[Theorem 1.2.1]{Kai} gives
+\begin{equation}\label{eq:mitsui}
+ \sum_{\substack{\varpi\ {\rm prime},\ N\varpi\le x\\
+  \arg\varpi\in I,\ \varpi\equiv a\bmod\qa}}\log N\varpi
+ =\frac{|I|}{2\pi}\frac{4x}{\varphi_K(\qa)}
+     +O_C(xe^{-c_C\sqrt{\log x}}).
+\end{equation}
+Here $\varphi_K$ counts invertible classes. Use convex sectors of
+width at most $\pi$, ambient radius $2\sqrt x$, and increase the
+logarithmic exponent in the cited statement. Boundary points cost
+$O(\sqrt x\log x)$ by unit-square covering. The constants may be
+ineffective. All associates occur.
+
+\begin{lemma}[Uniform prime sums]\label{lem:pnt}
+Let $\xi((z))=\chi(z)e^{ib\arg z}$ be compatible, $N\qa\le\ell^C$,
+$|b|,|v|\le X^C$. Write $\delta_\xi=1$ for $b=0$ and $\chi$
+principal and zero otherwise. For
+$(a,h)=(.75,.02)$ or $(.91,.14)$ and
+$\exp(\ell^a)\le x\le 3X$,
+\[
+ \sum_{P\le x}\xi(\p)P^{iv}\log P
+ =\delta_\xi\int_1^x u^{iv}\dd u +O_C(x\exp(-\ell^h)).
+\]
+\end{lemma}
+\begin{proof}
+Put $H=\exp(10\ell^h)$. When $\max(|b|,|v|)\le 10H$, use
+\eqref{eq:mitsui} on $[\sqrt x,x]$ and sum by parts in angle and
+norm. The error loses at most $O(\ell^C(1+|b|)(1+|v|))$ by
+integrating the absolute derivatives and summing classes, which is
+absorbed since $h<a/2$. The omitted initial range costs $O(\sqrt x)$.
+Divide by four, use character orthogonality, and integrate the angular
+exponential. These operations give exactly the displayed main term.
+
+In the other case we use Coleman's zero-free region
+\cite[Theorem 2]{Coleman}, in the form of \cite[Theorem 2.5]{Khale}.
+To see the parameter convention, let $g$ count the units congruent to
+one modulo $\qa$. Compatibility implies $g\mid b$. The map
+$u\mapsto u^{-g}$ on the image of the units extends to a character of
+the finite residue group (adjoin one generator at a time and take the
+required root). Its product with $e^{ig\arg z}$ generates the free
+angular types modulo finite ray characters, since division removes
+the angular type of any compatible pair. Thus the index is $b/g$,
+with $1\le g\le4$. For $s=\sigma+i\tau$, $|\tau|\le H+1$, at least
+one of this index and $|\tau-v|$ is large in absolute value. The
+zero-free width is bounded below by a constant times the reciprocal of
+\[
+ \max\{\log(2N\qa),(\log V)^{2/3}(\log\log V)^{1/3}\},
+ \qquad V=\max(|b/g|,|\tau-v|).
+\]
+One may conjugate for negative ordinates. A possible exceptional real
+zero for angular index zero and the principal pole are both outside
+the rectangle after translation. Removed Euler factors have no zeros
+in $\sigma>0$. Choose
+$d=c_C\ell^{-2/3}U^{-1/3}$ small enough for zero-freeness through
+$1-4d$.
+
+Here are details of the size estimate on this strip. Counting all
+ideals with weight $\xi$ by the same sectors and lattice residue
+classes gives
+\[
+ \sum_{N\aaI\le u}\xi(\aaI)=c_\xi u+
+ O((1+|b|)N\qa\sqrt u),\qquad u\ge1,
+\]
+with $|c_\xi|\ll1$ and $c_\xi=0$ unless $\delta_\xi=1$.
+Indeed one sums over each reduced class, integrates against the angular
+character and divides by four. Partial summation continues $L(w,\xi)$
+to $\Re w>1/2$ with main part $c_\xi w/(w-1)$ and remainder bounded
+by $O(|w|(1+|b|)N\qa/(\Re w-1/2))$. Hence $\log|L(s-iv,\xi)|\ll_C\ell$
+on the disks of radius $4d$ centered at $1+2d+i\tau$, $|\tau|\le H$.
+The Euler product bounds the analytic logarithm at the center by
+$O(\log(2/d))$ using Mertens and partial summation.
+Borel--Carath\'eodory followed by Cauchy's estimate on concentric
+disks of radii $7d/2,3d$ gives
+$|L'/L(s-iv,\xi)|\ll_C\ell/d$ on the latter disk. For the first estimate subtract the center value
+of the logarithm to form $G$, take $B\gg\ell$ with $\Re G<B$, and
+apply Schwarz's lemma to $G/(2B-G)$, of modulus at most one and
+zero at the center. On the smaller disk its modulus is at most $7/8$,
+so $|G|\ll B$ with $B$ chosen a suitable constant times $\ell$.
+
+Take a smooth cutoff equal to one up to $1$, zero beyond $1+\rho$,
+$\rho=\exp(-3\ell^h)$, with derivatives $O_j(\rho^{-j})$.
+Its Mellin transform in the strip is
+$O_j((1+|s|)^{-1}(1+\rho |s|)^{-j})$ by integration by parts.
+Mellin inversion of $-L'/L(s-iv,\xi)$ weighted by this transform and
+$x^s$ starts at $1+1/\log x$. On that line absolute summation costs
+$O((\log x)^2)$ by ideal counting. Truncate at height $H$, then move
+to $1-d$. The initial tails and horizontals cost
+$O_C(x\ell^{O(1)}(\rho H)^{-4})$. The new vertical costs
+$O_C(x\ell^{O(1)}e^{-d\log x})$. Both meet the claimed error since
+$a-2/3>h$. Undoing the cutoff costs
+$O((\rho x+\sqrt x)\log x)$ by counting Gaussian ideals, and removing
+higher powers costs $O(\sqrt x\log^2 x)$. In this case any main
+integral has size $O(x/H)$, completing the proof.
+\end{proof}
+
+\begin{lemma}[Distance tests]\label{lem:repel}
+For $Q\le\ell^C$ and $M,T\le X^C$ the following functions have
+distance \eqref{eq:D} at least $U/4-O_C(1)$.
+\begin{enumerate}
+\item An ideal character $e^{im_0\arg z}N(z)^{it_0}$,
+$4\mid m_0$, $|m_0|,|t_0|\le X^C$, with
+$|m_0|\ge M+R$ or $|t_0|\ge T+R$.
+\item Ideal Liouville or M\"obius.
+\item A fixed finite ideal character of primitive conductor norm
+exceeding a fixed cap $Q$, allowing constants depending on the character.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Restrict the nonnegative distance to $\exp(\ell^{.75})<P\le X$,
+of harmonic mass $U/4+O(1)$. Apply Lemma~\ref{lem:pnt} to the ratio
+twist and sum by parts with $1/(u\log u)$. The integrated error is
+$O(1)$. In the first case the main term vanishes or has radial
+frequency at least $R$ in modulus, in which case integration by parts
+bounds it by $O(1)$. In the third case a principal ratio with zero
+angular type would force the primitive conductor to divide the tested
+modulus. In the second case the prime values are $-1$ and we need a
+lower bound for $\int_{\ell^{.75}}^\ell\cos(vs)\dd s/s$.
+The portion $|vs|\le1$ is nonnegative and the remaining integral
+is bounded by parts. This proves all three assertions.
+\end{proof}
+\section{Translation of Archimedean characters}\label{sec:shear}
+
+For a one-bounded multiplicative $f$ on $\G$ and any one-bounded $g$
+put
+\[
+ C_X(f,g;\eta)=\frac{A}{\pi X}
+ \sum_{\substack{0<Nz\le X,\ z+\eta\ne0\\
+ z\equiv\beta\bmod\aaI,\ \arg z\in I}}
+ f(z)g(z+\eta),\qquad A=N\aaI.
+\]
+Here $I$ is an arc. Unless otherwise specified the sum is over the
+full disk with $\aaI=(1)$. In particular the normalization for a
+sector still uses the area of the disk. The following calculation
+tests the two Archimedean cutoffs in \eqref{eq:D} separately.
+
+\begin{theorem}[Bessel profile]\label{thm:shear}
+Let $F(z)=\exp(im\arg z)(Nz)^{it}$ with $m\in4\Z$ and $t\in\R$.
+Write $h=|\eta|$, $1\le h\le R$, and $a=h\sqrt{m^2+4t^2}/R$.
+On the full disk,
+\begin{equation}\label{eq:shear}
+ C_X(F,\overline F;\eta)=\Phi(a)
+   +O\left(\frac{1}{R}+\frac{h^2}{X}
+       +\frac{ah}{R}\log\frac{2R}{h}\right),\qquad
+ \Phi(a)=2\int_0^1 rJ_0(a/r)\dd r .
+\end{equation}
+We have $\Phi(0)=1$ and, as $a\to\infty$,
+\[
+ \Phi(a)=-2\sqrt{2/\pi}\,a^{-3/2}\sin(a-\pi/4)+O(a^{-5/2}).
+\]
+\end{theorem}
+
+\begin{proof}
+Discard $|z|\le 2h$ at cost $O(h^2/X)$. On the remainder the summand is
+\[
+ \exp\{-i[m\arg(1+\eta/z)+2t\log|1+\eta/z|]\}.
+\]
+Replacing the complex logarithm by $\eta/z$ changes this expression
+by $O(ahR/|z|^2)$. For comparison with $1$ a direct bound
+$O(aR/|z|)$ for the original difference gives
+$C_X=1+O(R^{-1}+h^2/X+a)$, by counting $O(j)$ points in
+$j\le |z|<j+1$ for $j\ge1$.
+
+For the finer assertion, replace each linearized exponential by its
+integral over the unit square centred at the lattice point. Its gradient
+on this square is $O(aR/|z|^2)$. The two replacements together cost
+$O(ahR\log(2R/h))$ before normalization. The outer boundary strip
+has area $O(R)$, and the omitted inner disk with its boundary strip
+has area $O(h^2)$. At $z=Rr\exp(i\theta)$ the linearized phase equals
+$(a/r)\cos(\theta-\theta_0)$ for some fixed direction $\theta_0$.
+Its exponential has angular mean $J_0(a/r)$ by
+\cite[10.9.1]{DLMF}. This gives \eqref{eq:shear}. Restricting the
+angles to a proper sector would retain the dependence on $\theta_0$.
+
+For $a>0$ substitute $u=a/r$, giving
+$2a^2\int_a^\infty J_0(u)u^{-3}\dd u$. By
+\cite[10.17.1 and 10.17.3]{DLMF}, with $v=u-\pi/4$,
+\[
+ J_0(u)=\sqrt{2/(\pi u)}
+    \left(\cos v+\frac{\sin v}{8u}+O(u^{-2})\right).
+\]
+The integral of $u^{-7/2}\cos v$ is
+$-a^{-7/2}\sin(a-\pi/4)+O(a^{-9/2})$ on this half-line, by two
+integrations by parts. One integration by parts gives $O(a^{-9/2})$
+for the integral of $u^{-9/2}\sin v$. The remainder satisfies the
+same bound by absolute integration, proving the expansion.
+\end{proof}
+
+\begin{corollary}[Necessary window sizes]\label{cor:floor}
+Fix $C,c,\delta>0$. Suppose $1\le Q\le\ell^C$, $0\le M,T\le X^C$
+and that all one-bounded multiplicative pairs satisfy
+\[
+ |C_X(f,g;1)|\ll \exp(-c\D_X(Q,M,T;f))+\ell^{-\delta}
+\]
+uniformly. Then
+\[
+ \min(M,T)/R\gg \ell^{(2/3)\min(\delta,c/4)} .
+\]
+Qualitative decay as the distance diverges already requires $\min(M,T)/R\to\infty$.
+\end{corollary}
+
+\begin{proof}
+For any sufficiently large constant $B_*$ and
+$B_*\le B\le \ell^{C'}$ with fixed $C'$, the largest absolute
+correlation in \eqref{eq:shear} for $\eta=1$ and
+$B\le a\le B+2\pi+1$ is $\asymp B^{-3/2}$, both with $t=0$ and
+with $m=0$. Indeed we can place a sine extremum at distance at least
+$1/2$ from the endpoints and round $m$ to the nearest multiple of four
+in the angular case. The lattice error is $o(B^{-3/2})$ uniformly.
+Take $B=B_*+2M/R$ and $B=B_*+2T/R$, respectively. It suffices
+to treat ratios at most $\ell^{(2/3)\min(\delta,c/4)}$, so a fixed
+$C'$ works. The chosen frequency exceeds its cutoff by at least $R$.
+Lemma~\ref{lem:repel} gives distance at least $U/4-O(1)$, whence
+$B^{-3/2}\ll\ell^{-\min(\delta,c/4)}$ in each case. A bounded
+subsequence of either ratio gives peaks bounded away from zero and
+proves the qualitative assertion as well.
+\end{proof}
+
+\subsection{Three further restrictions on uniformity}
+The preceding bounds are necessary conditions. They give no sufficient
+window. The following examples explain why one must also specify the
+shift, progression and finite conductor.
+
+\smallskip
+\noindent\emph{Arbitrary shifts.}
+Take $F$ with $t=0$ and $m=4\lceil(M+R)/4\rceil$ as above.
+For each nonzero disk point $z$ choose a different prime ideal
+$(p_z)$ of norm $>4X$. Choose $\eta$ simultaneously congruent to
+$p_z-z$ modulo $p_z^2$ by the Chinese remainder theorem. Then
+$p_z$ divides $z+\eta$ exactly once and cannot divide $w+\eta$
+for another disk point, since $0<N(w-z)\le4X$. The completely
+multiplicative ideal function with value $\overline{F(z)}$ at
+$(p_z)$ and $1$ elsewhere makes every product equal to one.
+At shift zero the conjugate function itself suffices.
+
+\smallskip
+\noindent\emph{Large normalized progressions.}
+With the same $F$, $g=1$, $\eta=1$, $\beta=1$ and
+$\aaI=(\lceil3R\rceil)$ the only contributing point is $1$.
+The normalized sum tends to $9/\pi$. Without the factor $A$,
+packing in a translated square lattice of spacing $\sqrt A$ gives
+the bound $O(1/A+1/X)$.
+
+\smallskip
+\noindent\emph{A bounded conductor cutoff.}
+For fixed $Q_0$ choose a rational prime $p>Q_0$ congruent to
+$1\bmod 8$ (any prime divisor of $b^4+1$ for $b$ divisible by
+$2$ and all primes up to $Q_0$ works, by the order of $b$).
+At one prime above $p$, pull the quadratic character of $\mathbb F_p$
+back to $\G$ and denote the result by $\chi$. The order-four elements
+are squares, so $\chi$ descends to ideals. It has conductor of norm
+$p$ and Lemma~\ref{lem:repel} gives large distance for tests up to
+$Q_0$. Yet $C_X(\chi,\chi;1)\to-1/p$ by residue-class counting.
+Indeed $v^2=u(u+1)$ has $p-1$ solutions since
+$(2u+1-2v)(2u+1+2v)=1$, giving complete character sum $-1$.
+
+\section{Periodic weights and squarefree translates}\label{sec:period}
+
+First there is a simple estimate valid for every second factor.
+Put $\Delta=\sum_{P\le X}(1-|f^\circ(\p)|)/P$. Then
+\begin{equation}\label{eq:amplitude}
+ |C_X(f,g;\eta)|\ll\min(1+A/X,Ae^{-\Delta}).
+\end{equation}
+The first bound follows by packing. For the second let $b=|f^\circ|$
+on ideals. Sum $\log N\mathfrak n$ over the exact prime powers of
+$\mathfrak n$, use multiplicativity and drop the coprimality condition
+on the cofactor. This gives
+\[
+ \sum_{N\mathfrak n\le X} b(\mathfrak n)\log N\mathfrak n
+ \le\sum_{N\di\le X} b(\di)
+      \sum_{P^j\le X/N\di}j\log P
+ \ll X\prod_{P\le X}\left(1+\frac{b(\p)}{P}+O(P^{-2})\right)
+ \ll X\ell e^{-\Delta}.
+\]
+Here $\sum_{P^j\le x}j\log P\ll x$ by the prime ideal Chebyshev
+bound for $j=1$ and $O(\sqrt x\log^2(2x))$ for higher powers.
+The last step uses Mertens' theorem. Ideals of norm $\le\sqrt X$
+contribute $O(\sqrt X)$ to the unweighted sum, absorbed since
+$\Delta\le U+O(1)$. Divide by $\ell/2$ on the rest and count four
+generators per ideal. This proves \eqref{eq:amplitude}, giving for
+example $O(\ell^{-d/2})$ if $\Delta\ge dU$ and $A\le\ell^{d/2}$.
+
+\begin{theorem}[A periodic factor times a squarefree indicator]\label{thm:period}
+Put
+\[
+ D_0=\D_X(\ell^{1/125},\ell,\ell;f),\qquad
+ Z=\min(\ell,\exp D_0),\qquad W=Z^{1/1000}.
+\]
+Let $g$ be one-bounded and periodic modulo $\bbI$. For
+$A,N\bbI\le W$, every arc $I$ and every residue $\beta$,
+\[
+ |C_X(f,gH;\eta)|\ll W^{-1}
+ \le \exp(-D_0/1000)+\ell^{-1/1000}.
+\]
+Here $H=1$ allows any shift. For $H=\mu_K^2$ on principal ideals
+we require $0<|\eta|\le R$, with $K=\Q(i)$.
+\end{theorem}
+
+\begin{proof}
+We first show that for $B=N\mathfrak l\le W^6$, any $b\bmod\mathfrak l$
+and any integer $|k|\le W^4+3$,
+\begin{equation}\label{eq:single-class}
+ \frac1{\pi X}\left|\sum_{\substack{0<Nz\le X\\z\equiv b\bmod\mathfrak l}}
+ f^\circ((z))\exp(ik\arg z)\right|
+ \ll BZ^{-1/2}+X^{-1/4}B^2.
+\end{equation}
+Factor $z=sw$ using one fixed generator $s$ for each ideal supported
+on primes dividing $\mathfrak l$, with $(w,\mathfrak l)=1$.
+The solution set of $sw\equiv b\bmod\mathfrak l$ in the group of
+invertible residues is empty or a coset of the stabilizer of $s$.
+For a coset of index $d$ the indicator is a sum of $d$ characters
+with coefficients of modulus $1/d$, by orthogonality. Extend the
+characters by zero. Summing over associates of $w$ leaves precisely
+the twists satisfying $\chi(u)u^k=1$ for every unit $u$.
+
+For $Ns\le\sqrt X$ put $x=X/Ns$. Apply \eqref{eq:kus} to the twist $f^\circ((w))\chi(w)\exp(ik\arg w)$.
+The distance there is at least $D_0-O(1)$, since the inverse
+character and $-k$ are admissible, $B\le\ell^{1/125}$,
+$\log x\le\ell$ and $\sum_{x<P\le X}2/P=O(1)$. Thus the mean is
+$O(Z^{-1/2})$. Multiplicativity at $(s,w)=1$ only costs the
+bounded factor at $s$. Summing with weight $1/Ns$ costs at most
+$\prod_{\p\mid\mathfrak l}(1-P^{-1})^{-1}\le B$.
+For $Ns>\sqrt X$ the trivial count gives a normalized bound
+\[
+ \ll\sum_{Ns>\sqrt X}\frac1{Ns}
+ \le X^{-1/4}\prod_{\p\mid\mathfrak l}(1-P^{-1/2})^{-1}
+ \le X^{-1/4}B^2
+\]
+over these supported ideals, proving \eqref{eq:single-class}.
+
+For bounded $W$ use packing. Otherwise convolve the arc indicator
+with a smooth probability kernel supported within $1/W$ of zero,
+obtained by rescaling a fixed bump. Before expanding $gH$, the two
+boundary strips cost $O(W^{-1}+\sqrt{A/X}+A/X)$ by covering the
+progression with squares of side $\sqrt A$. The Fourier coefficients
+are $O((1+|k|)^{-1}(1+|k|/W)^{-2})$ by integration by parts. Cutting
+at $W^4$ costs $O(W^{-6})$ uniformly. The unit character of $f$
+shifts the remaining frequencies by at most three.
+
+When $H=\mu_K^2$, use
+$\mu_K^2(z+\eta)=\sum_{\di^2\mid(z+\eta)}\mu_K(\di)$
+and truncate at $N\di\le W^2$. For later use, for every $T\ge1$
+we have
+\begin{equation}\label{eq:sqtail}
+ \sum_{\substack{Nz\le X\\z+\eta\ne0}}
+ \ \sum_{\substack{\di^2\mid(z+\eta)\\N\di>T}}1
+ \ll X\sum_{N\di>T}(N\di)^{-2}\ll X/T \qquad (|\eta|\le R).
+\end{equation}
+Indeed $0<N(z+\eta)\le4X$ and division by a generator of $\di^2$
+leaves $O(X/(N\di)^2)$ nonzero points. The last bound uses
+$O(t)$ ideals of norm at most $t$. The normalized loss is $O(A/W^2)$.
+For $H=1$ take only the unit ideal.
+
+Expand $g$ into at most $W$ residue classes. For each of $O(W^2)$
+ideals the simultaneous congruences are inconsistent or give one
+class of modulus norm $\le AW W^4\le W^6$. Restoring a possible
+omitted point $-\eta$ for \eqref{eq:single-class} costs at most
+$1/(\pi X)$ per class before the factor $A$. Thus the remaining cost
+is
+\[
+ \ll AW^3\log(2W)
+ \left(W^6Z^{-1/2}+X^{-1/4}W^{12}+X^{-1}\right)\ll W^{-1}.
+\]
+This also bounds the sum when the initial progression is nonprimitive.
+\end{proof}
+
+\begin{corollary}
+For $f=\lambda_K=(-1)^{\Omega_K}$ or $f=\mu_K$, the preceding
+bound is $O(\ell^{-1/5000})$ throughout $A,N\bbI\le\ell^{1/5000}$
+with the same shifts and sectors. In particular, imposing either
+sign of $\lambda_K(z)$ in a count weighted by $\mu_K^2(z+\eta)$
+gives half the unrestricted weighted count up to this absolute
+normalized error.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:repel} gives $D_0\ge U/4-O(1)$ and hence
+$W\ge\ell^{1/5000}$ for large $X$. Use
+$\1_{\lambda_K=\pm1}=(1\pm\lambda_K)/2$ for the last assertion.
+\end{proof}
+
+\begin{theorem}[Shifted prime elements]\label{thm:prime-sq}
+For each fixed $B_0>0$, uniformly for $0<|\eta|\le R$,
+\[
+ \frac1{4X}\sum_{\substack{\varpi\ \mathrm{prime},\ N\varpi\le X\\
+                            \varpi+\eta\ne0}}
+  (\log N\varpi)\mu_K^2(\varpi+\eta)
+ =\prod_{\p\nmid(\eta)}\left(1-\frac1{P(P-1)}\right)
+    +O_{B_0}(\ell^{-B_0}).
+\]
+Each of the four associates is counted separately.
+\end{theorem}
+\begin{proof}
+Truncate the squarefree expansion at $T=\ell^{B_0+3}$.
+By \eqref{eq:sqtail} the normalized tail is $O(\ell/T)$.
+For $(\di,(\eta))=1$ the class $-\eta\bmod\di^2$ contributes
+$4X/\varphi_K(\di^2)$ before normalization, up to
+$O_{B_0}(X\ell^{-2B_0-6})$ by \eqref{eq:mitsui}, since
+$N(\di^2)\le\ell^{2B_0+6}$. Here $\varphi_K$ counts invertible
+residues. In a noninvertible class a common prime divisor of $\di$
+and $(\eta)$ must generate $(\varpi)$, giving at most four choices.
+This and the deletion of $-\eta$ cost $O(T\ell/X)$ in total after
+normalization. For the main sum Mertens' theorem gives
+\[
+ \frac1{\varphi_K(\di^2)}
+ =\frac1{(N\di)^2}\prod_{\p\mid\di}(1-1/P)^{-1}
+ \ll\frac{\log(2N\di)}{(N\di)^2}.
+\]
+Extending to all coprime ideals costs $O(\log(2T)/T)$ by dyadic
+summation. The resulting absolutely convergent Euler product gives
+the assertion. Selecting a single generator per prime ideal would
+change the translated condition.
+\end{proof}
+
+\section{The polar transform and two sparse mean values}\label{sec:hybrid}
+Write $\psi_{m,t}(z)=e^{im\arg z}N(z)^{it}$.
+Use counting measure in $m\in\Z$ and Lebesgue measure in $t$.
+On the cylinder $(u,\theta)=(\log(Nz/x),\arg z)$, plane area is
+$(x/2)e^u\dd u\dd\theta$. For a finite measure $\nu$ on the cylinder
+let $\widehat\nu(m,t)=\int e^{i(m\theta+tu)}\dd\nu$.
+For a kernel $k$ and convolution with respect to ordinary cylinder
+measure, Parseval gives
+\begin{equation}\label{eq:parse}
+ \|k*\nu\|_2^2=(2\pi)^{-2}\sum_m\int_\R
+ |\widehat k(m,t)|^2|\widehat\nu(m,t)|^2\dd t .
+\end{equation}
+Indeed first take angular Fourier coefficients, then apply Plancherel
+on the line to each coefficient. For a centered rectangle of widths
+$\delta_u,\delta_\theta$ and mass one the multiplier is
+$\operatorname{sinc}(t\delta_u/2)\operatorname{sinc}(m\delta_\theta/2)$,
+where $\operatorname{sinc}(s)=\sin(s)/s$. At radius $\asymp R$ a
+cell of radial thickness $Y$ and angular width $Y/R$ has both widths
+$\asymp Y/R$ for $Y\le R$. The product of the reciprocal widths is
+$X/D$ up to constants. No assumption of a hard frequency cutoff is
+implicit in this observation.
+
+\begin{lemma}[Hybrid mean square]\label{lem:hyb}
+For $N z\asymp Z$, $Z,M,T\ge1$,
+\begin{equation}\label{eq:hyb}
+ \sum_{|m|\le M}\int_{-T}^T
+ \left|\sum_z a_z\psi_{m,t}(z)\right|^2\dd t
+ \ll (M+\sqrt Z)(T+\sqrt Z)\sum_z |a_z|^2 .
+\end{equation}
+The same bound holds on translated rectangles and for a sum over one
+sample per unit bin $(m,[j,j+1))$ therein. For ideals take one
+generator and modes $m=4k$, $|k|\le M$.
+\end{lemma}
+\begin{proof}
+Majorize the rectangle by a constant times a product of Gaussians.
+Fourier transformation in $t$ and periodization of the angular
+Gaussian (compare Fourier coefficients) give a kernel bounded by
+\[
+ CMT\exp(-cT^2\log^2(Nz/Nw))
+ \sum_{l\in\Z}\exp(-cM^2(\arg z-\arg w+2\pi l)^2).
+\]
+Each rectangle of widths $1/M,1/T$ in these coordinates contains
+$O((1+\sqrt Z/M)(1+\sqrt Z/T))$ lattice points. Subdivide each axis
+at mesh $1/\sqrt Z$ if necessary, so every image piece has bounded
+diameter. Summing the Gaussian weights gives the claimed row bound,
+and $2|a_za_w|\le|a_z|^2+|a_w|^2$ concludes the integral estimate.
+Translation twists the coefficients. For sampling remove $Z^{it}$,
+use $\sup_I|F|^2\ll\int_I(|F|^2+|F'|^2)$ on a unit interval by the
+fundamental theorem of calculus, and note that differentiation
+inserts only $i\log(Nz/Z)$. The ideal assertion follows by restriction.
+\end{proof}
+
+We need two estimates in which sparsity replaces the size of the
+bounding rectangle. In what follows a sample set has at most one
+point per unit bin and $|m|,|t|\le 3\sqrt X$. All annuli in the
+mean-square lemmas have fixed inner and outer factors.
+
+\begin{lemma}[Sparse lattice estimate]\label{lem:hm}
+If $\#S\le X^{.02}$ and $X^{.95}\le Z\le X^{1.05}$, then
+\[
+ \sum_{s\in S}\left|\sum_{Nz\asymp Z}a_z\psi_s(z)\right|^2
+ \ll Z\sum_z|a_z|^2 .
+\]
+\end{lemma}
+\begin{proof}
+Choose a nonnegative smooth radial majorant $w(z/\sqrt Z)$ equal to
+one on the annulus and supported away from zero. Take vectors
+$Z^{-1/2}\sqrt{w(z/\sqrt Z)}\psi_s(z)$.
+It suffices to bound the absolute row sums of their Gram matrix,
+by the same quadratic inequality as above and duality. For a difference
+$(b,v)$ put $\rho=(b^2+4v^2)^{1/2}$. Up to a constant phase the
+entry, by Fourier expansion of the periodized smooth function, is
+\[
+ \sum_{k\in\Z^2}\int_{\R^2} w(u)
+ \exp(i[b\arg u+v\log |u|^2-2\pi\sqrt Z k\cdot u])\dd^2u .
+\]
+Use finitely many angular charts, harmless since $b$ is integral.
+For $\sqrt Z|k|>C\rho$ and $k\ne0$ the integral is
+$O_A((\sqrt Z|k|)^{-A})$ by repeated integration by parts along $k$.
+For $\rho<X^{.2}$ only $k=0$ remains, bounded by
+$O(\1_{b=0}(1+|v|)^{-2})$ by radial smoothness.
+
+For $\rho\ge X^{.2}$ write the phase as
+$\rho(\phi(u)-h\cdot u)$.
+The gradient of $\phi$ is a fixed rotation of $u/|u|^2$ since its
+numerator matrix is $(2v I+bJ)/\rho$ with $J$ a quarter turn.
+Inversion is bi-Lipschitz on the support, so
+$|\nabla\phi-h|\le r$ has area $O(r^2)$ uniformly in $h$.
+Remove this set smoothly at $r=\rho^{-1/2}$, costing $O(1/\rho)$.
+On the complement integrate once with the vector field
+$(\nabla\phi-h)/|\nabla\phi-h|^2$ and the factor $1/(i\rho)$.
+Its derivative is $O(|\nabla\phi-h|^{-2})$ and the cutoff derivative
+is $O(1/r)$ on the transition shell. Summing dyadic shells gives
+$O(\log(2\rho)/\rho)$ per integral. There are $O(1+\rho^2/Z)\ll X^{.05}$
+remaining indices. Thus the large differences cost $O(X^{-.14})$
+per entry. The small differences sum absolutely in each row by the
+unit-bin condition. This proves the lemma.
+\end{proof}
+
+\begin{lemma}[Sparse prime estimate]\label{lem:prime}
+For $\#S\le\exp(\ell^{.11})$, $\ell^{.92}\le\log P_0\le2\ell^{.95}$
+and modes $4\mid m$, let $\varpi$ run through one generator per prime
+ideal in $[P_0,2P_0]$. Then for any $|c_\p|\le1$,
+\[
+ \sum_{s\in S}\left|P_0^{-1}\sum_{\p}c_\p\psi_s(\varpi)\right|^2
+ \ll (\log P_0)^{-2}.
+\]
+\end{lemma}
+\begin{proof}
+Use the vectors
+$\sqrt{w(P/P_0)\log P/P}\,\psi_s(\varpi)$ with $w$ smooth,
+nonnegative, supported in $(1/2,3)$ and one on $[1,2]$.
+For the difference $(b,v)$, Lemma~\ref{lem:pnt} with the second
+pair of exponents and partial summation give the Gram entry
+\[
+ \1_{b=0}\int w(u/P_0)u^{iv}\frac{\dd u}u+
+ O(\exp(-\ell^{.14})).
+\]
+The oscillation is inside the prime sum before partial summation.
+The integral is $O((1+|v|)^{-2})$ and the error times the sample
+count tends to zero. Duality gives the bound since the input vector
+$c_\p P_0^{-1}\sqrt{P/\log P}$ on the indicated block has squared
+norm $O((\log P_0)^{-2})$ by the prime upper bound.
+\end{proof}
+
+\section{Prime ideal splitting in both frequency variables}\label{sec:split}
+The main step is a bound for an annular polynomial after deleting
+one sparse set of elements. All parameters are those of
+Theorem~\ref{th:mrt}. The letter $W$ again means $L^{30}R/Y$.
+Define $\mathcal I_1$ by $L^{.05}\le\log P\le L^{.96}$.
+For a prime set $\mathcal I$ let $\omega_{\mathcal I}(z)$ count
+its distinct ideal divisors and let $h_{\mathcal I}$ indicate that
+this number is positive. Write $h_1=h_{\mathcal I_1}$.
+
+\begin{proposition}[Annular estimate]\label{prop:ann}
+Let $\chi$ be any character modulo $\qa$, $N\qa\le L^4$, extended
+by zero. Suppose the distance hypothesis in Theorem~\ref{th:mrt}
+holds when restricted to tests with this modulus. Let $X/L^{120}\le x\le C X$
+for fixed $C$, and $\Phi$ be smooth with compact support in $(0,\infty)$.
+For $s=(m,t)$ put
+\[
+ F(s)=\frac1x\sum_{z\ne0} f(z)\chi(z)h_1(z)\Phi(Nz/x)\psi_s(z).
+\]
+With $\mathcal R=\{|m|,|t|\le W\}$ we have
+$\|F\|_{L^2(\mathcal R)}\ll_{\Phi,C}L^{-15}$.
+\end{proposition}
+
+\subsection{An exact separation with controlled errors}
+In the following proof $P$ will also denote the lower norm endpoint
+of a dyadic block of primes, and the individual norms are written
+$N\p$. For $j\ge2$ use intervals
+\begin{equation}\label{eq:bands}
+ A_j=L^{200\cdot3^{j-2}},\quad B_j=A_j^2,\quad
+ \mathcal I_j=\{\p:A_j\le\log N\p\le B_j\}.
+\end{equation}
+Write $A_1=L^{.05},B_1=L^{.96}$ and stop at the largest $J\ge2$
+with $B_J\le\ell^{.6}$. Such an index exists, $J=O(1+\log U)$,
+and $A_J>\ell^{.1}$ since $B_{J+1}=A_J^6$. Also use a final
+interval $\mathcal I_*$ with $A_*=\ell^{.92}, B_*=\ell^{.92}L^{100}\le\ell^{.921}$.
+All prime sets are disjoint and avoid $\qa$.
+
+For any one of these intervals we can represent the \emph{same} $F$
+using that interval. For $j\ne1$ first insert $h_{\mathcal I_j}$.
+Lemma~\ref{lem:sift} and \eqref{eq:hyb} bound the change in norm by
+$O((A_j/B_j)^{1/2})$, since $W\le\sqrt x$ for large $L$.
+For $j=1$ this step is free. The total over $j\ge2$ is
+$O(L^{-100})$ by geometric growth, and the final interval costs
+$O(L^{-50})$. This separate comparison avoids any growth in
+the number of inclusion-exclusion terms. It is essential that the
+first deletion was made before this proposition is applied.
+
+Choose one generator $\varpi$ for each prime ideal. Factor $z=\varpi w$
+for the primes in the current interval dividing $z$. In the absence
+of repeated primes in that interval the identity
+\[
+ \sum_{\substack{\p\in\mathcal I_j\\\p\mid(z)}}
+ (1+\omega_{\mathcal I_j}(w))^{-1}=h_{\mathcal I_j}(z)
+\]
+holds. In general the sum is at most one, since each denominator is
+at least $\omega_{\mathcal I_j}(z)$. Replace $f(z)$ by
+$f(\varpi)f(w)$ in each term, even for repeated primes.
+The error in coefficients before normalization is bounded and supported
+on the union of the square multiples, of size
+$O(x\sum_{N\p\ge\exp A_j}(N\p)^{-2})=O(xe^{-A_j})$.
+Thus \eqref{eq:hyb} costs $O(e^{-A_j/2})$ in norm.
+Write $h^{(1)}=1$ and $h^{(j)}=h_1$ for the other intervals.
+Disjointness gives $h_1(\varpi w)=h_1(w)$ there.
+
+Subdivide each interval by the dyadic grid $[P,2P)$, keeping its
+intersection with the interval. Put $Z=x/P$. To separate the cutoff
+choose a smooth bump $\zeta$ supported in $(-1,2)$ equal to one on
+$[0,\log2]$. Expand on a period of length four,
+\begin{equation}\label{eq:separate}
+ \zeta(u)\Phi(e^u v)=\sum_{r\in\Z}c_r(v)e^{i\pi ru/2}
+ \quad(-1\le u\le 2).
+\end{equation}
+The coefficients and their first derivatives are
+$O_{\Phi,N}((1+|r|)^{-N})$ for every $N$ by integration by parts
+and vanish outside a fixed compact interval in $v>0$.
+Put $u=\log(N\p/P)$, $v=Nw/Z$. The contribution of this block is
+exactly $\sum_r P_r(s)Q_r(s)$, where
+\begin{align}
+ P_r(s)&=P^{-1}\sum_{\p\ {\rm in\ block}}
+ f(\varpi)\chi(\varpi)(N\p/P)^{i\pi r/2}\psi_s(\varpi),\label{eq:pr}\\
+ Q_r(s)&=Z^{-1}\sum_{w\ne0}
+ \frac{f(w)\chi(w)h^{(j)}(w)c_r(Nw/Z)}
+ {1+\omega_{\mathcal I_j}(w)}\psi_s(w).\label{eq:qr}
+\end{align}
+In particular the extra radial twist is included in every large-value
+test. The hybrid bound gives
+$\|Q_r\|_{L^2(\mathcal R)}\ll_N(1+|r|)^{-N}(1+W/\sqrt Z)$.
+For ordinary intervals truncate at $|r|\le P^{.01}$.
+As $W\le\sqrt x$ and $|P_r|\ll1$, the discarded norm is
+$O(P^{-3})$ per block by taking $N=500$. The final interval will
+use a different truncation on a sparse set.
+
+\subsection{Amplifying a preceding large value}
+We record two elementary moment bounds. Write $H_b$ for a polynomial
+of the form \eqref{eq:pr} on a block $[H,2H)$ with mode $b$ in
+place of $r$. For every $k\ge1$ such that $ZH^k\ge x$,
+\begin{equation}\label{eq:amp}
+ \|H_b^k Q_r\|_{L^2(\mathcal R)}
+ \ll_N(1+|r|)^{-N}\exp(C_1 k\log(2k)).
+\end{equation}
+In fact the product is supported in norm between $cZH^k$ and
+$C2^k ZH^k$. For a fixed element $z$ each ordered tuple of prime
+ideal divisors determines at most one cofactor, since the prime
+generators are fixed. Thus its coefficient is bounded by
+\[
+ \frac{C_N(1+|r|)^{-N}}{ZH^k}\,\omega_{[H,2H)}(z)^k .
+\]
+For $V\ge1$, expanding the $2k$-th power gives
+\[
+ \sum_{0<Nz\le V}\omega_{[H,2H)}(z)^{2k}
+ \ll V(2k)^{2k}
+ \max\left(1,\sum_{H\le N\p<2H}1/N\p\right)^{2k}.
+\]
+Group the positions by equal primes, with at most $(2k)^{2k}$
+partitions. The product of the distinct primes divides $(z)$ and
+has at most $O(V)$ divided by its norm many nonzero multiples.
+The harmonic sum is bounded. Apply \eqref{eq:hyb} on the $O(k+1)$
+dyadic annuli, using $W^2\le x$. The powers of $2^k$ and the number
+of annuli are absorbed in \eqref{eq:amp}.
+
+For samples $S$ in $\mathcal R$, with at most one per unit bin,
+the same argument with no cofactor and $H^k\ge X$ gives
+\begin{equation}\label{eq:moment}
+ \sum_{s\in S}|H_b(s)|^{2k}\le\exp(C_2 k\log(2k)).
+\end{equation}
+Here one may also use unique ideal factorization to bound the
+multiplicity by $k!$. Both estimates are uniform in the mode.
+
+For $1\le j\le J$ call interval $j$ small at $s$ if for every block and every retained
+$r$ there,
+\[
+ |P_r(s)|\le P^{-\alpha_j},\qquad
+ \alpha_j=(2-1/j)/1000.
+\]
+Partition by the first small interval among $1,\ldots,J$, leaving a set $\mathcal U$
+where none is small. When $j=1$, $W^2\ll x/P$ since
+$P\le\exp(L^{.96})$, $x\ge X/L^{120}$ and $D\ge\exp(L^{.995})$.
+The separated norm on this part is bounded by
+$\ll\sum_P P^{-\alpha_1}\ll e^{-c A_1}$ after summing modes.
+
+On the part first small at $j\ge2$, some $H_b$ from interval $j-1$
+has $|H_b|>H^{-\alpha_{j-1}}$. For a current block $P$ take
+$k=\lceil\log P/\log H\rceil$. Then $ZH^k\ge x$.
+On this intersection the norm of $P_rQ_r$ is bounded by
+\begin{equation}\label{eq:gap}
+ C_N(1+|r|)^{-N}
+ P^{-\alpha_j} H^{k\alpha_{j-1}}\exp(C_1k\log(2k)).
+\end{equation}
+We can sum over witnesses. To check the losses put
+$d_j=\alpha_j-\alpha_{j-1}=1/(1000j(j-1))$.
+Writing $p=\log P$, $h=\log H$, we have $kh<p+h$ unless the
+inequality is replaced by equality at an endpoint, which is harmless.
+The extra exponent beyond $-d_jp$ is at most
+\[
+ O(B_{j-1}+p\log(2B_j)/A_{j-1}).
+\]
+This includes the logarithm of the number
+$O((1+B_{j-1})\exp(.01 B_{j-1}))$ of witnesses.
+Uniformly in $j$ this is at most $d_jp/2$ for large $L$.
+Indeed $B_1/A_2=L^{.96-200}$ and
+$\log(2B_2)/A_1\ll(\log L)/L^{.05}$.
+Thereafter $B_{j-1}/A_j=1/A_{j-1}$ and
+$\log B_j=6\log A_{j-1}$, with $A_{j-1}$ growing by cubing.
+The sums over modes, blocks and $j$ therefore cost
+$\ll\sum_{j\ge2}(1+B_j)e^{-d_j A_j/4}\ll L^{-100}$.
+All representation errors above were bounded on the entire rectangle,
+once per interval.
+
+\subsection{The last exceptional frequencies}
+The set $\mathcal U$ meets at most $X^{.02}$ unit bins.
+For each block and mode in interval $J$ choose a sample witnessing
+the strict inequality in each relevant bin. Apply \eqref{eq:moment}
+with $k=\lceil\ell/\log P\rceil$. The count for this choice is at most
+\[
+ \exp(2\alpha_J(\ell+\log P)+O(k\log(2k))).
+\]
+Here $k\ll\ell^{.9}$ and the number of choices is
+$\exp(O(\ell^{.6}))$. Taking the union proves the count.
+Suprema on measurable subsets of bins may throughout be estimated
+by choosing points within a factor two of the supremum.
+Thus sparse sample bounds also give integral bounds over these sets.
+
+On $\mathcal U$ split using $\mathcal I_*$. Now $Z=X^{1-o(1)}$
+uniformly. By Lemma~\ref{lem:hm},
+$\|Q_r\|_{L^2(\mathcal U)}\ll_N(1+|r|)^{-N}$.
+Discard $|r|>\ell^{10}$ with total cost $O(\ell^{-20})$,
+and for each remaining block and mode take the portion
+$|P_r|\le\ell^{-10}$. Its product with $Q_r$ costs in total
+$O(\ell^{-9})$ after summing the decay and $O(\ell)$ blocks.
+For each fixed remaining term, the portion where $|P_r|>\ell^{-10}$
+meets at most
+\[
+ \exp(O(\ell^{.08}\log\ell))\le\exp(\ell^{.11})
+\]
+bins by \eqref{eq:moment}, since $\log P\ge\ell^{.92}-\log2$.
+For the first partial block in Lemma~\ref{lem:prime} one may start
+the dyadic grid at $\exp(A_*)$, as we do here.
+
+The unit sum in $Q_r$ vanishes unless $\chi(u)u^{j_f+m}=1$,
+where $j_f$ is the unit exponent of $f$. On the surviving modes
+$m$ is in one fixed class modulo four. Removing this fixed residue
+from $m$ in $P_r$ only twists its coefficients. Lemma~\ref{lem:prime}
+therefore bounds the $L^2$ norm of $P_r$ on this portion by
+$O(1/\log P)$.
+
+We finish with a pointwise bound on the cofactor. Use
+\[
+ (1+\omega_{\mathcal I_*}(w))^{-1}
+ =\int_0^1 u^{\omega_{\mathcal I_*}(w)}\dd u,\qquad
+ h_1=1-\1_{\omega_{\mathcal I_1}=0}.
+\]
+After summing associates the two resulting functions, before insertion
+of $c_r$, are multiplicative ideal functions. Their prime values are
+those of $f^\circ\chi e^{i(j_f+m)\arg}N^{it}$ multiplied by numbers
+$a_\p\in[0,1]$. For $|z|\le1$,
+$1-a_\p\Re z\ge(1-\Re z)/2$. In \eqref{eq:kus} at any $x'\asymp Z$,
+the inverse finite character, angular type $-j_f-m$ and radial
+frequency $v-t$, $|v|\le\log x'$, are admissible in \eqref{eq:D}.
+Since $x'\ge X^{.95}$ eventually, the lost prime mass is $O(1)$.
+Thus $d\ge20\log L-O(1)$. Partial summation with the derivative bound
+from \eqref{eq:separate} gives
+\[
+ |Q_r(s)|\ll_N (1+|r|)^{-N} L^{-19}.
+\]
+Summing the products over the final blocks costs $O(L^{-19}\sum_P1/\log P)\ll L^{-19}\log L$ since $B_*/A_*=L^{100}$. A fixed upper endpoint $\ell^{.95}$ would have lost $O(\log\ell)$ here, too expensive for slowly growing $L$. This proves
+Proposition~\ref{prop:ann}, including the case of arbitrarily slow
+growth of $L$.
+
+\section{From the cylinder to moving boxes}\label{sec:arcs}
+We first transfer Proposition~\ref{prop:ann} to bounded test functions
+on the plane. This permits arbitrary orientations of the original
+domain and avoids approximating a square by a single polar rectangle.
+
+\begin{lemma}[Testing on an annulus]\label{lem:test}
+Keep the assumptions and notation of Proposition~\ref{prop:ann}.
+Let $V$ on $\C$ have $|V|\le1$ and
+$\sqrt x\,\Lip V\ll L^4 R/Y$. Then
+\[
+ \left|x^{-1}\sum_{z\ne0} f(z)\chi(z)h_1(z)\Phi(Nz/x)V(z)\right|
+ \ll L^{-15}.
+\]
+\end{lemma}
+\begin{proof}
+Put an atom at $(\log(Nz/x),\arg z)$ of mass
+$x^{-1} f(z)\chi(z)h_1(z)\Phi(Nz/x)$. This measure $\nu$ has bounded
+total variation by lattice counting. Its transform has modulus $|F|$.
+Convolve with a smooth nonnegative product kernel of mass one,
+supported within $\delta=Y/(RL^{20})$ of zero in each coordinate,
+by scaling fixed bumps. Pairing against $V(\sqrt x e^{u/2+i\theta})$
+changes by $O(\sqrt x\,\Lip V\,\delta)=O(L^{-16})$, since $u$ stays
+in a fixed compact interval. The test restricted to that enlarged
+interval has bounded $L^2$ norm. Apply \eqref{eq:parse} and
+Proposition~\ref{prop:ann} inside $\mathcal R$. For the rest,
+a dyadic shell with maximum frequency $\asymp 2^jW$ contributes
+to the norm at most
+\[
+ C_N (1+2^j W/\sqrt x)(1+2^j\delta W)^{-N}
+\]
+by \eqref{eq:hyb} and integration by parts. Since $\delta W=L^{10}$
+and $W\le\sqrt x$, the sum is $O(L^{-20})$ for $N=4$.
+Cauchy--Schwarz proves the claim.
+\end{proof}
+
+\subsection{Duality and the major arcs}
+For a fixed $\gamma$ dualize the integral of the absolute value
+against a measurable $|b(v)|\le1$ supported on $|v|\le R$.
+Up to the factor $1/\pi$ the expression to bound is
+\begin{equation}\label{eq:dual}
+ X^{-1}\sum_z f(z)e(\Re(\gamma z))V(z),\qquad
+ V(z)=Y^{-2}\int b(v)\1_{YB}(z-v)\dd^2v .
+\end{equation}
+The supremum over $b$ recovers the original integral by conjugating
+its phase. We have $|V|\le1$, support $|z|\le C_B R$ and
+$\Lip V\ll_B1/Y$. Indeed translation by a vector of length $h\le Y$
+changes $YB$ by area $O_B(hY)$ by the Lipschitz boundary charts, and
+larger translations are trivial.
+
+Suppose \eqref{eq:arcs} holds. Write $\gamma=a/q+\beta$ and absorb
+$e(\Re(\beta z))$ into $V$, increasing the Lipschitz bound to
+$O_B(L^4/Y)$. First insert $h_1(z)$ at cost $O_B(L^{-.91})$ by
+Lemma~\ref{lem:sift}. Factor $z=sw$ with $s$ the fixed generator of
+the ideal part supported on primes dividing $(q)$. Then $h_1(z)=h_1(w)$.
+The contribution of $Ns>L^{100}$ is bounded by
+\[
+ \ll_B L^{-50}\prod_{\p\mid(q)}(1-P^{-1/2})^{-1}
+ \le L^{-50}(Nq)^2\cdot O_B(1).
+\]
+For every remaining $s$ expand on the group of units modulo $(q)$,
+\[
+ e(\Re(asw/q))=\sum_{\chi\bmod(q)}d_\chi(s)\chi(w),\qquad
+ d_\chi(s)=\frac{\sum_{u\bmod(q)}^*e(\Re(asu/q))\overline{\chi(u)}}
+                 {\varphi_K((q))}.
+\]
+The formula also handles the unit modulus. These normalized Gauss
+sums have $\sum_\chi |d_\chi(s)|\le\sqrt{Nq}\le L^2$ by Parseval.
+Zero extension enforces coprimality and multiplicativity gives the
+separate factor $f(s)$.
+
+For clarity discard $0<Nz<X/L^4$ at cost $O_B(L^{-4})$ before
+character expansion, using a smooth partition as follows. Choose a
+smooth decreasing cutoff $\rho$ on positive reals equal to one up to
+one and zero from two onwards. Telescope
+$\Phi(v)=\rho(v)-\rho(2v)$ over dyadic scales $T$ starting at
+$T_0=X/L^4$ and ending at $T\ge C_B^2 X$. This drops only points with
+$Nz\le T_0$ and the last scale is $O_B(X)$. For each remaining pair
+$s,\chi$ apply Lemma~\ref{lem:test} with $x=T/Ns$ and test $V(sw)$,
+since $\sqrt x|s|=\sqrt T$. Restoring the factor $x/X$ and summing
+$T$ geometrically costs
+\[
+ \ll_B L^{-15} L^2\sum_s (Ns)^{-1}
+ \le C_B L^{-13}\prod_{\p\mid(q)}(1-1/P)^{-1}
+ \ll_B L^{-9}.
+\]
+The first deletion dominates. At zero phase use $q=1$ throughout.
+
+\subsection{Minor arcs by translation of the cofactor}
+Return to the original $V$ in \eqref{eq:dual}. Use the band
+$L^{10}\le N\p\le\exp(L^{.99})$. The cost of missing this band
+is $O_B(L^{-.99}\log L)$ by Lemma~\ref{lem:sift}.
+Write $\omega$ for the number of distinct divisors in it.
+The same prime splitting as before, now in physical space, costs
+$O_B(L^{-10})$ on square multiples by direct counting.
+A dyadic block is reduced to
+\[
+ S_P=X^{-1}\sum_{w\ne0}\frac{f(w)}{1+\omega(w)}
+ \sum_{\p\ {\rm in\ block}} f(\varpi)e(\Re(\gamma\varpi w))V(\varpi w).
+\]
+Only $O_B(X/P)$ values of $w$ occur. After Cauchy--Schwarz extend
+the nonnegative outer square sum to all $w$, including zero.
+For a pair of generators with difference $h$, the inner sum is
+\[
+ \sum_w e(\Re(\gamma h w))
+             V(\varpi w)\overline{V(\varpi' w)}.
+\]
+Its trivial size is $O_B(X/P)$. Translating $w$ by one or by $i$
+changes the weight by $O_B(\sqrt P/Y)$ on at most $O_B(X/P)$ sites.
+Choose the direction detecting the larger of the two component
+distances to $\Z$. Subtract the translated sum and use
+$|1-e(u)|\gg\operatorname{dist}(u,\Z)$.
+There are $O(P)$ pairs per $h$, whence
+\begin{equation}\label{eq:weyl}
+ |S_P|^2\ll_B P^{-1}\sum_{|h|\le3\sqrt P}
+ \min\left(1,\frac{\sqrt P}{Y\|\gamma h\|}\right),
+ \qquad \|z\|=\operatorname{dist}(z,\G),
+\end{equation}
+with value one at zero distance.
+
+Take a reduced approximation $a/q$ with
+$1\le|q|\ll\sqrt Y$ and $|\beta|=|\gamma-a/q|\ll1/(|q|\sqrt Y)$.
+Indeed partition the unit square into $n^2$ equal squares,
+$n=\lfloor\sqrt Y\rfloor$, and difference two of the $(n+1)^2$
+points $\gamma(j+ik)$ modulo the lattice, $0\le j,k\le n$,
+in the same square. Reducing the fraction preserves the bounds.
+For $q\nmid h$, the rational part has distance at least $1/|q|$,
+and the perturbation is at most $1/(2|q|)$ because
+$\log P\le L^{.99}\ll\log Y$ with ratio tending to zero.
+These terms in \eqref{eq:weyl} cost $O(\sqrt{P/Y})$.
+For $q\mid h$ and $Nq>L^4$ packing gives $O(1/P+L^{-4})$.
+Otherwise the minor-arc condition gives $|\beta|Y>L^4$.
+There is no wrapping for these multiples since $|\beta h|<1/2$.
+The zero term costs $1/P$, and the remaining terms cost
+\[
+ \ll \frac1{\sqrt P\,Y|\beta|}\sum_{0<|h|\le3\sqrt P}|h|^{-1}
+ \ll L^{-4}
+\]
+by unit annuli. Hence $|S_P|\ll_B L^{-2}$. There are $O(L^{.99})$
+blocks. For $D\ge\exp(L^{.99})$ replace the upper endpoint of the
+minor-arc band by $\exp(L^{.97})$. Its logarithm is still
+$o(\log Y)$, the cost of missing it is $O_B(L^{-.97}\log L)$
+and the block sum costs $O_B(L^{-1.03})$. The only comparison with
+$D$ in the major-arc splitting requiring more than powers of $L$ is
+$L^{180}\exp(L^{.96})=o(D)$, still valid.
+This proves the minor-arc bound and completes the proof of
+Theorem~\ref{th:mrt}. In particular neither choice of direction
+nor the dual function has required optimizing $\gamma$ separately
+at each center.
+
+\subsection{Polar cells}
+\begin{corollary}[Polar cells]\label{cor:polar}
+Let $r$ run from $R/2$ to $R$ and $\phi$ over a full turn. Take
+$r\le |z|<r+Y$, $\arg z\in[\phi,\phi+Y/R)$ modulo $2\pi$.
+Normalize the local sum by the cell area and average its modulus
+against probability proportional to $r\dd r\dd\phi$. The conclusions
+of Theorem~\ref{th:mrt} hold also for these cells. At zero phase
+the mean square after subtracting $c_X$ satisfies the same bound as
+in Corollary~\ref{cor:zero}.
+\end{corollary}
+\begin{proof}
+The area is $(rY+Y^2/2)Y/R\asymp D$. In duality a point of radius
+$\rho$ and angle $\theta$ sees centers in
+$[\rho-Y,\rho]\times[\theta-Y/R,\theta]$ intersected with the
+parameter domain. The resulting weight in \eqref{eq:dual} is bounded:
+the integrand after removing the factor $1/X$ is $O(R/D)$ over
+parameter area at most $D/R$. A displacement of length $h\le R/8$
+near the support changes radius by at most $h$ and angle by $O(h/R)$.
+The symmetric difference in parameters has area $O(hY/R)$, so the
+weight is $O(1/Y)$-Lipschitz, including the edges by intersection
+with the fixed domain. Larger displacements use boundedness. The
+preceding proof applies unchanged. Cell counts are $O(D)$ by area
+and perimeter, proving the mean-square assertion.
+\end{proof}
+
+\section{Scope of the short-box estimate}\label{sec:scope}
+Here is a quantitative use of the order of the supremum in
+\eqref{eq:E}. It also shows which part of a possible two-point
+argument the theorem supplies. Let $\eta\ne0$, $H=1+N\eta$,
+$D\ge\exp(L^{.995})$ and let $\mathcal Z$ consist of any elements
+with $D\le Nz<2D$ free of prime divisors of norm at most
+$w=\exp(L^{.99})$. For $|a_z|\le1$ put
+\[
+ B_0(\gamma)=\sum_{z\in\mathcal Z}
+       \frac{a_z}{Nz}e(\Re(\gamma\eta z)).
+\]
+With probability Haar measure on $\C/\G$ one has
+\begin{equation}\label{eq:rough}
+ \|B_0\|_\infty\ll L^{-.99},\qquad
+ \int |B_0|^4\ll D^{-1}L^{-3.96}.
+\end{equation}
+Indeed the fourth moment counts at most $D^{-4}$ times the number
+of triples for which $z_1,z_2,z_3,z_1+z_2-z_3$ all avoid the indicated
+primes. Orthogonality cancels the nonzero multiplier $\eta$.
+Enlarge the three ranges to squares of side $O(\sqrt D)$. Each pair
+of forms has a unit minor, so the forbidden proportion at $\p$ is
+$4/P+O(P^{-2})$ by the first two inclusion-exclusion bounds.
+The vector $(1,1,1)$ always survives. The one-variable version has
+proportion $1/P$.
+
+For both counts use the even Bonferroni order
+$k=2\lceil500\log L\rceil$. The independent overestimate beyond
+the product is at most $(5e\log L/(k+1))^{k+1}$ for large $L$ by
+Mertens. The products are $O((\log w)^{-4})$ and $O(1/\log w)$.
+Every modulus has norm $\le w^k$ and the total number of terms
+including residues is at most $\exp(O(k\log w))$ by choosing up
+to $k$ primes and at most $w^3$ local choices each.
+A single product coset in three squares costs $O(D^{5/2})$ in lattice
+error by multiplying the individual counts, and one square costs
+$O(\sqrt D)$. Since $k\log w=o(\log D)$ these errors suffice,
+proving \eqref{eq:rough} also when $D$ is much smaller than $X$.
+
+Let $F_v=D A_\gamma(v)$ as a function of $\gamma$, and let $G_v$
+be any exponential polynomial on at most $O(HD)$ distinct Gaussian
+sites with coefficients of modulus at most one. Then
+\[
+ D^{-1}\E_v\int |B_0 F_v G_v|
+ \ll \sqrt H L^{-1.05}+H L^{-.75}\cE .
+\]
+Indeed use Parseval on $|B_0|\le L^{-1.05}$. The complement has
+measure $O(D^{-1}L^{.24})$ by \eqref{eq:rough}. Use the supremum
+bound for $B_0$, the trivial bound for $G_v$, and average $|F_v|$
+at each fixed frequency. Under Theorem~\ref{th:mrt} the second term
+is $O(HL^{-1.66})$.
+
+This inequality does not identify an ordinary shifted correlation
+with such an integral. In a dilation argument a step has the form
+$z\mapsto z+\eta d$. Only on $d\mid z$ can both endpoints be divided
+by $d$, and ordinary multiplicativity still requires coprimality of
+each cofactor with $d$. Centering an indicator at a new prime by
+$1/P$ need not center it after a previous visit to the same residue.
+For example, a repeated centered indicator on a uniform class has
+second moment $P^{-1}(1-P^{-1})$. A proof using such a graph would
+need to control the total contribution of repeated visits in closed
+walks with the actual complex phases, the loss from removing exceptional
+vertices and the norm of the remaining nonbacktracking operator.
+No such estimate is asserted here. Nor does our proof give an
+arbitrary-function short-box theorem with only fixed small frequency
+windows, or a pointwise-in-center supremum over phases.
+
+\section{Finite checks and normalization}\label{sec:checks}
+The script \texttt{scripts/verify.py} has two purposes. First it checks
+identities that can fail through a choice of normalization or of prime
+representatives. Second it compares several finite distributions that
+enter the proof at different stages. None of the displayed scales is
+intended to meet the asymptotic parameter inequalities.
+
+\subsection{Valuations and a translated phase}
+For a rational prime $p$, take $z=p^b u$ and $\eta=p^b$ and let $u$
+run modulo $p^d$. The histogram with residual valuations capped at $d$
+has $(p-2)p^{d-1}$ occurrences of $(b,b)$. For $1\le k<d$ each of
+$(b+k,b),(b,b+k)$ occurs $(p-1)p^{d-k-1}$ times, with one occurrence
+per side at $k=d$. The script tests all entries at $(p,b,d)$ equal
+to $(2,3,4),(3,2,3),(5,1,3)$. In particular the formal default can
+have zero observed mass.
+
+For the Gaussian disk, the least-prime-factor table removes $p^2$
+for $p\equiv3\bmod4$ and $p$ otherwise at each step of the ideal
+$\Omega$ recursion. This works because the rational exponent of
+an inert prime is even on every represented norm. With $z=x+iy$,
+$d=Nz+x$ one has $z\overline{z+1}=d+iy$. Thus the unit angular
+factor at mode four is exactly
+\[
+ \frac{(d+iy)^4}{(d^2+y^2)^2}.
+\]
+The real and imaginary components are rounded down at mesh $1/S$,
+$S=2^{80}$, both initially and after each multiplication. For two
+errors $\epsilon_1,\epsilon_2$ the next is at most
+$\epsilon_1+\epsilon_2+\epsilon_1\epsilon_2+2/S$. Adding $1+2/S$
+gives at most the product of the two similarly augmented errors.
+Expanding the powering tree therefore bounds the error for mode
+$4k$ by $(1+4/S)^k-1\le8k/S$ for the tested $k\le1024$.
+Multiplication by the fixed-point identity is exact. The script checks
+that both endpoints of the resulting interval give the same floor in
+units of $10^{-9}$. The denominator here is the actual number of
+pairs, unlike the area denominator in Theorem~\ref{thm:shear}.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$X$ & pairs & $\sum\lambda(z)\lambda(z+1)$ & equal $\Omega_K$ & $m$ &
+$\lfloor10^9\Re\,\mathrm{mean}\rfloor$\\
+\midrule
+2500 & 7843 & 25 & 1250 & 48 & 452918728\\
+10000 & 31415 & $-85$ & 4622 & 100 & 427280899\\
+50000 & 157091 & 915 & 23026 & 224 & 425636131\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Short-box experiments}
+Use $f=\lambda_K$ with $f(0)=0$. On $R/2\le|z|<R$ use shells of
+width $Y$, and divide each octant by equally spaced values of the
+smaller absolute coordinate divided by the larger one, with mesh
+$Y/R$. These cells have comparable angular widths. If $n_c,s_c$
+are their counts and signed sums and $\bar f$ is the punctured
+disk mean, the rational statistic
+\[
+ \frac{\sum_c n_c(s_c/n_c-\bar f)^2}{\sum_c n_c}
+\]
+uses disjoint cells and point weighting. This is a discrete diagnostic
+for the moving polar average, with a different sampling rule.
+
+For even $Y$ use axis-parallel squares with centers in $[-R/2,R/2)^2$. Outside a set of measure zero the lattice
+contents are constant on each unit square of centers. The second
+moment at zero phase is thus an exact rational number. For a fixed
+center let $b_j$ be the signed count with $x-3y\equiv j\bmod127$.
+By finite orthogonality,
+\[
+ \sum_{k=1}^{126}\left|\sum_j b_j e(kj/127)\right|^2
+ =127\sum_j b_j^2-\left(\sum_j b_j\right)^2.
+\]
+This gives the exact second moment averaged over the nonzero
+frequencies $k(1+3i)/127$ after dividing by $126Y^4$ and averaging
+centers. For $k=1$ the squared distance to the nearest fraction with
+$1\le Nq\le16$ is $10/127^2$, checked by minimizing the squared
+residue norm of $(1+3i)q$ modulo $127$ divided by $127^2 Nq$.
+This is a finite comparison with small denominators. The major arcs
+in \eqref{eq:arcs} depend on $L$.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$R$ & $Y$ & polar statistic (rounded) & square, zero & square, nonzero average\\
+\midrule
+32 & 4 & 0.120888286 & $929/16384$ & $505427/8257536$\\
+64 & 8 & 0.022387870 & $6939/524288$ & $8166595/528482304$\\
+64 & 16 & 0.006466811 & $2277/1048576$ & $1604999/402653184$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Hybrid integration}
+In $Z\le Nz\le2Z$ take the generator with $\Re z>0,\Im z\ge0$
+and coefficients $\lambda_K(z)$. Expand the squared modulus in
+\eqref{eq:hyb} with $m=4k$, $|k|\le M$. The pair $z,w$ has kernel
+\[
+ 2T\operatorname{sinc}(T\log(Nz/Nw))
+ \left(1+2\sum_{k=1}^M\cos(4k(\arg z-\arg w))\right).
+\]
+Compare the floating evaluation of this expression with independent
+Simpson quadrature of the original integrand on 512 subintervals.
+The relative discrepancies are below $10^{-7}$ in the three tests.
+Dividing the integrals by $(M+\sqrt Z)(T+\sqrt Z)$ times the number
+of coefficients gives $0.89339472,1.00005886,0.90079953$ at
+$(Z,M,T)=(64,4,4),(144,8,8),(256,12,12)$ respectively.
+The implicit constant in Lemma~\ref{lem:hyb} is unspecified.
+The script also retains finite graph and rotation checks. Their
+spectra do not certify an asymptotic norm bound for a dilation graph.
+
+\section*{Evidence and attribution}
+These are paper arguments using the external results specified above.
+The accompanying Python script and log contain finite checks with
+integer certificates and separately identified floating-point
+diagnostics. They provide no formal verification of an asymptotic
+estimate. No Lean audit was performed. The collective author is
+OurGoldbachProofs. This manuscript develops the project's Gaussian
+two-point derivations. OpenAI Codex assisted with derivations,
+drafting and computational checks. There are no human-subject data.
+No individual contribution, funding or conflict disclosures were
+supplied with the source notes.
+
+\begin{thebibliography}{99}
+\bibitem{Cassels} J. W. S. Cassels,
+\emph{An Introduction to the Geometry of Numbers}, Springer, 1959,
+\doi{10.1007/978-3-642-78240-4}.
+\bibitem{Coleman} M. D. Coleman, A zero-free region for the Hecke
+$L$-functions, \emph{Mathematika} 37 (1990), 287--304,
+\doi{10.1112/S0025579300013000}.
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/10.9}{\S10.9} and
+\href{https://dlmf.nist.gov/10.17}{\S10.17}.
+\bibitem{GL} S. R. Garcia and E. S. Lee,
+Unconditional explicit Mertens' theorems for number fields and Dedekind
+zeta residue bounds, \arx{2007.10313}, \doi{10.1007/s11139-021-00435-6}.
+\bibitem{JT} O. J\"arviniemi and J. Ter\"av\"ainen,
+Gaussian almost primes in almost all narrow sectors,
+\arx{2303.05822}, \doi{10.4171/RMI/1452}.
+\bibitem{Kai} W. Kai, Notes on Mitsui's prime number theorem with
+Siegel zeros, \arx{2209.11816}.
+\bibitem{Khale} T. Khale, C. O'Kuhn, A. Panidapu, A. Sun and S. Zhang,
+A Bombieri--Vinogradov theorem for primes in short intervals and small
+sectors, \arx{2008.09677v3}, \doi{10.1016/j.jnt.2021.04.004}.
+\bibitem{Kus} J. Ku\'s, Hal\'asz theorems for Gaussian ideals in sectors
+and short intervals, preprint, \arx{2605.19105v2}.
+\bibitem{MR} K. Matom\"aki and M. Radziwi\l\l,
+Multiplicative functions in short intervals, \emph{Ann. of Math.} 183 (2016), 1015--1056, \arx{1501.04585}, \doi{10.4007/annals.2016.183.3.6}.
+\bibitem{MRT} K. Matom\"aki, M. Radziwi\l\l\ and T. Tao,
+An averaged form of Chowla's conjecture, \arx{1503.05121v3},
+\doi{10.2140/ant.2015.9.2167}.
+\end{thebibliography}
+\end{document}
