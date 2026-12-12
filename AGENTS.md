@@ -7,7 +7,13 @@ All subfolders, READMEs, papers, citations, and evidence records in this reposit
 - **[OurGoldbachProofs / math-repository-standard](https://github.com/OurGoldbachProofs/math-repository-standard)**
 
 ## Mandatory Per-Tool Directory Layout
-Each intermediate tool lives in its own numbered subfolder (`01-.../`, `02-.../`, ...), containing:
+Each tool lives in a numbered subfolder. Both layouts require the same bilingual README sections.
+
+### Lightweight Lean Tools
+A numbered folder with `lean/` and no `paper/` uses only `README.md` and `lean/`. Include Lean sources, toolchain, Lake configuration and a `VerifyAll.lean` audit. Exclude `.lake/` artifacts. No manuscript, paper or numerical replay is required. The static gate rejects `sorry`, `admit`, `native_decide`, `Float` and custom `axiom` declarations. Compile remotely on `moark` without warnings and check every theorem with `#print axioms` against the allowlist `propext`, `Classical.choice`, `Quot.sound`.
+
+### Full paper tools (including 01–07)
+All other numbered folders require the following artifacts.
 1. `README.md` — Bilingual (Chinese & English) documentation matching the official `math-repository-standard` template, with identical mathematical claims, quantifiers, assumptions, SOTA comparison, reproduction commands, and honest evidence classification (distinguishing paper proofs, deterministic numerical checks, and formal verification status).
 2. `MANUSCRIPT.md` — Standalone pen-and-paper derivation notebook (纸笔推理手稿): full motivation, red-team dead ends, explicit parameter balancing, and line-by-line derivations readable with pen and paper alone.
 3. `paper/main.tex` & `paper/main.pdf` — Self-contained AMS LaTeX preprint with `\author{OurGoldbachProofs}`, zero compilation errors, and explicit citation of every external theorem used.

@@ -64,18 +64,47 @@ def pdf_page_count(path: Path) -> int:
     return pages
 
 
+def is_lightweight(folder: Path) -> bool:
+    return (folder / "lean").is_dir() and not (folder / "paper").exists()
+
+
+def check_lean(folder: Path) -> list[str]:
+    """Check source hygiene only. The Lean compiler and axiom audit run separately."""
+    lean = folder / "lean"
+    sources = sorted(
+        path for path in lean.rglob("*.lean")
+        if ".lake" not in path.relative_to(lean).parts and path.name != "lakefile.lean"
+    )
+    if not sources:
+        return [f"[{folder.name}] no Lean sources in lean/"]
+    errs = []
+    forbidden = re.compile(r"\b(?:sorry|admit|native_decide|axiom|Float)\b")
+    if (lean / "lakefile.lean").is_file():
+        sources.append(lean / "lakefile.lean")
+    for path in sources:
+        source = path.read_text(encoding="utf-8")
+        if not source.strip():
+            errs.append(f"[{folder.name}] empty file: {path.relative_to(folder)}")
+        for line, content in enumerate(source.splitlines(), 1):
+            if match := forbidden.search(content):
+                errs.append(f"[{folder.name}] {path.relative_to(folder)}:{line}: forbidden {match[0]}")
+    return errs
+
+
 def check_folder(folder: Path) -> list[str]:
     errs: list[str] = []
     name = folder.name
 
-    req_files = [
-        folder / "README.md",
-        folder / "MANUSCRIPT.md",
-        folder / "paper" / "main.tex",
-        folder / "paper" / "main.pdf",
-        folder / "scripts" / "verify.py",
-        folder / "scripts" / "verify.log",
-    ]
+    lightweight = is_lightweight(folder)
+    req_files = [folder / "README.md"]
+    if not lightweight:
+        req_files.extend([
+            folder / "MANUSCRIPT.md",
+            folder / "paper" / "main.tex",
+            folder / "paper" / "main.pdf",
+            folder / "scripts" / "verify.py",
+            folder / "scripts" / "verify.log",
+        ])
     for p in req_files:
         if not p.is_file():
             errs.append(f"[{name}] missing required file: {p.relative_to(ROOT)}")
@@ -83,6 +112,16 @@ def check_folder(folder: Path) -> list[str]:
             errs.append(f"[{name}] empty file: {p.relative_to(ROOT)}")
     if errs:
         return errs
+
+    readme = (folder / "README.md").read_text(encoding="utf-8", errors="replace")
+    if not readme.lstrip().startswith("# ") or "/" not in readme.splitlines()[0]:
+        errs.append(f"[{name}] README.md H1 should be bilingual '# 中文 / English'")
+    for sec in REQUIRED_README_SECTIONS:
+        if sec not in readme:
+            errs.append(f"[{name}] README.md missing standard section keyword: '{sec}'")
+
+    if lightweight:
+        return errs + check_lean(folder)
 
     # 1. Paper hygiene
     paper_dir = folder / "paper"
@@ -105,14 +144,6 @@ def check_folder(folder: Path) -> list[str]:
     ms = (folder / "MANUSCRIPT.md").read_text(encoding="utf-8", errors="replace")
     if len(ms) < 4000:
         errs.append(f"[{name}] MANUSCRIPT.md too short ({len(ms)} chars < 4000)")
-
-    # 3. README standard compliance + SHA-256 consistency with scripts/verify.log
-    readme = (folder / "README.md").read_text(encoding="utf-8", errors="replace")
-    if not readme.lstrip().startswith("# ") or "/" not in readme.splitlines()[0]:
-        errs.append(f"[{name}] README.md H1 should be bilingual '# 中文 / English'")
-    for sec in REQUIRED_README_SECTIONS:
-        if sec not in readme:
-            errs.append(f"[{name}] README.md missing standard section keyword: '{sec}'")
 
     log_sha = sha256_file(folder / "scripts" / "verify.log")
     if log_sha not in readme.lower():
@@ -139,6 +170,8 @@ def main() -> int:
             print(f"[FAIL] {folder.name} ({len(errs)} issues)")
             for e in errs:
                 print(f"  - {e}")
+        elif is_lightweight(folder):
+            print(f"[PASS] {folder.name}: Lightweight Lean Tool (README and source hygiene)")
         else:
             pages = pdf_page_count(folder / "paper" / "main.pdf")
             ms_kb = (folder / "MANUSCRIPT.md").stat().st_size / 1024
