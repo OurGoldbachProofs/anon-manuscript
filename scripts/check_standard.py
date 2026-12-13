@@ -70,13 +70,14 @@ def is_lightweight(folder: Path) -> bool:
 
 def check_lean(folder: Path) -> list[str]:
     """Check source hygiene only. The Lean compiler and axiom audit run separately."""
+    name = folder.relative_to(ROOT)
     lean = folder / "lean"
     sources = sorted(
         path for path in lean.rglob("*.lean")
         if ".lake" not in path.relative_to(lean).parts and path.name != "lakefile.lean"
     )
     if not sources:
-        return [f"[{folder.name}] no Lean sources in lean/"]
+        return [f"[{name}] no Lean sources in lean/"]
     errs = []
     forbidden = re.compile(r"\b(?:sorry|admit|native_decide|axiom|Float)\b")
     if (lean / "lakefile.lean").is_file():
@@ -84,16 +85,16 @@ def check_lean(folder: Path) -> list[str]:
     for path in sources:
         source = path.read_text(encoding="utf-8")
         if not source.strip():
-            errs.append(f"[{folder.name}] empty file: {path.relative_to(folder)}")
+            errs.append(f"[{name}] empty file: {path.relative_to(folder)}")
         for line, content in enumerate(source.splitlines(), 1):
             if match := forbidden.search(content):
-                errs.append(f"[{folder.name}] {path.relative_to(folder)}:{line}: forbidden {match[0]}")
+                errs.append(f"[{name}] {path.relative_to(folder)}:{line}: forbidden {match[0]}")
     return errs
 
 
 def check_folder(folder: Path) -> list[str]:
     errs: list[str] = []
-    name = folder.name
+    name = folder.relative_to(ROOT)
 
     lightweight = is_lightweight(folder)
     req_files = [folder / "README.md"]
@@ -155,35 +156,41 @@ def check_folder(folder: Path) -> list[str]:
 
 
 def main() -> int:
-    folders = sorted(
-        p for p in ROOT.iterdir() if p.is_dir() and re.match(r"^\d{2}-", p.name)
-    )
+    folders = [
+        p
+        for parent in (ROOT, ROOT / "intermediate-lemmas")
+        if parent.is_dir()
+        for p in parent.iterdir()
+        if re.match(r"^\d{2}-", p.name) and p.is_dir()
+    ]
+    folders.sort(key=lambda p: (int(p.name[:2]), p.relative_to(ROOT)))
     if not folders:
         print("No numbered tool folders (01-..., 02-...) found.")
         return 1
 
     all_errs: list[str] = []
     for folder in folders:
+        name = folder.relative_to(ROOT)
         errs = check_folder(folder)
         if errs:
             all_errs.extend(errs)
-            print(f"[FAIL] {folder.name} ({len(errs)} issues)")
+            print(f"[FAIL] {name} ({len(errs)} issues)")
             for e in errs:
                 print(f"  - {e}")
         elif is_lightweight(folder):
-            print(f"[PASS] {folder.name}: Lightweight Lean Tool (README and source hygiene)")
+            print(f"[PASS] {name}: Lightweight Lean Tool (README and source hygiene)")
         else:
             pages = pdf_page_count(folder / "paper" / "main.pdf")
             ms_kb = (folder / "MANUSCRIPT.md").stat().st_size / 1024
             sha = sha256_file(folder / "scripts" / "verify.log")[:12]
             print(
-                f"[PASS] {folder.name}: PDF ~{pages}pp, MANUSCRIPT {ms_kb:.1f}KB, verify.log sha256={sha}..."
+                f"[PASS] {name}: PDF ~{pages}pp, MANUSCRIPT {ms_kb:.1f}KB, verify.log sha256={sha}..."
             )
 
     if all_errs:
         print(f"\nAcceptance gate FAILED with {len(all_errs)} issue(s).")
         return 1
-    print(f"\nAcceptance gate PASSED for all {len(folders)} tool folder(s).")
+    print(f"\nAcceptance gate PASSED for {len(folders)}/{len(folders)} tool folder(s).")
     return 0
 
 

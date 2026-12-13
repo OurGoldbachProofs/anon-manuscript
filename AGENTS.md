@@ -1,13 +1,13 @@
 # Repository Maintenance Guidelines (`OurGoldbachProofs/anon-manuscript`)
 
-This repository archives intermediate unconditional analytic and multiplicative number theory tool manuscripts, standalone pen-and-paper derivation notebooks (`MANUSCRIPT.md`), journal-ready LaTeX preprints (`paper/main.tex` / `paper/main.pdf`), and deterministic verification scripts (`scripts/verify.py` / `scripts/verify.log`).
+This repository archives analytic and multiplicative number theory manuscripts and formal Lean results, standalone pen-and-paper derivation notebooks (`MANUSCRIPT.md`), journal-ready LaTeX preprints (`paper/main.tex` / `paper/main.pdf`), and deterministic verification scripts (`scripts/verify.py` / `scripts/verify.log`).
 
 ## Organization Standard
 All subfolders, READMEs, papers, citations, and evidence records in this repository MUST adhere to the official organization publication standard:
 - **[OurGoldbachProofs / math-repository-standard](https://github.com/OurGoldbachProofs/math-repository-standard)**
 
 ## Mandatory Per-Tool Directory Layout
-Each tool lives in a numbered subfolder. Both layouts require the same bilingual README sections.
+Tools 01–07 and 11 live at the repository root. Tools 08–10 live under `intermediate-lemmas/`. Both layouts require the same bilingual README sections.
 
 ### Lightweight Lean Tools
 A numbered folder with `lean/` and no `paper/` uses only `README.md` and `lean/`. Include Lean sources, toolchain, Lake configuration and a `VerifyAll.lean` audit. Exclude `.lake/` artifacts. No manuscript, paper or numerical replay is required. The static gate rejects `sorry`, `admit`, `native_decide`, `Float` and custom `axiom` declarations. Compile remotely on `moark` without warnings and check every theorem with `#print axioms` against the allowlist `propext`, `Classical.choice`, `Quot.sound`.
@@ -23,4 +23,4 @@ All other numbered folders require the following artifacts.
 - Never claim Lean 4 formal verification or `#print axioms` unless actually compiled and checked in a reproducible Lean project.
 - Never claim historical priority without explicitly scoping search date and database coverage.
 - Always use `\author{OurGoldbachProofs}` in newly generated LaTeX manuscripts.
-- Never assume GRH unless explicitly isolated and labeled as a separate conditional section (default: 100% unconditional).
+- State hypotheses explicitly and distinguish conditional reductions from proofs of their premises.

@@ -139,4 +139,4 @@ lake env lean -DwarningAsError=true VerifyAll.lean
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
-轻量 Lean 工具，无单独论文。请引用目录、版本提交和定理名。 / Lightweight Lean tool without a separate paper. Cite OurGoldbachProofs, this directory, the commit and theorem name. [Apache-2.0](../LICENSE).
+轻量 Lean 工具，无单独论文。请引用目录、版本提交和定理名。 / Lightweight Lean tool without a separate paper. Cite OurGoldbachProofs, this directory, the commit and theorem name. [Apache-2.0](../../LICENSE).

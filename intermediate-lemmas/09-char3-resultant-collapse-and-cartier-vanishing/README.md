@@ -158,4 +158,4 @@ done'
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
-轻量 Lean 工具，无单独论文。请引用组织、目录、提交与定理名。 / Lightweight Lean tool without a separate paper. Cite OurGoldbachProofs, the directory, commit and theorem name. [Apache-2.0](../LICENSE).
+轻量 Lean 工具，无单独论文。请引用组织、目录、提交与定理名。 / Lightweight Lean tool without a separate paper. Cite OurGoldbachProofs, the directory, commit and theorem name. [Apache-2.0](../../LICENSE).
