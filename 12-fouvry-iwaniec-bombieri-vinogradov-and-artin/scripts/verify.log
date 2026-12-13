@@ -1,0 +1,100 @@
+Tool 12 | Fouvry-Iwaniec, Bombieri-Vinogradov and Artin
+
+MODULE 1 - Primitive ordered factorizations
+ D=1 cases=16292 alternate=0 shared=936 mismatches=0
+ D=5 cases=965 alternate=376 shared=124 mismatches=0
+ D=12 cases=228 alternate=114 shared=4 mismatches=0
+ Prime-power converse fails in all six cases.
+
+MODULE 2 - Line averaging, conic moments and spacing
+ (4.2) mass, commutation, clipping and step controls OK. (4.4) error < 1e-40
+ (4.5+) q=125 h=5 full=1/25 strict=24/625
+ (4.5+) q=125 h=25 full=1/5 strict=24/125
+ (4.5+) q=49 h=7 full=1/7 strict=48/343
+ (1.1) max ratio=1/6. Unit densities, Hensel and S_5(0)=8 OK
+ (5.3) h=16 Gaussian=128 Q5=128
+ (5.3) h=25 Gaussian=70 Q5=500
+ (5.3) h=27 Gaussian=126 Q5=90
+ (5.3) h=32 Gaussian=384 Q5=384
+ (5.3) h=64 Gaussian=768 Q5=768
+ (5.3) h=125 Gaussian=550 Q5=3250
+ (5.3) h=169 Gaussian=598 Q5=-
+ Closed arc max=1 <= 25, minimum scaled gap=4158464/8247485
+ D=3 Pell pair 184318/608761, 325799/1076041. Split the dyadic interval.
+
+MODULE 3 - Lemma G and Route 5
+ G3 determinants, four denominators and 28 sharp triangles OK
+ p  a  power estimate  sqrt(p)*estimate  E1/p^1.5  G1/sqrt(p)
+  5  1       0.646564          1.445762   0.35777     1.44721
+  5  2       0.645894          1.444262   0.35777     1.44721
+  7  1       0.650563          1.721228   0.97191     1.69856
+  7  3       0.581823          1.539360   1.18789     1.69856
+ 11  1       0.534700          1.773399   1.06899     1.72373
+ 11  2       0.540230          1.791741   0.84971     1.72373
+ 13  1       0.489639          1.765419   0.85338     1.74626
+ 13  2       0.559115          2.015918   1.10940     1.74626
+ 17  1       0.490624          2.022893   0.81321     1.93067
+ 17  3       0.493635          2.035310   0.99868     1.93067
+ 29  1       0.386286          2.080216   0.92207     1.76416
+ 29  2       0.416888          2.245012   0.88365     1.76416
+ LP suprema A=1/8 B=3/22 sigma=1/22. Strict witness theta=13/100.
+
+MODULE 4 - Corollary certificates
+ C1 P_16 -> P_9 delta=0.178248133 C8=12.125644767 +/- 1e-8
+    P_6 R=6.384790663 < 6.3848, counting=5.275404469 > 5.27
+ C2 Gaussian=0.343676742621 Type I + fixed-ell=0.280930033217
+ C3 [0.25, 8.6061076607] factorable 3/23 [0.2593404208, 8.5905402927]
+    Weil-Salie d=5 max/sqrt(d)=1.4472136
+    Weil-Salie d=7 max/sqrt(d)=1.6985569
+    Weil-Salie d=13 max/sqrt(d)=1.7462600
+    Weil-Salie d=17 max/sqrt(d)=1.9306675
+ C4 multiplicity excess: exact local geometric tails OK
+ C5 subgroup bounds 241, 171, 140, 85
+
+MODULE 5 - Weighted BV and distinct FI primes
+ D=1 X=2^20 T/main=0.996270 sup Q=6: 0.03832068 a=1 Q=7: 0.03021450 endpoint Q=6: 0.03190
+    Wave 10A 32-point mesh (T/main, uniform, fixed) 0.996270 0.03502 0.02764
+    pi_FI + overlap = 15405 + 42 = 15447
+ D=1 X=2^22 T/main=0.995116 sup Q=7: 0.04250350 a=1 Q=8: 0.03327418 endpoint Q=6: 0.02820
+    Wave 10A 32-point mesh (T/main, uniform, fixed) 0.995116 0.03910 0.03012
+    pi_FI + overlap = 49813 + 58 = 49871
+ D=2 X=2^20 T/main=0.996170 sup Q=6: 0.07281798 a=1 Q=7: 0.06919023 endpoint Q=6: 0.05768
+ D=2 X=2^22 T/main=0.995372 sup Q=7: 0.05024524 a=1 Q=8: 0.04635206 endpoint Q=6: 0.04204
+ D=3 X=2^20 T/main=0.988396 sup Q=6: 0.07717365 a=1 Q=7: 0.08386603 endpoint Q=6: 0.07214
+ D=3 X=2^22 T/main=0.992384 sup Q=7: 0.05393538 a=1 Q=8: 0.05775146 endpoint Q=6: 0.04630
+ D=5 X=2^20 T/main=0.995814 sup Q=6: 0.12869530 a=1 Q=7: 0.14339913 endpoint Q=6: 0.07227
+ D=5 X=2^22 T/main=0.997490 sup Q=7: 0.05520670 a=1 Q=8: 0.05858045 endpoint Q=6: 0.02940
+
+MODULE 6 - Live corollaries at X=2^22
+ C1 sequence             P1    P2    P6    P9  sqf rough P6  fraction
+    p+2                  5447 19375 49230 49798 38745      0.777809
+    p-2, p>5             2939 13261 48742 49791 34396      0.690516
+    X-p                  7149 23328 49416 49803 40375      0.810531
+    X+2-p               10679 31304 49795 49813 45566      0.914741
+    (p-1)/4, p=5 mod 8   4128 12837 24950 25107 20608      0.820709
+ C2-C4 Euler products and excess sums truncated at 200000
+ p-1 C3 T=1354523 ratios=1.198765 -> 1.183442
+    C2 P+ > p^0.3437: 45554/49813 = 0.914500
+    C4 omega=3.31157 Omega=5.53926 excess=2.22769 model=2.26469 TV(q<=13)=0.00693 TV(q<=7, cap=3)=0.00989
+ p+1 C3 T=1049644 ratios=1.306784 -> 1.266744
+    C2 P+ > p^0.3437: 46411/49813 = 0.931705
+    C4 omega=3.77753 Omega=4.21930 excess=0.44177 model=0.44177 TV(q<=13)=0.00967 TV(q<=7, cap=3)=0.01150
+ p+2 C3 T=486378 ratios=1.383923 -> 1.342489
+    C2 P+ > p^0.3437: 47431/49813 = 0.952181
+    C4 omega=2.67203 Omega=2.99410 excess=0.32206 model=0.31601 TV(q<=13)=0.01261 TV(q<=7, cap=3)=0.01349
+ p-2 C3 T=600084 ratios=1.286356 -> 1.277523
+    C2 P+ > p^0.3437: 46986/49813 = 0.943248
+    C4 omega=2.92189 Omega=3.39369 excess=0.47180 model=0.47665 TV(q<=13)=0.01387 TV(q<=7, cap=3)=0.01339
+ p+4 C3 T=549019 ratios=1.347763 -> 1.325147
+ C5 base  primitive  empirical  conjectural (odd primes <= 200000)
+       2      20465   0.410837     0.408150
+       3      30480   0.611888     0.612225
+       5      27907   0.560235     0.562966
+       6      20406   0.409652     0.408150
+       7      23706   0.475900     0.476175
+      10      20389   0.409311     0.408150
+       4          0   0.000000     0.000000
+       9          0   0.000000     0.000000
+    b=2 squarefree P6, p=5 mod 8, P- > 300: 4975/4977 = 0.9995982
+
+ALL 6 VERIFICATION MODULES PASSED (100% DETERMINISTIC)

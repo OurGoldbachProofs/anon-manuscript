@@ -1,13 +1,13 @@
 # 数论工具与形式化归约 / Number Theory Tools and Formal Reductions
 
-[![Flagships](https://img.shields.io/badge/Flagship_tools-9-blue)](#主要结果--main-results)
+[![Flagships](https://img.shields.io/badge/Flagship_tools-10-blue)](#主要结果--main-results)
 [![Intermediate](https://img.shields.io/badge/Archived_Lean_lemmas-3-teal)](intermediate-lemmas/)
 [![Standard](https://img.shields.io/badge/Standard-math--repository--standard-blue)](https://github.com/OurGoldbachProofs/math-repository-standard)
 [![License Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-lightgrey)](LICENSE)
 
-[OurGoldbachProofs](https://github.com/OurGoldbachProofs) 收录 **9 项主要工具（00–07、11）**和 **3 项[归档中间引理](intermediate-lemmas/)（08–10）**，共 12 项。核心基础 [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) 提供预印本 PDF 与完整的 Lean 4.36.0 纯 Mathlib 形式化。01–07 沿不同方向拓展，附纸笔手稿、论文及确定性核验记录。11 形式化了由筛法与不可区分性假设推出素数对结论的归约。
+[OurGoldbachProofs](https://github.com/OurGoldbachProofs) 收录 **10 项主要工具（00–07、11–12）**和 **3 项[归档中间引理](intermediate-lemmas/)（08–10）**，共 13 项。核心基础 [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) 提供预印本 PDF 与完整的 Lean 4.36.0 纯 Mathlib 形式化。01–07 与 12 沿不同方向拓展，附纸笔手稿、论文及确定性核验记录。11 形式化了由筛法与不可区分性假设推出素数对结论的归约。
 
-The **9 flagship tools (00–07, 11)** and **3 archived intermediate lemmas (08–10)** make 12 tools. [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) is the formally verified foundation, with a preprint PDF and complete Lean 4.36.0 formalization in pure Mathlib. Papers 01–07 extend it along distinct axes, with derivation notebooks and deterministic checks. Tool 11 formalizes a reduction from sieve and indistinguishability hypotheses to prime-pair results.
+The **10 flagship tools (00–07, 11–12)** and **3 archived intermediate lemmas (08–10)** make 13 tools. [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) is the formally verified foundation, with a preprint PDF and complete Lean 4.36.0 formalization in pure Mathlib. Papers 01–07 and 12 extend the collection along distinct axes, with derivation notebooks and deterministic checks. Tool 11 formalizes a reduction from sieve and indistinguishability hypotheses to prime-pair results.
 
 ## 量级与影响力自评汇总 / Magnitude & Impact Self-Assessment
 
@@ -38,13 +38,14 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 | [06](06-rankin-selberg-square-elliott/) | A | 8.1 / 10 | P | 重做短变量估计以替换平方权，双形式渐近限于非 CM 固定移位 / Refined short-variable estimates enable square-weight replacement and fixed-shift asymptotics for two non-CM forms. |
 | [07](07-nonlinear-polynomial-multiplicative-llt/) | A | 8.0 / 10 | P | 反例划定全局替换边界，联合局部律覆盖两类多项式族 / A counterexample pinpoints the replacement threshold. Two polynomial families admit joint local laws. |
 | [11](11-rci-hardness-implies-goldbach-and-hl/) | A | 7.5 / 10 | L | 命中数守恒统一多种素数对归约，关键筛界和区分优势界仍为假设 / Hit conservation unifies prime-pair reductions. Sieve and advantage bounds remain hypotheses. |
+| [12](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/) | A+ | 8.9 / 10 | P | Fouvry–Iwaniec 素数与任意类数正定对角二元二次型 $`p = c_1\ell^2 + c_2 m^2`$ 的首个正幂 Bombieri–Vinogradov 定理（一致至 $`1/8`$，固定剩余类可分解模数推至 $`3/22`$），并证得单底 Artin 原根、移位与 Goldbach $`P_6`$、$`P^+(p+a) > p^{0.34367}`$、移位 Titchmarsh 双侧界与 Erdős–Kac / Kubilius 律 / First positive-power Bombieri–Vinogradov theorem for Fouvry–Iwaniec primes and all positive diagonal binary forms of arbitrary class number (uniformly below $`1/8`$, pushed below $`3/22`$ on factored moduli), yielding single-base Artin primitive roots, shifted and Goldbach $`P_6`$ almost-primes, $`P^+(p+a) > p^{0.34367}`$, two-sided Titchmarsh bounds, and shifted Erdős–Kac / Kubilius laws. |
 | [归档 / Archive 08](intermediate-lemmas/08-walsh-dirichlet-two-unitary-dichotomy/) | C | 4.5 / 10 | L | 字符正交性确定单一顶层张量的两种重排 / Orthogonality determines two cuts of one top-shell tensor. |
 | [归档 / Archive 09](intermediate-lemmas/09-char3-resultant-collapse-and-cartier-vanishing/) | B- | 5.0 / 10 | L | 结式降维与反例区分两种次数约定 / Resultant reduction and a counterexample separate two degree conventions. |
 | [归档 / Archive 10](intermediate-lemmas/10-char3-top-reciprocity-and-kloosterman-collapse/) | B- | 5.5 / 10 | L | 留数互反连接局部和与有限 Poisson 求和，受顶次条件限制 / Residue reciprocity links local sums to finite Poisson summation in the top-degree case. |
 
 ## 主要结果 / Main results
 
-### 第一部分：主要独立工具手稿与核心定理 (`00–07`, `11`) / Part I: Major Flagship Tools (`00–07`, `11`)
+### 第一部分：主要独立工具手稿与核心定理 (`00–07`, `11–12`) / Part I: Major Flagship Tools (`00–07`, `11–12`)
 
 | 编号与目录 / Folder | 核心工具定理 / Core Tool Theorem | 范围与主要假设 / Scope & Assumptions | 产物与证据状态 / Artifacts & Status |
 | --- | --- | --- | --- |
@@ -57,6 +58,7 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 | [`06-rankin-selberg-square-elliott/`](06-rankin-selberg-square-elliott/) | **非 CM Rankin–Selberg 平方权 $`F_\phi(n)=\lvert\lambda_\phi(n)\rvert^2`$ 固定移位模型替换、双新形式移位渐近与 $`\mathrm{Ad}\,\phi`$ 相关性**：$`\sum_{n\le X}(F_\phi(n)-M_{F,w}(n))g(n+h)\ll XL^{\rho-1-\delta+\eta}`$（$`\delta=(1-3\sqrt3/(2\pi))/50\approx 0.00346`$）；**无条件固定移位双平方渐近** $`\sum F_\phi(n)F_\psi(n+h)`$（覆盖 Walsh `2610.40439v2` §1.2.4 非 CM 情形）；$`F_\phi`$-加权 $`\Omega(n+h)`$ 一致局部高斯律；$`\mathrm{Ad}\,\phi`$ 任意移动 AP 界与满级 $`\mathrm{GL}(3)`$ 均方界；含级 27 CM 模 3 反例与 Saito–Kurokawa 反例 | 任意级、特征、权 $`\ge 2`$ 非 CM 全纯新形式 $`\phi`$，固定 $`h\ne 0`$；基于 Hughes v1 引理框架将短变量尺度重做至 $`M,N\ge\frac12\exp(L^{0.98})`$，配合 Thorner 伴随 PNT 与 Khale 无零区 | [README](06-rankin-selberg-square-elliott/README.md) · [纸笔手稿](06-rankin-selberg-square-elliott/MANUSCRIPT.md) · [PDF (27 pp)](06-rankin-selberg-square-elliott/paper/main.pdf) · [脚本](06-rankin-selberg-square-elliott/scripts/verify.py)（纸面证明 + 50,000 项 $`\Delta`$ 卷积与 30,000 组分解校验） |
 | [`07-nonlinear-polynomial-multiplicative-llt/`](07-nonlinear-polynomial-multiplicative-llt/) | **非线性多项式位移 $`\{x+P_i(y)\}`$ 的满尺度槽位精确二分法、全局替换与 $`(k+1)`$ 维联合 Erdős–Kac LLT**：满尺度槽拟多项式界 $`e^{-cm_0^{1/E_s}}`$ 与任意多槽同时全局替换（并证明短差槽 $`n^{\pm i(\log X)^2}`$ 精确反例，故全槽全局替换当且仅当 $`\mathbf{P}\in\mathcal{F}`$）；互异次数族 $`\mathcal{D}`$ 全槽纯指数界 $`e^{-c_*m}`$ 与任意步权 $`w(y)`$ 兼容；$`\mathcal{D}\cup\mathcal{F}`$ 全格点一致 $`(k+1)`$ 维联合 LLT（$`O_{\mathbf{P}}(L^{-1/3})`$）与全部 $`2^{k+1}`$ 种 Liouville 符号模式 | 任意固定零常数项互异整系数多项式族 $`\mathbf{P}`$，支持负位移（条件于全正域 $`V`$）；$`\mathcal{D}`$ 族独立于 `02`，$`\mathcal{F}`$ 族调用伴随稿 `02` 定理 A/C 与推论 2；混合同次族（如 $`0,y^3,y^3+y^2,y^3+2y^2+y`$）显式列为开放情形 | [README](07-nonlinear-polynomial-multiplicative-llt/README.md) · [纸笔手稿](07-nonlinear-polynomial-multiplicative-llt/MANUSCRIPT.md) · [PDF (22 pp)](07-nonlinear-polynomial-multiplicative-llt/paper/main.pdf) · [脚本](07-nonlinear-polynomial-multiplicative-llt/scripts/verify.py)（纸面证明 + 31,600,000 对全枚举核验） |
 | [`11-rci-hardness-implies-goldbach-and-hl/`](11-rci-hardness-implies-goldbach-and-hl/) | **粗糙合数不可区分性 / Rough-composite indistinguishability** | 给定相应筛界和测试区分优势界，推出 Goldbach 分拆与无限多固定移位素数对。另需双侧误差控制才能推出 Hardy–Littlewood 族极限 $`\rho \to 1`$ | [README](11-rci-hardness-implies-goldbach-and-hl/README.md) · [Lean 4.36.0](11-rci-hardness-implies-goldbach-and-hl/lean/VerifyAll.lean) |
+| [`12-fouvry-iwaniec-bombieri-vinogradov-and-artin/`](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/) | **Fouvry–Iwaniec 素数与任意类数对角二元二次型的 Bombieri–Vinogradov 定理（一致 $`\theta < 1/8`$，可分解模数 $`\theta < 3/22`$）及单底 Artin 原根与五项推论**：对所有正定对角型 $`c_1 u^2 + c_2 v^2`$（任意 $`h(-4D) \ge 1`$）证得带 $`\sup_{0 \le y \le x}`$ 与 $`\tau(q)^C`$ 的一致 $`\theta < 1/8`$；对 Fouvry–Iwaniec 素数与公共剩余类 $`a \in \mathbb{Z}`$ 在可分解/良可分模数与正比例因子区间推进至 $`\theta < 3/22`$；证得每个 $`\lvert b \rvert \neq \square`$（含 $`b = 2`$）的单底 Artin 原根下界 $`\gg_b X/(\log X)^2`$、移位与 Goldbach $`P_6`$（$`\ge 5.27\,\mathfrak{S}X_{\mathcal{A}}/L`$）、$`P^+(p+a) > p^{0.34367}`$、移位 Titchmarsh $`\Theta(X/\log X)`$ `[0.25, 8.6061]`/`[0.25934, 8.591]` 及移位 Erdős–Kac CLT + 锐利 Kubilius 全变差 | 任意固定互素正定对角型 $`c_1 u^2 + c_2 v^2`$（对 $`u^2 + D v^2`$ 在 $`D \le (\log x)^{E_0}`$ 上一致），$`0 \le \theta < 1/8`$ 及可分解模数 $`1/8 \le \theta < 3/22`$（严格开区间）；使用已证 Dirichlet GRH、已证 Dedekind ERH、经典 Hecke $`L`$ 函数理论与有限域 Weil 界；非单位类主项显式置零 | [README](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/README.md) · [纸笔手稿](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/MANUSCRIPT.md) · [PDF (32 pp)](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/paper/main.pdf) · [脚本](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/scripts/verify.py)（纸面证明 + `moark` 6 模块确定性回放） |
 
 ### 第二部分：归档中间引理 (`intermediate-lemmas/08–10`) / Part II: Consolidated Intermediate Lemmas (`intermediate-lemmas/08–10`)
 
@@ -66,7 +68,7 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 
 ## 研究背景与证明方法 / Context and proof method
 
-九项主要工具的证明思路 / Proof strategies for the nine flagship tools
+十项主要工具的证明思路 / Proof strategies for the ten flagship tools
 
 0. **整数双点基础 / Integer two-point foundation (00)**　自适应素数分带与图谱估计控制高频，再结合低频筛法和傅里叶反演得到局部极限。01–07 分别拓展函数类、尺度、数域及构型，证据范围各自独立。Adaptive prime bands and graph spectral estimates control high frequencies. Low-frequency sieving and Fourier inversion yield local limits. Papers 01–07 vary the functions, scales, number fields and configurations, each with its own evidence.
 1. **自守形式维度 (`01`)**：超越 Jiang–Lü（*IMRN* 2024）满级无 AP 的 $`L^{-1}`$ 界，借助勘误后的 Harcos 移位卷积与二维上界筛，在任意固定级/特征与移动等差数列上达到匹配下界的最优指数 $`L^{a-2+\eta}`$，并建立非 CM 形式的几乎所有移位联合 Sato–Tate × Erdős–Kac LLT。
@@ -77,19 +79,20 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 6. **高阶 Rankin–Selberg 平方权与伴随提升维度 (`06`)**：突破素数上 $`\lvert \lambda_\phi(p)\rvert^2`$ 均值为 $`1`$ 的常规相消失效，将 Hughes v1 短变量引擎完整重做至 $`M,N\ge\frac12\exp(L^{0.98})`$ 并结合低高频切换（Thorner 伴随 PNT + Khale 无零区），证明非 CM 新形式平方权对固定移位乘性测试的模型替换，直接给出双新形式固定移位渐近（覆盖 Walsh `2610.40439v2` §1.2.4）与 $`F_\phi`$-加权局部高斯律。
 7. **非线性多项式结构与联合 LLT 维度 (`07`)**：刻画非线性多槽构型 $`\{x+P_i(y)\}`$ 中“满尺度槽”与“短差槽”的精确相变（$`n^{\pm i(\log X)^2}`$ 否决一般短差槽全局替换），在互异次数族 $`\mathcal{D}`$ 与全满尺度族 $`\mathcal{F}`$ 上建立任意步权相关界、全局/局部模型替换以及全格点一致 $`(k+1)`$ 维联合 Erdős–Kac LLT。
 8. **粗糙合数与素数对 (`11`)** 用有限集命中数守恒把筛界与不可区分性假设转为素数对存在性。双侧误差控制给出 Hardy–Littlewood 归一化比值的极限，另证明奇偶偏差与不交采样的反演公式。
+9. **Fouvry–Iwaniec 素数与对角二元二次型的正幂 BV 与单底 Artin 原根 (`12`)**：以物理空间保同余直线平均算子 $`P_{qw}`$（与圆锥掩码严格交换）配等距环面 Parseval 与长/中/短三段几何，结合已证 Dirichlet GRH 与 Dedekind ERH 及任意类数理想类代表，突破 Grimmelt 的对数幂壁垒，建立全一致 $`\theta < 1/8`$；进一步通过引理 G（不完整圆锥 Weil 和 + 中格行切片 + 五方向五列行列式）与有限域圆锥算子跨模直线色散（$`\lVert K_a - J \rVert_{2\to 2} \ll p^{-1/8}`$），在固定剩余类可分解模数上推进至 $`\theta < 3/22`$；再结合射线类 Chebotarev / 平方根窗二维圆锥 Kloosterman 筛与高斯射线类坐标切换，证得单底 Artin 原根、移位与 Goldbach $`P_6`$、$`P^+(p+a) > p^{0.34367}`$、移位 Titchmarsh 双侧界及移位 Erdős–Kac / Kubilius 律。
 
 [归档引理 / Archived lemmas](intermediate-lemmas/) 将字符正交性用于矩阵重排，用 Frobenius 映射区分结式次数约定，并用留数互反化简有限域求和。The archive covers character orthogonality, Frobenius reduction of resultants and residue reciprocity in finite sums.
 
-论文工具 01–07 的文献检索日期与范围见各稿，各子目录 `README.md` 均逐项列明了具体引用版本、检索范围、已解决范围与剩余开放问题，不作绝对历史首创声明。
+论文工具 01–07 与 12 的文献检索日期与范围见各稿，各子目录 `README.md` 均逐项列明了具体引用版本、检索范围、已解决范围与剩余开放问题，不作绝对历史首创声明。
 
 ---
 
 ## 构建与核验 / Build and verification
 
 ### 程式化仓库验收门 / Programmatic repository acceptance gate
-静态验收覆盖根目录 9 项与归档 3 项，共 12 项。The static gate checks all 12 tools across both locations without running Lean or replaying numerical scripts.
+静态验收覆盖根目录 10 项与归档 3 项，共 13 项。The static gate checks all 13 tools across both locations without running Lean or replaying numerical scripts.
 
-[验收脚本](scripts/check_standard.py) 检查双语文档、Lean 源码、论文署名、PDF 页数及临时文件。00 另查工具链、依赖清单和 Python 脚本，01–07 另查手稿及日志摘要。The gate checks documentation, Lean source hygiene and paper artifacts, plus configuration and scripts for 00 and notebook size and log hashes for 01–07.
+[验收脚本](scripts/check_standard.py) 检查双语文档、Lean 源码、论文署名、PDF 页数及临时文件。00 另查工具链、依赖清单和 Python 脚本，01–07 与 12 另查手稿及日志摘要。The gate checks documentation, Lean source hygiene and paper artifacts, plus configuration and scripts for 00 and notebook size and log hashes for 01–07 and 12.
 
 ```bash
 python3 scripts/check_standard.py
@@ -98,7 +101,7 @@ python3 scripts/check_standard.py
 ### 各子目录独立复现 / Per-folder reproduction
 [00 独立复现 / Independent verification](00-all-scales-eps-elliott/#构建与核验--build-and-verification) · 28 页预印本及完整 Lean 4.36.0 形式化。编译与公理审计记录来自源提交 `c0eb4c8`。The 28-page preprint accompanies a complete Lean 4.36.0 development. Build and audit results refer to source revision `c0eb4c8`.
 
-在 01–07 的任一子目录 `0X-.../` 内均可单独复现脚本回放或重编 PDF（Python 3.13 + TeX Live `pdflatex` / `latexmk`）：
+在 01–07 与 12 的任一子目录内均可单独复现脚本回放或重编 PDF（Python 3.12/3.13 + TeX Live `pdflatex` / `latexmk`）：
 
 ```bash
 python3 -B scripts/verify.py | cmp - scripts/verify.log
@@ -106,9 +109,9 @@ python3 -B scripts/verify.py | cmp - scripts/verify.log
 ```
 
 各子目录的验证状态：
-- **纸面证明**：全部 7 篇英文论文（共 173 页 PDF）与 7 份中文纸笔推理手稿均已完成逐行审稿核对与零报错编译；
-- **确定性有限核验**：7 份 `scripts/verify.py` 均已在独立进程双回放通过 `cmp`，SHA-256 见各子目录 `README.md`；
-- **Lean 4 形式化**：08–11 已在 `moark` 完成 Lean 4.36.0 编译与公理审计，见 [11 远端复现步骤](11-rci-hardness-implies-goldbach-and-hl/#构建与核验--build-and-verification)、[10 远端复现步骤](intermediate-lemmas/10-char3-top-reciprocity-and-kloosterman-collapse/#构建与核验--build-and-verification)、[09 远端复现步骤](intermediate-lemmas/09-char3-resultant-collapse-and-cartier-vanishing/#构建与核验--build-and-verification) 和 [08 远端复现步骤](intermediate-lemmas/08-walsh-dirichlet-two-unitary-dichotomy/#构建与核验--build-and-verification)。根目录脚本只做静态检查。01–07 的 Lean 规划仍是未编译蓝图。
+- **纸面证明**：全部 8 篇英文论文（01–07 与 12，共 205 页 PDF）与 8 份中文纸笔推理手稿均已完成逐行审稿核对与零报错编译；
+- **确定性有限核验**：8 份 `scripts/verify.py` 均已在独立进程双回放通过 `cmp`，SHA-256 见各子目录 `README.md`；
+- **Lean 4 形式化**：08–11 已在 `moark` 完成 Lean 4.36.0 编译与公理审计，见 [11 远端复现步骤](11-rci-hardness-implies-goldbach-and-hl/#构建与核验--build-and-verification)、[10 远端复现步骤](intermediate-lemmas/10-char3-top-reciprocity-and-kloosterman-collapse/#构建与核验--build-and-verification)、[09 远端复现步骤](intermediate-lemmas/09-char3-resultant-collapse-and-cartier-vanishing/#构建与核验--build-and-verification) 和 [08 远端复现步骤](intermediate-lemmas/08-walsh-dirichlet-two-unitary-dichotomy/#构建与核验--build-and-verification)。根目录脚本只做静态检查。01–07 与 12 的 Lean 形式化尚未进行。
 
 ---
 
@@ -122,11 +125,12 @@ python3 -B scripts/verify.py | cmp - scripts/verify.log
 | 08–11 形式化交付 / Lean delivery | `OurGoldbachProofs` · Lean 4.36.0 · `VerifyAll.lean`（60、55、71、110 个声明 / declarations） | `2026-12-13 UTC+8` |
 | 目录重组与量级自评 / Reorganization and self-assessment | `OurGoldbachProofs` · [08–10](intermediate-lemmas/) 归档，11 保留顶层，更新验收脚本 / Archived 08–10, retained 11 at root and updated the gate | `2026-12-13 UTC+8` |
 | [00-all-scales-eps-elliott](00-all-scales-eps-elliott/) 整合 / Consolidation | OurGoldbachProofs · 引入源版本 `c0eb4c8`，重编论文并加入 P+L 验收 / Imported verified sources, rebuilt the paper and added P+L checks | `2026-12-13 14:02 UTC+8` |
+| [12-fouvry-iwaniec-bombieri-vinogradov-and-artin](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/) 交付 / Flagship delivery | OurGoldbachProofs · 新增 32 页 PDF、中文纸笔手稿、双语 README 与 `moark` 6 模块确定性回放，全仓 13/13 通过 `check_standard.py` / Added 32-page preprint, Chinese notebook, bilingual README, and 6-module deterministic `moark` replay (13/13 passing) | `2026-12-13 15:50 UTC+8` |
 
 ---
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
 - 全部新生成论文均统一署名 **OurGoldbachProofs**（`\author{OurGoldbachProofs}`），遵循 [OurGoldbachProofs/math-repository-standard](https://github.com/OurGoldbachProofs/math-repository-standard)。
-- 具体单篇 BibTeX 引用见 00–07 的各子目录 `README.md`。
+- 具体单篇 BibTeX 引用见 00–07 与 12 的各子目录 `README.md`。
 - 本仓库采用 **Apache-2.0** 许可证，详见 [`LICENSE`](LICENSE)。
