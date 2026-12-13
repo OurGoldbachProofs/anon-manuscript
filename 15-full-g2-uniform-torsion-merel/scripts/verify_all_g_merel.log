@@ -1,0 +1,47 @@
+ALL-DIMENSION (g >= 1) GENERAL MEREL UNIFORM TORSION — PURE-STDLIB REPLAY
+
+============================================================================
+SUITE 1: Exact Rational Prasad Mass Tables & Type III q^32 vs q^36 Check
+============================================================================
+  [PASS] Type II D_8 ramified: dims=[64, 64, 28, 34, 56], exps=[28, 28, 46, 43, 32] (uniform >= q^28)
+  [PASS] Type III C_8 ramified: dims=[64, 42, 36, 46, 72], exps=[36, 47, 50, 45, 32] (exact min 32; ratio/q^36 at q=2 is 68719476736/1026499280625, at q=101 < 2/101^4)
+  [PASS] Type IV ramified SU_8 exps=[0, 0, 10, 9, 4]; split div SL_(n/t): SU_16->64, SU_32->256
+  [PASS] Hyperspecial 2*e_hs < q^(r+1)/(q+1) & 2-adic square classes Q_2 (4/8), Q_2(sqrt(2)) (8/16)
+============================================================================
+SUITE 2: Hurwitz Mod-3 (disc=2) Brute-Force 0/130 Isotropic 2-Planes
+============================================================================
+  [PASS] F_3^4 lines=40 (isotropic=10), 2-planes=130 (isotropic=0), Q(sqrt(3)) norm -11 (2/11)=-1
+============================================================================
+SUITE 3: Shared-N_w Common Morita Multiplicity Lattice (eqs. (15)-(19))
+============================================================================
+  [PASS] Type I g=4 (e=2, n_D=4) p=5 ram       : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type II g=4 (n_D=2, d_0=2) p=2 div    : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type II g=4 (n_D=2, d_0=2) p=3 div    : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type II g=4 (n_D=2, d_0=2) p=5 mat    : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV Q(zeta_5) p=11 split          : exact F_p-dim = 2 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV Q(zeta_5) p=19 rel-inert      : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV Q(zeta_5) p=5 ramified        : exact F_p-dim = 2 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV g=8 p=3 div                   : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV g=8 p=5 inert                 : exact F_p-dim = 8 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV g=8 p=23 ram                  : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Type IV g=8 p=13 split                : exact F_p-dim = 4 >= 2 (cyclic IMPOSSIBLE)
+  [PASS] Positive control Q(i) p=5 (a=1..31: norm 5^a, gcd(im,5)=1) & negative control N_1 != N_2 PASS
+============================================================================
+SUITE 4: M2 Root Generation & 2-Adic (exp(log(x)/B!))^{B!} == x mod 2^24
+============================================================================
+  [PASS] M2 root generation X_ij(z)X_jk(1) == z E_ik (incl. k=-i) for q=3,5,7,11 (orth, symp, split quad)
+  [PASS] 2-adic B=3 (r0=3): (exp(log(x)/B!))^(B!) == x mod 2^24 on SO_8(Z_2) & Hurwitz Sp_2(O_H)
+  [PASS] 2-adic B=6 (r0=6): (exp(log(x)/B!))^(B!) == x mod 2^24 on SO_8(Z_2) & Hurwitz Sp_2(O_H)
+============================================================================
+SUITE 5: Type III g = 4 Q-Simple Lie Algebra so*(4)_Q Centroid (lambda^2-2)^3
+============================================================================
+  [PASS] Phi=diag(i, i+j) [disc 2, Q-simple]: dim(g)=6, dim(Centroid)=2, charpoly(T) = [1, 0, -6, 0, 12, 0, -8]
+  [PASS] Phi=diag(i, i)   [disc 1, split]: dim(g)=6, dim(Centroid)=2, charpoly(T) = [1, 0, -3, 0, 3, 0, -1]
+============================================================================
+SUITE 6: Type IV k=2 Exclusion, Zarhin Matrices, CM Weil & Grassmannians
+============================================================================
+  [PASS] Type IV k=2 exclusion, 9 realizable g=4 branches, Zarhin m in {1,2,4,9,25,49}, CM Weil & 4D HNFs [15,40,155]
+
+============================================================================
+ALL 6/6 PURE-STDLIB EXACT-ARITHMETIC SUITES PASSED 100%.
+============================================================================

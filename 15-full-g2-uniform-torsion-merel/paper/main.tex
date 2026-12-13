@@ -5,7 +5,7 @@
 \IfFileExists{rsfs10.tfm}{\usepackage{mathrsfs}}{\let\mathscr\mathcal}
 \usepackage[margin=1.25in]{geometry}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Uniform torsion on abelian surfaces and cyclic subgroups in higher dimension},pdfauthor={OurGoldbachProofs}}
+\hypersetup{pdftitle={Uniform torsion on abelian varieties in all dimensions},pdfauthor={OurGoldbachProofs}}
 \emergencystretch=1.5em
 \raggedbottom
 \numberwithin{equation}{section}
@@ -47,29 +47,34 @@
 \DeclareMathOperator{\Cl}{Cl}
 \allowdisplaybreaks
 
-\title[Uniform torsion on abelian surfaces]{Uniform torsion on abelian surfaces and
-Galois-stable cyclic subgroups in higher dimension}
+\title[Uniform torsion on abelian varieties]{Uniform torsion on abelian varieties in all dimensions and Galois-stable cyclic subgroups}
 \author{OurGoldbachProofs}
 \date{December 2026}
 \subjclass[2020]{Primary 11G10, 14K15. Secondary 11R52, 14G35, 14K02}
-\keywords{Uniform torsion, abelian surfaces, real multiplication,
-principal polarizations, quaternion ideal classes}
+\keywords{Uniform torsion, Merel conjecture, abelian varieties, Morita
+multiplicity lattice, Prasad mass formulas, principal polarizations}
 
 \begin{document}
 \begin{abstract}
-We bound the order of the rational torsion group of an abelian surface
-in terms of the degree of the ground number field. In every dimension
-at least two we also bound Galois-stable cyclic subgroups when the
-geometric endomorphism ring is $\Z$. Neither bound involves a
-polarization degree. We use strong
-Bombieri--Lang to count principally polarized varieties with full level
-over a common field. A saturated sublattice controls coincidences among
-quotients of a Zarhin product. For real multiplication we first bound
-the field discriminant by counting quaternion ideal classes with a
-prescribed narrow norm. We then measure the local conductor loss and
-use the extended Riemann hypothesis for Dedekind zeta functions to
-construct inequivalent polarizations from a line of prime-power length.
-The bounds are non-effective.
+We prove the uniform boundedness of rational torsion on abelian
+varieties of arbitrary dimension $g\ge1$ over number fields of bounded
+degree, allowing arbitrary polarization types, arbitrary endomorphism
+orders, and arbitrary reduction. We first develop the self-contained
+surface case ($g=2$) together with arbitrary-polarization
+Galois-stable cyclic subgroup bounds when $\End_{\bar K}(A)=\Z$, using
+strong Bombieri--Lang on projective Baily--Borel compactifications,
+jointly saturated Zarhin slices, quaternion Serre-tensor mass bounds,
+and the extended Riemann hypothesis for Dedekind zeta functions. In
+Section~\ref{sec:allg-overview} we upgrade the method to all
+dimensions $g\ge1$ via universal adelic Zarhin-genus mass and
+noncommutative order control (Theorems~A--D), applying order control
+simultaneously to the product $X=A\times(A/C)$ so that a common Morita
+multiplicity lattice forces $\#C\mid b(2g,d)^2$ whenever
+$n_D d_0\ge2$, closing the remaining maximal CM case by Weil bounds
+and strong induction on $g$, and giving an exact iff classification of
+uniform Galois-stable cyclic boundedness. The core all-dimension
+proof chain is formalized in Lean~4.36.0 alongside deterministic
+algebraic checks. The bounds are existential.
 \end{abstract}
 \maketitle
 
@@ -166,8 +171,10 @@ dimension. That archive supplies statements with \texttt{sorry}
 placeholders and no readable proofs. We use none of the 7 December
 announcements. We give an independent, complete derivation from the two theorems
 below. Verification here consists of mathematical proofs of the
-reductions and separate finite checks of the algebra. We claim no
-global first-announcement priority or formal verification of this paper.
+reductions, a Lean~4.36.0 formalization of the core all-dimension
+proof chain (\texttt{lean/AllGMerel/}, with six standalone Mathlib
+interfaces in \texttt{community\_tasks/}), and separate finite checks
+of the algebra. We claim no global first-announcement priority.
 
 We use two theorems of the December release. Strong Bombieri--Lang
 \cite[Theorem~C(i), \texttt{Vojta/main.tex}, lines 437--452]{Vojta}
@@ -1511,6 +1518,8 @@ All cases of the classification have been included. The expression
 records dependence on $d$ without computing the constants in
 \eqref{eq:U} or \eqref{eq:T}.
 \end{proof}
+
+\input{part_all_g_merel}
 
 \appendix
 \section{Deterministic Algebraic Stress Checks}

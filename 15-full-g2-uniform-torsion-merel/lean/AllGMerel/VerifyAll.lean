@@ -1,0 +1,46 @@
+import AllGMerel
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms prasad_single_copy_global_exponents
+#print axioms prasad_typeII_D8_table
+#print axioms prasad_typeIII_C8_table
+#print axioms prasad_typeIV_SU8_ramified_table
+#print axioms prasad_typeIV_split_div_exponents
+#print axioms prasad_typeIII_counterexample_q32_not_q36
+#print axioms prasad_hyperspecial_vs_bad_face
+#print axioms typeIV_k2_balanced_commutant_exclusion
+#print axioms albert_nD_mul_d0_eq_one_iff
+#print axioms albert_dichotomy
+#print axioms not_surjective_isAddCyclic_to_fin_zmod
+#print axioms isAddCyclic_subquotient_of_sandwich
+#print axioms shared_morita_forced_inclusion
+#print axioms cyclic_prime_pow_exp_le_two_c
+#print axioms shared_morita_cyclic_order_dvd_b_sq
+#print axioms glCard_pos
+#print axioms silverbergDeg_pos
+#print axioms level5Deg_pos
+#print axioms maximalCM_toricRank_eq_zero
+#print axioms maximalCMWeilBoundReal_mono_deg
+#print axioms maximalCM_uniform_torsion_bound
+#print axioms strong_induction_all_g_torsion
+#print axioms filtration_cyclic_order_dvd
+#print axioms alpha5_norm
+#print axioms alpha5_pow_norm
+#print axioms alpha5_pow_mod5
+#print axioms cm_gaussian_unbounded_cyclic_witness
+#print axioms cm_gaussian_unbounded_above
+#print axioms quatMat_transpose_mul_self
+#print axioms zarhin_matrix_identities
+#print axioms u3_kernel_dim_pos
+#print axioms sylow_prime_power_bound_dvd_lcm
+#print axioms exists_avoiding_level_prime
+#print axioms theorem3_m1_m2_stage1_mass_and_order_control
+#print axioms theorem1_simple_case_uniform_torsion
+#print axioms theorem1_all_g_general_merel
+#print axioms theorem1_g3_merel
+#print axioms theorem1_g4_merel
+#print axioms theorem4_exact_iff_cyclic_classification
+#print axioms theorem2_u3_direct_zarhin_slice
