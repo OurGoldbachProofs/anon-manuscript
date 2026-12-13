@@ -31,4 +31,5 @@ Require `README.md` and `lean/` (plus toolchain/Lake config & `VerifyAll.lean`, 
 - Never claim Lean 4 formal verification or `#print axioms` unless actually compiled and checked in a reproducible Lean project.
 - Treat proved theorems (Dirichlet GRH, Dedekind ERH, Weil RH, OpenAI Dec-12 `382`–`384`) as ordinary proved theorems; do not advertise avoiding them as a feature.
 - Never commit absolute local home or volume paths, `__pycache__/`, `.lake/`, or stray TeX auxiliary files.
+- Never leak development-environment details in `README.md`, `MANUSCRIPT.md`, or `paper/*.tex`: no internal hostnames, CPU/GPU/OS specs, remote-server paths, exact host-specific patch versions, or internal agent/orchestration names. Keep public docs strictly focused on reproducible standard commands and pinned Lean/Mathlib revisions.
 - Always use `\author{OurGoldbachProofs}` in `anon-manuscript` manuscripts (`\author{Anon.}` in standalone S-tier public repositories).

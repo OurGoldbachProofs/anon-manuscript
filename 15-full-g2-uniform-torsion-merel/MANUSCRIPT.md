@@ -36,7 +36,7 @@ C_a := \ker\bigl((2+i)^a : E \to E\bigr) \times \{0\} \subset A(\bar{K}).
 
 ### 0.2　七项敌对审稿修复与去重定位（审稿修复 #1–#7）
 
-本稿在进入最终封装前经历了完整的独立敌对审稿（涵盖全 256 维 / 384 维格求交与全部三类 2-分裂实二次域的 `moark` 压力测试），全部七项修复已内嵌正文：
+本稿在进入最终封装前经历了完整的独立敌对审稿（涵盖全 256 维 / 384 维格求交与全部三类 2-分裂实二次域的 确定性压力测试），全部七项修复已内嵌正文：
 
 1. **修复 #1（§7.2 Borel 对准矩阵）**：原始汇总将未对齐矩阵 $`S_\ell`$ 误述为直接落在 $`\Gamma`$。反例：$`F = \mathbb{Q}(\sqrt{2}), I = (3)^7, \pi = 2187, Q = 3^{14}, \ell = 7, b_7 = 2`$ 时，$`S_7 = \left(\begin{smallmatrix} 7 & 2 \\ 2 & 313 \end{smallmatrix}\right)`$ 满足 $`\det S_7 = 2187 \notin R^\times`$，$`(P^{-1} S_7)_{21} = 2/2187 \notin R`$，且 $`t = 937 \notin I`$ 使剪切矩阵 $`g_t \notin \Gamma`$。正确对象是先经 $`g_t = \left(\begin{smallmatrix} 1 & t \\ 0 & 1 \end{smallmatrix}\right) \in \mathrm{SL}_2(R)`$（$`\ell t \equiv -b_\ell \pmod{I}`$）合形得 $`S'_\ell = g_t^t S_\ell g_t = \left(\begin{smallmatrix} \ell & z \\ z & (\pi+z^2)/\ell \end{smallmatrix}\right)`$（$`z \in I`$），再置 **$`U_\ell = P^{-1} S'_\ell \in \Gamma`$**，给出 $`k_2`$-有理主极化 $`\mu_\ell = (\lambda_X \boxplus \lambda_{X'}) \circ U_\ell`$；同时素数计数下界 $`\gg_F Q^{1/6}/\log(2Q)`$ 限于充分大 $`Q`$（小 $`Q`$ 如 $`Q = 2`$ 时窗口为空，并入有限常数 $`T(d, F)`$）。
 2. **修复 #2（§6 局部 $`p`$-进导子深度界）**：§6.1 证得的是每个素数 $`p`$ 处的**一致 $`p`$-进导子深度界** $`v_p(f) + 1 \le S(d)`$，而非在换格前直接界住整体导子 $`f`$（逻辑反例：序列 $`f = p \to \infty`$ 处处满足 $`v_p(f) = 1 \le S(d) - 1`$）。主证明只需要当前扭点素数 $`p`$ 处的 $`v_p(f)`$。
@@ -450,7 +450,7 @@ L(M_{\mathrm{RM}})^4,\;\;
 
 ## 9　确定性代数压力测试总览
 
-[`scripts/verify.py`](scripts/verify.py) 在远程 `moark` 上通过 5 模块确定性双回放 `cmp` 校验（零时间戳、零主机名、零随机源），覆盖全部关键代数与格论节点：
+[`scripts/verify.py`](scripts/verify.py) 通过 5 模块确定性双回放 `cmp` 校验（零时间戳、零主机名、零随机源），覆盖全部关键代数与格论节点：
 
 - **Module 1（非主极化 Zarhin 切片）**：7 例 256 维（$`g=2`$）与 3 例 384 维（$`g=3`$）精确列 HNF 交格检验，涵盖合数 $`n \in \{4,6,8,10,12,15\}`$ 与 $`p \mid d_1`$ 非循环核（含 `(2,4), (4,8), (3,9), (6,12), (2,2), (5,25), (1,1), (2,4,8), (3,3,9), (2,6,12)`），全部逐元素复现 `(3.3)` 且各向同性；并验证非联合饱和 $`v' = e + 3w`$ 击穿 `(3.3)`。
 - **Module 2（命题 5 全部三类 2-分裂与精确 Eichler 质量）**：在 $`\mathbb{Q}(\sqrt{17}), \mathbb{Q}(\sqrt{65}), \mathbb{Q}(\sqrt{33})`$（$`D \equiv 1 \pmod 8`$，2 分裂且 $`\mathcal{H}`$ 在 $`\mathfrak{p}_1, \mathfrak{p}_2 \mid 2`$ 分歧，含非主 $`\mathfrak{b} = \mathfrak{p}_2`$）、$`\mathbb{Q}(\sqrt{21}), \mathbb{Q}(\sqrt{85})`$（$`D \equiv 5 \pmod 8`$，2 惰性）与 $`\mathbb{Q}(\sqrt{3}), \mathbb{Q}(\sqrt{15})`$（$`4 \mid D`$，2 分歧，含非整 $`a_{\mathrm{loc}} \in \mathcal{H}_2`$）上精确校验 16 维幺模 $`E_J`$（$`\det E_J = 1`$）及 $`Q_8`$ 极化自同构；校验 $`\mathbb{Q}(\sqrt{10})`$ 共轭理想 $`\mathfrak{b} = \bar{\mathfrak{l}}`$；并以精确广义 Bernoulli 数 $`B_{2, \chi_D}`$ 验证全部 60 个 $`D_F \le 200`$ 基本判别式的 Eichler 质量公式 `(5.7)` 与下界 $`D_F^{3/2}/(2\pi)^4`$。
@@ -531,7 +531,7 @@ Hostile audit and exact computation certified nine **Type-A counterexamples and 
 
 ### 10.4. Lean 4.36.0 形式化架构、社区任务与双回放核验 / Lean 4.36.0 Formalization, Community Tasks & Double-Replay Verification
 
-- **工具链与零信任门 / Toolchain & TCB Gate**：固定 **Lean `v4.36.0`** + Mathlib 修订版 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`；全部核心模块均在远程 **`moark`** 编译通过（0 错误、0 警告），`lean/` 下**零 `sorry`、零 `admit`、零 `native_decide`、零 `axiom`、零 `Float`**；`VerifyAll.lean` 对全部 40 条导出定理执行 `#print axioms`，全部严格落于 `[propext, Classical.choice, Quot.sound]` 之内（见 `scripts/lean_verify.log`）。 / Pinned to Lean `v4.36.0` + Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, compiled on `moark` with 0 errors and 0 warnings, zero forbidden tokens in `lean/`, and all 40 exported theorems audited strictly within `[propext, Classical.choice, Quot.sound]` (`scripts/lean_verify.log`).
+- **工具链与零信任门 / Toolchain & TCB Gate**：固定 **Lean `v4.36.0`** + Mathlib 修订版 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`；全部核心模块均编译通过（0 错误、0 警告），`lean/` 下**零 `sorry`、零 `admit`、零 `native_decide`、零 `axiom`、零 `Float`**；`VerifyAll.lean` 对全部 40 条导出定理执行 `#print axioms`，全部严格落于 `[propext, Classical.choice, Quot.sound]` 之内（见 `scripts/lean_verify.log`）。 / Pinned to Lean `v4.36.0` + Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, compiled with 0 errors and 0 warnings, zero forbidden tokens in `lean/`, and all 40 exported theorems audited strictly within `[propext, Classical.choice, Quot.sound]` (`scripts/lean_verify.log`).
 
 | 模块 / Module | 核心形式化内容 / Formalized Content |
 | --- | --- |
@@ -542,8 +542,8 @@ Hostile audit and exact computation certified nine **Type-A counterexamples and 
 | `lean/AllGMerel/CyclicClassificationAndU3.lean` | 滤链整除界、高斯整数 $`\mathbb{Z}[i]/(2+i)^a \twoheadrightarrow \mathbb{Z}/5^a\mathbb{Z}`$ 精确反例、Zarhin 矩阵恒等式 $`U^T Q U = I_8`$ 与 U3 核维数 / 双素数 $`\operatorname{lcm}`$ 闭合 / Filtration divisibility, Gaussian-integer counterexample, Zarhin matrix identities & U3 $`\operatorname{lcm}`$ closure |
 | `lean/AllGMerel/MainAssembly.lean` & `VerifyAll.lean` | 总装配导出 `theorem1_all_g_general_merel`（含 `g3`/`g4`）、`theorem2_u3_direct_zarhin_slice`、`theorem3_m1_m2_stage1_mass_and_order_control`、`theorem4_exact_iff_cyclic_classification` 与全量公理审计 / Master assembly of Theorems 1–4 and complete `#print axioms` audit |
 
-- **6 个独立社区任务（`community_tasks/`，每题 480 分基础分）**：`Task01_UniformPPAVModuliFiniteness.lean`、`Task02_UniversalAdelicZarhinMass.lean`、`Task03_PrasadLocalMassBounds.lean`、`Task04_NonCommutativeOrderControl.lean`、`Task05_MoritaExtensionLatticeDecomposition.lean`、`Task06_MaximalCMGoodReductionWeil.lean`（汇总见 `community_tasks/MANIFEST.md`），均仅 `import Mathlib`、零 `open`，且已在 `moark` 通过 Lean 4.36.0 类型检查。 / Six standalone 480-pt pure-Mathlib tasks under `community_tasks/` (see `community_tasks/MANIFEST.md`), each elaborated cleanly on `moark`.
-- **纯 Python 3 标准库确定性双回放 / Pure-Stdlib Deterministic Replay**：`scripts/verify_all_g_merel.py` 不依赖任何第三方库（仅用 `math`、`fractions`、`random`），在远程 `moark` 完成 6 大精确算术套件（Prasad 精确有理质量表与 Type III $`q^{32}`$ 比值、Hurwitz 模 3 穷举 0/130 各向同性二维平面、11 种算术情境共享 $`N_w`$ Smith 不变因子、M2 根子群生成与 2-进模 $`2^{24}`$ $`\exp(\log(x)/B!)^{B!} = x`$、Type III $`g = 4`$ $`\mathfrak{so}^*(4)_{\mathbb{Q}}`$ 形心特征多项式 $`(\lambda^2 - 2)^3`$、Type IV $`k = 2`$ 排除与 Zarhin / Weil / 4D HNF 检验）的双回放 `cmp` 一致核验。 / `scripts/verify_all_g_merel.py` uses Python 3 stdlib only and passed bit-for-bit double-replay `cmp` verification across all 6 exact-arithmetic suites on `moark`.
+- **6 个独立社区任务（`community_tasks/`，每题 480 分基础分）**：`Task01_UniformPPAVModuliFiniteness.lean`、`Task02_UniversalAdelicZarhinMass.lean`、`Task03_PrasadLocalMassBounds.lean`、`Task04_NonCommutativeOrderControl.lean`、`Task05_MoritaExtensionLatticeDecomposition.lean`、`Task06_MaximalCMGoodReductionWeil.lean`（汇总见 `community_tasks/MANIFEST.md`），均仅 `import Mathlib`、零 `open`，且已通过 Lean 4.36.0 类型检查。 / Six standalone 480-pt pure-Mathlib tasks under `community_tasks/` (see `community_tasks/MANIFEST.md`), each elaborated cleanly.
+- **纯 Python 3 标准库确定性双回放 / Pure-Stdlib Deterministic Replay**：`scripts/verify_all_g_merel.py` 不依赖任何第三方库（仅用 `math`、`fractions`、`random`），完成 6 大精确算术套件（Prasad 精确有理质量表与 Type III $`q^{32}`$ 比值、Hurwitz 模 3 穷举 0/130 各向同性二维平面、11 种算术情境共享 $`N_w`$ Smith 不变因子、M2 根子群生成与 2-进模 $`2^{24}`$ $`\exp(\log(x)/B!)^{B!} = x`$、Type III $`g = 4`$ $`\mathfrak{so}^*(4)_{\mathbb{Q}}`$ 形心特征多项式 $`(\lambda^2 - 2)^3`$、Type IV $`k = 2`$ 排除与 Zarhin / Weil / 4D HNF 检验）的双回放 `cmp` 一致核验。 / `scripts/verify_all_g_merel.py` uses Python 3 stdlib only and passed bit-for-bit double-replay `cmp` verification across all 6 exact-arithmetic suites.
 
 ```sh
 set -o pipefail

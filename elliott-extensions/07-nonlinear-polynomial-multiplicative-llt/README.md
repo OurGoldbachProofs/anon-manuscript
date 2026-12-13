@@ -64,7 +64,7 @@ L^{h/2}\Pr_V(\mathbf A=\mathbf a)=
 
 ## 构建与核验 / Build and verification
 
-在本目录运行。实测用 CPython 3.13.5 标准库、latexmk 4.88、pdfTeX 1.40.29（TeX Live 2026）。 / Run from this directory with Python assertions enabled. The local build used CPython 3.13.5, standard library only, latexmk 4.88 and pdfTeX 1.40.29 from TeX Live 2026.
+在本目录运行。使用 Python 3 标准库与标准 TeX Live（`latexmk` / `pdflatex`）。 / Run from this directory with Python assertions enabled. The local build used Python 3, standard library only, latexmk and pdfTeX from TeX Live .
 
 ~~~sh
 (cd paper && latexmk -pdf -interaction=nonstopmode main.tex)
@@ -94,7 +94,7 @@ python3 -B -c 'from pathlib import Path; import runpy; errors = runpy.run_path("
 
 | 贡献 / Contribution | 提交者与证据 / Contributor and evidence | 时间、事件与时区 / Time, event, and timezone |
 | --- | --- | --- |
-| 原始推导 / Source derivation | OurGoldbachProofs · Goldbach FactGraph, `2026-12-13-wave2-f-polynomial-progressions-multiplicative/SUMMARY.md` | 2026-12-12 17:38 UTC · source |
+| 原始推导 / Source derivation | OurGoldbachProofs · 上游推导记录 / Source derivation | 2026-12-12 17:38 UTC · source |
 | 审核与推导 / Proof audit and derivation | OurGoldbachProofs · [Notebook](MANUSCRIPT.md) · [Preprint](paper/main.pdf) | 2026-12-12 17:56 UTC · PDF build |
 | 扩充核验 / Extended checks | OurGoldbachProofs · [Script](scripts/verify.py) · [Log](scripts/verify.log) | 2026-12-12 17:57 UTC · replay |
 

@@ -44,7 +44,7 @@ $`\Lambda_W(n)=1_{(n,\prod_{p\le W}p)=1}\prod_{p\le W}(1-1/p)^{-1}`$。其中 $`
 
 ## 构建与核验 / Build and verification
 
-从本目录运行。环境为 TeX Live 2026、pdfTeX 1.40.29、latexmk 4.88、CPython 3.13.5。 / Run in this directory. Python uses only the standard library. The commands below reproduce the local build and comparison.
+从本目录运行。需要标准 TeX Live（`latexmk` / `pdflatex`）与 Python 3 标准库。 / Run in this directory. Python uses only the standard library. The commands below reproduce the build and comparison.
 
 ```sh
 (

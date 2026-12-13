@@ -42,7 +42,7 @@ C_{\mathrm{cert}} = A_*^{2/5} B_{\mathrm{cert}}^{3/5} \approx 0.881774\,C(R).
 
 ## 构建与核验 / Build and verification
 
-本目录 `scripts/verify.py` 的全部精确有理证书模块（Modules 1–4：群恒等式、15 次 Laguerre 线性求解与精确 Sturm 实根计数、$`E_6`$ 精确 $`LDL^t`$ 壳枚举、饱和度测量、区间调节子行列式与精确有理 DP）均为 **100% 纯 Python 标准库**（零 SymPy/NumPy 依赖），Module 5 内嵌可移植 C++20 源码（支持 `-fopenmp` 并行整数归约，自动回退单线程）扫描 $`p \le 2 \times 10^6`$。脚本已在远程 **`moark`**（Python 3.12.3 + `g++ -O3 -std=c++20 -fopenmp`）完成独立双回放 `cmp` 逐字节一致校验。LaTeX 预印本已在远程 **`moark`**（TeX Live 2023 `latexmk` / `pdflatex`）零报错、零溢出框编译为 21 页 PDF。 / Modules 1–4 of `scripts/verify.py` use only the Python standard library (zero SymPy/NumPy dependencies) for all exact rational certificates, while Module 5 runs a portable deterministic C++20 prime scan up to $`X = 2 \times 10^6`$. It passed independent double-replay `cmp` verification on `moark`, and the LaTeX preprint compiled cleanly on `moark` to 21 pages with zero errors or overfull boxes.
+本目录 `scripts/verify.py` 的全部精确有理证书模块（Modules 1–4：群恒等式、15 次 Laguerre 线性求解与精确 Sturm 实根计数、$`E_6`$ 精确 $`LDL^t`$ 壳枚举、饱和度测量、区间调节子行列式与精确有理 DP）均为 **100% 纯 Python 标准库**（零 SymPy/NumPy 依赖），Module 5 内嵌可移植 C++20 源码（支持 `-fopenmp` 并行整数归约，自动回退单线程）扫描 $`p \le 2 \times 10^6`$。脚本已完成独立双回放 `cmp` 逐字节一致校验。LaTeX 预印本经 `latexmk` / `pdflatex` 零报错、零溢出框编译为 21 页 PDF。 / Modules 1–4 of `scripts/verify.py` use only the Python standard library (zero SymPy/NumPy dependencies) for all exact rational certificates, while Module 5 runs a portable deterministic C++20 prime scan up to $`X = 2 \times 10^6`$. It passed independent double-replay `cmp` verification, and the LaTeX preprint compiled cleanly to 21 pages with zero errors or overfull boxes.
 
 ```sh
 (cd paper && latexmk -pdf -interaction=nonstopmode main.tex)
@@ -51,7 +51,7 @@ python3 -B scripts/verify.py | cmp - scripts/verify.log
 shasum -a 256 scripts/verify.log
 ```
 
-首次生成基准日志的命令如下（复核时请运行上方 `cmp` 比对命令）： / Command used to generate the baseline log on `moark` (use the `cmp` command above to verify against it):
+首次生成基准日志的命令如下（复核时请运行上方 `cmp` 比对命令）： / Command used to generate the baseline log (use the `cmp` command above to verify against it):
 
 ```sh
 python3 -B scripts/verify.py > scripts/verify.log
@@ -70,12 +70,12 @@ python3 -B scripts/verify.py > scripts/verify.log
 
 ## 提交与贡献 / Contributions and milestones
 
-以下记录为本稿件审稿验证、双推进升级、远程核验与成稿时间。 / The table below records the hostile-referee audit, Push A/B upgrades, remote verification, and compilation milestones of this manuscript.
+以下记录为本稿件审稿验证、双推进升级、确定性核验与成稿时间。 / The table below records the hostile-referee audit, Push A/B upgrades, deterministic verification, and compilation milestones of this manuscript.
 
 | 贡献 / Contribution | 提交者与证据 / Contributor and evidence | 时间、事件与时区 / Time, event, and timezone |
 | --- | --- | --- |
-| 敌对审稿、5 模块纯标准库证书与 $`2 \times 10^6`$ 普查 / Audit, exact certificates & prime scan | OurGoldbachProofs · [脚本](scripts/verify.py) · [日志](scripts/verify.log) | 2026-12-13 16:31 UTC+8 / 2026-12-13 08:31 UTC · `moark` 双回放 `cmp` 退出码 `0` |
-| 英文 AMS 预印本成稿与远程零警告编译 / Preprint drafting & remote compilation | OurGoldbachProofs · [TeX](paper/main.tex) · [PDF](paper/main.pdf) | 2026-12-13 UTC+8 · 21 页，0 错误 / 0 溢出框 |
+| 敌对审稿、5 模块纯标准库证书与 $`2 \times 10^6`$ 普查 / Audit, exact certificates & prime scan | OurGoldbachProofs · [脚本](scripts/verify.py) · [日志](scripts/verify.log) | 2026-12-13 16:31 UTC+8 / 2026-12-13 08:31 UTC · 双回放 `cmp` 退出码 `0` |
+| 英文 AMS 预印本成稿与零警告编译 / Preprint drafting & clean compilation | OurGoldbachProofs · [TeX](paper/main.tex) · [PDF](paper/main.pdf) | 2026-12-13 UTC+8 · 21 页，0 错误 / 0 溢出框 |
 | 中文独立纸笔推理手稿与双语总览 / Chinese notebook & bilingual README | OurGoldbachProofs · [中文手稿](MANUSCRIPT.md) · [README](README.md) | 2026-12-13 UTC+8 · 全量 GFM 数学渲染门通过 |
 
 ## 论文、引用与许可证 / Paper, citation, and license

@@ -56,7 +56,7 @@ The angular example rules out unrestricted mean-square comparison with the disk 
 
 ## 构建与核验 / Build and verification
 
-在本子目录执行。将解释器路径换成本机等价版本即可。脚本只用标准库。  
+在本子目录执行。脚本只用标准库。  
 Run from this directory. Equivalent local executable paths may be substituted. The script needs only the Python standard library.
 
 ```sh
@@ -79,9 +79,9 @@ rm scripts/replay.log
 | [verify.py](scripts/verify.py) | `26d7a0f08b367a6bcbb4f340dcc878476052af96e8e0d760eb086259f73c3c20` |
 | [verify.log](scripts/verify.log) | `1c5677a7a4f5878bc926dc0dd621628ff019f2ba50c96a60fb28d2da719c5e38` |
 
-本地工作目录起初没有 LaTeX 辅助文件。使用 TeX Live 2026、pdfTeX 1.40.29、latexmk 4.88 多轮编译，最终退出码 0，24 页，无编译错误、未定义引用或 `??`。PDF 元数据和正文均核对。用 CPython 3.13.5 生成日志，再以独立进程回放，两个进程和 `cmp` 均退出 0。整数、分数和定点区间检验见论文 §12。径向、混合积分及若干谱值为浮点诊断，跨平台末位可能不同。未做独立检出、CI、Lean 编译或公理审计，不以回放证明渐近估计。
+工作目录初始无 LaTeX 辅助文件。使用标准 TeX Live（`latexmk` / `pdflatex`）多轮编译，最终退出码 0，24 页，无编译错误、未定义引用或 `??`。PDF 元数据和正文均核对。使用 Python 3 生成日志，再以独立进程回放，两个进程和 `cmp` 均退出 0。整数、分数和定点区间检验见论文 §12。径向、混合积分及若干谱值为浮点诊断，跨平台末位可能不同。未做独立检出、CI、Lean 编译或公理审计，不以回放证明渐近估计。
 
-Local builds started without LaTeX auxiliary files and used TeX Live 2026, pdfTeX 1.40.29 and latexmk 4.88 over multiple passes. The final build exited 0 with 24 pages, zero errors, no undefined references and no `??`. PDF metadata and text were checked. Two independent CPython 3.13.5 processes produced identical logs. Both runs and `cmp` exited 0. Section 12 distinguishes integer, rational and fixed-point checks from floating-point radial, hybrid and spectral diagnostics. Last digits can vary across platforms. No independent checkout, CI, Lean build or axiom audit was performed. Numerical replay does not prove asymptotic estimates.
+Builds started without LaTeX auxiliary files and used standard TeX Live (`latexmk`/`pdflatex`) over multiple passes. The final build exited 0 with 24 pages, zero errors, no undefined references and no `??`. PDF metadata and text were checked. Two independent Python 3 processes produced identical logs. Both runs and `cmp` exited 0. Section 12 distinguishes integer, rational and fixed-point checks from floating-point radial, hybrid and spectral diagnostics. Last digits can vary across platforms. No independent checkout, CI, Lean build or axiom audit was performed. Numerical replay does not prove asymptotic estimates.
 
 ## 提交与贡献 / Contributions and milestones
 
@@ -96,7 +96,7 @@ Times refer to local execution only. The project's 2026-12-12 Gaussian two-point
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
-[论文 / Paper](paper/main.pdf) · [源码 / Source](paper/main.tex) · `\author{OurGoldbachProofs}`. OpenAI Codex 辅助推导、撰稿与数值核验。OpenAI Codex assisted with derivations, drafting and numerical checks.
+[论文 / Paper](paper/main.pdf) · [源码 / Source](paper/main.tex) · `\author{OurGoldbachProofs}`. AI 辅助推导、撰稿与数值核验。AI assisted with derivations, drafting and numerical checks.
 
 建议引用 / Suggested citation
 

@@ -95,7 +95,7 @@ r=\deg P=3M-2,\quad \deg K_\pm=2M-1,\quad
 
 ## 构建与核验 / Build and verification
 
-在远端 Linux 的工具目录运行。 / Run from this tool directory on remote Linux.
+在当前工具目录运行。 / Run from this tool directory.
 
 ```bash
 cd lean
@@ -106,7 +106,7 @@ lake env bash -ec 'for m in Elimination TopResultant VForm Residue Reciprocity K
 done'
 ```
 
-`moark` 使用 Lean 4.36.0 和 Mathlib v4.36.0 缓存（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），按上列顺序直接编译，零错误、零警告。[VerifyAll](lean/VerifyAll.lean) 覆盖 52 条定理和 19 个其他声明。 / Direct compilation on `moark` with the pinned versions and cached Mathlib above produced zero errors and warnings. The audit covers 52 theorems and 19 other declarations.
+使用 Lean 4.36.0 和 Mathlib v4.36.0 缓存（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），按上列顺序直接编译，零错误、零警告。[VerifyAll](lean/VerifyAll.lean) 覆盖 52 条定理和 19 个其他声明。 / Direct compilation with the pinned versions and cached Mathlib above produced zero errors and warnings. The audit covers 52 theorems and 19 other declarations.
 
 <details>
 <summary>逐条公理输出 / Exact #print axioms output</summary>

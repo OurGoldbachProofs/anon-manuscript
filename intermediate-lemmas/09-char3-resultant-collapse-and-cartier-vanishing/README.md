@@ -76,7 +76,7 @@ Route 2 experiments 1 and 3 provide finite samples. The collapse proof lifts coe
 
 ## 构建与核验 / Build and verification
 
-在远端 Linux 的本工具目录运行。 / Run from this directory on remote Linux.
+在当前工具目录运行。 / Run from this directory.
 
 ```bash
 cd lean
@@ -87,7 +87,7 @@ lake env bash -ec 'for m in Slots Collapse Symmetry Cartier Vanishing VerifyAll;
 done'
 ```
 
-`moark` 直接使用 Lean 4.36.0 与 Mathlib v4.36.0 缓存（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），按以上顺序编译，零警告、零错误。[VerifyAll](lean/VerifyAll.lean) 审计 41 条定理和 14 个定义或缩写。 / On `moark` direct compilation in this order used the cached versions above with zero warnings and errors. The audit covers 41 theorems and 14 definitions or abbreviations.
+使用 Lean 4.36.0 与 Mathlib v4.36.0 缓存（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），按以上顺序编译，零警告、零错误。[VerifyAll](lean/VerifyAll.lean) 审计 41 条定理和 14 个定义或缩写。 / On direct compilation in this order used the cached versions above with zero warnings and errors. The audit covers 41 theorems and 14 definitions or abbreviations.
 
 <details>
 <summary>逐条公理输出 / Exact #print axioms output</summary>

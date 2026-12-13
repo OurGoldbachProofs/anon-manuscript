@@ -46,7 +46,7 @@ python3 ../scripts/check_standard.py
 
 ## 提交与贡献 / Contributions and milestones
 
-- `2026-12-13 (UTC+8)` · `OurGoldbachProofs` 将 `01–07` 按三大数学专题收拢至 `elliott-extensions/`，保留原编号、完整 git 历史与内部交叉引用，并清除全部本机路径字面量。
+- `2026-12-13 (UTC+8)` · `OurGoldbachProofs` 将 `01–07` 按三大数学专题收拢至 `elliott-extensions/`，保留原编号、完整 git 历史与内部交叉引用，并清除全部绝对路径字面量。
 
 ## 论文、引用与许可证 / Paper, citation, and license
 

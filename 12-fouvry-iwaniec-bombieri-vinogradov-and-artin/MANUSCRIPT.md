@@ -3521,8 +3521,7 @@ $`\mathbb E(U_j-L_j)\le(2ek/(b_j+1))^{b_j+1}\le4^{-b_j-1}`$。
 复算命令如下，第二行无输出表示字节相同。
 
 ```bash
-python3 scripts/verify.py > /tmp/fi-tool12-replay.log
-cmp /tmp/fi-tool12-replay.log scripts/verify.log
+python3 -B scripts/verify.py | cmp - scripts/verify.log
 ```
 
 读表时有三个区别。算子幂迭代给有限矩阵上的估值，统一指数由 (E1) 的专化和两次开方给出。模数上限的取整与 32 点网格是有限实验参数，连续上限由第 3.8 节夹逼。C2 的实验阈值 0.3437 高于推论 3 的 0.34367，C5 的预测列及截到 200000 的乘积也只供比较。任何一列有限样本都不承担极限论证。

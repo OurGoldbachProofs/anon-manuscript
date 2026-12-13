@@ -20,7 +20,7 @@ Tool `11` amplifies missing prime pairs into an $`\Omega(1/\log H)`$ distinguish
 
 ## 构建与核验 / Build and verification
 
-远端 `moark` Lean 4.36.0 编译与 `#print axioms` 审计步骤见 [11 构建与核验](11-rci-hardness-implies-goldbach-and-hl/#构建与核验--build-and-verification)。根目录静态验收：
+Lean 4.36.0 编译与 `#print axioms` 审计步骤见 [11 构建与核验](11-rci-hardness-implies-goldbach-and-hl/#构建与核验--build-and-verification)。根目录静态验收：
 
 ```bash
 python3 ../scripts/check_standard.py

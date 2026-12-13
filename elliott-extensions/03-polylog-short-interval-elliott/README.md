@@ -39,7 +39,7 @@
 
 ## 构建与核验 / Build and verification
 
-在本目录运行，Python 3.13.5 只用标准库，TeX Live 2026 使用 pdfLaTeX、amsart 与 Latin Modern。Run from this folder with assertions enabled. The first replay preserves the supplied log.
+在本目录运行，Python 3 仅需标准库，LaTeX 使用标准 `pdflatex`、`amsart` 与 Latin Modern。Run from this folder with assertions enabled. The first replay preserves the supplied log.
 
 ~~~sh
 python3 -B scripts/verify.py | cmp - scripts/verify.log

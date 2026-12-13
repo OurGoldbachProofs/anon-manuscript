@@ -48,7 +48,7 @@ The argument combines [Leng–Sah–Sawhney, Theorem 1.2](https://arxiv.org/pdf/
 
 ## 构建与核验 / Build and verification
 
-在本子目录运行。 / Run from this directory. Tested with TeX Live 2026, pdfTeX 1.40.29, latexmk 4.88 and CPython 3.13.5. The script needs only the standard library and assertions enabled.
+在本子目录运行。 / Run from this directory. Verified with standard TeX Live (`latexmk`/`pdflatex`) and Python 3 standard library. The script needs only the standard library and assertions enabled.
 
 ~~~sh
 set -o pipefail
@@ -70,7 +70,7 @@ shasum -a 256 scripts/verify.log
 
 | 贡献 / Contribution | 提交者与证据 / Contributor and evidence | 时间、事件与时区 / Time, event, and timezone |
 | --- | --- | --- |
-| 上游纸面推导 / Source derivation | OurGoldbachProofs · Goldbach FactGraph, `2026-12-12-tool3-quantitative-us-nilsequence-multiplicative/SUMMARY.md` | 2026-12-13 00:19 UTC+8 / 2026-12-12 16:19 UTC |
+| 上游纸面推导 / Source derivation | OurGoldbachProofs · 上游推导记录 / Source derivation | 2026-12-13 00:19 UTC+8 / 2026-12-12 16:19 UTC |
 | 扩充有限检查 / Extended finite checks | OurGoldbachProofs · [Script](scripts/verify.py) and [log](scripts/verify.log) | 2026-12-13 00:36 UTC+8 / 2026-12-12 16:36 UTC |
 | 审计、补证与预印本 / Proof audit and preprint | OurGoldbachProofs · [Source](paper/main.tex) and [PDF](paper/main.pdf) | 2026-12-13 00:49 UTC+8 / 2026-12-12 16:49 UTC |
 

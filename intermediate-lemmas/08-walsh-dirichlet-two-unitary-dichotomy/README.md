@@ -53,7 +53,7 @@ For even $`k`$, moving from $`4L`$ to $`4H`$ absorbs one bit that would leave a 
 - [Shell](lean/Shell.lean) · 总定理与偶数情形 / `WD.dichotomy`, `WD.odd_cut`, `WD.even_obstruction`
 - [VerifyAll](lean/VerifyAll.lean) · 逐条审计 / per-declaration audit
 
-在远端 Linux 的本工具目录运行，首次构建需取得依赖。 / Run from the tool directory on remote Linux. A fresh build needs dependencies.
+在当前工具目录运行，首次构建需拉取依赖。 / Run from this tool directory. A fresh build fetches dependencies.
 
 ```bash
 cd lean
@@ -63,7 +63,7 @@ lake build
 lake env lean -DwarningAsError=true VerifyAll.lean
 ```
 
-`moark` 使用 Lean 4.36.0 与 Mathlib v4.36.0（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`）缓存，按上列顺序直接编译，零错误、零警告。 / On `moark`, direct compilation in the order above with cached Mathlib and warnings treated as errors passed. All 60 declarations use only the listed standard axioms.
+使用 Lean 4.36.0 与 Mathlib v4.36.0（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`）缓存，按上列顺序直接编译，零错误、零警告。 / Direct compilation in the order above with cached Mathlib and warnings treated as errors passed. All 60 declarations use only the listed standard axioms.
 
 <details>
 <summary>完整公理输出 / Exact #print axioms output</summary>

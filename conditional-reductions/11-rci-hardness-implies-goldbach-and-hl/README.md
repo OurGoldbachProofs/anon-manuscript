@@ -85,7 +85,7 @@ Wave 6A §§2–3 以最小素因子大于 $`X^{\alpha_1}`$ 的合数与最小�
 
 ## 构建与核验 / Build and verification
 
-在远端 Linux 的工具目录运行。 / Run from this tool directory on remote Linux.
+在当前工具目录运行。 / Run from this tool directory.
 
 ```bash
 cd lean
@@ -96,7 +96,7 @@ lake env bash -ec 'for m in FiniteEnsemble ConservationBridge FullHardyLittlewoo
 done'
 ```
 
-`moark` 在 `/data/lean-work/rci-tool11/` 使用 Lean 4.36.0 与 Mathlib v4.36.0 缓存（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），按上列顺序直接编译，零错误、零警告。[VerifyAll](lean/VerifyAll.lean) 审计 56 条定理、22 个定义或缩写、4 个结构及 28 个字段投影。 / Direct compilation with the pinned toolchain and cached Mathlib on `moark` produced zero errors and warnings. The 110 checks cover 56 theorems, 22 definitions or abbreviations, four structures and 28 field projections.
+使用 Lean 4.36.0 与 Mathlib v4.36.0 缓存（`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），按上列顺序直接编译，零错误、零警告。[VerifyAll](lean/VerifyAll.lean) 审计 56 条定理、22 个定义或缩写、4 个结构及 28 个字段投影。 / Direct compilation with the pinned toolchain and cached Mathlib produced zero errors and warnings. The 110 checks cover 56 theorems, 22 definitions or abbreviations, four structures and 28 field projections.
 
 <details>
 <summary>逐条公理输出 / Exact #print axioms output</summary>

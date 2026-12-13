@@ -104,17 +104,17 @@ python3 -B ../../scripts/check_standard.py
 | [scripts/verify.log](scripts/verify.log) | `c4b253e2e54cf717c4a516b5dafc032f61a4fde670608ab794620c3c81288f01` |
 | [scripts/verify.py](scripts/verify.py) | `64ffb87f54469c1e29bfaa716cc2de3ac3221d8c8c22b3d94861335339a9c4b2` |
 
-本地 CPython 3.13.5，仅用标准库，独立进程回放与原始日志逐字节一致，比较退出码为 0。TeX Live 2026、pdfTeX 1.40.29、latexmk 4.88 从无辅助文件状态运行三轮，最终 28 页，零错误，无未定义引用。核对了 PDF 全文和作者元数据，清理了辅助文件。最后一行检查整个仓库的编号目录。
+Python 3 仅使用标准库，独立进程回放与原始日志逐字节一致，比较退出码为 0。标准 TeX Live（`latexmk` / `pdflatex`）从无辅助文件状态运行三轮，最终 28 页，零错误，无未定义引用。核对了 PDF 全文和作者元数据，清理了辅助文件。最后一行检查整个仓库的编号目录。
 
-Local CPython 3.13.5 with the standard library produced a byte-identical replay in separate processes, matching the original log with comparison exit code 0. TeX Live 2026, pdfTeX 1.40.29 and latexmk 4.88 ran three passes starting without auxiliary files. The final 28 pages have zero compilation errors and no unresolved references. PDF text and author metadata were checked and auxiliary files removed. The last command checks all numbered folders in the repository.
+Python 3 with the standard library produced a byte-identical replay in separate processes, matching the original log with comparison exit code 0. Standard TeX Live (`latexmk`/`pdflatex`) ran three passes starting without auxiliary files. The final 28 pages have zero compilation errors and no unresolved references. PDF text and author metadata were checked and auxiliary files removed. The last command checks all numbered folders in the repository.
 
 论文 §12 区分整数与有理数检验、浮点诊断和渐近证明。长度 4、6 分别检查 104、2240 对闭词。有限填充集合、圆盘数据及零自由区参数余量不能验证渐近界。浮点末位可能随平台改变。未做独立检出、CI、Lean 编译或公理审计。  
 Section 12 distinguishes integer and rational checks, floating-point diagnostics and asymptotic proofs. The script checks 104 and 2240 pairs of walks of total lengths 4 and 6. Finite padding sets, disk counts and zero-free width margins cannot certify asymptotics. Floating-point last digits may vary by platform. No separate checkout, CI, Lean compilation or axiom audit was performed.
 
 ## 提交与贡献 / Contributions and milestones
 
-下表记录本地复核事件，未创建提交或发布版本。项目提供高斯二点推导和原始实验，OpenAI Codex 辅助审稿、推导、撰写及核验。  
-These are local verification events. No commit or release was created. The project supplied the Gaussian derivations and original experiments. OpenAI Codex assisted with the audit, derivations, writing and checks.
+下表记录核验事件，未创建提交或发布版本。项目提供高斯二点推导和原始实验，AI 辅助审稿、推导、撰写及核验。  
+These are verification events. No commit or release was created. The project supplied the Gaussian derivations and original experiments. AI assisted with the audit, derivations, writing and checks.
 
 | 贡献 / Contribution | 提交者与证据 / Contributor and evidence | 时间、事件与时区 / Time, event, and timezone |
 |---|---|---|

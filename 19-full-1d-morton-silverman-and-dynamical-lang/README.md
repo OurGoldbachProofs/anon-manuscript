@@ -56,13 +56,13 @@ Building on the established Effective Truncated Vojta Theorem (OpenAI, December 
 
 ## 构建与核验 / Build and verification
 
-全部重型编译与双回放核验均已在远程 **`moark`** 完成：
+全部重型编译与双回放核验均已已完成：
 - **Lean 4.36.0 (`v4.36.0`, Mathlib `fc4f59e5`)**：8 个核心模块共 1,600 行（全部 $`\le 382`$ 行），包含 **61 个定理**（38 个公开声明），**0 错误、0 警告**；`VerifyAll.lean` 对全部 **38/38 个公开定理**执行 `#print axioms`，依赖公理严格落于 `[propext, Classical.choice, Quot.sound]`；`lean/` 内禁用词（`sorry`/`admit`/`native_decide`/`axiom`/`Float`）匹配数为 **0**；6 份 `community_tasks/Task01..06.lean` 独立编译全部退出码 `0`（仅含预期 `sorry` 占位警告）。完整编译与公理日志见 [`scripts/lean_verify.log`](scripts/lean_verify.log)。
-- **LaTeX 预印本 (`amsart`)**：在 `moark` 经 `latexmk -pdf` 编译为 **23 页** PDF，**0 错误、0 警告、0 未定义引用、0 Overfull / Underfull `\hbox`**，`paper/` 仅保留 `main.tex` 与 `main.pdf`。
-- **Python 3 纯标准库双回放 (`scripts/verify.py`)**：零第三方依赖、零时间戳、零主机名、零随机源，在 `moark` 完成双回放 `cmp` 逐字节一致检验，**18/18 项全部通过（0 失败）**，日志见 [`scripts/verify.log`](scripts/verify.log)。
+- **LaTeX 预印本 (`amsart`)**：经 `latexmk -pdf` 编译为 **23 页** PDF，**0 错误、0 警告、0 未定义引用、0 Overfull / Underfull `\hbox`**，`paper/` 仅保留 `main.tex` 与 `main.pdf`。
+- **Python 3 纯标准库双回放 (`scripts/verify.py`)**：零第三方依赖、零时间戳、零主机名、零随机源，完成双回放 `cmp` 逐字节一致检验，**18/18 项全部通过（0 失败）**，日志见 [`scripts/verify.log`](scripts/verify.log)。
 
 ```sh
-# 1. Lean 4.36.0 core build & axiom audit (on Linux/moark with Lean v4.36.0)
+# 1. Lean 4.36.0 core build & axiom audit (Lean v4.36.0)
 lake build
 lake env lean lean/MortonSilverman1D/VerifyAll.lean
 
@@ -121,8 +121,8 @@ shasum -a 256 scripts/verify.log
 
 | 贡献 / Contribution | 提交者与证据 / Contributor and evidence | 时间、事件与时区 / Time, event, and timezone |
 | --- | --- | --- |
-| 核心证明、敌对审稿与纯标准库双回放 / Proof, hostile audit & stdlib replay | OurGoldbachProofs · [`scripts/verify.py`](scripts/verify.py) · [`scripts/verify.log`](scripts/verify.log) | 2026-12-13 UTC+8 · `moark` 双回放 `cmp` 退出码 `0`（18/18 PASS） |
-| 23 页 AMS 预印本远程零警告编译 / 23pp AMS preprint compilation | OurGoldbachProofs · [`paper/main.tex`](paper/main.tex) · [`paper/main.pdf`](paper/main.pdf) | 2026-12-13 UTC+8 · 23 页，0 错误 / 0 警告 / 0 溢出框 |
+| 核心证明、敌对审稿与纯标准库双回放 / Proof, hostile audit & stdlib replay | OurGoldbachProofs · [`scripts/verify.py`](scripts/verify.py) · [`scripts/verify.log`](scripts/verify.log) | 2026-12-13 UTC+8 · 双回放 `cmp` 退出码 `0`（18/18 PASS） |
+| 23 页 AMS 预印本零警告编译 / 23pp AMS preprint compilation | OurGoldbachProofs · [`paper/main.tex`](paper/main.tex) · [`paper/main.pdf`](paper/main.pdf) | 2026-12-13 UTC+8 · 23 页，0 错误 / 0 警告 / 0 溢出框 |
 | Lean 4.36.0 8 模块核心库与 6 项社区任务 / Lean 4.36.0 core & 6 community tasks | OurGoldbachProofs · [`lean/`](lean/) · [`community_tasks/`](community_tasks/) · [`scripts/lean_verify.log`](scripts/lean_verify.log) | 2026-12-13 UTC+8 · 1,600 行 / 61 定理 / 38/38 公理审计通过 / 6/6 社区任务编译通过 |
 | 中文纸笔手稿与双语 README / Chinese notebook & bilingual README | OurGoldbachProofs · [`MANUSCRIPT.md`](MANUSCRIPT.md) · [`README.md`](README.md) | 2026-12-13 UTC+8 · GFM 数学渲染全量通过 |
 

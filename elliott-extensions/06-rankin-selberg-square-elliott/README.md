@@ -46,7 +46,7 @@ $`B_0`$ 取充分大的固定常数，$`dt`$ 为概率 Haar 测度。$`d_C`$ 是
 
 ## 构建与核验 / Build and verification
 
-从本目录运行，需先具备 TeX Live 2026、pdfTeX 1.40.29、latexmk 4.88 和 CPython 3.13.5。脚本仅使用标准库。 / Run from this directory with the listed local toolchain or equivalent paths. The verification script uses only the Python standard library.
+从本目录运行，需具备标准 TeX Live（`latexmk` / `pdflatex`）与 Python 3。脚本仅使用标准库。 / Run from this directory with standard TeX Live and Python 3. The verification script uses only the Python standard library.
 
 ~~~sh
 set -eo pipefail
