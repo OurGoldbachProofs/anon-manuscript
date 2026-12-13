@@ -1,8 +1,8 @@
 # 高斯整数圆盘上的二点 Elliott 估计与全尺度局部极限 / Two-point Elliott correlations and local limits in the Gaussian integers
 
-**中文摘要。** 在 $\mathbb Z[i]$ 上，对两个模不超过一的互素积性函数，给出任意剩余类中普通圆盘二点平均的定量估计。第一函数与相容 Hecke 角色的平方距离决定节省及允许的移动位移。第二函数无距离假设。位移一、模一时，在每个充分大的实尺度上，完整素因子计数的差值和联合单点概率具有一致局部极限，误差分别为 $O(U^{-5/8})$ 和 $O(U^{-9/8})$，其中 $U=\log\log X$。另给出除数个数相等的渐近式及 Liouville、Möbius 各四个非零符号对的密度。Möbius 主项含双平方自由密度。证据为使用伴随手稿 04 的无 GRH 纸面证明与有限数值回放。未经同行评议，未做 Lean 核验。
+**中文摘要。** 在 $`\mathbb Z[i]`$ 上，对两个模不超过一的互素积性函数，给出任意剩余类中普通圆盘二点平均的定量估计。第一函数与相容 Hecke 角色的平方距离决定节省及允许的移动位移。第二函数无距离假设。位移一、模一时，在每个充分大的实尺度上，完整素因子计数的差值和联合单点概率具有一致局部极限，误差分别为 $`O(U^{-5/8})`$ 和 $`O(U^{-9/8})`$，其中 $`U=\log\log X`$。另给出除数个数相等的渐近式及 Liouville、Möbius 各四个非零符号对的密度。Möbius 主项含双平方自由密度。证据为使用伴随手稿 04 的纸面证明与有限数值回放。未经同行评议，未做 Lean 核验。
 
-**English abstract.** For two 1-bounded functions on $\mathbb Z[i]$ multiplicative on coprime arguments, we give a quantitative bound for ordinary two-point disk averages in any residue class. The squared distance of the first function from compatible Hecke characters determines the saving and the allowed moving shift. There is no distance hypothesis on the second function. At shift one and modulus one, at every sufficiently large real scale, the difference and joint atoms of the full prime factor counts have uniform local limits with errors $O(U^{-5/8})$ and $O(U^{-9/8})$, respectively, where $U=\log\log X$. We also give an asymptotic for equal divisor counts and the four nonzero sign densities for each of Liouville and Möbius. The Möbius main term includes the double squarefree density. Evidence consists of a paper proof using companion manuscript 04 without GRH and finite numerical replay. The work has not undergone peer review or Lean verification.
+**English abstract.** For two 1-bounded functions on $`\mathbb Z[i]`$ multiplicative on coprime arguments, we give a quantitative bound for ordinary two-point disk averages in any residue class. The squared distance of the first function from compatible Hecke characters determines the saving and the allowed moving shift. There is no distance hypothesis on the second function. At shift one and modulus one, at every sufficiently large real scale, the difference and joint atoms of the full prime factor counts have uniform local limits with errors $`O(U^{-5/8})`$ and $`O(U^{-9/8})`$, respectively, where $`U=\log\log X`$. We also give an asymptotic for equal divisor counts and the four nonzero sign densities for each of Liouville and Möbius. The Möbius main term includes the double squarefree density. Evidence consists of a paper proof using companion manuscript 04 and finite numerical replay. The work has not undergone peer review or Lean verification.
 
 [英文论文 / PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [中文纸笔手稿 / Derivations](MANUSCRIPT.md) · [脚本 / Checks](scripts/verify.py) · [日志 / Log](scripts/verify.log)
 
@@ -10,64 +10,64 @@
 
 ### A1　普通平均 / Ordinary averages
 
-写 $G=\mathbb Z[i]$，$Nz=|z|^2$，$P=N\mathfrak p$，$\ell=\log X$。按素理想求和，分裂素的两个理想分别计数。两个函数可以随实数 $X\ge3$ 改变，在零处延拓为零。若单位上 $f(u)=u^j$，$0\le j<4$，令 $f^\circ((z))=f(z)e^{-ij\arg z}$，恒零函数取 $j=0$。  
-Write $G=\mathbb Z[i]$, $Nz=|z|^2$, $P=N\mathfrak p$, $\ell=\log X$. Sum over prime ideals, counting both ideals over a split prime. Both functions may vary with real $X\ge3$ and are extended by zero at zero. For unit type $f(u)=u^j$, $0\le j<4$, use $f^\circ((z))=f(z)e^{-ij\arg z}$, taking $j=0$ for the zero function.
+写 $`G=\mathbb Z[i]`$，$`Nz=\lvert z\rvert^2`$，$`P=N\mathfrak p`$，$`\ell=\log X`$。按素理想求和，分裂素的两个理想分别计数。两个函数可以随实数 $`X\ge3`$ 改变，在零处延拓为零。若单位上 $`f(u)=u^j`$，$`0\le j<4`$，令 $`f^\circ((z))=f(z)e^{-ij\arg z}`$，恒零函数取 $`j=0`$。<br>
+Write $`G=\mathbb Z[i]`$, $`Nz=\lvert z\rvert^2`$, $`P=N\mathfrak p`$, $`\ell=\log X`$. Sum over prime ideals, counting both ideals over a split prime. Both functions may vary with real $`X\ge3`$ and are extended by zero at zero. For unit type $`f(u)=u^j`$, $`0\le j<4`$, use $`f^\circ((z))=f(z)e^{-ij\arg z}`$, taking $`j=0`$ for the zero function.
 
-$$
+```math
 D_f=\inf_{\chi,m,t}\sum_{P\le X}
 \frac{1-\Re(f^\circ(\mathfrak p)\overline{\chi(\varpi)}e^{-im\arg\varpi}P^{-it})}{P},
 \qquad(\varpi)=\mathfrak p .
-$$
+```
 
-$\chi$ 遍历模理想范数至 $Q$ 的有限乘法角色，在不可逆类延零。对每个单位要求 $\chi(u)u^m=1$。默认窗口与可替代的充分窗口如下。  
-Use all finite multiplicative characters of modulus norm at most $Q$, extended by zero on nonunits, with $\chi(u)u^m=1$ for every unit. The default and alternative sufficient windows are
+$`\chi`$ 遍历模理想范数至 $`Q`$ 的有限乘法角色，在不可逆类延零。对每个单位要求 $`\chi(u)u^m=1`$。默认窗口与可替代的充分窗口如下。<br>
+Use all finite multiplicative characters of modulus norm at most $`Q`$, extended by zero on nonunits, with $`\chi(u)u^m=1`$ for every unit. The default and alternative sufficient windows are
 
-$$
+```math
 \begin{gathered}
-m\in\mathbb Z,\quad |m|\le M,\qquad t\in\mathbb R,\quad |t|\le T,\\
+m\in\mathbb Z,\quad \lvert m\rvert\le M,\qquad t\in\mathbb R,\quad \lvert t\rvert\le T,\\
 Q=(\log(2X^2))^{1/125},\quad M=T=X^2,\\
 \text{or}\qquad Q\ge\ell^{4/A},\quad \min(M,T)\ge4\ell^{30/A}\sqrt X+20\ell .
 \end{gathered}
-$$
+```
 
-$$
+```math
  A=200000,\quad W=e^{1000},\quad b=\frac{1}{200000W},\quad
  \nu=b/2,\quad L=\min(\ell^{1/A},e^{D_{f_1}/40}).
-$$
+```
 
-对任意非零整理想 $\lambda$、$l=N\lambda$、$\beta\in G$ 和 $1\le N\eta\le L^{1/100}$，定义全盘归一化平均。无需剩余类互素。  
-For any nonzero integral ideal $\lambda$, $l=N\lambda$, $\beta\in G$ and $1\le N\eta\le L^{1/100}$, define the disk-normalized average. The residue class need not be reduced.
+对任意非零整理想 $`\lambda`$、$`l=N\lambda`$、$`\beta\in G`$ 和 $`1\le N\eta\le L^{1/100}`$，定义全盘归一化平均。无需剩余类互素。<br>
+For any nonzero integral ideal $`\lambda`$, $`l=N\lambda`$, $`\beta\in G`$ and $`1\le N\eta\le L^{1/100}`$, define the disk-normalized average. The residue class need not be reduced.
 
-$$
+```math
  F(X)=\frac1{\pi X}\sum_{\substack{Nz\le X\\z\equiv\beta\bmod\lambda}} f_1(z)f_2(z+\eta).
-$$
+```
 
 | 结果 / Result | 范围与假设 / Scope and assumptions | 状态与证据 / Status and evidence |
 |---|---|---|
-| $\lvert F(X)\rvert\ll L^{-b}$ | 任意 $l$ / any $l$ | 纸面证明 / Paper proof, Thm 1.1, §§2–8 |
-| $l\lvert F(X)\rvert\ll e^{-\nu D_{f_1}/40}+\ell^{-\nu/A}$ | $l\le L^{b/4}$ | Thm 1.1, Eq. (1.4) |
-| 固定位移和模数 / Fixed shift and modulus | 固定 $\eta\ne0,\lambda$ 时两式均去掉移动限制，常数可依赖二者 / Both bounds without the moving restrictions, constants may depend on the fixed pair | Thm 1.1 |
+| $`\lvert F(X)\rvert\ll L^{-b}`$ | 任意 $`l`$ / any $`l`$ | 纸面证明 / Paper proof, Thm 1.1, §§2–8 |
+| $`l\lvert F(X)\rvert\ll e^{-\nu D_{f_1}/40}+\ell^{-\nu/A}`$ | $`l\le L^{b/4}`$ | Thm 1.1, Eq. (1.4) |
+| 固定位移和模数 / Fixed shift and modulus | 固定 $`\eta\ne0,\lambda`$ 时两式均去掉移动限制，常数可依赖二者 / Both bounds without the moving restrictions, constants may depend on the fixed pair | Thm 1.1 |
 
 ### A2　完整计数与符号 / Full counts and signs
 
-均匀取 $Nz\le X$、$z(z+1)\ne0$ 的元素。两端 $F_j$ 各自在 $z+j$ 处任选理想素因子计数 $\Omega$（计重数）或 $\omega$（不计重数）。令 $\tau$ 为理想除数个数，$\lambda_L=(-1)^\Omega$，$\mu$ 为理想 Möbius 函数。下表对全部整数 $m,k_0,k_1$ 及 $s,t\in\{-1,1\}$ 一致。  
-Sample elements uniformly with $Nz\le X$ and $z(z+1)\ne0$. At each $z+j$ choose $F_j$ separately as the ideal prime count $\Omega$ with multiplicities or $\omega$ without them. Use the ideal divisor count $\tau$, $\lambda_L=(-1)^\Omega$ and ideal Möbius function $\mu$. Bounds are uniform over all integers $m,k_0,k_1$ and $s,t\in\{-1,1\}$.
+均匀取 $`Nz\le X`$、$`z(z+1)\ne0`$ 的元素。两端 $`F_j`$ 各自在 $`z+j`$ 处任选理想素因子计数 $`\Omega`$（计重数）或 $`\omega`$（不计重数）。令 $`\tau`$ 为理想除数个数，$`\lambda_L=(-1)^\Omega`$，$`\mu`$ 为理想 Möbius 函数。下表对全部整数 $`m,k_0,k_1`$ 及 $`s,t\in\{-1,1\}`$ 一致。<br>
+Sample elements uniformly with $`Nz\le X`$ and $`z(z+1)\ne0`$. At each $`z+j`$ choose $`F_j`$ separately as the ideal prime count $`\Omega`$ with multiplicities or $`\omega`$ without them. Use the ideal divisor count $`\tau`$, $`\lambda_L=(-1)^\Omega`$ and ideal Möbius function $`\mu`$. Bounds are uniform over all integers $`m,k_0,k_1`$ and $`s,t\in\{-1,1\}`$.
 
-$$
+```math
  C_{\rm sf}=\prod_{\mathfrak p}(1-2/P^2),\qquad
  \gamma=\nu\min(1/A,1/2560).
-$$
+```
 
 | 结果 / Result | 范围与假设及概率 / Scope, assumptions and probability | 状态与证据 / Status and evidence |
 |---|---|---|
-| 差值 / Difference $F_1-F_0=m$ | $e^{-m^2/(4U)}/(2\sqrt{\pi U})+O(U^{-5/8})$，等值 / equality at $m=0$ | Thm 1.2, §§9–10 |
-| 联合 / Joint $(F_0,F_1)=(k_0,k_1)$ | $\exp(-((k_0-U)^2+(k_1-U)^2)/(2U))/(2\pi U)+O(U^{-9/8})$ | Thm 1.2, Eq. (1.6) |
-| $\tau(z)=\tau(z+1)$ | $c_\tau/(2\sqrt{\pi U})+O(U^{-5/8})$, $0<c_\tau<1$ | Thm 1.2, local odd parts / 局部奇部 Eq. (11.2) |
-| Liouville $(s,t)$ | $1/4+O(\ell^{-\gamma})$ | Thm 1.2, §11 |
-| Möbius $(s,t)$ | $C_{\rm sf}/4+O(\ell^{-\gamma})$，双平方自由条件下 / given both squarefree $1/4+O(\ell^{-\gamma})$ | Thm 1.2, §11 |
+| 差值 / Difference $`F_1-F_0=m`$ | $`e^{-m^2/(4U)}/(2\sqrt{\pi U})+O(U^{-5/8})`$，等值 / equality at $`m=0`$ | Thm 1.2, §§9–10 |
+| 联合 / Joint $`(F_0,F_1)=(k_0,k_1)`$ | $`\exp(-((k_0-U)^2+(k_1-U)^2)/(2U))/(2\pi U)+O(U^{-9/8})`$ | Thm 1.2, Eq. (1.6) |
+| $`\tau(z)=\tau(z+1)`$ | $`c_\tau/(2\sqrt{\pi U})+O(U^{-5/8})`$, $`0<c_\tau<1`$ | Thm 1.2, local odd parts / 局部奇部 Eq. (11.2) |
+| Liouville $`(s,t)`$ | $`1/4+O(\ell^{-\gamma})`$ | Thm 1.2, §11 |
+| Möbius $`(s,t)`$ | $`C_{\rm sf}/4+O(\ell^{-\gamma})`$，双平方自由条件下 / given both squarefree $`1/4+O(\ell^{-\gamma})`$ | Thm 1.2, §11 |
 
-仅模 $(1+i)^2$ 的 $0,-1$ 两类就迫使一端为零。A2 不将相同中心推广到会强制高素幂的任意移动余类。  
-The two classes $0,-1$ modulo $(1+i)^2$ already force one zero. A2 makes no claim of the same centering on moving classes that can force high prime powers.
+仅模 $`(1+i)^2`$ 的 $`0,-1`$ 两类就迫使一端为零。A2 不将相同中心推广到会强制高素幂的任意移动余类。<br>
+The two classes $`0,-1`$ modulo $`(1+i)^2`$ already force one zero. A2 makes no claim of the same centering on moving classes that can force high prime powers.
 
 ## 研究背景与证明方法 / Context and proof method
 

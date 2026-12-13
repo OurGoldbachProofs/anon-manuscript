@@ -6,81 +6,82 @@
 
 ### 命中数守恒 / Conservation of hits (B1)
 
-[FiniteEnsemble](lean/FiniteEnsemble.lean) 与 [ConservationBridge](lean/ConservationBridge.lean) 取有限集 $D_1=P\sqcup C_1$ 及非空 $C_1,D_0$。对可判定测试 $A$，记 $N(S)$ 为命中数，$p(S)=N(S)/|S|$。 / Take finite sets $D_1=P\sqcup C_1$ with $C_1,D_0$ nonempty. For a decidable test $A$, let $N(S)$ count hits and $p(S)=N(S)/|S|$. Write
+[FiniteEnsemble](lean/FiniteEnsemble.lean) 与 [ConservationBridge](lean/ConservationBridge.lean) 取有限集 $`D_1=P\sqcup C_1`$ 及非空 $`C_1,D_0`$。对可判定测试 $`A`$，记 $`N(S)`$ 为命中数，$`p(S)=N(S)/\lvert S\rvert`$。 / Take finite sets $`D_1=P\sqcup C_1`$ with $`C_1,D_0`$ nonempty. For a decidable test $`A`$, let $`N(S)`$ count hits and $`p(S)=N(S)/\lvert S\rvert`$. Write
 
-$$
-d=|p(C_1)-p(D_0)|,\qquad L\le N(D_1),\qquad N(D_0)\le U,\qquad
-g=L/|C_1|-U/|D_0|.
-$$
+```math
+d=\lvert p(C_1)-p(D_0)\rvert,\qquad L\le N(D_1),\qquad N(D_0)\le U,\qquad
+g=L/\lvert C_1\rvert-U/\lvert D_0\rvert.
+```
 
-若 $N(P)=0$，则 $d\ge p(C_1)-p(D_0)\ge g$。故 $d<g$ 给出 $P$ 中的命中见证。若 $p(D_0)\le u$ 且 $d\le\varepsilon$，则 $N(P)\ge L-|C_1|(u+\varepsilon)$。加权版以命中权重与总权重代替计数，要求两分母为正且 $P$ 上权重非负。 / If $N(P)=0$, then $d\ge p(C_1)-p(D_0)\ge g$. Thus $d<g$ yields a hit in $P$. If $p(D_0)\le u$ and $d\le\varepsilon$, then $N(P)\ge L-|C_1|(u+\varepsilon)$. The weighted version uses hit mass and total mass with positive denominators and nonnegative weights on $P$.
+若 $`N(P)=0`$，则 $`d\ge p(C_1)-p(D_0)\ge g`$。故 $`d<g`$ 给出 $`P`$ 中的命中见证。若 $`p(D_0)\le u`$ 且 $`d\le\varepsilon`$，则 $`N(P)\ge L-\lvert C_1\rvert(u+\varepsilon)`$。加权版以命中权重与总权重代替计数，要求两分母为正且 $`P`$ 上权重非负。 / If $`N(P)=0`$, then $`d\ge p(C_1)-p(D_0)\ge g`$. Thus $`d<g`$ yields a hit in $`P`$. If $`p(D_0)\le u`$ and $`d\le\varepsilon`$, then $`N(P)\ge L-\lvert C_1\rvert(u+\varepsilon)`$. The weighted version uses hit mass and total mass with positive denominators and nonnegative weights on $`P`$.
 
-给定 $t>0$，下表各行**假设** $L/|C_1|\ge r_1t$、$U/|D_0|\le r_0t$（Selberg 行用权重）。Lean 用精确有理数验证 $d<ct$ 足够。 / For $t>0$ each row **assumes** $L/|C_1|\ge r_1t$ and $U/|D_0|\le r_0t$ (weighted for Selberg). Lean verifies with exact rationals that $d<ct$ suffices.
+给定 $`t>0`$，下表各行**假设** $`L/\lvert C_1\rvert\ge r_1t`$、$`U/\lvert D_0\rvert\le r_0t`$（Selberg 行用权重）。Lean 用精确有理数验证 $`d<ct`$ 足够。 / For $`t>0`$ each row **assumes** $`L/\lvert C_1\rvert\ge r_1t`$ and $`U/\lvert D_0\rvert\le r_0t`$ (weighted for Selberg). Lean verifies with exact rationals that $`d<ct`$ suffices.
 
-| Wave 6A §2.2 场景 / Regime | $r_1$ | $r_0$ | $r_1-r_0$ | $c$ |
+| Wave 6A §2.2 场景 / Regime | $`r_1`$ | $`r_0`$ | $`r_1-r_0`$ | $`c`$ |
 | --- | ---: | ---: | ---: | ---: |
-| BV $1/2$ | 1.26065 | 1.00008 | 0.26057 | 0.2605 |
-| BFI $4/7$ | 1.31908 | 1.00001 | 0.31907 | 0.3190 |
+| BV $`1/2`$ | 1.26065 | 1.00008 | 0.26057 | 0.2605 |
+| BFI $`4/7`$ | 1.31908 | 1.00001 | 0.31907 | 0.3190 |
 | Lichtman · Goldbach | 1.31530 | 1.00008 | 0.31522 | 0.3152 |
 | Pascadi · Twin | 1.34453 | 1.00001 | 0.34452 | 0.3445 |
-| Selberg · BV $1/2$ | 1.32626 | 1 | 0.32626 | 0.3262 |
+| Selberg · BV $`1/2`$ | 1.32626 | 1 | 0.32626 | 0.3262 |
 | 条件 EH 半素数 / Conditional EH semiprimes | 2 | 1 | 1 | 1 |
 
 差值直接由表内输入相减。报告的舍入值本身不能保证所需方向的界。 / Differences use the displayed inputs. Rounding in the report alone does not certify one-sided bounds.
 
-若 $C_1$ 是有限个非空不交层的非空并，则整体优势至多为最大分层优势。可按素因子个数分层。 / For a nonempty finite disjoint union of nonempty shells, the overall advantage is at most the largest shell advantage. The shells may group numbers by prime factor count.
+若 $`C_1`$ 是有限个非空不交层的非空并，则整体优势至多为最大分层优势。可按素因子个数分层。 / For a nonempty finite disjoint union of nonempty shells, the overall advantage is at most the largest shell advantage. The shells may group numbers by prime factor count.
 
 ### 素数测试 / Prime tests (B1-Uniform)
 
-对给定 $H$，若 $P$ 中元素均为小于 $H$ 的素数，测试 $m<H$ 且 $H-m$ 为素数满足 B1 的筛界和严格优势界，则存在素数 $p+q=H$。对固定 $a,b\in\mathbb N$，测试 $am+b$ 是否为素数不读取尺度或建议位。若 $X_n\to\infty$，每个 $P_n$ 只含不小于 $X_n$ 的素数，且无穷多 $n$ 同时满足 B1 的两类界，则有无限多个素数 $p$ 使 $ap+b$ 为素数。 / For a given $H$, assume all of $P$ consists of primes below $H$. B1 for the test $m<H$ with $H-m$ prime yields primes summing to $H$. For fixed natural $a,b$, testing primality of $am+b$ reads no scale or advice. If $X_n\to\infty$, every $P_n$ consists of primes at least $X_n$, and both B1 bounds hold together infinitely often, infinitely many primes $p$ have $ap+b$ prime.
+对给定 $`H`$，若 $`P`$ 中元素均为小于 $`H`$ 的素数，测试 $`m<H`$ 且 $`H-m`$ 为素数满足 B1 的筛界和严格优势界，则存在素数 $`p+q=H`$。对固定 $`a,b\in\mathbb N`$，测试 $`am+b`$ 是否为素数不读取尺度或建议位。若 $`X_n\to\infty`$，每个 $`P_n`$ 只含不小于 $`X_n`$ 的素数，且无穷多 $`n`$ 同时满足 B1 的两类界，则有无限多个素数 $`p`$ 使 $`ap+b`$ 为素数。 / For a given $`H`$, assume all of $`P`$ consists of primes below $`H`$. B1 for the test $`m<H`$ with $`H-m`$ prime yields primes summing to $`H`$. For fixed natural $`a,b`$, testing primality of $`am+b`$ reads no scale or advice. If $`X_n\to\infty`$, every $`P_n`$ consists of primes at least $`X_n`$, and both B1 bounds hold together infinitely often, infinitely many primes $`p`$ have $`ap+b`$ prime.
 
-特例为 $p+2,p+2h,2p+1$。Polignac 这里指固定偶差素数对，不要求相邻。一般 Goldbach 测试依赖 $H$。 / Special cases are twins, fixed differences $2h$ and Sophie Germain primes. The Polignac statement does not require consecutive primes. The general Goldbach test depends on $H$.
+特例为 $`p+2,p+2h,2p+1`$。Polignac 这里指固定偶差素数对，不要求相邻。一般 Goldbach 测试依赖 $`H`$。 / Special cases are twins, fixed differences $`2h`$ and Sophie Germain primes. The Polignac statement does not require consecutive primes. The general Goldbach test depends on $`H`$.
 
 ### 双侧估计与族极限 / Two-sided estimates and family limit (B1-HL)
 
-[FullHardyLittlewood](lean/FullHardyLittlewood.lean) 的 `HLTwoSidedData` 要求 $M,M_0,K>0$ 且 / requires positive $M,M_0,K$ and
+[FullHardyLittlewood](lean/FullHardyLittlewood.lean) 的 `HLTwoSidedData` 要求 $`M,M_0,K>0`$ 且 / requires positive $`M,M_0,K`$ and
 
-$$
-|D_1|=(K+1)M_0,\quad |C_1|=KM_0,\quad N(P)=\rho M,\quad t=M/M_0,
-$$
-$$
-|N(D_1)-(K+1)M|\le\varepsilon_1(K+1)M,\qquad |p(D_0)-t|\le\varepsilon_0t.
-$$
+```math
+\lvert D_1\rvert=(K+1)M_0,\quad \lvert C_1\rvert=KM_0,\quad N(P)=\rho M,\quad t=M/M_0,
+```
 
-令 / Put $e=\varepsilon_1(K+1)/K+\varepsilon_0$. Then
+```math
+\lvert N(D_1)-(K+1)M\rvert\le\varepsilon_1(K+1)M,\qquad \lvert p(D_0)-t\rvert\le\varepsilon_0t.
+```
 
-$$
-d\ge (|1-\rho|/K-e)t,\qquad |\rho-1|\le K(d/t+e).
-$$
+令 / Put $`e=\varepsilon_1(K+1)/K+\varepsilon_0`$. Then
 
-若两误差上界改为 $E_1M,E_0t$，则 $|\rho-1|\le K(d/t+E_0)+E_1$。若数据最终成立，$0<K_n\le K_{\max}$ 且 $d_n/t_n,e_n\to0$，则 $\rho_n\to1$。 / With errors bounded by $E_1M,E_0t$, the bound becomes $K(d/t+E_0)+E_1$. Eventual data with bounded positive $K_n$ and $d_n/t_n,e_n\to0$ imply $\rho_n\to1$.
+```math
+d\ge (\lvert 1-\rho\rvert/K-e)t,\qquad \lvert \rho-1\rvert\le K(d/t+e).
+```
 
-族版本共用 $A_n,M_n,M_{0,n},\rho_n$。对每个固定 $s$，假设上述数据最终成立，$d_{s,n}/t_n\to0$，$e_{s,n}\le\delta_s+r_{s,n}$ 最终成立且 $r_{s,n}\to0$。只要 $K_s>0,\delta_s\ge0,K_s\delta_s\to0$，先选 $s$ 再取 $n$ 即得 $\rho_n\to1$。将 $M_n$ 认作具体 Hardy–Littlewood 主项还需验证全部输入，包括精确基数等式。 / The family shares $A_n,M_n,M_{0,n},\rho_n$. For each fixed $s$, assume eventual data, $d_{s,n}/t_n\to0$ and eventually $e_{s,n}\le\delta_s+r_{s,n}$ with $r_{s,n}\to0$. For $K_s>0,\delta_s\ge0,K_s\delta_s\to0$, choosing $s$ before $n$ yields $\rho_n\to1$. Using a concrete Hardy–Littlewood main term for $M_n$ requires validating all inputs, including exact cardinalities.
+若两误差上界改为 $`E_1M,E_0t`$，则 $`\lvert \rho-1\rvert\le K(d/t+E_0)+E_1`$。若数据最终成立，$`0<K_n\le K_{\max}`$ 且 $`d_n/t_n,e_n\to0`$，则 $`\rho_n\to1`$。 / With errors bounded by $`E_1M,E_0t`$, the bound becomes $`K(d/t+E_0)+E_1`$. Eventual data with bounded positive $`K_n`$ and $`d_n/t_n,e_n\to0`$ imply $`\rho_n\to1`$.
+
+族版本共用 $`A_n,M_n,M_{0,n},\rho_n`$。对每个固定 $`s`$，假设上述数据最终成立，$`d_{s,n}/t_n\to0`$，$`e_{s,n}\le\delta_s+r_{s,n}`$ 最终成立且 $`r_{s,n}\to0`$。只要 $`K_s>0,\delta_s\ge0,K_s\delta_s\to0`$，先选 $`s`$ 再取 $`n`$ 即得 $`\rho_n\to1`$。将 $`M_n`$ 认作具体 Hardy–Littlewood 主项还需验证全部输入，包括精确基数等式。 / The family shares $`A_n,M_n,M_{0,n},\rho_n`$. For each fixed $`s`$, assume eventual data, $`d_{s,n}/t_n\to0`$ and eventually $`e_{s,n}\le\delta_s+r_{s,n}`$ with $`r_{s,n}\to0`$. For $`K_s>0,\delta_s\ge0,K_s\delta_s\to0`$, choosing $`s`$ before $`n`$ yields $`\rho_n\to1`$. Using a concrete Hardy–Littlewood main term for $`M_n`$ requires validating all inputs, including exact cardinalities.
 
 ### 奇偶偏差与反演 / Parity bias and inversion (B2)
 
-[NoPAdversary](lean/NoPAdversary.lean) 记总权重为 $W$，设 $W(C_1)>0$，$f|_P=-1$。 / Write $W$ for total weight and assume $W(C_1)>0$ and $f|_P=-1$. Then
+[NoPAdversary](lean/NoPAdversary.lean) 记总权重为 $`W`$，设 $`W(C_1)>0`$，$`f\vert_P=-1`$。 / Write $`W`$ for total weight and assume $`W(C_1)>0`$ and $`f\vert_P=-1`$. Then
 
-$$
+```math
 \sum_{m\in D_1}w(m)(1+f(m))\ge(1-\delta)W(D_1)
 \implies \mathbb E_{C_1,w}f\ge\frac{W(P)-\delta W(D_1)}{W(C_1)}.
-$$
+```
 
-素数占总权重四分之一或与合数等重时，下界分别为 $(1-4\delta)/3$ 和 $1-2\delta$。若对照期望绝对值至多 $\varepsilon_0$，则期望差绝对值的下界减去 $\varepsilon_0$。 / A quarter prime mass or equal prime and composite masses give floors $(1-4\delta)/3$ and $1-2\delta$. Subtract $\varepsilon_0$ for the absolute expectation gap if the control mean has magnitude at most $\varepsilon_0$.
+素数占总权重四分之一或与合数等重时，下界分别为 $`(1-4\delta)/3`$ 和 $`1-2\delta`$。若对照期望绝对值至多 $`\varepsilon_0`$，则期望差绝对值的下界减去 $`\varepsilon_0`$。 / A quarter prime mass or equal prime and composite masses give floors $`(1-4\delta)/3`$ and $`1-2\delta`$. Subtract $`\varepsilon_0`$ for the absolute expectation gap if the control mean has magnitude at most $`\varepsilon_0`$.
 
-对 $\lambda(m)=(-1)^{\Omega(m)}$，去掉素数后均值为 $(|D_1|\mathbb E_{D_1}\lambda+|P|)/|C_1|$。偶数 $\Omega$ 测试的优势恰为两个非空集合的均值差绝对值的一半。 / Removing primes gives the displayed composite mean for Liouville's function. Testing even multiplicity has advantage exactly half the absolute difference of the two nonempty ensembles' means.
+对 $`\lambda(m)=(-1)^{\Omega(m)}`$，去掉素数后均值为 $`(\lvert D_1\rvert\mathbb E_{D_1}\lambda+\lvert P\rvert)/\lvert C_1\rvert`$。偶数 $`\Omega`$ 测试的优势恰为两个非空集合的均值差绝对值的一半。 / Removing primes gives the displayed composite mean for Liouville's function. Testing even multiplicity has advantage exactly half the absolute difference of the two nonempty ensembles' means.
 
-两采样器值域不交时，任何有效原像唯一确定标签位。对均匀 `Fin N` 种子（$N>0$），验证失败时抛公平硬币，所得区分优势等于两侧平均反演成功率。 / Disjoint ranges force every valid preimage to recover the bit. With uniform seeds and a fair coin on failed verification, advantage equals average inversion success across both labels.
+两采样器值域不交时，任何有效原像唯一确定标签位。对均匀 `Fin N` 种子（$`N>0`$），验证失败时抛公平硬币，所得区分优势等于两侧平均反演成功率。 / Disjoint ranges force every valid preimage to recover the bit. With uniform seeds and a fair coin on failed verification, advantage equals average inversion success across both labels.
 
 ## 研究背景与证明方法 / Context and proof method
 
-Wave 6A §§2–3 以最小素因子大于 $X^{\alpha_1}$ 的合数与最小素因子在 $(X^{\alpha_0},X^{\alpha_{\rm mid}}]$ 的合数作比较，$0<\alpha_0<\alpha_{\rm mid}\le\alpha_1<1/2$。形式化只使用有限集合、权重和下列接口。 / Wave 6A compares rough composites against a disjoint annulus defined by the least prime factor and the cutoffs above. The proofs use finite sets, weights and the following interfaces.
+Wave 6A §§2–3 以最小素因子大于 $`X^{\alpha_1}`$ 的合数与最小素因子在 $`(X^{\alpha_0},X^{\alpha_{\rm mid}}]`$ 的合数作比较，$`0<\alpha_0<\alpha_{\rm mid}\le\alpha_1<1/2`$。形式化只使用有限集合、权重和下列接口。 / Wave 6A compares rough composites against a disjoint annulus defined by the least prime factor and the cutoffs above. The proofs use finite sets, weights and the following interfaces.
 
 - `SieveSeparation` 的命中上下界、各行归一化界和 `HLTwoSidedData` 的双侧界是解析输入。报告以 Bombieri–Vinogradov (1965)、Jurkat–Richert (1965) 线性筛、Buchstab 迭代和 Bombieri–Friedlander–Iwaniec (1986) 为背景，非对称上界引用 [Lichtman (2023), Prop. 6.6](https://arxiv.org/abs/2309.08522) 与 [Pascadi (2025), Thm. 5.4](https://arxiv.org/abs/2505.00653)。 / The typed inputs are the resulting hit, rate and two-sided bounds. The report draws on these distribution results, the linear sieve and Buchstab iteration. Deriving the inputs from the cited works remains external. Elliott–Halberstam (EH) is conditional. 这些推导尚未形式化，EH 仅为条件场景。
 - `BachKalaiSampler` 假设给定支持与精确有限采样律。`AKS` 假设素性判定正确且给定成本函数满足多项式界。Bach (1988)、Kalai (2003) 与 Agrawal–Kayal–Saxena (2004) 提供算法背景。 / The sampler assumes support and an exact finite law. The primality interface assumes correctness and a polynomial bound on a supplied cost function. Implementations, actual bit costs, rejection rates, truncation errors and cryptographic security are external. 未验证实现、真实位复杂度、拒绝率、截断误差或密码安全性。
-- 对具有 $\mathrm{UP}\cap\mathrm{coUP}$ 全语言扩展的承诺问题，`RCI ∉ P ⇒ P ≠ UP ∩ coUP`。需要可高效核验的阈值和规范分解证书。此复杂度推论、RCI 困难性和单向函数存在性均未在这里证明。 / For a promise problem with a total extension in $\mathrm{UP}\cap\mathrm{coUP}$, hardness against P would separate P from that intersection. The intended argument needs efficiently checkable cutoffs and canonical factorization certificates. This complexity implication, RCI hardness and existence of one-way functions are outside the formalization.
+- 对具有 $`\mathrm{UP}\cap\mathrm{coUP}`$ 全语言扩展的承诺问题，`RCI ∉ P ⇒ P ≠ UP ∩ coUP`。需要可高效核验的阈值和规范分解证书。此复杂度推论、RCI 困难性和单向函数存在性均未在这里证明。 / For a promise problem with a total extension in $`\mathrm{UP}\cap\mathrm{coUP}`$, hardness against P would separate P from that intersection. The intended argument needs efficiently checkable cutoffs and canonical factorization certificates. This complexity implication, RCI hardness and existence of one-way functions are outside the formalization.
 
-`sharpness_counterexample` 与 `positive_witness_nonvacuous` 在 $P=\{3\},C_1=\{9,15\},D_0=\{6,10\}$ 上分别取接受集 $\{9,6\}$ 与 $\{3,9\}$。前者 $d=g=0$ 且无素数命中，后者 $g=1/2$ 且有一次素数命中。 / The two finite tests above exhibit zero advantage at a zero gap with no prime hit, and a positive gap with one prime hit, respectively.
+`sharpness_counterexample` 与 `positive_witness_nonvacuous` 在 $`P=\{3\},C_1=\{9,15\},D_0=\{6,10\}`$ 上分别取接受集 $`\{9,6\}`$ 与 $`\{3,9\}`$。前者 $`d=g=0`$ 且无素数命中，后者 $`g=1/2`$ 且有一次素数命中。 / The two finite tests above exhibit zero advantage at a zero gap with no prime hit, and a positive gap with one prime hit, respectively.
 
 ## 构建与核验 / Build and verification
 

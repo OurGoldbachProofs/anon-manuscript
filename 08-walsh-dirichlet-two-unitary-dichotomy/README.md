@@ -2,40 +2,45 @@
 
 ## 主要结果 / Main results
 
-对每个整数 $k\ge7$，记 / For every integer $k\ge7$, put
+对每个整数 $`k\ge7`$，记 / For every integer $`k\ge7`$, put
 
-$$p=\lfloor(k-3)/2\rfloor,\quad q=\lceil(k-3)/2\rceil,\quad L=D_1=2^p,\quad H=D_2=2^q,\quad D=LH.$$
+```math
+p=\lfloor(k-3)/2\rfloor,\quad q=\lceil(k-3)/2\rceil,\quad L=D_1=2^p,\quad H=D_2=2^q,\quad D=LH.
+```
 
-$U$ 是模 $2^k$ 的顶层偶 Walsh 与本原偶 Dirichlet 字符的换基矩阵。两个自由指标均以 $L$ 为基切成高低两段，低段取 $L$ 个值。下列各式均为无条件精确恒等式。
+$`U`$ 是模 $`2^k`$ 的顶层偶 Walsh 与本原偶 Dirichlet 字符的换基矩阵。两个自由指标均以 $`L`$ 为基切成高低两段，低段取 $`L`$ 个值。下列各式均为无条件精确恒等式。
 
-$U$ changes basis between even top-shell Walsh characters and primitive even Dirichlet characters modulo $2^k$. Split each free index into a high part and a low part of size $L$. The identities below are exact and unconditional.
+$`U`$ changes basis between even top-shell Walsh characters and primitive even Dirichlet characters modulo $`2^k`$. Split each free index into a high part and a low part of size $`L`$. The identities below are exact and unconditional.
 
 | 行与列 / Rows and columns | 大小 / Shape | Lean 结论 / Result |
 |---|---|---|
-| $U$ · $(r_h,r_l)$ vs. $(m_h,m_l)$ | $D\times D$ | $U^*U=I$ · `WD.unitary` |
-| $V_1$ · $(r_h,m_h)$ vs. $(r_l,m_l)$ | $H^2\times L^2$ | $V_1^*V_1=(H/L)I$ · `WD.gram` |
-| $V_2$ · $(r_h,m_l)$ vs. $(r_l,m_h)$ | $D\times D$ | $V_2=AB$, $\operatorname{rank}A=\operatorname{rank}B=\operatorname{rank}V_2=H$ · `WD.factor`, `WD.fullA`, `WD.fullB`, `WD.exactRank` |
+| $`U`$ · $`(r_h,r_l)`$ vs. $`(m_h,m_l)`$ | $`D\times D`$ | $`U^*U=I`$ · `WD.unitary` |
+| $`V_1`$ · $`(r_h,m_h)`$ vs. $`(r_l,m_l)`$ | $`H^2\times L^2`$ | $`V_1^*V_1=(H/L)I`$ · `WD.gram` |
+| $`V_2`$ · $`(r_h,m_l)`$ vs. $`(r_l,m_h)`$ | $`D\times D`$ | $`V_2=AB`$, $`\operatorname{rank}A=\operatorname{rank}B=\operatorname{rank}V_2=H`$ · `WD.factor`, `WD.fullA`, `WD.fullB`, `WD.exactRank` |
 
-**归一化。** 奇数 $k$ 时 $V_1$ 双侧酉。偶数 $k$ 时原矩阵的 Gram 矩阵为 $2I$，$V_1/\sqrt2$ 才是等距映射。以 $k=8$ 为例，重排保留 Frobenius 范数平方 $32$，而 $I_{16}$ 的迹仅为 $16$。这里的“两种酉性”指 $U,V_1$，第三种重排 $V_2$ 秩亏。
+**归一化。** 奇数 $`k`$ 时 $`V_1`$ 双侧酉。偶数 $`k`$ 时原矩阵的 Gram 矩阵为 $`2I`$，$`V_1/\sqrt2`$ 才是等距映射。以 $`k=8`$ 为例，重排保留 Frobenius 范数平方 $`32`$，而 $`I_{16}`$ 的迹仅为 $`16`$。这里的“两种酉性”指 $`U,V_1`$，第三种重排 $`V_2`$ 秩亏。
 
-**Normalization.** For odd $k$, $V_1$ is unitary on both sides. For even $k$, its Gram matrix is $2I$ and $V_1/\sqrt2$ is an isometry. At $k=8$, reshaping preserves squared Frobenius norm $32$, while $I_{16}$ has trace $16$. The two unitary cuts for odd $k$ are $U,V_1$. The third cut $V_2$ is rank deficient, so the tensor fails any definition of 2-unitarity requiring all three cuts.
+**Normalization.** For odd $`k`$, $`V_1`$ is unitary on both sides. For even $`k`$, its Gram matrix is $`2I`$ and $`V_1/\sqrt2`$ is an isometry. At $`k=8`$, reshaping preserves squared Frobenius norm $`32`$, while $`I_{16}`$ has trace $`16`$. The two unitary cuts for odd $`k`$ are $`U,V_1`$. The third cut $`V_2`$ is rank deficient, so the tensor fails any definition of 2-unitarity requiring all three cuts.
 
 ## 研究背景与证明方法 / Context and proof method
 
-来源为 Route 1 §3.2A 和 Exp 5A（$k=7,\ldots,12$）。探针用 `reshape(L,H,L,H)`，偶数 $k$ 时与此处的 `(H,L,H,L)` 位界不同。Lean 直接以代表元 $1+4x$（$0\le x<D$）定义矩阵，使用负指数与 $1/D$。从探针的全和式约化到此定义的理由是取负同时保持两个偶字符，平移 $2^{k-1}$ 同时改变两者符号。固定首尾位后，Walsh 掩码的最高位为 1，最低位由偶校验决定。此约化解释和 Python 索引对应关系未在 Lean 中另行形式化。
+来源为 Route 1 §3.2A 和 Exp 5A（$`k=7,\ldots,12`$）。探针用 `reshape(L,H,L,H)`，偶数 $`k`$ 时与此处的 `(H,L,H,L)` 位界不同。Lean 直接以代表元 $`1+4x`$（$`0\le x<D`$）定义矩阵，使用负指数与 $`1/D`$。从探针的全和式约化到此定义的理由是取负同时保持两个偶字符，平移 $`2^{k-1}`$ 同时改变两者符号。固定首尾位后，Walsh 掩码的最高位为 1，最低位由偶校验决定。此约化解释和 Python 索引对应关系未在 Lean 中另行形式化。
 
-Route 1 §3.2A and Exp 5A sampled $k=7,\ldots,12$. The probe's `reshape(L,H,L,H)` uses a different bit boundary for even $k$ from the requested `(H,L,H,L)`. Lean defines the matrix on representatives $1+4x$ for $0\le x<D$, with negative exponent and normalization $1/D$. In the full sum, negation preserves both even characters and translation by $2^{k-1}$ flips both signs. The Walsh mask has top bit 1 and parity determines its bottom bit. This reduction and the Python indexing correspondence are explanatory, outside the Lean proof.
+Route 1 §3.2A and Exp 5A sampled $`k=7,\ldots,12`$. The probe's `reshape(L,H,L,H)` uses a different bit boundary for even $`k`$ from the requested `(H,L,H,L)`. Lean defines the matrix on representatives $`1+4x`$ for $`0\le x<D`$, with negative exponent and normalization $`1/D`$. In the full sum, negation preserves both even characters and translation by $`2^{k-1}`$ flips both signs. The Walsh mask has top bit 1 and parity determines its bottom bit. This reduction and the Python indexing correspondence are explanatory, outside the Lean proof.
 
 ### 中点线性化三步 / Three midpoint steps
 
-1. 令 $a=1+4i$，$5^H=1+4Hd$，其中 $d$ 为奇数。因 $(4H)^2\equiv0\pmod{2^k}$，有 $5^{Ht}\equiv1+4Hdt$。 / Write $a=1+4i$ and $5^H=1+4Hd$ with odd $d$. The square vanishes modulo $2^k$, so the binomial expansion stops at the linear term.
-2. 令 $u=\log_5 a$，$c=(ad)^{-1}\bmod 2L$。则 $\log_5(a+4Hy)\equiv u+Hcy\pmod{2D}$。 / Multiply by $5^u$ and use the exact order $2D$ of 5. The same lemma applies at the earlier step $4L=2^{p+2}$ by exchanging $p,q$.
-3. 令 $z=\exp(-2\pi\mathrm i/(2D))$，$m=m_l+Lm_h$。 / Splitting the frequency gives
-   $$z^{(2m+1)(u+Hcy)}=z^{(2m_l+1)u}\,(z^{2L})^{um_h}\,(z^H)^{(2m_l+1)cy}.$$
+1. 令 $`a=1+4i`$，$`5^H=1+4Hd`$，其中 $`d`$ 为奇数。因 $`(4H)^2\equiv0\pmod{2^k}`$，有 $`5^{Ht}\equiv1+4Hdt`$。 / Write $`a=1+4i`$ and $`5^H=1+4Hd`$ with odd $`d`$. The square vanishes modulo $`2^k`$, so the binomial expansion stops at the linear term.
+2. 令 $`u=\log_5 a`$，$`c=(ad)^{-1}\bmod 2L`$。则 $`\log_5(a+4Hy)\equiv u+Hcy\pmod{2D}`$。 / Multiply by $`5^u`$ and use the exact order $`2D`$ of 5. The same lemma applies at the earlier step $`4L=2^{p+2}`$ by exchanging $`p,q`$.
+3. 令 $`z=\exp(-2\pi\mathrm i/(2D))`$，$`m=m_l+Lm_h`$。 / Splitting the frequency gives
 
-偶数 $k$ 时从 $4L$ 到 $4H$ 吸收了高段的最低位，否则会留下 $(-1)^{m_h y}$。固定 $i<H$ 后第三步给出一个秩一项。高频正交给出 $B$ 满行秩。Walsh 变换后按 $c\bmod 2L$ 分组，同组满足 $4i\equiv4j\pmod{2L}$，至多四项。前四个低频的 Vandermonde 矩区分各项，故 $A$ 满列秩。对 $V_1$ 逐次求和得到上表的 Gram 系数。
+```math
+z^{(2m+1)(u+Hcy)}=z^{(2m_l+1)u}\,(z^{2L})^{um_h}\,(z^H)^{(2m_l+1)cy}.
+```
 
-For even $k$, moving from $4L$ to $4H$ absorbs one bit that would leave a factor $(-1)^{m_h y}$. Each $i<H$ gives one outer product. High-frequency orthogonality gives full row rank of $B$. After the Walsh transform, equal slopes modulo $2L$ imply $4i\equiv4j\pmod{2L}$. Each group has at most four terms, separated by Vandermonde moments at the first four low frequencies. Thus $A$ has full column rank. Successive orthogonality sums yield the stated Gram factor for $V_1$.
+偶数 $`k`$ 时从 $`4L`$ 到 $`4H`$ 吸收了高段的最低位，否则会留下 $`(-1)^{m_h y}`$。固定 $`i<H`$ 后第三步给出一个秩一项。高频正交给出 $`B`$ 满行秩。Walsh 变换后按 $`c\bmod 2L`$ 分组，同组满足 $`4i\equiv4j\pmod{2L}`$，至多四项。前四个低频的 Vandermonde 矩区分各项，故 $`A`$ 满列秩。对 $`V_1`$ 逐次求和得到上表的 Gram 系数。
+
+For even $`k`$, moving from $`4L`$ to $`4H`$ absorbs one bit that would leave a factor $`(-1)^{m_h y}`$. Each $`i<H`$ gives one outer product. High-frequency orthogonality gives full row rank of $`B`$. After the Walsh transform, equal slopes modulo $`2L`$ imply $`4i\equiv4j\pmod{2L}`$. Each group has at most four terms, separated by Vandermonde moments at the first four low frequencies. Thus $`A`$ has full column rank. Successive orthogonality sums yield the stated Gram factor for $`V_1`$.
 
 本工具属于 `walsh-dirichlet-uncertainty` 的二进调和分析，不突破 Goldbach 奇偶障碍。 / This structural result in 2-adic harmonic analysis for `walsh-dirichlet-uncertainty` does not break the Goldbach parity barrier.
 
