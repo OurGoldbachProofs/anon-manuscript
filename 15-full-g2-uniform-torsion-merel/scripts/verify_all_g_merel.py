@@ -477,6 +477,22 @@ def run_suite_3():
             return 2, [[p, 0], [0, p]]
         if (t, f, e) == (1, 1, 2):
             return 2, [[0, p], [1, 0]]
+        if (t, f, e) == (1, 1, 4):
+            if p == 5:
+                # Exact companion matrix for pi = zeta_5 - 1 in Z_5[zeta_5],
+                # minimal polynomial Phi_5(1 + x) = x^4 + 5x^3 + 10x^2 + 10x + 5.
+                return 4, [
+                    [0, 0, 0, -5],
+                    [1, 0, 0, -10],
+                    [0, 1, 0, -10],
+                    [0, 0, 1, -5],
+                ]
+            return 4, [
+                [0, 0, 0, p],
+                [1, 0, 0, 0],
+                [0, 1, 0, 0],
+                [0, 0, 1, 0],
+            ]
         if (t, f, e) == (2, 1, 1):
             R_Pi = [
                 [0, 0, p, 0],
@@ -506,7 +522,7 @@ def run_suite_3():
         ("Type II g=4 (n_D=2, d_0=2) p=5 mat", 5, 2, 2, 1, 1, 1),
         ("Type IV Q(zeta_5) p=11 split", 11, 2, 1, 1, 1, 1),
         ("Type IV Q(zeta_5) p=19 rel-inert", 19, 2, 1, 1, 2, 1),
-        ("Type IV Q(zeta_5) p=5 ramified", 5, 2, 1, 1, 1, 2),
+        ("Type IV Q(zeta_5) p=5 ramified", 5, 2, 1, 1, 1, 4),
         ("Type IV g=8 p=3 div", 3, 2, 1, 2, 1, 1),
         ("Type IV g=8 p=5 inert", 5, 2, 2, 1, 2, 1),
         ("Type IV g=8 p=23 ram", 23, 2, 2, 1, 1, 2),
