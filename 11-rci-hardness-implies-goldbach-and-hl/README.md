@@ -2,7 +2,7 @@
 
 ## 主要结果 / Main results
 
-**条件归约，无 GRH。** Lean 证明从给定筛界和特定测试的区分优势界推出素数对结论。粗糙合数不可区分性（RCI）与实际筛界仍需外部证明。 / **Conditional reductions, no GRH.** Lean derives prime-pair conclusions from supplied sieve bounds and advantage bounds for specific tests. Rough-composite indistinguishability (RCI) and the concrete sieve estimates remain external obligations.
+**条件归约。** Lean 证明从给定筛界和特定测试的区分优势界推出素数对结论。粗糙合数不可区分性（RCI）与实际筛界作为显式类型假设输入。 / **Conditional reductions.** Lean derives prime-pair conclusions from supplied sieve bounds and advantage bounds for specific tests. Rough-composite indistinguishability (RCI) and the concrete sieve estimates are supplied as explicit typed hypotheses.
 
 ### 命中数守恒 / Conservation of hits (B1)
 
