@@ -1,0 +1,1500 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[margin=1.25in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Uniform Boundedness of Small Canonical-Height Points and Preperiodic
+Points on the Projective Line},pdfauthor={OurGoldbachProofs}}
+\emergencystretch=1.5em
+\raggedbottom
+\allowdisplaybreaks
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheorem*{one}{Theorem 1}
+\newtheorem*{two}{Lemma 2}
+\newtheorem*{three}{Lemma 3}
+\newtheorem*{four}{Lemma 4}
+\newtheorem*{five}{Lemma 5}
+\newtheorem*{six}{Lemma 6}
+\newtheorem*{hodge}{Proposition 6a}
+\newtheorem*{seven}{Proposition 7}
+\newtheorem*{eight}{Theorem 8}
+\newtheorem*{nine}{Corollary 9}
+\newtheorem*{ten}{Proposition 10}
+\newtheorem*{eleven}{Theorem 11}
+\newtheorem*{auxiliary}{Lemma}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\title[Uniform small-point bounds on the projective line]{Uniform Boundedness of Small
+Canonical-Height Points and Preperiodic Points on the Projective Line}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\subjclass[2020]{Primary 37P35, 37P30. Secondary 11G50, 14G05, 14H10}
+\keywords{Canonical height, preperiodic points, uniform boundedness, truncated counting
+functions, stable marked curves, dynatomic curves}
+
+\begin{document}
+\begin{abstract}
+Let $f$ be a rational map of degree $d\ge2$ over a number field of degree at most $D$.
+We give a computable bound depending only on $d,D$ for the number of rational points whose
+canonical height is at most a fixed positive multiple of one plus the least coefficient height
+in a rational frame. This proves the Morton--Silverman conjecture on the projective line and
+gives a uniform dynamical Lang inequality, including for twists.
+We combine Baker's iteration determinant with interpolation in every three-point frame. A
+single application of the effective truncated Vojta inequality to a product counts each prime
+once across many cross ratios.
+We also determine the order of the geometric slope for stable marked lines, give bounds for
+endomorphisms preserving towers of projections, and obtain a finite algorithm for listing all
+pairs $(c,z)$ of joint degree at most $D$ for which $z$ has period at least $2D+2$ under
+$x\mapsto x^2+c$.
+\end{abstract}
+\maketitle
+
+\section{Introduction and main results}
+A finite orbit furnishes many pairs of points, but their reductions need not be distinct even
+at primes of good reduction. We will control the average cost of these coincidences. The main
+difficulty is to retain this control while choosing many coordinates of large height outside a
+prescribed algebraic subset. We use the freedom to choose marks anywhere in a set of small
+points and its first image.
+
+All fields below are number fields unless otherwise specified. Write
+$\operatorname{PrePer}(f,K)$ for the points of $\mathbb P^1(K)$ with finite forward orbit. The
+remaining points are wandering. We use the canonical height
+$\widehat h_f(P)=\lim_{j\to\infty}d^{-j}h(f^j(P))$.
+
+Heights are absolute and logarithmic. For a coprime homogeneous lift $F=(F_0,F_1)$ of degree
+$d$, put $h(f)=h([F_0:F_1])$ on the projective coefficient space $\mathbb P^{2d+1}$.
+Put
+\[
+ H_K(f)=1+\min_{\gamma\in{\rm PGL}_2(K)}h(\gamma f\gamma^{-1}).
+ \tag{1}
+\]
+The minimum exists by Northcott, since the search can be restricted to height at most $h(f)$.
+Computing the bounds below does not require finding a minimizer. The distinction between this
+quantity and a geometric moduli height is intentional.
+
+\begin{one}[Small points, Morton--Silverman and dynamical Lang]
+For integers $d\ge2,D\ge1$ there are computable $a>0$ and $B\ge1$, depending only on $d,D$,
+with the following property. For \emph{every} $[K:\mathbb Q]\le D$ and \emph{every} degree-$d$
+morphism $f:\mathbb P^1_K\to\mathbb P^1_K$,
+\[
+ \#\{P\in\mathbb P^1(K):\widehat h_f(P)\le a H_K(f)\}\le B.
+ \tag{2}
+\]
+In particular
+\[
+ \#\operatorname{PrePer}(f,K)\le B,\qquad
+ \widehat h_f(P)>a d^{-B} H_K(f)\quad(P\text{ wandering in }\mathbb P^1(K)).
+ \tag{3}
+\]
+For any fixed projective presentation of the usual moduli height, the last bound implies
+$\widehat h_f(P)\ge c(d,D)\max\{1,h_{\mathcal M_d}([f])\}$, with that presentation understood.
+Neither the polynomial hypothesis nor a critical portrait is required.
+\end{one}
+
+The first conclusion in (3) is the dimension-one case of the 1994 uniform boundedness
+conjecture of Morton and Silverman \cite{MS}. The second is a field-uniform dynamical Lang
+bound. Taking a minimum over rational frames retains arithmetic information about the twist. A
+large height in a single chosen presentation would give a false statement, as the translations
+in \S5.1 show.
+
+ Lemma~3 bounds the cost of the generated field. Lemma~4 bounds the average good-prime cost of
+a pair, with no division by a possibly vanishing local height. Lemma~5 forces many large
+coordinates even after the anchors have been chosen. Lemma~6 retains them while avoiding a
+prescribed algebraic exception. Section~4.1 finishes the proof. Sections~5--8 examine changes
+of coordinates, stable marked curves and applications. In particular the Hodge-theoretic
+estimate in \S6.2 is unnecessary for Theorems 1 and 11.
+
+\subsection{The arithmetic input}
+
+We use OpenAI's effective truncated Vojta inequality (release 383) \cite[Theorem~A]{V} over
+$\mathbb Q$. Fix a smooth proper integral variety $X$, a reduced divisor $T$ with geometric
+normal crossings (possibly empty), a big line bundle $A$, a finite set of excluded places
+containing infinity, and a proper model away from these places with a closed subscheme of
+generic support $T$. Fix height presentations for $K_X+T$ and $A$. For projective $X$ these
+are differences of globally generated bundles with specified generating lists, evaluated by
+differences of projective heights. In the proper case one supplies these data on a projective
+birational model and a lifted affine chart in the isomorphism locus away from
+$T$.
+Given an integer $D\ge1$ and rational $\epsilon>0$, the theorem computes a proper closed
+$\mathbb Q$-subset $Z$ containing $T$ and a positive integer $C$ such that for $F=\mathbb
+Q(x)$, $[F:\mathbb Q]\le D$ and $x\in(X\setminus Z)(\overline{\mathbb
+Q})$,
+\[
+ h_{K_X+T}(x)\le d(F)+N_F^{(1)}(T,x)+\epsilon h_A(x)+C,\quad
+ d(F)=\frac{\log|\operatorname{Disc}F|}{[F:\mathbb Q]}.
+ \tag{4}
+\]
+The count $N_F^{(1)}$ runs over finite primes outside the exclusions at which the reduction of
+$x$ meets the model of $T$. It gives each such $v$ weight $\ell_v=\log\#\kappa(v)/[F:\mathbb
+Q]$ at most once for the whole support. We use the standard integral models and can enlarge
+the right side by restoring excluded primes.
+
+For any number field $E\supset F$ one may replace $d(F)+N_F^{(1)}$ by $d(E)+N_E^{(1)}$. In
+fact, over a prime of contact the loss in the count after extension
+is
+\[
+ [E:\mathbb Q]^{-1}\sum_{w\mid v}(e_{w/v}-1)\log\#\kappa(w).
+\]
+Indeed contact persists at every $w$ above $v$, and $\sum_{w\mid v}e_{w/v}[\kappa(w):\kappa(v)]=[E:F]$.
+Writing $\mathfrak D_{E/F}$ for the relative different, discriminant transitivity
+gives
+\[
+ d(E)-d(F)=\frac{1}{[E:\mathbb Q]}
+ \sum_{w\nmid\infty}\operatorname{ord}_w(\mathfrak D_{E/F})\log\#\kappa(w).
+\]
+The different exponent is at least $e_{w/v}-1$, so this covers the total loss. Replacing just
+the count by a count in a ramified extension can give the wrong direction.
+
+Take
+\[
+ X=(\mathbb P^1)^m,\quad T=\bigcup_i\operatorname{pr}_i^{-1}\{0,1,\infty\},
+ \qquad A=K_X+T=\mathcal O(1,\ldots,1).
+\]
+Use the Segre height on both sides. At each place the maximum absolute value of the Segre
+monomials equals the product of the individual sup norms. The resulting height is exactly the
+sum of the $m$ heights. Here and below an equality of line bundles means an isomorphism. With
+$\epsilon=1/2$, (4) gives, outside one computable proper closed set
+$Z_m$,
+\[
+ \frac12\sum_{i=1}^m h(t_i)\le d(E)+
+ \sum_{\substack{w\ {\rm finite\ in}\ E\\
+    \exists i:\ \bar t_i\in\{0,1,\infty\}}}\ell_w+C_m .
+ \tag{5}
+\]
+In expressions over $E$, $\ell_w$ has denominator $[E:\mathbb Q]$. The constant, the
+exceptional equations and $m$ will all be fixed before the point set is required to be large.
+No bound on their growth in $m$ is used.
+
+\subsection{Relation to earlier work}
+Looper \cite[Theorems 1.2--1.4 and Conjecture 2.1]{Lo} deduces uniform boundedness and a
+critical-height gap for polynomials over a fixed number field from a higher-sum conjecture.
+For $z^d+c$, $d\ge5$, her gap theorem uses three-term abc. The higher-sum formulation allows
+the exceptional set and constant to depend on the field. On the zero-sum hyperplane $\mathbb
+P^{n-2}$ the $n$ coordinate cuts give log canonical class $\mathcal O(1)$ for every $n$. A
+fixed-field specialization can absorb the discriminant in its constant. This alone gives no
+estimate uniform in the degree cap.
+
+Benedetto \cite{Be} treats polynomials with a bounded number of bad places. Canci and Paladino
+\cite{CP} and Troncoso \cite{Tr} give good-reduction bounds for rational maps. With $s$
+counting bad places including the archimedean ones, Yap \cite{Ya} obtains a small-point
+threshold proportional to $h_{\operatorname{rat}_d}/s$ and a count of order $s\log s$. Here
+the threshold uses the least rational coefficient height and the count is independent of
+$s$.
+
+Ji and Xie \cite{JX} study genus and gonality in families, with applications to iterated
+preimages and geometric uniformity. DeMarco and Mavraki \cite{DM} study dynamical relations
+among maps and their points. Our count concerns one arbitrary map over a varying number field.
+For the quadratic family, Doyle and Poonen \cite{DP} supply the geometry of the portrait
+curves, and Flynn, Poonen and Schaefer \cite{FPS} treat rational five-cycles. Section~8
+combines these inputs with a stopping bound uniform in the parameter.
+
+Two distinctions about effectivity will matter. A moving-form estimate with main coefficient
+$r-2-\eta$ and error $C_{D,r,\eta}(1+h(F)+d(K))$ cannot be amplified by division by $r$
+without estimates for both the constant and the form. Also, the geometric-open inequality of
+\cite[Theorem~B]{V} uses a slope measured on subvarieties. In (5) we instead keep the full
+ambient inequality and arrange avoidance of its exceptional set.
+
+\section{Three ways a proposed amplification can fail}
+
+\par\smallskip\noindent\textbf{A1. An unnecessary ground field.} For $z^2$ and the marks
+$0,1,\infty$ one may take $K=\mathbb Q(\sqrt p)$ for arbitrary odd primes $p$. The map and
+marks have bounded height, whereas $d(K)$ tends to infinity. Even for a field generated by the
+data, linear growth in coefficient height is real. The map $z^2+\sqrt p$ and $\infty$ generate
+this same field, with $h(f)=\tfrac12\log p$ and $d(K)=\tfrac12\log p+O(1)$. One cannot declare
+the discriminant negligible from generation alone.
+
+For the next example recall the slope of \cite[Theorem~B]{V}. Let $E(X,T)$ be the union of $T$
+and the positive-dimensional geometric subvarieties meeting its complement which fail to be of
+log general type. On a log resolution $g:V\to Y\subset X$ write $\Delta=(g^{-1}T)_{\rm red}$.
+Log general type means bigness of $K_V+\Delta$. For an ample $H$ put
+\[
+ \tau(X,T;H)=\inf_{Y,g}\sup\{t\ge0: K_V+\Delta-tg^*H
+                      \text{ is pseudoeffective}\},
+\]
+where $Y$ has positive dimension and meets $X\setminus E(X,T)$. We use the closed cone
+generated by effective numerical classes.
+\par\smallskip\noindent\textbf{A2. A repeated coordinate.} On the diagonal
+$t\mapsto(t,\ldots,t)$ in (5), the reduced boundary has degree three, the log canonical degree
+is one and the Segre degree is $m$. Indeed for $t=2^j$ the count over $\mathbb Q$ is at most
+$\log 2+\log(2^j-1)$. For $m>2$ the displayed inequality fails there for all large $j$.
+Descent cannot preserve the ambient slope. More generally for $H=\mathcal O(b_1,\ldots,b_m)$,
+all $b_i>0$, the \emph{exact} Theorem B threshold on this pair is
+\[
+ \tau(X,T;H)=1/\textstyle\sum_i b_i .
+ \tag{6}
+\]
+On a log resolution of any positive-dimensional $Y$ meeting the open, each nonconstant
+coordinate can be completed by other coordinates to a transcendence basis of the function
+field up to finite extension. Pulling back a top logarithmic differential from this product
+gives a nonzero determinant map of log canonical bundles. Thus $K_V+\Delta$ dominates each
+nonconstant coordinate class separately, since the other classes are globally generated.
+Constant classes are trivial and one such generically finite projection proves bigness. Taking
+the weighted average proves the lower bound. The diagonal realizes equality. This also proves
+that the geometric exceptional locus is precisely $T$.
+
+\par\smallskip\noindent\textbf{A3. One productive prime counted in every copy.} Adding $m$
+scalar three-mark inequalities charges a common prime $m$ times and charges $d(E)$ $m$ times.
+For the diagonal this is exactly the loss in (6). The independent construction must use the
+union test in (5). The tuple will supply a lower bound for the sum of heights even when no
+single cross ratio is known to suffice.
+
+\section{Arithmetic estimates in one rational frame}
+
+Use absolute values extending the standard ones on $\mathbb Q$, weights $n_v=[E_v:\mathbb
+Q_v]/[E:\mathbb Q]$ (the place below $v$ is implicit), and sup norms. Then
+$-n_v\log|\pi_v|_v=\ell_v$ for a uniformizer. Conjugate by a minimizer in (1), transport all
+points by the same map, and henceforth write $H=1+h(f)=H_K(f)$. Conjugacy respects the
+canonical height because a fixed fractional linear transformation changes Weil height by
+$O_\gamma(1)$, which disappears on division by $d^j$.
+
+\begin{two}[Height difference and bad reduction]
+There are computable constants $A_d,R_d$ such that
+\[
+ |h(P)-\widehat h_f(P)|\le A_d H,\qquad
+ \sum_{v\in S_f}\ell_v\le R_d H ,
+ \tag{7}
+\]
+where $S_f$ consists of the finite primes of bad reduction in the chosen coordinates over any
+field of definition.
+\end{two}
+
+\begin{proof}
+The triangle inequality gives $h(f(P))\le d h(P)+h(f)+\log(d+1)$. The Sylvester map
+$(U,V)\mapsto UF_0+VF_1$ on binary forms of degree $d-1$ has determinant
+$\pm\operatorname{Res}F$. Its adjugate gives identities for $\operatorname{Res}(F)X^{2d-1}$
+and $\operatorname{Res}(F)Y^{2d-1}$ with cofactors of coefficient degree $2d-1$. Thus, for
+$P=[u]$,
+\[
+ |\operatorname{Res}F|_v\|u\|_v^{2d-1}
+ \le ((2d)!)^{\mathbf1_{v\mid\infty}}\|F\|_v^{2d-1}
+       \|u\|_v^{d-1}\|F(u)\|_v .
+\]
+Sum the logs and apply the product formula. This gives $dh(P)-h(f(P))\le
+(2d-1)h(f)+\log((2d)!)$. Telescoping proves existence of $\widehat h_f(P)=\lim_j
+d^{-j}h(f^j(P))$, its functional equation and (7), for example with
+$A_d=(2d+\log((2d)!))/(d-1)$. For a locally primitive lift the resultant has valuation at
+least one precisely at bad reduction. Consequently
+\[
+ \sum_{v\in S_f}\ell_v
+ \le \sum_{v\nmid\infty} n_v\log\frac{\|F\|_v^{2d}}{|\operatorname{Res}F|_v}
+ \le 2d h(f)+\log((2d)!).
+\]
+Take $R_d=2d+\log((2d)!)$. All transcendental upper bounds on constants can be replaced
+throughout by rational upper bounds.
+\end{proof}
+
+\begin{three}[Discriminant independent of the number of generators]
+Suppose a subfield $E\subset K$ is generated by any finite list of elements of height at most
+$bH$ with $b\ge1$. Then $d(E)\le C(D,b)H$, independently of the length of the
+list.
+\end{three}
+
+\begin{proof}
+Adjoin a generator only for a strict field increase. At most $D$ suffice. Each pair of
+distinct embeddings of $E$ forbids one proper linear hyperplane of coefficients if the linear
+combination is to separate the pair. A grid $\{0,\ldots,D^2\}^s$ in the $s\le D$ coefficients
+avoids their union somewhere, since a hyperplane contains at most one grid layer's worth of
+points. The resulting primitive element $\theta$ has
+\[
+ h(\theta)\le D(bH+2\log(D+1))+\log(D+1)=:L.
+\]
+For $e=[E:\mathbb Q]>1$, the positive leading coefficient $u$ of its primitive minimal
+polynomial satisfies $\log u\le e h(\theta)$ by the Mahler measure formula, and $u\theta$ is
+integral. The order generated by $u\theta$ has discriminant divisible by the field
+discriminant. Bounding differences of conjugates in the Vandermonde formula
+gives
+\[
+ d(E)\le (e-1)\log2+2(e-1)h(u\theta)
+       \le (D-1)\log2+2(D-1)(D+1)L.
+\]
+Take $C(D,b)$ equal to this last expression with $H=1$. Formula (24) below also permits the
+smaller bound obtained by using $\theta$ directly. For $E=\mathbb Q$ the cost is
+zero.
+\end{proof}
+
+For the field generated by the projective coefficient ratios and all finite marked coordinates
+one can use $b=A_d+d+1$ whenever the marked canonical heights are at most $dH$. Each
+coefficient ratio has height at most the projective height by projection onto the two entries.
+A change of frame can change the generated field. We always generate it \emph{after} that
+change.
+
+\subsection{Average good-prime collisions}
+
+For distinct $P=[u],Q=[v]$ in $\mathbb P^1(E)$ put
+\[
+ e(P,Q)=\sum_{w\nmid\infty,\ w\notin S_f}
+ n_w\log\frac{\|u\|_w\|v\|_w}{|u\wedge v|_w}.
+ \tag{8}
+\]
+Every summand is nonnegative. Each good prime at which the reductions agree costs at least $\ell_w$.
+
+\begin{four}[Iteration determinant and average collisions]
+Let $\mathcal T$ be a set of $L$ distinct points with $\widehat h_f(P)\le b_0 H$, and let
+$q=d^k\le L$, $k\ge1$. Then
+\[
+ \frac{1}{\binom L2}\sum_{\{P,Q\}\subset\mathcal T}e(P,Q)
+ \le \left(2 b_0+
+ \frac{2(d-1)kA_d+2\log q}{q-1}\right)H .
+ \tag{9}
+\]
+\end{four}
+
+\begin{proof}
+We use Baker's basis \cite[Proposition~2.6]{Ba} and give the needed special case. Write
+$F^{[0]}=(X,Y)$ and $F^{[i]}$ for homogeneous iteration. The $q$ forms
+\[
+ \prod_{i=0}^{k-1}(F^{[i]}_0)^{j_i}(F^{[i]}_1)^{d-1-j_i},
+ \qquad 0\le j_i<d,
+ \tag{10}
+\]
+of degree $q-1$ form a basis over any field in which $F$ has degree $d$. Induct on $k$. Group
+a relation by the exponent of $U=F^{[k-1]}_0$, with $V=F^{[k-1]}_1$. In $\sum_{j=0}^{d-1} B_j
+U^j V^{d-1-j}=0$ the $B_j$ have degree $d^{k-1}-1$. Coprimality gives $U\mid B_0$, forcing
+$B_0=0$. Divide by $U$ and repeat. The induction starts with ordinary monomials. In particular
+the basis change is a unit at every prime of good reduction for a primitive local
+lift.
+
+Choose any $q$ points in $\mathcal T$. Form the square evaluation matrix $M$ by taking in each
+row arbitrary global vectors $u_{P,i}$ representing the successive points $f^i(P)$ in (10),
+even allowing independent rescaling at each $i$. It has nonzero determinant. Indeed with
+iterated lifts it is the ordinary binary Vandermonde matrix times an invertible basis change,
+and the rescalings only scale rows. At each place define
+\[
+ J_w=(d-1)\sum_{P,i}\log\|u_{P,i}\|_w-\log|\det M|_w .
+\]
+It is invariant under these rescalings. At finite places $J_w\ge0$, and at infinity
+$J_w\ge-\log(q!)$ by expansion. At a good prime choose primitive initial vectors and a
+primitive lift of $f$. Its iterates on each initial vector stay primitive. The Vandermonde
+formula and the unit basis change give
+\[
+ J_w=\sum_{\{P,Q\}}\log
+ \frac{\|u_{P,0}\|_w\|u_{Q,0}\|_w}{|u_{P,0}\wedge u_{Q,0}|_w}.
+\]
+The product formula gives $\sum_w n_w J_w=(d-1)\sum_{P,i}h(f^i(P))$. The sum of (8) for these
+$q$ points is therefore at most
+\[
+ q(q-1)b_0H+q(d-1)kA_d H+\log(q!).
+\]
+Divide by $\binom q2$ and average uniformly over the $q$-subsets. Indeed a fixed pair belongs
+to $\binom{L-2}{q-2}$ subsets, so its inclusion probability is $\binom q2/\binom L2$. We use
+$\log(q!)\le q\log q$ and $H\ge1$. This proves (9). No dependence on the number of bad places
+occurs.
+\end{proof}
+
+\section{Many independent choices and the proof of Theorem~1}
+
+\begin{five}[Interpolation in every rational frame]
+Put $s=2d+1$, $\lambda=1/(2s(d+1))$ and $H_*=2(1+\log(s!))$. If $H>H_*$, $\mathcal S$ is a set
+of $l\ge4d$ distinct $K$-points and $\mathcal T=\mathcal S\cup f(\mathcal S)$, then in
+\emph{every} frame $\gamma\in{\rm PGL}_2(K)$ at least $\rho|\mathcal T|$ points $P\in\mathcal
+T$ satisfy $h(\gamma P)\ge\lambda H$, where $\rho=1/(4(d+1))$.
+\end{five}
+
+\begin{proof}
+For a degree-$d$ map $g$ and $s$ distinct inputs $U_i$ with outputs $V_i$, the $s$ linear
+equations $G(U_i)\wedge V_i=0$ on the $2d+2$ coefficients have a one-dimensional kernel. Any
+solution has zero cross-product with the actual lift at all $s$ inputs, hence identically by
+the degree $2d$ bound. Coprimality then makes it a constant multiple. The signed maximal
+minors consequently give
+\[
+ h(g)\le\sum_i(d h(U_i)+h(V_i))+\log(s!).
+ \tag{11}
+\]
+Indeed the row for $U_i=[x:y]$, $V_i=[a:b]$ is
+\[
+ (b x^d,b x^{d-1}y,\ldots,b y^d,-a x^d,-a x^{d-1}y,\ldots,-a y^d).
+\]
+The signed minors lie in the kernel by expansion along a repeated row and at least one is
+nonzero by rank. The determinant bound uses the product of row sup norms at finite primes,
+with factor $s!$ at infinity. Apply it to $g=\gamma f\gamma^{-1}$. If $s$ points $P\in\mathcal
+S$ had both $h(\gamma P),h(\gamma f(P))<\lambda H$, we would have $H-1\le h(g)< H/2+\log(s!)$,
+impossible. At least $l-2d$ edges thus have a high endpoint. Each endpoint accounts for at
+most $d+1$ edges, one as input and at most $d$ as output. Use $|\mathcal
+T|\le2l$.
+\end{proof}
+
+For distinct $A,B,C$ denote by $\gamma_{ABC}$ the frame taking them to $0,1,\infty$
+respectively. For any fourth point,
+\[
+ t(P)=\gamma_{ABC}P=
+ [\, (P\wedge A)(B\wedge C):(P\wedge C)(B\wedge A)\,].
+ \tag{12}
+\]
+At a finite place where the four reductions are distinct, this frame has good reduction and
+$\bar t(P)\notin\{0,1,\infty\}$. Equivalently this follows by subtracting the two products
+using the Plücker identity.
+
+\begin{six}[Markov selection with a prescribed exception]
+Fix $m\ge1$ and any proper closed $Z\subset(\mathbb P^1)^m$ over $\mathbb Q$. Put $r=m+3$,
+$p=(\rho/2)^m$. With the hypotheses of Lemma~5, for $l$ sufficiently large in terms of
+$d,m,Z$, there are distinct marks $A,B,C,P_1,\ldots,P_m$ from $\mathcal T$ with all
+$h(t(P_i))\ge\lambda H$, tuple outside $Z$, and
+\[
+ \sum_{\{P,Q\}\ {\rm among\ the\ marks}} e(P,Q)
+ \le \frac{2\binom r2}{p}\,
+     \frac{1}{\binom{|\mathcal T|}2}\sum_{\{P,Q\}\subset\mathcal T}e(P,Q).
+ \tag{13}
+\]
+\end{six}
+
+\begin{proof}
+Draw $r$ marks without replacement in order. Conditional on any three anchors, a pool of
+$u\ge\rho|\mathcal T|$ high points remains, since the anchors map to height zero. When
+$|\mathcal T|\ge 2r/\rho$, the probability of drawing the remaining $m$ from the pool is at
+least $p$. Conditional on doing so the draws are uniform without replacement from it. Choose a
+nonzero polynomial $G$ of total degree $g$ over $\mathbb Q$ vanishing on $Z\cap\mathbb A^m$,
+taking $G=1$ if empty. Set
+\[
+ G'=G\prod_{i<j}(T_i-T_j).
+\]
+Its degree is $g'=g+\binom m2$. On the grid of $u$ distinct affine values (12), at most
+$g'u^{m-1}$ tuples are zeros, as follows. The univariate assertion is the root bound. If the
+last variable has degree $v$, its leading coefficient has degree at most $g'-v$ in the other
+variables. By induction this coefficient vanishes on at most $(g'-v)u^{m-2}$ base tuples.
+Allow all $u$ choices above these and at most $v$ choices above each remaining tuple. This
+gives the asserted bound. Every nonzero evaluation already has distinct entries, so dividing
+the number of successes by the smaller number of ordered distinct tuples can only increase the
+fraction. Thus for $u\ge2g'+1$ the fraction of ordered distinct tuples outside $Z$ is at least
+$1/2$. This holds uniformly in the anchors. The success probability is at least $p/2$. The
+unconditional expected pair sum is $\binom r2$ times the full pair average. If $X$ denotes the
+sum and $U$ success, then
+\[
+ \mathbb E[X\mid U]=\frac{\mathbb E[X\mathbf1_U]}{\Pr(U)}
+ \le \frac{2}{p}\mathbb E[X].
+\]
+Some successful outcome is at most its conditional mean, proving (13).
+\end{proof}
+
+\subsection{Order of choices and completion of the proof}
+
+\begin{proof}[Proof of Theorem~1]
+We specify the constants in the order in which they can be computed.
+\begin{enumerate}
+
+\item Take $b=A_d+d+1$, $C_0=C(D,b)+R_d$. Choose $m$ with $m\lambda/4>C_0+1$. Fix (5) for this
+$m,D$, and obtain $G,g',C_m$ as above, enlarging $C_m$ to be positive.
+\item Put $r=m+3$, $p=(\rho/2)^m$ and $J=2\binom{m+3}2/p$. Choose $k$ so large that $q=d^k$
+satisfies $J(2(d-1)k A_d+2\log q)/(q-1)\le1/2$. Take $0<a\le1$ with
+$2Jda\le1/2$.
+\item Choose an integer $l\ge\max\{4d,q,2(m+3)/\rho,(2g'+1)/\rho\}$. Suppose there are $l$
+distinct points of height $\widehat h_f\le aH$ and form $\mathcal S,\mathcal T$ as above. All
+points of $\mathcal T$ have canonical height $\le daH$ and Weil height $\le bH$. Generate $E$
+from their finite coordinates and the projective coefficient ratios. It has degree at most $D$
+and $d(E)\le C(D,b)H$. In particular all reductions and all pair costs can be taken over this
+single field.
+\item For $H>H_*$, (9) with $b_0=da$ and (13) give marks of total good pair cost at most $H$.
+The union count in (5) is at most $R_d H+H$ by (7), (8), (12), even if all coordinates
+specialize to marks at the same bad prime. We obtain
+\[
+ \frac{m\lambda}{2} H\le (C_0+1)H+C_m,\qquad
+ H\le \frac{4 C_m}{m\lambda}.
+ \tag{14}
+\]
+Thus for $H>H_0=\max\{H_*,4C_m/(m\lambda)\}$ there are fewer than $l$ points.
+\item For $H\le H_0$ all such points in the minimizing frame have degree at most $D$ and
+height at most $bH_0$. For instance take $U$ an integer larger than $2^D\exp(DbH_0)$. Mahler
+measure bounds the absolute coefficients of each primitive minimal polynomial by $U$. An upper
+bound including infinity is $1+D(2U+1)^{D+1}$, by padding coefficient lists with zeros and
+excluding the zero polynomial. Take $B$ to be the integer maximum of this bound and $l$.
+Integer upper bounds can always be rounded outwards with slack.
+\end{enumerate}
+Every preperiodic point has canonical height zero. A wandering $P$ has $B+1$ distinct iterates
+from time $0$ through $B$. If $\widehat h_f(P)\le ad^{-B}H$, all of them enter (2), a
+contradiction. Finally the map from the open coefficient space $\operatorname{Rat}_d$ to any
+fixed projective presentation of the coarse moduli space is regular. A finite cover by
+nonvanishing homogeneous coordinate presentations gives $h_{\mathcal M_d}([f])\le c_d(1+h(f))$
+in every frame, by the elementary upper bound for evaluating homogeneous polynomials. Minimize
+to obtain the stated consequence. This proves Theorem~1.
+\end{proof}
+
+The computation of (2) needs only the effective input on a product, elementary height bounds
+and polynomial equations for $Z_m$. In particular it needs neither an effective choice of a
+minimizing frame nor an effective determination of a geometric exceptional locus. The
+construction gives no practical numerical estimate for small periods.
+
+\section{Coordinate changes, special maps and descent}
+
+\subsection{Polynomials}
+
+For $f=a_d z^d+a_{d-1}z^{d-1}+\cdots$ set $\beta=-a_{d-1}/(d a_d)$ and $\alpha^{d-1}=1/a_d$.
+For $T(z)=\alpha z+\beta$, $T^{-1}fT$ is monic and centered over an extension of degree at
+most $d-1$. Here $h(\beta)\le h(f)+\log d$, $h(\alpha)\le h(f)/(d-1)$, using the lift with
+denominator $Y^d$. Expanding $\alpha^{-1}(f(\alpha z+\beta)-\beta)$ gives coefficient height
+$O_d(1+h(f))$ by polynomial evaluation and the height of inversion. A geometric polynomial
+conjugate has a totally invariant point. There are at most two such points by
+Riemann--Hurwitz, so one becomes rational in degree at most two. Sending it to infinity makes
+the map polynomial. If there are two, the map in those two coordinates is
+$az^d$.
+
+For clarity, the height of a monic centered model is also $O_d(1+h_{\mathcal M_d})$. Here is
+an elementary height argument usable for other normal forms. For a fixed morphism of
+quasi-projective varieties with finite geometric fibers over $\mathbb Q$, embed source and
+target projectively. On an irreducible source stratum, each affine coordinate is algebraic
+over the function field of the image closure. Clear denominators in a nonzero equation and
+restrict to the open where its leading coefficient is nonzero. Polynomial evaluation on a
+target chart and the root height inequality give $h(x_i)\le C(1+h(y))$ there. The latter
+inequality follows at nonarchimedean places from the leading term versus the largest remaining
+term and at infinity with an extra factor bounded by the number of terms. Sum over coordinates
+and repeat on the lower-dimensional complement, using finite affine charts. Finite fibers
+imply the required algebraicity by the dimension theorem. Apply this to the monic centered
+parameter space mapping to $\mathcal M_d$. A conjugacy must send a totally invariant point to
+infinity, and for any such choice two normalizations differ by an affine transformation.
+Centering forces zero translation and monicity leaves a $(d-1)$st root of unity. This proves
+finiteness of fibers. The reverse height bound follows by evaluation as in \S4. Each field in
+the normalization argument has bounded degree. Theorem~1 itself avoids any need for
+normalization.
+
+In particular the theorem gives both polynomial conclusions for all $d$, including $z^d+c$
+with $h(c)\ll_d 1+h_{\mathcal M_d}$. Coefficient height in an arbitrary input frame cannot
+replace (1). For instance $f_b=T_b z^2 T_b^{-1}$, $T_b(z)=z+b$, has $h(f_b)\to\infty$ for
+integers $b\to\infty$ but $\widehat h_{f_b}(b+2)=\log2$.
+
+\subsection{Low geometric height and twists}
+
+A bounded geometric moduli height and $[K:\mathbb Q]\le D$ leave finitely many geometric
+classes by Northcott on the chosen projective presentation. To see the degree cost of descent
+directly, fix a representative $g/L$ of each class. Its projective automorphism group is
+finite. Indeed the union of all inverse images of three distinct points is infinite, since a
+finite backward-invariant set $S$ would use at least $(d-1)|S|$ of the $2d-2$ ramification
+budget. For an automorphism-invariant finite set with at least three points, start instead
+with the critical points and their forward and backward images, truncated at a finite stage.
+If this never gives three, the full orbit set consists of two totally ramified points permuted
+by $g$ (one point alone cannot carry $2d-2$). In that case $g$ is conjugate to $z^{\pm d}$ and
+one may add its nonzero finite fixed points to the pair. Thus a finite invariant set of at
+least three exists in every case. The group acts faithfully on it.
+
+The geometric conjugacies $f\to g$ form a torsor under this finite group, stable under Galois
+over $KL$. Any one is defined in degree at most $|\operatorname{Aut}(g)|$ over $KL$ by its
+orbit size. Transporting $K$-points therefore gives points of absolute degree at most
+$D[L:\mathbb Q]|\operatorname{Aut}(g)|$ on the fixed model. By (7) the preperiodic ones have
+bounded ordinary height. Northcott gives the claimed field-independent $B_0$ for a fixed
+geometric height cutoff. The same reasoning on canonical heights at most one gives a positive
+minimum among positive heights there if any exist. This argument does not require a
+representative over the field of moduli. Compare Levy, Manes and Thompson \cite{LMT}. The
+effective low-height step of \S4 uses the minimizing \emph{rational} frame
+instead.
+
+\subsection{Ramification and arbitrary rational maps}
+
+For a point of exact period $k$, $e_P(f^k)=\prod_{j=0}^{k-1} e_{f^jP}(f)$. It equals $d^k$
+exactly when every factor equals $d$. The ramification budget then forces $k\le2$. For $k=2$
+both points are interchanged and in coordinates $0,\infty$ the map is $az^{-d}$. A single
+critical point in a cycle only forces the multiplier to vanish.
+
+For example $f(z)=(z+1)/z^2$ interchanges $0,\infty$ with indices $2,1$. The other critical
+point is $-2$, with image $-1/4$, and there is no entirely critical cycle. Thus $f^2$ has no
+totally ramified fixed point, including away from the displayed cycle. The same calculation
+for $(z+1)/z^d$ gives indices $d,d-1$ and remaining critical point $-d/(d-1)$ of index two, so
+for $d>2$ the only index-$d$ point is $0$. These maps are covered by (2), as are all of
+$\operatorname{Per}_2(0)$, all quadratic rational maps, PCF maps, and maps without a rational
+critical point. The coefficient resultant estimate in (7) holds in the minimizing frame for
+every map. It does not assert that the resultant of an arbitrarily scaled lift is a moduli
+invariant.
+
+\subsection{Classical bounds for group quotients}
+
+Here are degree details for the classical comparison. In the elliptic quotient description of
+Lattès maps \cite{Mi} one first divides out any subgroup of translations, then chooses an
+origin fixed by a generator of the remaining cyclic quotient group. The resulting cover
+$\pi:E\to\mathbb P^1$ is cyclic of order $b\in\{2,3,4,6\}$. The map upstairs is $P\mapsto
+uP+T$ with $\deg u=d$. Deck equivariance and commutativity of elliptic endomorphisms in
+characteristic zero imply $(1-\zeta)T=0$ for a generator $\zeta$ of the group. Indeed
+comparison of linear parts forces the deck transformation after applying the affine map to be
+the same generator. Thus $T$ is torsion. A preperiodic image has preperiodic lifts since each
+fiber is finite. A repetition upstairs makes $(u^i-u^j)P$ torsion for $i\ne j$, so $P$ is
+torsion as the difference is a nonzero isogeny.
+
+\begin{auxiliary}[Bounded presentations]
+A nonempty constructible system of boundedly many equations and inequations of bounded degrees
+in boundedly many variables over an infinite field admits a solution of bounded extension
+degree.
+\end{auxiliary}
+\begin{proof}
+Replace nonvanishing by inverse variables, choose a nonempty locally closed piece, take a
+maximal-dimensional component of the resulting affine variety, and slice the projective
+closure by as many general ground-field hyperplanes as its dimension. The slice avoids the
+boundary on top components and lower-dimensional components. Its finite nonempty intersection
+has bounded degree by Bézout, giving a closed point of the required degree. One can take the
+union of the top components, which is defined over the ground field.
+\end{proof}
+
+In short Weierstrass coordinates the quotient functions can be taken as $x,y,x^2,x^3$ for
+$b=2,3,4,6$ respectively (the cases $3,6$ have $j=0$, the case $4$ has $j=1728$), followed by
+a fractional linear transformation. They are invariant and have degree $b$. To see that the
+presentation has bounded complexity, the two affine coordinates of the upstairs morphism have
+pole divisors bounded by $2D'$ and $3D'$ with $D'$ the pullback of the origin, of degree $d$.
+Multiplication by the product of $(x-x(Q))^3$ over finite $Q$ in $D'$ with repetitions clears
+both, leaving pole order at infinity at most $9d$. Such functions are linear combinations of
+$x^i,x^iy$ of pole orders at most $9d$, by the affine Weierstrass equation. Use these
+numerators and a denominator of degree at most $3d$ in $x$ as unknowns. Impose nonsingularity,
+the indicated Weierstrass specializations, invertibility, nonzero denominators, the curve
+equation, and $\pi\circ L=f\circ\pi$ by clearing fractions and comparing coefficients modulo
+$y^2=x^3+Ax+B$. The equality forces $L$ nonconstant of degree $d$, and the rational map
+extends on the smooth projective curve. Every morphism between elliptic curves is a
+translation of a homomorphism by rigidity. Thus the observation gives a common presentation
+over an extension of degree at most $c(d)$, without fixing a twist. Each individual lift is
+defined in further degree at most $b$. Merel's theorem \cite{Me} bounds its order by some
+$M(6c(d)D)$. The union of all possible orders has at most $\sum_{j\le M}j^2$ points, even when
+the lift fields differ. This is the old elliptic argument. In the split power and signed
+Chebyshev cases the multiplicative cover is the identity or $z\mapsto z+z^{-1}$, and after a
+bounded-degree change of frame the nonexceptional lifts are roots of unity. Their orders
+satisfy $\varphi(j)\le 2c'(d)D$ by cyclotomic degree. The same bounded-presentation
+observation applies to the conjugating matrix. None of these cases is counted as a new uniform
+torsion result.
+
+\section{Stable marked lines}
+
+Let $n\ge4$, $X_n=\overline M_{0,n}$, $\delta=X_n\setminus M_{0,n}$ reduced,
+$L_n=K_{X_n}+\delta$. Write $\delta_I=\delta_{I^c}$ for an unordered stable split and
+$\delta_j$ for the sum with smaller part of size $j$, \emph{once} at a balanced split. We use
+the stable marked genus-zero curve compactification with its smooth total moduli space,
+normal-crossings boundary and universal curve given by forgetting the last point. See Keel and
+Tevelev \cite{KT} for the very ampleness of $L_n$ and Aguirre, Felder and Veselov
+\cite[Appendix~A]{AFV} for the cross-ratio presentation.
+
+\subsection{The class and the geometric open}
+
+For the forgetful map $p:X_n\to X_{n-1}$, with marking sections $S_i$ in its universal curve
+description, the boundary is $p^*\delta_{\rm base}+\sum S_i$ in codimension one.
+Hence
+\[
+ L_n=p^*L_{n-1}+\omega_p(\textstyle\sum S_i)=p^*L_{n-1}+\psi_n .
+\]
+Here additive notation is used for line bundles. The last equality follows by evaluating the
+relative cotangent at the moving mark. Where it hits a section the stabilization inserts a
+bubble and twists the cotangent by that section once. In a coordinate $z$ at the old section
+with new mark at $z=t$, the bubble coordinate is $z/t$ and its relative differential is
+$dz/t$. Nodes of the universal curve have codimension two in the total space. The same
+calculation gives $\psi_i^{(n)}=p^*\psi_i^{(n-1)}+S_i$ for old marks. Induction from three
+marks now gives $L_n=\sum_i\psi_i-\delta$.
+
+For fixed distinct $j,k\ne i$, start with $i,j,k$ and add the remaining marks one by one in
+the cotangent formula. This gives $\psi_i=\sum_{i\in I,\ j,k\notin I}\delta_I$. Each old split
+pulls back to the sum of its two extensions, and the new two-point tail occurs once. Averaging
+over the pair $j,k$ gives contribution $\binom{n-|I|}2/\binom{n-1}2$ from $i\in I$. Summing
+from both sides gives $|I|(n-|I|)/(n-1)$. Consequently in $\operatorname{Pic}(X_n)_{\mathbb
+Q}$,
+\[
+ L_n=\sum_{j=2}^{\lfloor n/2\rfloor} b_j\delta_j,\qquad
+ b_j=\frac{(j-1)(n-j-1)}{n-1}.
+ \tag{15}
+\]
+This is a divisor class identity. A local numerical assertion below uses the boundary
+representative on the right with its stable integral model. An arbitrarily changed local Weil
+function need not give the same pointwise numbers.
+
+The four-point projections $\pi_I$, $|I|=4$, give a closed immersion into a product of lines.
+On the interior this also follows by fixing the first three labels, retaining all coordinates
+$t_i$, and imposing the graphs of the other cross ratios. The missing equalities $t_i=t_j$
+cannot occur in the closure inside the product of three-punctured lines, since the ratio
+$t_i/t_j$ is among the coordinates up to a permutation of the marks. Every boundary split is
+detected by two labels on each side. On a resolution $g:V\to Y\subset X_n$ of a
+positive-dimensional subvariety meeting the open, put $\Delta=(g^{-1}\delta)_{\rm red}$ with
+simple normal crossings. A maximal independent set of cross ratios gives a generically finite
+morphism to a product of lines of dimension $\dim V$. Pullback of log top forms has no extra
+poles, since a pulled-back local boundary equation is a unit times a monomial in local
+boundary parameters. The determinant is nonzero in characteristic zero. Thus $K_V+\Delta$
+dominates the big pullback of the product's log canonical bundle. This
+proves
+\[
+ E(X_n,\delta)=\delta .
+ \tag{16}
+\]
+
+\subsection{What the slope measures}
+
+There is no intrinsic scalar $\tau(X_n,\delta)$ without an ample height. Replacing the
+polarization by its $b$th power divides $\tau$ by $b$. For the product actually used in the
+proof the exact answer is (6). We give the normalization $H=L_n$ on the stable
+compactification, an intersection formula for its infimum and explicit bounds. In particular
+the full ambient slope cannot be used on all of (16).
+
+Put $H_I=\pi_I^*\mathcal O(1)$ and $Q_n=\sum_{|I|=4}H_I$. For each $I$, $K_V+\Delta\ge g^*H_I$
+up to an effective class by completing a nonconstant coordinate to a basis as above, or by
+bigness if constant. Summing and counting the quartet splits gives
+\[
+ Q_n=\frac13\sum_j\binom j2\binom{n-j}2\delta_j,\qquad
+ \frac{\operatorname{coeff}_{\delta_j}(Q_n)}{b_j}=\frac{(n-1)j(n-j)}{12}
+ \tag{17}
+\]
+where the numerator means the displayed coefficient. Indeed the sum of three boundary points
+has degree three on $X_4$, and a separating split has multiplicity one in the pullback. The
+difference $Q_n-\frac{(n-1)(n-2)}6 L_n$ is represented by an effective boundary, pullable to
+every such $V$. In particular
+\[
+ \frac4{n(n-3)}\le \tau_n:=\tau(X_n,\delta;L_n)\le1 .
+ \tag{18}
+\]
+For a fiber with the first $n-1$ smooth marks fixed, the log degree is $n-3$, $L_n$ has degree
+$(n-1)b_2=n-3$, and $Q_n$ has degree $\binom{n-1}3$. The fiber ratio for $Q_n$ is
+$6/((n-1)(n-2))$. Neither fiber computation alone determines the infimum.
+
+In fact, for $m\ge2$ take the moving configuration with labelled marks
+\[
+ 0,\ \infty,\ \mu_m,\ t\mu_m ,
+\]
+where $\mu_m$ is the set of $m$th roots of unity. For odd $n=2m+1$ omit $0$, and for even
+$n=2m+2$ keep it. Three fixed marks remain and $t$ is recovered, so the normalization of the
+image is $\mathbb P^1$. The punctures are $0,\infty,\mu_m$, giving log degree $m$. At each
+root there are $m$ transverse pair tails. At $0,\infty$ the two splits have smaller size $m+1$
+in the even case, $m$ in the odd case. Each has thickness one by rescaling the moving group.
+Formula (15) gives degree $m^2 b_2+2b_{m+1}=m^2$ in the even case and $m^2 b_2+2b_m=m^2-1$ in
+the odd case. Hence
+\[
+ \tau_4=1,\qquad \tau_{2m+2}\le 1/m,\qquad
+ \tau_{2m+1}\le m/(m^2-1).
+ \tag{19}
+\]
+The first equality follows from (18). Thus a linear loss of slope is unavoidable for this
+polarization. This is an actual counterexample to descent with ambient coefficient one for
+$n\ge5$.
+
+\begin{hodge}[Order of the slope]
+In fact $\tau_n\asymp 1/n$. Besides (18) one has
+\[
+ \tau_n\ \ge\
+ \begin{cases}
+ 1/(2(n-2)) & n\ge6\ \text{even},\\
+ (n-1)(n-4)/(2n(n-3)^2) & n\ge7\ \text{odd}.
+ \end{cases}
+ \tag{19a}
+\]
+\end{hodge}
+
+\begin{proof}
+We work over $\mathbb C$. We use Brunebarbe's inequality \cite[Theorem~1.6, Remark~1.7 and
+\S2.2]{Br} in the following specific form. On a smooth proper log pair $(V,\Delta)$ with
+simple normal crossings, a polarized weight-one variation of types $(1,0),(0,1)$, rank $R$,
+quasi-unipotent at the boundary and with generically immersive period map on the open
+satisfies
+\[
+ c_1^{\rm par}(\det F^1)\ \le_{\rm psef}\ (R/4)(K_V+\Delta).
+\]
+Here $\le_{\rm psef}$ means the difference is pseudoeffective. The length is one, and the
+total determinant is flat and trivial for the symplectic variations below. The parabolic
+extension is functorial under pullback of pairs mapping interiors to
+interiors.
+
+For even $n\ge6$ take the first cohomology of the double cover branched at the marks. A family
+exists on the open by normalizing three labels to $0,1,\infty$ and taking the smooth
+completion of $y^2=x(x-1)\prod_{i=4}^n(x-t_i)$. It has genus $(n-2)/2$ and rank $R=n-2$. The
+polarized Jacobian determines the curve by Torelli, and its unique hyperelliptic pencil
+recovers the unordered branch points. Thus the period map has finite fibers up to the discrete
+markings. On every $Y$ in (16) its restriction to a resolution is generically immersive by
+generic separability, using the algebraic moduli map to principally polarized abelian
+varieties, or passing locally to level structure. Quasi-unipotence follows from stable
+reduction.
+
+The parabolic determinant class on $X_n$ is the pullback $\lambda_{n,2}$ of the rational Hodge
+class under the stable double-cover morphism. To check the boundary convention, work at a
+general transverse disk to each divisor and make a finite base change giving stable reduction.
+There the monodromy is unipotent, and the canonical extension of $F^1$ is the direct image of
+the relative dualizing sheaf. One can see this last equality from periods. In a nodal chart
+$xy=t^a$ a relative dualizing form is a regular multiple of $dx/x$ on the fibers. Periods on a
+sector grow at most logarithmically, by integrating in the neck from radius $|t|^a/\epsilon$
+to $\epsilon$ and on the compact complement. A topological homology basis can be taken from
+the components with boundary, the neck circles and crossings along a basis of cycles of the
+dual graph, with bounded winding on a sector. Removing unipotent monodromy multiplies by a
+matrix polynomial in $\log t$. Thus the resulting single-valued coordinates extend
+holomorphically by the removable singularity criterion for subpower growth. No pole in the
+dualizing frame can lie in this extension. After multiplying by the minimal positive power of
+$t$ clearing a pole, a nonzero limit differential on the normalization has a nonzero period on
+a component away from the nodes or a nonzero residue detected by a neck circle. Its periods
+cannot all tend to zero, as would be forced by a positive power of $t$ times powers of $\log
+t$. Here one uses that a holomorphic differential with all periods zero is exact and hence
+zero on a compact component. This proves the comparison, using base change for the dualizing
+bundle of a stable family. The stable classifying map agrees with the double-cover morphism by
+separatedness. Dividing the pulled-back orders by the base-change degree gives the asserted
+parabolic class. Functoriality then includes exceptional divisors on $V$ as
+well.
+
+By Fedorchuk \cite[formula (3.2)]{Fe},
+\[
+ 8\lambda_{n,2}=\sum_i\psi_i-\sum_{j\ {\rm odd}}\delta_j
+               =L_n+\sum_{j\ {\rm even}}\delta_j .
+\]
+The extra boundary pulls back effectively. Thus
+\[
+ g^*L_n\le_{\rm psef}8g^*\lambda_{n,2}
+       \le_{\rm psef}2(n-2)(K_V+\Delta).
+\]
+This gives the even assertion.
+
+For odd $n\ge7$ use the direct sum of the $n$ variations from forgetting one mark at a time,
+of total rank $n(n-3)$. Together the period maps are quasi-finite on the open because there
+are finitely many choices for each forgotten configuration and every quartet survives at least
+one forgetful map. Locally the split period map into the product is followed by the block
+diagonal immersion of period domains. Thus the same generic immersion test applies on each
+$Y$. Its determinant class times eight dominates the pullback of
+\[
+ \sum_i p_i^* L_{n-1}=nL_n-\sum_i\psi_i=(n-1)L_n-\delta
+ \ \ge\ \frac{(n-1)(n-4)}{n-3}L_n
+\]
+by effective boundary, since the smallest coefficient of (15) is $(n-3)/(n-1)$. This proves
+(19a). Together with (19) it determines the asymptotic order of the
+infimum.
+\end{proof}
+
+For precision, the following exact limit formula removes the pseudoeffective-cone test from
+the infimum. Enumerate over $\overline{\mathbb Q}$ all diagrams of smooth projective integral
+varieties
+\[ W\xrightarrow{\ \sigma\ } V\xrightarrow{\ g\ } X_n \]
+where $s=\dim V=\dim W>0$, $\sigma$ is birational, $g$ is birational onto its image meeting
+the interior, $\Delta=(g^{-1}\delta)_{\rm red}$ has simple normal crossings, and $s-1$ very
+ample classes $A_i$ on $W$ are specified by embeddings. For $s=1$ the empty product means the
+fundamental class. Compute
+\[
+ r(W,V,\sigma,g,A_\bullet)=
+ \frac{\sigma^*(K_V+\Delta)\cdot A_1\cdots A_{s-1}}
+ {\sum_{J\mid J^c} b_{\min(|J|,n-|J|)}
+             ((g\sigma)^*\delta_J\cdot A_1\cdots A_{s-1})}.
+ \tag{20}
+\]
+Then $\tau_n=\lim_{l\to\infty}\min(1,r_1,\ldots,r_l)$ for any exhaustive enumeration. For
+another ample $H$ replace the denominator by $(g\sigma)^*H\cdot\prod A_i$ and start with the
+ambient complete-intersection ratio in place of 1. The denominator is positive by bigness and
+nefness of the pullback. The entries are intersection calculations on projective equations,
+e.g. by multigraded Hilbert polynomials. One can enumerate graphs, test smoothness and normal
+crossings by Jacobian criteria, supply birational inverses on opens, and compute the reduced
+boundary by factorization.
+
+Indeed pseudoeffective classes pull back to pseudoeffective classes under modifications and
+pair nonnegatively with these intersections. Conversely, for rational $t>\tau_n$ take a
+witnessing $g$ with $K_V+\Delta-tg^*L_n$ not pseudoeffective. By duality with strongly movable
+curves \cite{BDPP} some smooth projective modification $\sigma$ and ample complete
+intersection upstairs test its pullback negatively. Replace ample classes by very ample
+multiples. To pass through $\mathbb C$, bigness of rational divisor classes is invariant under
+base extension by base change for sections, and pseudoeffectivity is tested by adding
+arbitrarily small positive ample classes and testing bigness. Spread out the witnessing
+modification and embeddings over a finite-type $\overline{\mathbb Q}$-base and specialize on
+the open of smooth integral fibers preserving the birational inverse on dense opens and the
+intersection numbers. This gives an entry below $t$. Keeping $\sigma^*(K_V+\Delta)$ in the
+numerator matters, since exceptional discrepancies can intersect ample complete intersections
+upstairs.
+
+Formula (20) gives one-sided approximants. We obtain no closed evaluation for arbitrary
+$n\ge5$ or error bound for stopping this limit. The proof of (2) requires neither. In
+particular (18) alone cannot be used as though its lower bound were the exact
+threshold.
+
+\subsection{The local cycle test}
+
+For a smooth configuration over a discretely valued field, the local boundary expression is
+\[
+ \ell_w\sum_{\text{internal edges }e} b_{j(e)}\,a_e ,
+ \tag{21}
+\]
+where $a_e$ is the thickness, i.e. the valuation of the smoothing parameter of the node, and
+$j(e)$ is the smaller side of its split. This follows from the nodal equation $xy=\pi^{a_e}$
+up to a unit in the stable model. Equivalently separate coinciding sections by blowups,
+contract unstable vertices and add lengths of contracted chains. A trivial tree gives zero.
+Denote the sum in (21) before multiplication by $\ell_w$ by $S_w$, and put
+$I_w=\mathbf1_{\{S_w>0\}}$. The latter is precisely the indicator of contact with the reduced
+boundary.
+
+\par\smallskip\noindent\textbf{Good reduction, full cycle.} The reduction of the orbit is
+periodic from time zero since $\bar f^n(\bar z_1)=\bar z_1$. Its exact period $r$ divides $n$
+and the residue classes are the indices modulo $r$, of size $q=n/r$. For $r\ge3$ and $q\ge2$
+the original component is stable, and each of the $r$ groups gives an edge of length at least
+one. Since $q\le n/2$, the bound in units of $\ell_w$ is at least
+\[
+ r b_q=\frac{r(q-1)(n-q-1)}{n-1}
+ \ge\frac{n(n-2)}{4(n-1)}\ge\frac{n-4}4 .
+\]
+For $r=2$ the central component is unstable. There is one split between the groups, of length
+at least two after contraction. Already $b_q=(q-1)^2/(2q-1)\ge(n-4)/4$. These estimates
+concern the representative (15), and the truncated count at such a prime is one
+unit.
+
+\par\smallskip\noindent\textbf{A4. One residue class.} Take any $n\ge5$, a prime
+$p\equiv1\bmod n$, and a primitive $n$th root $\xi$ in $\mathbb F_p$. With $f_a(z)=az+z^2$,
+put $t=p$ and solve
+\[
+ (f_a^n(t)-t)/t=0,\qquad a\equiv\xi\bmod p.
+\]
+As a polynomial in $a$ the left side reduces to $a^n-1$, with simple root $\xi$. Hensel gives
+an algebraic $a\in\mathbb Q_p$, hence a number field with the chosen place. This is a monic
+good model. The $n$ points reduce to zero, but $f_a^i(t)/t\equiv\xi^i$ for $0\le i<n$. They
+have exact period $n$, and dilation by $1/t$ makes all reductions distinct. Both (21) and the
+truncated count are zero. Thus a collision in the original coordinates need not give a stable
+collision. Thus $S_w=I_w=0$.
+
+\par\smallskip\noindent\textbf{A5. One pair at a bad prime.} Over $\mathbb Q$ prescribe
+\[ 0\longmapsto\infty\longmapsto1\longmapsto2\longmapsto b\longmapsto0 \]
+for $f(x)=(x^2+u x+v)/(x^2+w x)$. Set $b=7$, $v=-b^2-bu$ and solve
+\[
+ (1-b)u-2w=1+b^2,\qquad
+ (2-b)u-2bw=4b-4+b^2 .
+\]
+The solution is $(u,v,w)=(-277,126,-94)/37$. Modulo 7 the system is invertible and
+$u=-2,\ w=-3/2$. Thus $v$ has valuation one. The second denominator root $-w$ reduces to
+$3/2$, different from both reduced numerator roots $0,2$. There is no cancellation over
+$\mathbb Q$ and the prescribed evaluations are defined with the displayed values. Reduction
+has a common factor $x$. Exactly one pair $0,b$ coalesces to depth one. Hence (21) is
+$\frac12\ell_w$ whereas the count is $\ell_w$. In general a lone simple pair costs
+$b_2=(n-3)/(n-1)<1$. In this example $S_7=1/2<I_7=1$.
+
+\par\smallskip\noindent\textbf{A6. A fixed consecutive window.} Let $r=n_0-1\ge3$, $M=2^r-1$,
+and take any odd prime $p\nmid M$. For $z\mapsto z^2$ start at a primitive $Mp$th root of
+unity over its cyclotomic field. Its exact period is $\operatorname{ord}_{Mp}(2)>r$, since
+$\operatorname{ord}_M(2)=r$ and $p\nmid 2^r-1$. Reduction over $p$ has period exactly $r$. In
+the first $n_0$ points only the endpoints coincide modulo the prime. Their ratio is a
+primitive $p$th root and their difference has valuation one, since the prime-to-$p$ cyclotomic
+part is unramified and $1-\zeta_p$ is a uniformizer. This gives a simple pair even at good
+reduction. The field degrees here vary, which suffices to refute the proposed \emph{local}
+rule. Moreover on any $2d+2$ consecutive arrows the evaluation rows of (11) have a common
+kernel. Their square determinant vanishes. This is a proper relation for a freely marked path
+of $2d+3$ points. Indeed prescribe $2d+1$ arrows from a wandering orbit of $z^d$, then choose
+a distinct last output different from the predicted one. The first arrows force the map
+uniquely. The relation survives a common frame change. Thus a sufficiently long ordered path
+cannot be treated as a freely chosen point of $M_{0,n_0}$.
+
+Archimedean places contribute no truncated term. Local Weil functions there can be bounded
+below up to fixed constants for the effective boundary representative, but there is no uniform
+positive contribution for an arbitrary configuration. The determinant argument explicitly
+incurs only $\log(q!)$ in the aggregate archimedean estimate. No passage from an $n$-dependent
+$Z_n,C_n$ to a statement uniform in $n$ is legitimate by itself.
+
+\subsection{What the stable space proves with free marks}
+
+\begin{seven}[Free marks]
+Theorem~1 also follows using (4) on $(X_{m+3},\delta)$ with one fixed $m=m(d,D)$ and free
+marks in $\mathcal S\cup f(\mathcal S)$. In particular no condition on the distribution
+between cycles and tails is needed.
+\end{seven}
+
+\begin{proof}
+The map $\pi:X_{m+3}\to(\mathbb P^1)^m$ with coordinates (12) from the first three anchors is
+birational and regular, by stabilization of the four-point subcurves. Pullback of log top
+forms gives $L_{m+3}=\pi^*\mathcal O(1,\ldots,1)+R$ with $R$ effective and supported on the
+boundary, since the interior is isomorphic to the open of mutually distinct unmarked values in
+the target. Thus
+\[
+ h_{L_{m+3}}\ge\sum_i h(t_i)-O_m(1)
+\]
+on the interior by the lower bound for heights of effective divisors off their support. Use
+$A=L_{m+3}$, $\epsilon=1/2$ in (4). The image of the proper closed exceptional set under the
+projective birational $\pi$ is closed of smaller dimension. Avoid it by Lemma~6, enlarging it
+by the diagonals if needed. A prime of boundary contact requires some pair of the original
+marks to agree in reduction, since pairwise distinct reductions already give a smooth marked
+model. The converse was not used. Thus (13) and (7) bound the union count just as before. This
+proves (14) with a changed constant, and the rest is identical. Effectivity of the stated
+bounds can always be obtained from the product proof.
+\end{proof}
+
+\section{What passes to higher dimension}
+
+A regular polynomial endomorphism has $f^*H_\infty=dH_\infty$. This determines only one
+pullback. There is a precise obstruction to using the proof of Lemma~4 after
+projection.
+
+\par\smallskip\noindent\textbf{A7.} On $\mathbb A^2$, take $(x,y)\mapsto(x^2-(p-2)x,y^2)$ and
+the fixed projection $x+y$ for any odd prime $p$. The homogeneous extension has good reduction
+at every prime. The fixed points $(0,0),(p-1,1)$ have distinct reductions at $p$ but their
+projections $0,p$ coincide there. Even for $(x^2,y^2)$ the preperiodic
+points
+\[
+ (-1,0),(0,0),(1,0),(0,1),(1,1),(0,-1)
+\]
+have nonzero quadratic evaluation determinant at every odd prime despite the first three being
+collinear. In the column order $1,x,y,x^2,xy,y^2$ the first three rows have zero linear minor.
+Moving $x^2$ before $y$ changes sign once and gives a block triangular matrix with diagonal
+blocks
+\[
+ \begin{pmatrix}1&-1&1\\1&0&0\\1&1&1\end{pmatrix},
+ \qquad
+ \begin{pmatrix}1&0&1\\1&1&1\\-1&0&1\end{pmatrix}.
+\]
+Both determinants are two, giving $-4$ in the original order. Geometrically a conic through
+the first three contains $y=0$ and its residual line cannot contain the last three. Hence one
+linear-dependence minor does not divide the high-degree evaluation determinant. Points
+supported on $y=0$ alone make the full ambient evaluation determinant zero. Finally
+$(x^d,y^d+c)$ has the same height-zero preperiodic first coordinates for every $c$, and the
+invariant hyperplane alone cannot force high cross ratios in that coordinate. These examples
+refute particular transfers, without refuting uniformity.
+
+\begin{eight}[Linear projections and flags]
+Suppose a degree-$d$ endomorphism of $\mathbb P^N$ admits, after a projective change of
+coordinates, a tower of projections
+\[
+ \mathbb P^N\dashrightarrow\mathbb P^{N-1}\dashrightarrow\cdots
+ \dashrightarrow\mathbb P^1
+\]
+each forgetting one coordinate, inducing endomorphisms of degree $d$ at each level. Then the
+number of $K$-preperiodic points is bounded in terms of $N,d,D$ alone. It suffices that some
+iterate of order at most a fixed $b$ admit the tower geometrically, at a cost depending also
+on $b$.
+\end{eight}
+
+\begin{proof}
+First consider a single projection defined in the chosen coordinates over a number field $E$,
+with base map $g$ having at most $M$ preperiodic $E$-points. Write the coordinates as $[X:Y]$,
+$X$ a vector of length $N$. The first $N$ forms must be a common scalar times a coprime lift
+$G(X)$ of $g$, by the identities of ratios in a polynomial UFD and equality of degrees. Absorb
+the scalar. The last form $J(X,Y)$ has nonzero $Y^d$ coefficient by absence of base points.
+The projection center is fixed and no other point maps to it. A line over a base point $x=[v]$
+is parametrized by $[s:t]\mapsto[sv:t]$, and maps to the next line
+by
+\[
+ [s:t]\longmapsto [a_x s^d:J(sv,t)]
+\]
+when $G(v)=a_x v'$ for the chosen next representative. This is a degree-$d$ morphism.
+
+Every preperiodic point away from the center projects to a preperiodic base point. Over a
+periodic base point of period $j\le M$ the return map on its line has degree $d^j$, so
+Theorem~1 bounds the number on this line by $B(d^j,[E:\mathbb Q])$. A base tail of length
+$i\le M$ maps to such a line via a map of degree $d^i$. Thus one recursion step gives the
+upper bound
+\[
+ 1+M d^M\max_{1\le j\le M} B(d^j,[E:\mathbb Q]).
+ \tag{22}
+\]
+If $M=0$ use just the center. Start with Theorem~1 on the base line. For a geometric flag, the
+change of matrix, inverse matrix, successive coefficients and nonzero leading coefficients
+satisfy polynomial identities and inequations of bounded complexity. Indeed after conjugation
+the leading blocks are independent of each last coordinate in turn, and the nonzero pure
+powers exclude the successive centers. Conversely each projected block is base-point-free,
+since a common zero there would allow a root in the last variable of the last form over the
+algebraic closure. The observation of \S5.4 bounds the common extension degree. Apply (22)
+there. For the resulting bounded degree range take the maximum of the recursion over possible
+field degrees. For an iterate replace $d$ by $d^j$ for one of finitely many $1\le j\le b$,
+using $\operatorname{PrePer}(f)=\operatorname{PrePer}(f^j)$.
+\end{proof}
+
+This includes regular affine triangular systems $x_i\mapsto F_i(x_1,\ldots,x_i)$ with nonzero
+$x_i^d$ terms, including the entire hyperplane at infinity. A split map has the simpler affine
+product bound, with the points at infinity handled by (22). For $N=2$ a totally invariant
+point gives a pencil of lines \emph{if} the two forms through it are independent of the third
+coordinate. Total invariance of a point alone does not supply this independence. For example
+$[X^2:Y^2+XZ:Z^2]$ has $[0:0:1]$ totally invariant but the first two coordinates vary in ratio
+on a general line through that point.
+
+\begin{nine}[Finite factors]
+Suppose a finite surjective map $\pi:(\mathbb P^1)^s\to X$ and the intertwining identity
+$f\pi=\pi(g_1,\ldots,g_s)$ are defined over $E\supset K$, with $[E:K]\le b$ and degrees
+$2\le\deg g_i\le b'$. Assume every geometric fiber has at most $a$ points. Then the number of
+preperiodic $K$-points is at most
+\[
+ \prod_{i=1}^s B(\deg g_i,abD)
+\]
+\emph{provided the lifts are all in a single field of degree at most $abD$}. Without that
+proviso, a uniform bound still follows by the periodicity and tail argument
+below.
+\end{nine}
+
+\begin{proof}
+A lift of a preperiodic point is preperiodic since the union of the finitely many fibers over
+its orbit is finite. The Galois orbit of each individual lift has size at most $a$ over $E$.
+In a common field the product bound is immediate. For varying lift fields put $B_i=B(\deg
+g_i,abD)$. Every lifted coordinate satisfies $g_i^u(z)=g_i^v(z)$ for some $0\le u<v\le B_i$
+since its whole orbit lies in its own field. This equation has at most $(\deg g_i)^u+(\deg
+g_i)^v$ solutions geometrically by the homogeneous wedge equation, which is nonzero by degree.
+Multiply the sums of these bounds over $i$. This gives the unrestricted
+assertion.
+\end{proof}
+
+For example the quotient by permutations for equal maps gives $\operatorname{Sym}^s\mathbb
+P^1=\mathbb P^s$ via binary forms with prescribed roots. The same argument with $s=1$ bounds
+\emph{all} preperiodic geometric points of degree at most $a$ over $K$ for a fixed $f/K$,
+uniformly in $f,K$. The individual-degree height gap on these points when wandering follows
+from (3) over their own fields with the moduli height on the right.
+
+\begin{ten}[Periodic curves]
+For $f:\mathbb P^N_K\to\mathbb P^N_K$ of degree $d$, let $C$ be a geometrically integral
+projective curve over $K$ of degree $\le e$, with $f^j(C)=C$, $1\le j\le b$. Then
+$C(K)\cap\operatorname{PrePer}(f)$ has size bounded solely by $N,d,D,e,b$.
+\end{ten}
+
+\begin{proof}
+The return morphism lifts to the normalization by its universal property and has degree $d^j$
+by pulling back the hyperplane bundle. The normalization has genus zero or one by
+Riemann--Hurwitz. The number of geometric singular points is at most $(e-1)(e-2)/2$ for
+$e\ge2$ and zero for a line, by generic birational plane projection and the plane genus
+formula (each original singularity remains singular, and a general projection separates the
+finite singular set). Smooth rational points lift rationally, and their lifts are preperiodic
+because the normalization is finite. If there is any such point, in genus zero the
+normalization is a projective line over $K$ and (2) applies. In genus one choose a rational
+lift as origin and write the return morphism as an isogeny plus a translation. The difference
+of any two preperiodic lifts is preperiodic for the isogeny, hence torsion by the nonzero
+difference of two distinct powers. All lifts lie in one translate of the rational torsion,
+bounded by Merel.
+\end{proof}
+
+For a union of a bounded number of these curves and their inverse images of bounded depth the
+same conclusion follows by summation and the fiber bound $d^{Ni}$ in depth $i$. Neither an
+invariant flag nor a covering of this kind has been deduced for general regular polynomial
+endomorphisms.
+
+\section{Quadratic periods and a finite exceptional list for long orbits}
+
+Write $f_c(z)=z^2+c$ and let $(m,n)$ denote \emph{exact} tail and cycle lengths,
+$m\ge0,n\ge1$. The orbit has $m+n$ distinct entries. Here the field cap is on the pair,
+$[\mathbb Q(c,z):\mathbb Q]\le D$, with $z$ finite.
+
+\begin{eleven}[Long quadratic orbits]
+There is an effectively enumerable finite list of all such preperiodic pairs satisfying at least one of
+\[
+ n\ge 2D+2,\qquad m+n\ge 2D+3+\mathbf1_{n=2}.
+ \tag{23}
+\]
+In particular there are only finitely many parameters of this bounded pair-degree admitting
+any of those portraits, with an algorithm to determine them. This is a single finite union
+over \emph{all} lengths. Over $\mathbb Q$ the period test starts at four. The assertion of
+finiteness is weaker than emptiness.
+\end{eleven}
+
+We first bound the discriminant of a marked orbit and then compare the resulting coefficient
+with the canonical degree of the portrait curve.
+\subsection{Discriminant at half the parameter height}
+
+For each nonarchimedean place a finite preperiodic point $y$ satisfies
+$|y|\le\max(1,|c|^{1/2})$, since above it absolute values square forever. At infinity the
+bound with factor 2 follows from $|y^2+c|\ge 3|y|^2/4$ above that radius. Apply both to $z$
+and $f_c(z)$. They generate the entire field $E$, since $c=f_c(z)-z^2$. Among $0\le j\le D^2$
+some $\theta=z+j f_c(z)$ is primitive, since each pair of embeddings forbids at most one $j$.
+The \emph{local} common bound gives
+\[
+ h(\theta)\le \tfrac12 h(c)+\log(2(1+D^2)).
+\]
+For a primitive element of degree $e$, the sharp elementary inequality
+\[
+ d(E)\le 2(e-1)h(\theta)+(e-1)\log 2
+ \tag{24}
+\]
+follows without clearing a denominator in the element. Indeed write the primitive minimal
+polynomial as $a_0X^e+\cdots+a_e$. The $e$ elements $1$ and $u_i=a_0\theta^i+\cdots+a_{i-1}\theta$
+for $1\le i<e$ are integral. Where $|\theta|_v>1$ use $u_i=-a_i-\cdots-a_e\theta^{i-e}$, and
+elsewhere use the original expression at finite $v$. Their full lattice has discriminant
+$a_0^{2(e-1)}\prod_{i<j}(\theta_i-\theta_j)^2$, divisible by the field discriminant. Bound
+each absolute difference by $2\max(1,|\theta_i|)\max(1,|\theta_j|)$ and use the Mahler measure
+formula. Consequently
+\[
+ d(E)\le (D-1)h(c)+C_D,\quad
+ C_D=(D-1)\big(2\log(2(1+D^2))+\log 2\big).
+ \tag{25}
+\]
+A primitive element built from $c$ with no use of the next orbit entry loses a factor of two
+in the leading term.
+
+\subsection{Genus divided by parameter degree}
+
+Let $\Phi_n(X,c)=\prod_{r\mid n}(f_c^r(X)-X)^{\mu(n/r)}$, and $\nu(n)=\tfrac12\sum_{r\mid
+n}\mu(n/r)2^r$. The exact-period locus is contained in $\Phi_n=0$ since all proper divisors
+are excluded. For $m\ge1$ use the curve $\Phi_n(-f_c^{m-1}(z),c)=0$. Indeed the periodic
+predecessor of $f_c^m(z)$ is the other preimage of that point, since $f_c^{m-1}(z)$ is not
+periodic. These are the quadratic generalized dynatomic curves. We use their geometric
+irreducibility and degree in $z$ from Doyle and Poonen \cite[Theorem~2.1 and \S3]{DP}, working
+on smooth projective models $C_{m,n}$. The finite set of any singular affine points can
+alternatively be computed separately from the two partial derivatives. Exact portraits are
+always tested after solving.
+
+Let $r_{m,n}=\deg(c:C_{m,n}\to\mathbb P^1)$ and $\sigma_{m,n}=(2g(C_{m,n})-2)/r_{m,n}$. Then
+$r_{0,n}=2\nu(n)$ and $r_{m,n}=2^{m-1}r_{0,n}$ for $m\ge1$. Write $\sigma_n=\sigma_{0,n}$. By
+the Bousch--Morton genus formula \cite[p.~5]{FPS},
+\[
+ \sigma_n=\frac{n-3}{2}-
+ \frac{\sum_{j\mid n,\ j<n} j\nu(j)\varphi(n/j)}{2\nu(n)} .
+ \tag{26}
+\]
+Changing $z$ to $-z$ gives $\sigma_{1,n}=\sigma_n$. For $m\ge2$, the map to level $m-1$ has
+degree two. More precisely the map is $(z,c)\mapsto(z^2+c,c)$. By Doyle and Poonen
+\cite[Lemma~3.3 and pp.~6--7]{DP}, the polynomial $\Phi_n(-f_c^{m-1}(0),c)$ has
+$2^{m-2}r_{0,n}$ simple roots. At each of these points the derivative with respect to $c$ is
+nonzero, so $z$ is a uniformizer. The involution $z\mapsto-z$ fixes the point and acts by sign
+on this parameter. The degree-two map is its quotient, with local invariant parameter $z^2$.
+Thus these points alone contribute $2^{m-2}r_{0,n}$ to the ramification degree, exactly half
+the degree of the parameter map. Riemann--Hurwitz divided by $r_{m,n}$
+gives
+\[
+ \sigma_{m,n}\ge \sigma_n+\tfrac12\max(0,m-1).
+ \tag{27}
+\]
+The correction in (26) is less than $1/2$ for $n\ge3$. For $3\le n\le8$ write $U_n$ for the
+numerator of the correction. Direct divisor sums give
+\[
+\begin{array}{c|rrrrrr}
+n&3&4&5&6&7&8\\ \hline
+\nu(n)&3&6&15&27&63&120\\
+U_n&2&4&4&15&6&32\\
+g(C_{0,n})&0&2&14&34&124&285
+\end{array}
+\]
+so $U_n<\nu(n)$ throughout. For $n\ge9$ use $j\varphi(n/j)\le n$ and $\nu(j)\le2^{j-1}$, the
+latter by counting exact-period roots at the generic parameter. Subtraction of all
+proper-divisor contributions bounds $\nu(n)$ from below. Thus the numerator is at most
+$n\sum_{j\le n/2}2^{j-1}<n2^{n/2}$ and $\nu(n)\ge2^{n-1}-2^{n/2}$. The quotient is below $1/2$
+since $2^{n/2-1}>n+1$ starting at $9$ and increasing faster. Hence $\sigma_n>(n-4)/2$ for
+$n\ge3$, while $\sigma_1=\sigma_2=-1$. For $n\ge3$ the first range gives
+$\sigma_{m,n}>(n-4)/2\ge D-1$. In the second range we have $\sigma_{m,n}>(m+n-5)/2\ge D-1$. If
+$n=1$ or $2$, only the second range applies and in both cases it forces $m\ge2D+2$. Then
+$-1+(m-1)/2>D-1$. This explains the extra unit at period two.
+
+\subsection{Effective finiteness and the sharp remaining question}
+\begin{proof}[Conclusion of the proof of Theorem~11]
+
+For fixed $(m,n)$ with $\sigma_{m,n}>D-1$, apply (4) on the curve with empty boundary and
+$A=K_C$, a big bundle. Choose rational $u/v$ strictly between $D-1$ and $\sigma_{m,n}$ such
+that $v K_C-u c^*\mathcal O(1)$ has degree at least $2g$ after scaling both integers. This
+difference is globally generated by Riemann--Roch. Thus
+\[
+ h_{K_C}\ge (u/v)h(c)-O_{C,u,v}(1).
+\]
+For clarity the comparison constant can be computed. Present $K_C$ as the difference of $4K_C$
+and $3K_C$ by their complete systems, and choose generating sections for the displayed
+difference. Compare the products presenting $4v K_C$ with the products presenting $3v K_C+u
+c^*\mathcal O(1)+(v K_C-u c^*\mathcal O(1))$. Two base-point-free lists of sections of the
+same bundle have effectively bounded height difference. For example take their joint
+projective image using the concatenated list. In its homogeneous coordinate ring a computable
+power of each coordinate lies in the ideal of the first list, and also in the ideal of the
+second, by the homogeneous Nullstellensatz. Evaluating these identities bounds the joint sup
+norm by a computable local multiple of either list's norm. Only finitely many of these factors
+differ from one outside infinity. Sum, using additivity for product lists and nonnegativity
+for the globally generated difference. Smooth curve models, Riemann--Roch spaces and the
+required equations are obtainable by normalization and linear algebra on
+divisors.
+
+Take $\epsilon>0$ rational with $(1-\epsilon)u/v>D-1$. On the smooth affine locus the residue
+field on the normalization equals $E$. Writing $C'$ for the computed comparison error and $C$
+for the constant in (4), we obtain off its finite exceptional set
+\[
+ \big((1-\epsilon)u/v-(D-1)\big)h(c)
+ \le C+C_D+(1-\epsilon)C'.
+\]
+The coefficient is strictly positive. The exceptional set can be solved by zero-dimensional
+elimination, as can any singular affine locus omitted above. Enumerate the remaining
+bounded-height parameters by minimal polynomials and solve the indicated polynomial in $z$,
+retaining the exact degree and portrait. Theorem~1 ensures $m+n\le B(2,D)$, so the loop over
+pairs of lengths terminates. This proves Theorem~11.
+\end{proof}
+
+In particular, one may compute a period cutoff $N_0(D)$ by taking the larger of $2D+1$ and the
+periods on the finite list. Poonen's period conjecture \cite{Po}, namely $n\le3$ over $\mathbb
+Q$, requires that the period-$\ge4$ part of the computed-in-principle list be empty. Periods 4
+and 5 are already excluded by Morton \cite{Mo} and Flynn, Poonen and Schaefer \cite{FPS}.
+Stoll's period-six result \cite{St} has additional hypotheses on a Jacobian. We have not
+imported those hypotheses. A period-three example is $c=-29/16$ with
+$-1/4\mapsto-7/4\mapsto5/4\mapsto-1/4$. An exact remaining test is the absence of affine
+rational solutions of $\Phi_n(z,c)=0$ with $f_c^{n/p}(z)\ne z$ for every prime $p\mid n$, for
+$6\le n\le B(2,1)$. One can also explicitly impose $f_c^n(z)=z$. For a positive tail one
+filters by $f_c^{m+n}(z)=f_c^m(z)$, by the prime-divisor tests at $f_c^m(z)$, and by
+$f_c^{m+n-1}(z)\ne f_c^{m-1}(z)$. The last test excludes all shorter tails because every point
+on this cycle is fixed by $f_c^n$. The full enumeration has not been run. Merely knowing the
+genus or gonality for each $n$ would not furnish the outer stopping
+index.
+
+\section{Obstructions and scope of the method}
+Type A records a counterexample to the indicated implication. Type B denotes a missing
+estimate or an undecided question. The results on the line use none of the steps marked
+B.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}P{.36\linewidth}cP{.51\linewidth}@{}}
+\toprule
+Proposed inference & Type & Evidence or remaining question\\
+\midrule
+Map height controls $d(K)$ & A & A1 requires the field generated by the data.\\
+Ambient slope persists on all subvarieties & A & The diagonal (6) and moving roots (19) lose slope.\\
+Scalar sums count each prime once & A & A2--A3 give repeated contributions.\\
+Moving-form error is sublinear & B & Control $C_{D,r,\eta}/r$ and the coefficient height together.\\
+Good collisions force a stable split & A & Dilation in A4 separates every mark.\\
+Bad primes or fixed windows give a full unit & A & A5--A6 have a deficit $2/(n-1)$.\\
+Orbit segments avoid any given exception & A & The square determinant in A6 vanishes.\\
+Exact value of $\tau_n$ for $n\ge5$ & B & (19a) gives the order and (20) a decreasing limit
+without a stopping criterion.\\
+One cross ratio suffices & B & Lemma~6 selects a tuple. A single-coordinate saving remains unproved.\\
+Rational quadratic maximum three & B & The finite test in \S8.3 remains to be executed.\\
+Projections preserve pair control & A & A7 separates the two determinant tests.\\
+Uniformity for general $N\ge2$ & B & Section~7 requires additional structure.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{The projection problem in higher dimension}
+\begin{auxiliary}[A sufficient condition]
+Fix $N\ge2,d,D$. Suppose that from any sequence of degree-$d$ endomorphisms of $\mathbb P^N$
+over fields of degree at most $D$ with unbounded rational preperiodic counts one can extract a
+subsequence with the following data. There are scales $H_i\to\infty$, fields $E_i$ of bounded
+degree, finite sets of primes $S_i$ and sets of distinct projected values $W_i\subset\mathbb
+P^1(E_i)$ with $|W_i|\to\infty$. For fixed $C,\rho,\lambda>0$ one has
+\[
+ d(E_i)+\sum_{w\in S_i}\ell_w\le C H_i,\qquad
+ \frac{\sum_{\{x,y\}\subset W_i}\sum_{w\notin S_i,\ w\ {\rm finite}}
+       \ell_w\mathbf1_{\bar x=\bar y}}{\binom{|W_i|}2}=o(H_i),
+\]
+and in every three-anchor frame from $W_i$, at least $\rho |W_i|$ values have height
+$\ge\lambda H_i$. Then the rational preperiodic counts are uniformly
+bounded.
+\end{auxiliary}
+\begin{proof}
+Assume the counts are unbounded and take the indicated data. Fix $m$ with $m\lambda/2>C$ and
+use (5) with the common degree cap for $E_i$. Apply the sampling proof of Lemma~6 to $W_i$ and
+the nonnegative pair cost in the numerator above. The grid and probability bounds use only the
+size of each high-point pool, so for large $i$ the selected marks avoid $Z_m$ with total cost
+$o(H_i)$. By (12) this covers every contact outside $S_i$. Division of (5) by $H_i$ yields
+$m\lambda/2\le C+o(1)$, a contradiction.
+\end{proof}
+A7 rules out a pointwise transfer of collision costs. The simultaneous extraction required
+here remains open for general endomorphisms.
+
+\subsection{Lean 4.36.0 core formalization and community-ready interfaces}
+The development \texttt{MortonSilverman1D} separates the finite and numerical arguments from
+the arithmetic geometry. The Lean-verified core concerns implications between explicitly
+stated hypotheses. In particular, an implication assembled from those hypotheses does not
+certify the construction of a number field, height or exceptional locus realizing
+them.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}P{.47\linewidth}P{.49\linewidth}@{}}
+\toprule
+Module & Role in the proof\\
+\midrule
+\texttt{CommunityInterfaces.lean} & Typed assumptions at the arithmetic steps.\\
+\texttt{PairCollisionAveraging.lean} & Finite pair sums and averaging in Lemma~4.\\
+\texttt{AnchorPoolAndAvoidance.lean} & Cardinality bounds for available marks and avoidance.\\
+\texttt{MarkovSelectionClosure.lean} & Selection by a nonnegative cost and the final inequalities.\\
+\texttt{HigherDimAndQuadratic.lean} & Numerical and logical reductions for the applications.\\
+\texttt{MainAssembly.lean} & Composition of the core implications with the input interfaces.\\
+\texttt{VerifyAll.lean} & Joint verification entry point.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The six standalone tasks use only Mathlib as their library dependency. We give their
+mathematical responsibilities to specify the boundary of the formal
+result.
+\begin{description}
+\item[\texttt{VojtaProductInput}] The product inequality (5), including its exceptional set
+and the single count of the union.
+\item[\texttt{SylvesterBadPrimeAndHeightInput}] The two estimates in (7) for a single choice of coordinates.
+\item[\texttt{NonGrowingFieldDiscriminantInput}] The bound in Lemma~3 independent of the
+number of generators.
+\item[\texttt{BakerIterationDeterminantInput}] The arithmetic determinant estimate on a sample
+before averaging.
+\item[\texttt{MinorHeightInterpolationInput}] Recovery of the coefficient vector and the
+height estimate (11).
+\item[\texttt{QuadraticHalfHeightAndDynatomicInput}] The arithmetic and curve-theoretic inputs in (24)--(27).
+\end{description}
+These are separate proof obligations for an end-to-end formalization. The mathematical proofs
+above use the cited geometric results directly.
+
+\appendix
+\section{Deterministic algebraic stress verification}
+The following table records the finite tests associated with \texttt{scripts/verify.py}. The
+determinant, cycle, genus and quadratic-field results are those reported for Suite F1. Its
+moving-root range ends at $50$. We checked the degree formulas separately over the full range
+shown, using rational arithmetic.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}P{.27\linewidth}P{.29\linewidth}P{.36\linewidth}@{}}
+\toprule
+Identity & Range or input & Result\\
+\midrule
+Iteration basis (10) & 12 cases through $q=16$, including degrees 3 and 4 & All 12 identities
+and the good-prime comparisons passed.\\
+Five-cycle A5 & $b=7$, $p=7$ & $\operatorname{ord}_7(v)=1$, $(S_7,I_7)=(1/2,1)$.\\
+Projection A7 & Six points in \S7 & Quadratic determinant $-4$, linear minor zero.\\
+Moving roots (19) & $2\le m\le100$, both parities & Degrees $m^2$ and $m^2-1$ for $L_n$.\\
+Genus (26) & $3\le n\le200$ & $\sigma_n>(n-4)/2$ in every case.\\
+Discriminant (25) & Squarefree $2\le s\le500$, 2,440 pairs & All satisfy (25). Largest excess
+about $-4.8502$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Determinant normalization}
+Let $C_k$ have as columns the coefficients of (10) in decreasing $X$-degree. Up to sign the
+evaluation determinant for iterated lifts equals $\det C_k$ times the product of all initial
+wedges. In fact
+\[
+ |\det C_k|=|\operatorname{Res}F|^{\,q(q-1-k(d-1))/(2d(d-1))}
+\]
+for integral lifts. To see this, regard the coefficients as indeterminates over $\mathbb C$.
+By the basis induction the determinant vanishes only on the resultant hypersurface. This
+hypersurface is irreducible, since the incidence of a common root is a vector bundle over the
+line and projects onto it. The resultant has multiplicity one there, as one sees by fixing a
+form with distinct roots and varying the other through a single simple contact. Unique
+factorization therefore gives a power times a constant. The $i$th iterate has coefficient
+degree $(d^i-1)/(d-1)$ by composition. Each column thus has degree $\sum_{i<k}(d^i-1)$, so
+division of the determinant degree by $2d$ gives the displayed exponent. The pair $(X^d,Y^d)$
+gives a permutation matrix and fixes the absolute constant. For
+\[
+ f(x)=\frac{x^2+3x+5}{2x^2-x+4}
+\]
+the resultant has absolute value $155$, giving $|\det C_4|=155^{44}$.
+
+\subsection*{Reproduction of the numerical tests}
+For the genus test, compute $2\nu(n)$ by subtracting $2\nu(j)$ for all proper divisors $j$
+from $2^n$. Compare the numerator of the correction in (26) directly with $\nu(n)$. For moving
+roots evaluate $m^2b_2+2b_{\lfloor n/2\rfloor}$ and the coefficient ratios (17) for
+$n=2m+1,2m+2$. These tests require no approximation to a height.
+
+For the quadratic sample use $z=\sqrt{s}/b$, $b=1,2,3,5$, with $c=z-z^2$ or $c=-1-z-z^2$. The
+first choice fixes $z$ and the second interchanges $z$ and $-1-z$. There are $305$ squarefree
+radicands, giving $305\cdot4\cdot2$ pairs. The field discriminant is $s$ for $s\equiv1\bmod4$
+and $4s$ otherwise. For an independent numerical check put $u=s$ or $s+b^2$, respectively.
+Dividing
+\[
+ b^4X^2+2ub^2X+u^2-sb^2
+\]
+by the gcd of its coefficients gives the primitive minimal polynomial of $c$. Computing $h(c)$
+from its Mahler measure gives a maximum of approximately $-4.850213$ for $d(E)-h(c)-C_2$.
+These finite checks concern the identities in the proof. They do not enumerate the exceptional
+set of Theorem~11.
+
+\begin{thebibliography}{99}
+\bibitem{AFV} L. Aguirre, G. Felder and A. P. Veselov, \emph{Gaudin subalgebras and stable
+rational curves}, Compos. Math. \textbf{147} (2011), 1463--1478, \arx{1004.3253}.
+\bibitem{Ba} M. Baker, \emph{A lower bound for average values of dynamical Green's functions},
+Math. Res. Lett. \textbf{13} (2006), \arx{math/0507484}.
+\bibitem{Be} R. L. Benedetto, \emph{Preperiodic points of polynomials over global fields}, J.
+Reine Angew. Math. \textbf{608} (2007), \arx{math/0506480}.
+\bibitem{BDPP} S. Boucksom, J.-P. Demailly, M. P\u{a}un and T. Peternell, \emph{The
+pseudo-effective cone of a compact K\"ahler manifold and varieties of negative Kodaira
+dimension}, J. Algebraic Geom. \textbf{22} (2013), 201--248, \arx{math/0405285}.
+\bibitem{Br} Y. Brunebarbe, \emph{Increasing hyperbolicity of varieties supporting a variation
+of Hodge structures with level structures}, 2020, \arx{2007.12965}.
+\bibitem{CP} J. K. Canci and L. Paladino, \emph{Preperiodic points for rational functions
+defined over a global field in terms of good reductions}, \arx{1403.2293}.
+\bibitem{DM} L. DeMarco and N. M. Mavraki, \emph{Dynamical relations on $\mathbb P^1$, higher
+bifurcations, and arithmetic bigness}, 2026, \arx{2610.40147}.
+\bibitem{DP} J. R. Doyle and B. Poonen, \emph{Gonality of dynatomic curves and strong uniform
+boundedness of preperiodic points}, Compos. Math. \textbf{156} (2020),
+\arx{1711.04233}.
+\bibitem{Fe} M. Fedorchuk, \emph{Cyclic covering morphisms on $\overline M_{0,n}$}, 2011, \arx{1105.0655}.
+\bibitem{FPS} E. V. Flynn, B. Poonen and E. F. Schaefer, \emph{Cycles of quadratic polynomials
+and rational points on a genus-two curve}, Duke Math. J. \textbf{90} (1997), 435--463,
+\arx{math/9508211}.
+\bibitem{JX} Z. Ji and J. Xie, \emph{Genus and gonality of small curves, dynamical uniform
+boundedness, and bifurcation}, 2026, \arx{2607.12561}.
+\bibitem{KT} S. Keel and J. Tevelev, \emph{Equations for $\overline M_{0,n}$}, International Journal of Mathematics \textbf{20} (2009), 1159--1184, \arx{math/0507093}.
+\bibitem{LMT} A. Levy, M. Manes and B. Thompson, \emph{Uniform bounds for pre-periodic points
+in families of twists}, Proc. Amer. Math. Soc. \textbf{142} (2014),
+\arx{1204.4447}.
+\bibitem{Lo} N. R. Looper, \emph{The uniform boundedness and dynamical Lang conjectures for
+polynomials}, 2021, \arx{2105.05240}.
+\bibitem{Me} L. Merel, \emph{Bornes pour la torsion des courbes elliptiques sur les corps de
+nombres}, Invent. Math. \textbf{124} (1996), 437--449.
+\bibitem{Mi} J. Milnor, \emph{On Lattès maps}, in \emph{Dynamics on the Riemann Sphere},
+European Mathematical Society, 2006, 9--43, \arx{math/0402147}.
+\bibitem{Mo} P. Morton, \emph{Arithmetic properties of periodic points of quadratic maps, II},
+Acta Arith. \textbf{87} (1998), 89--102.
+\bibitem{MS} P. Morton and J. H. Silverman, \emph{Rational periodic points of rational
+functions}, Internat. Math. Res. Notices (1994), no.~2, 97--110.
+\bibitem{V} OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang}, manuscript dated 11
+December 2026, release 383, 12 December 2026, Theorems A and B.
+\bibitem{Po} B. Poonen, \emph{The complete classification of rational preperiodic points of
+quadratic polynomials over $\mathbb Q$: a refined conjecture}, Math. Z. \textbf{228} (1998),
+11--29, \arx{math/9512217}.
+\bibitem{St} M. Stoll, \emph{Rational 6-cycles under iteration of quadratic polynomials},
+2008, \arx{0803.2836}.
+\bibitem{Tr} S. Troncoso, \emph{Bounds for preperiodic points for maps with good reduction},
+J. Number Theory \textbf{181} (2017), 51--72, \arx{1608.05849}.
+\bibitem{Ya} J. W. Yap, \emph{On the number of small points for rational maps}, 2025, \arx{2510.12039}.
+\end{thebibliography}
+\end{document}

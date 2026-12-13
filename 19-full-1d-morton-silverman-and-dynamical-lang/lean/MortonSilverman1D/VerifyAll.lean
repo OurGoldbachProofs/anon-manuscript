@@ -1,0 +1,44 @@
+import MortonSilverman1D
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms twice_choose_two
+#print axioms powerset_pair_mean
+#print axioms log_factorial_le
+#print axioms lemma4_pair_collision_average
+#print axioms mvPolynomial_grid_zero_card_le
+#print axioms gridVandermonde_spec
+#print axioms vandermonde_avoidance_card_ge
+#print axioms lemma5_high_point_pool
+#print axioms high_pool_subtype
+#print axioms rational_grid_eval
+#print axioms markCost_eq_triangular
+#print axioms injective_mark_mean
+#print axioms goodMarks_card_ge
+#print axioms lemma6_markov_selection
+#print axioms markJ_pos
+#print axioms iterationError_tendsto
+#print axioms choose_iteration
+#print axioms section4_parameter_choice_and_height_bound
+#print axioms bmNu_moebius
+#print axioms bm_exponential_growth
+#print axioms bm_large_estimates
+#print axioms bmNu_lower_real
+#print axioms bm_small_table
+#print axioms bousch_morton_sigma_gt_half_sub_two
+#print axioms quadratic_range_implies_sigma_gt
+#print axioms theorem11_quadratic_effective_finiteness
+#print axioms theorem8_projection_tower_bound
+#print axioms corollary9_finite_factor_bound
+#print axioms preper_from_small
+#print axioms gap_from_small
+#print axioms quadratic_from_preper
+#print axioms LineFamily.pairAvg_subtype
+#print axioms theorem1_small_points_bound
+#print axioms theorem1_morton_silverman_preper
+#print axioms theorem1_dynamical_lang_gap
+#print axioms theorem11_quadratic_period_finiteness
+#print axioms theorem8_flag_tower_preper
+#print axioms corollary9_finite_factor_preper

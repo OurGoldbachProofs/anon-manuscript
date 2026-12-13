@@ -1,0 +1,35 @@
+==============================================================================
+FULL 1D MORTON-SILVERMAN & DYNAMICAL LANG: PURE-STDLIB VERIFICATION SUITE
+==============================================================================
+
+[1] Baker Iteration Determinant Identity & Good-Prime J_w Equality (Lemma 4)
+  [PASS] Baker det (x^2-1, d=2, k=2, q=4): |Res|=1, |det C_k|=|Res|^1, good-prime J_w exact match (all primes; 1 nontrivial)
+  [PASS] Baker det (x^2-1, d=2, k=3, q=8): |Res|=1, |det C_k|=|Res|^8, good-prime J_w exact match (all primes; 3 nontrivial)
+  [PASS] Baker det ((x+1)/x^2, d=2, k=2, q=4): |Res|=1, |det C_k|=|Res|^1, good-prime J_w exact match (all primes; 1 nontrivial)
+  [PASS] Baker det ((x+1)/x^2, d=2, k=3, q=8): |Res|=1, |det C_k|=|Res|^8, good-prime J_w exact match (all primes; 3 nontrivial)
+  [PASS] Baker det ((x^2+3x+5)/(2x^2-x+4), d=2, k=2, q=4): |Res|=155, |det C_k|=|Res|^1, good-prime J_w exact match (all primes; 1 nontrivial)
+  [PASS] Baker det ((x^2+3x+5)/(2x^2-x+4), d=2, k=3, q=8): |Res|=155, |det C_k|=|Res|^8, good-prime J_w exact match (all primes; 2 nontrivial)
+  [PASS] Baker det ((x^2+3x+5)/(2x^2-x+4), d=2, k=4, q=16): |Res|=155, |det C_k|=|Res|^44, good-prime J_w exact match (all primes; 5 nontrivial)
+  [PASS] Baker det ((x^3+3x+5)/(2x^3-x+4), d=3, k=2, q=9): |Res|=617, |det C_k|=|Res|^3, good-prime J_w exact match (all primes; 4 nontrivial)
+  [PASS] Baker det ((x+1)/x^3, d=3, k=2, q=9): |Res|=1, |det C_k|=|Res|^3, good-prime J_w exact match (all primes; 4 nontrivial)
+  [PASS] Baker det ((x+1)/x^4, d=4, k=2, q=16): |Res|=1, |det C_k|=|Res|^6, good-prime J_w exact match (all primes; 6 nontrivial)
+  [PASS] Baker det (A5 map, d=2, k=2, q=4): |Res|=58461480, |det C_k|=|Res|^1, good-prime J_w exact match (all primes; 0 nontrivial)
+  [PASS] Baker det (A5 map, d=2, k=3, q=8): |Res|=58461480, |det C_k|=|Res|^8, good-prime J_w exact match (all primes; 0 nontrivial)
+
+[2] Structural Obstructions A2 (Diagonal), A5 (Bad Prime p=7), A7 (Higher-Dim)
+  [PASS] A2 diagonal t=(2^j,...,2^j) breaks ambient slope 1/2 for all m=3..12, j=10..40
+  [PASS] A5 5-cycle 0->inf->1->2->7->0 verified: v_7(v)=1, lone simple pair (0,7) depth 1, S_7=1/2 < 1
+  [PASS] A7 obstruction verified: 6x6 det=-4, 3x3 linear minor=0, projected fixed-point collision on all 167 odd primes p<1000
+
+[3] Stable Marked Lines Mbar_{0,n}: Moving-Roots Slope (19) & Prop 6a (19a)
+  [PASS] Moving-roots Mbar_{0,n} exact degrees (19) & Prop 6a bounds (19a) verified for m=2..100 (deg L_{2m+2}=m^2, deg L_{2m+1}=m^2-1, lb <= ub everywhere)
+
+[4] Quadratic z^2+c Bousch-Morton Genera (26) & Range Thresholds (23)-(27)
+  [PASS] Bousch-Morton nu(3..8)=[3, 6, 15, 27, 63, 120], genera(3..8)=[0, 2, 14, 34, 124, 285], sigma_n > (n-4)/2 for ALL 3<=n<=200, and (23)->(27) sigma_{m,n} > D-1 for ALL 1<=D<=20
+
+[5] Sharp Half-Height Discriminant Inequality (25) Across 2,440 Quadratic Points
+  [PASS] Eq (25) d(E) <= (D-1)h(c) + C_D passed on all 2440 quadratic points (max excess = -4.850213 < 0)
+
+==============================================================================
+SUMMARY: TOTAL CHECKS PASSED = 18/18, TOTAL FAILURES = 0
+==============================================================================
