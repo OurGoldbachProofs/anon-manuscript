@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Programmatic acceptance gate for OurGoldbachProofs/anon-manuscript tool folders.
 
-Checks repository-standard compliance in <0.2s without redundantly re-executing
+Checks repository-standard compliance without redundantly re-executing
 heavy numerical computations already run by the authoring agent.
 """
 from __future__ import annotations
@@ -68,10 +68,50 @@ def is_lightweight(folder: Path) -> bool:
     return (folder / "lean").is_dir() and not (folder / "paper").exists()
 
 
+def is_paper_and_lean(folder: Path) -> bool:
+    return (folder / "lean").is_dir() and (folder / "paper").is_dir()
+
+
+# Skip quoted strings when locating comments. Keep their content for the hygiene gate.
+COMMENT_START = re.compile(r'"(?:[^"\\]|\\.)*"|--|/-')
+
+
+def strip_lean_comments(source: str) -> str:
+    parts = []
+    start = pos = 0
+    while match := COMMENT_START.search(source, pos):
+        pos = match.end()
+        if match[0].startswith('"'):
+            continue
+        parts.append(source[start:match.start()])
+        if match[0] == "--":
+            pos = source.find("\n", pos)
+            if pos < 0:
+                pos = len(source)
+        else:
+            depth = 1
+            while depth:
+                end = source.find("-/", pos)
+                if end < 0:
+                    raise ValueError("unterminated block comment")
+                nested = source.find("/-", pos, end + 1)
+                if nested < 0:
+                    depth -= 1
+                    pos = end + 2
+                else:
+                    depth += 1
+                    pos = nested + 2
+        parts.append(" " + "\n" * source.count("\n", match.start(), pos))
+        start = pos
+    return "".join(parts) + source[start:]
+
+
 def check_lean(folder: Path) -> list[str]:
     """Check source hygiene only. The Lean compiler and axiom audit run separately."""
     name = folder.relative_to(ROOT)
     lean = folder / "lean"
+    if any((base / ".lake").is_dir() for base in (folder, lean)):
+        return [f"[{name}] unexpected .lake directory"]
     sources = sorted(
         path for path in lean.rglob("*.lean")
         if ".lake" not in path.relative_to(lean).parts and path.name != "lakefile.lean"
@@ -83,12 +123,20 @@ def check_lean(folder: Path) -> list[str]:
     if (lean / "lakefile.lean").is_file():
         sources.append(lean / "lakefile.lean")
     for path in sources:
-        source = path.read_text(encoding="utf-8")
-        if not source.strip():
+        data = path.read_bytes()
+        if not data.strip():
             errs.append(f"[{name}] empty file: {path.relative_to(folder)}")
-        for line, content in enumerate(source.splitlines(), 1):
-            if match := forbidden.search(content):
-                errs.append(f"[{name}] {path.relative_to(folder)}:{line}: forbidden {match[0]}")
+        # Removing comments inserts whitespace, so no new token can be formed.
+        if not any(data.find(word) >= 0 for word in (b"sorry", b"admit", b"native_decide", b"axiom", b"Float")):
+            continue
+        try:
+            code = strip_lean_comments(data.decode("utf-8"))
+        except ValueError as exc:
+            errs.append(f"[{name}] {path.relative_to(folder)}: {exc}")
+            continue
+        for match in forbidden.finditer(code):
+            line = code.count("\n", 0, match.start()) + 1
+            errs.append(f"[{name}] {path.relative_to(folder)}:{line}: forbidden {match[0]}")
     return errs
 
 
@@ -98,7 +146,14 @@ def check_folder(folder: Path) -> list[str]:
 
     lightweight = is_lightweight(folder)
     req_files = [folder / "README.md"]
-    if not lightweight:
+    combined = is_paper_and_lean(folder)
+    if combined:
+        req_files.extend(folder / path for path in (
+            "paper/main.tex", "paper/main.pdf", "lean-toolchain", "lakefile.toml", "lake-manifest.json"
+        ))
+        if not any(p.is_file() and p.stat().st_size for p in (folder / "scripts").rglob("*.py")):
+            errs.append(f"[{name}] missing non-empty Python verification script")
+    elif not lightweight:
         req_files.extend([
             folder / "MANUSCRIPT.md",
             folder / "paper" / "main.tex",
@@ -126,7 +181,7 @@ def check_folder(folder: Path) -> list[str]:
 
     # 1. Paper hygiene
     paper_dir = folder / "paper"
-    stray = [p.name for p in paper_dir.iterdir() if p.suffix in FORBIDDEN_PAPER_AUX]
+    stray = [p.name for p in paper_dir.rglob("*") if p.suffix in FORBIDDEN_PAPER_AUX]
     if stray:
         errs.append(f"[{name}] stray LaTeX build artifacts in paper/: {sorted(stray)}")
 
@@ -138,8 +193,11 @@ def check_folder(folder: Path) -> list[str]:
             errs.append(f"[{name}] paper/main.tex contains unfinished marker '{marker}'")
 
     pages = pdf_page_count(paper_dir / "main.pdf")
-    if pages <= 0:
+    if pages < 2:
         errs.append(f"[{name}] paper/main.pdf is not a valid multi-page PDF")
+
+    if combined:
+        return errs + check_lean(folder)
 
     # 2. Pen-and-paper manuscript check
     ms = (folder / "MANUSCRIPT.md").read_text(encoding="utf-8", errors="replace")
@@ -177,6 +235,10 @@ def main() -> int:
             print(f"[FAIL] {name} ({len(errs)} issues)")
             for e in errs:
                 print(f"  - {e}")
+        elif is_paper_and_lean(folder):
+            pages = pdf_page_count(folder / "paper" / "main.pdf")
+            count = sum(1 for _ in (folder / "lean").rglob("*.lean"))
+            print(f"[PASS] {name}: PDF {pages}pp, {count} Lean files (static checks)")
         elif is_lightweight(folder):
             print(f"[PASS] {name}: Lightweight Lean Tool (README and source hygiene)")
         else:

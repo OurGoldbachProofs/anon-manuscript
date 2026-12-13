@@ -1,13 +1,13 @@
 # 数论工具与形式化归约 / Number Theory Tools and Formal Reductions
 
-[![Flagships](https://img.shields.io/badge/Flagship_tools-8-blue)](#主要结果--main-results)
+[![Flagships](https://img.shields.io/badge/Flagship_tools-9-blue)](#主要结果--main-results)
 [![Intermediate](https://img.shields.io/badge/Archived_Lean_lemmas-3-teal)](intermediate-lemmas/)
 [![Standard](https://img.shields.io/badge/Standard-math--repository--standard-blue)](https://github.com/OurGoldbachProofs/math-repository-standard)
 [![License Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-lightgrey)](LICENSE)
 
-[OurGoldbachProofs](https://github.com/OurGoldbachProofs) 收录 **8 项主要工具**和 **3 项归档引理**。01–07 各含中文纸笔手稿、英文 LaTeX 论文与 PDF、确定性核验脚本和日志。11 用 Lean 形式化从筛法与不可区分性假设到素数对结论的归约。08–10 收入 [中间引理索引](intermediate-lemmas/)。
+[OurGoldbachProofs](https://github.com/OurGoldbachProofs) 收录 **9 项主要工具（00–07、11）**和 **3 项[归档中间引理](intermediate-lemmas/)（08–10）**，共 12 项。核心基础 [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) 提供预印本 PDF 与完整的 Lean 4.36.0 纯 Mathlib 形式化。01–07 沿不同方向拓展，附纸笔手稿、论文及确定性核验记录。11 形式化了由筛法与不可区分性假设推出素数对结论的归约。
 
-The **eight flagship tools** comprise seven manuscripts (01–07) and one Lean reduction (11). Each manuscript includes a Chinese derivation notebook, an English LaTeX preprint and PDF, a deterministic script and its log. Tool 11 derives prime-pair results under sieve and indistinguishability hypotheses. The [archive](intermediate-lemmas/) indexes three additional Lean results (08–10).
+The **9 flagship tools (00–07, 11)** and **3 archived intermediate lemmas (08–10)** make 12 tools. [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) is the formally verified foundation, with a preprint PDF and complete Lean 4.36.0 formalization in pure Mathlib. Papers 01–07 extend it along distinct axes, with derivation notebooks and deterministic checks. Tool 11 formalizes a reduction from sieve and indistinguishability hypotheses to prime-pair results.
 
 ## 量级与影响力自评汇总 / Magnitude & Impact Self-Assessment
 
@@ -17,18 +17,19 @@ Scores reflect the authors’ assessment of the advance over cited work, proof d
 
 | Tier | 分数 / Score | 标尺 / Calibration |
 | --- | --- | --- |
-| S | 9.0–10.0 | 解决标志性开放猜想，本仓无此项 / Landmark conjecture resolved. None claimed here. |
+| S / S- | 9.4–10.0 / 9.0–9.3 | S 表示解决标志性猜想（本仓无此项），S- 表示解决重要开放问题族并完成纯 Mathlib 形式化 / S resolves a landmark conjecture (none claimed here). S- resolves a major family of open problems with complete pure-Mathlib formalization. |
 | A+ / A | 8.5–8.9 / 7.5–8.4 | 主要独立定理或跨领域方法，按推论覆盖面区分 / Major theorem or cross-area method, graded by reach |
 | A- / B+ | 7.2–7.4 / 6.5–7.1 | 有独立用途的伴随稿或技术方法 / Strong companion paper or reusable technique |
 | B | 6.0–6.4 | 适用范围较窄的独立结果 / Standalone result with narrow scope |
 | B- / C | 5.0–5.9 / 4.0–4.9 | 中间结构引理、局部恒等式或反例 / Structural lemma, local identity or counterexample |
 
-**证据 / Evidence**　P 表示纸面证明稿与有限确定性核验，未经独立同行评议或 Lean 形式化。L 表示子目录记载的 Lean 4.36.0 编译与公理审计。
+**证据 / Evidence**　P 表示纸面证明稿与有限确定性核验，未经独立同行评议或 Lean 形式化。L 表示子目录记载的 Lean 4.36.0 编译与公理审计。 P+L 表示完整预印本、全量 Lean 4.36.0 形式化与公理审计。
 
-P denotes a manuscript with finite deterministic checks, pending independent peer review and formalization. L denotes a recorded Lean 4.36.0 build and axiom audit.
+P denotes a manuscript with finite deterministic checks, pending independent peer review and formalization. L denotes a recorded Lean 4.36.0 build and axiom audit. P+L combines a full preprint with complete Lean 4.36.0 formalization and an axiom audit.
 
 | 工具 / Tool | Tier | 评分 / Score | 证据 / Evidence | 依据 / Rationale |
 | --- | --- | ---: | --- | --- |
+| [00](00-all-scales-eps-elliott/) | S- | 9.1 / 10 | P+L | 一致定量二元 Elliott 与全尺度 Erdős–Pomerance–Sárközy，含超多项式粗数范围、二维联合局部极限定理与符号对 / Uniform quantitative binary Elliott and all-scales EPS (Ω, ω, τ, dₖ), super-polynomial rough cutoff, 2D joint LLT and sign patterns. 21 个零输入定理 / 21 zero-input Lean 4.36.0 theorems, 377 library modules, 270,185 lines, 8/8 interfaces discharged, 0 sorry, 0 custom axioms. |
 | [01](01-gl2-automorphic-elliott/) | A | 8.2 / 10 | P | 移位卷积与筛法给出匹配指数，联合局部律限于几乎所有移位 / Sieve and shifted convolution match the exponent. The full joint law covers almost all shifts. |
 | [02](02-quasipolynomial-us-multiplicative/) | A+ | 8.6 / 10 | P | 定量逆定理与显式减模适用于一般一有界乘性函数，支持多类构型 / Quantitative inversion and explicit subtraction apply across patterns for general 1-bounded multiplicative functions. |
 | [03](03-polylog-short-interval-elliott/) | B+ | 7.0 / 10 | P | 直接局部化扩大移动参数短窗范围，反例限制统一节省 / Direct localization extends moving short windows. Counterexamples limit uniform savings. |
@@ -43,13 +44,14 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 
 ## 主要结果 / Main results
 
-### 第一部分：主要独立工具手稿与核心定理 (`01–07`, `11`) / Part I: Major Flagship Tools (`01–07`, `11`)
+### 第一部分：主要独立工具手稿与核心定理 (`00–07`, `11`) / Part I: Major Flagship Tools (`00–07`, `11`)
 
 | 编号与目录 / Folder | 核心工具定理 / Core Tool Theorem | 范围与主要假设 / Scope & Assumptions | 产物与证据状态 / Artifacts & Status |
 | --- | --- | --- | --- |
+| [00-all-scales-eps-elliott/](00-all-scales-eps-elliott/) | 一致定量二元 Elliott、双粗数估计及全尺度 EPS，涵盖 Ω、ω、τ、Piltz 除数、二维联合局部极限与符号对 / Uniform quantitative binary Elliott, twin-rough estimates and all-scales EPS for Ω, ω, τ and Piltz divisors, joint 2D local limits and sign pairs | 无条件，Elliott 允许受限移动位移和模数，Piltz 等值取固定等差数列与位移 / Unconditional, with bounded moving shifts and moduli for Elliott and fixed progressions and shifts for Piltz equality | P+L · [README](00-all-scales-eps-elliott/README.md) · [PDF](00-all-scales-eps-elliott/paper/main.pdf) · [Lean 4.36.0](00-all-scales-eps-elliott/lean/AllScalesEPSElliott/UnconditionalMain.lean) · [scripts](00-all-scales-eps-elliott/scripts/) |
 | [`01-gl2-automorphic-elliott/`](01-gl2-automorphic-elliott/) | **$`\mathrm{GL}(2)`$ 自守-乘性最优双点 Elliott 与联合 Sato–Tate × Erdős–Kac LLT**：$`\lvert S(g)\rvert \ll (X/\ell)L^{a-2+\eta}`$（非 CM 省 $`1.15117`$ 次、CM 省 $`1.36338`$ 次，带匹配下界 $`\gg_\phi XL^{a-2}/y^2`$）；几乎所有移位完整 $`(\theta_p,\Omega(p+h))`$ 联合 LLT（误差 $`O_\phi(y^{-3/4})`$）与固定移位截断版 | 任意固定级与特征的全纯新形式（权 $`\ge 2`$，含 CM），$`0<\lvert h\rvert\le X`$，$`1\le\ell\le L^B`$（含非互素类），任意 $`I\subset[1,X]`$，任意 $`\lvert g\rvert\le d_C`$；定理 A 不依赖 Hughes 预印本，固定移位锐度与 B-比较用 Hughes 定理 7 | [README](01-gl2-automorphic-elliott/README.md) · [纸笔手稿](01-gl2-automorphic-elliott/MANUSCRIPT.md) · [PDF (20 pp)](01-gl2-automorphic-elliott/paper/main.pdf) · [脚本](01-gl2-automorphic-elliott/scripts/verify.py)（纸面证明 + 259,920 对 Hecke 校验） |
 | [`02-quasipolynomial-us-multiplicative/`](02-quasipolynomial-us-multiplicative/) | **任意 1-有界乘性函数的拟多项式高阶 $`U^s`$/Nilsequence 正交与显式减模**：$`\lVert f\rVert_{U^s[X]}\ll_s \exp(-c_s m_0^{1/E_s})`$；显式光滑×粗糙减模 $`\lVert f-f_{\mathrm{pret}}\rVert_{U^s[X]}\ll_s\exp(-c_s L^{1/E_s})`$；7 条推论含 $`k`$-AP 上 $`k`$ 维联合 Erdős–Kac LLT（$`O_k(L^{-1/3})`$）与和积模式；短窗反例 $`f_X(n)=n^{2iX^2}`$ 否决 $`H\le CX^{1-2/s}`$ | 固定 $`s\ge 2`$，任意互素乘性 $`\lvert f\rvert\le 1`$（可随尺度变），有效常数、无紧致性；依赖 LSS 定理 1.2、Teräväinen `2610.03707v2` 命题 5.2、Leng 定理 4 与 GHS 定理 1.5 | [README](02-quasipolynomial-us-multiplicative/README.md) · [纸笔手稿](02-quasipolynomial-us-multiplicative/MANUSCRIPT.md) · [PDF (23 pp)](02-quasipolynomial-us-multiplicative/paper/main.pdf) · [脚本](02-quasipolynomial-us-multiplicative/scripts/verify.py)（纸面证明 + 确定性重放） |
-| [`03-polylog-short-interval-elliott/`](03-polylog-short-interval-elliott/) | **任意多对数短区间与移动参数的直接局部化双点 Elliott**：对所有 $`H\ge X/L^D`$、$`1\le\lvert h\rvert,\ell\le L^B`$，单/双侧 M 型给出 $`\lvert C_I\rvert\ll L^{-r/2+\varepsilon}`$ 与精细幅度界 $`L^{o(1)}e^{-W_1-W_2}`$；严格证伪一般 $`f_1`$ 的统一整次界并给出短窗混合下界 $`\gg_D U/L`$ | 任意固定 $`B,D>0`$，$`I\subset[X,2X]`$，允许非互素类；依赖 Lichtman `2611.28392v1` / Hughes `2612.15815v1` 引理框架，常数因 Siegel–Walfisz 无效；附面向 `all-scales-eps-elliott` 的未编译 Lean 4.36 蓝图 | [README](03-polylog-short-interval-elliott/README.md) · [纸笔手稿](03-polylog-short-interval-elliott/MANUSCRIPT.md) · [PDF (29 pp)](03-polylog-short-interval-elliott/paper/main.pdf) · [脚本](03-polylog-short-interval-elliott/scripts/verify.py)（纸面证明 + 7 组确定性检查） |
+| [`03-polylog-short-interval-elliott/`](03-polylog-short-interval-elliott/) | **任意多对数短区间与移动参数的直接局部化双点 Elliott**：对所有 $`H\ge X/L^D`$、$`1\le\lvert h\rvert,\ell\le L^B`$，单/双侧 M 型给出 $`\lvert C_I\rvert\ll L^{-r/2+\varepsilon}`$ 与精细幅度界 $`L^{o(1)}e^{-W_1-W_2}`$；严格证伪一般 $`f_1`$ 的统一整次界并给出短窗混合下界 $`\gg_D U/L`$ | 任意固定 $`B,D>0`$，$`I\subset[X,2X]`$，允许非互素类；依赖 Lichtman `2611.28392v1` / Hughes `2612.15815v1` 引理框架，常数因 Siegel–Walfisz 无效；附面向 [00-all-scales-eps-elliott](00-all-scales-eps-elliott/) 的未编译 Lean 4.36 蓝图 | [README](03-polylog-short-interval-elliott/README.md) · [纸笔手稿](03-polylog-short-interval-elliott/MANUSCRIPT.md) · [PDF (29 pp)](03-polylog-short-interval-elliott/paper/main.pdf) · [脚本](03-polylog-short-interval-elliott/scripts/verify.py)（纸面证明 + 7 组确定性检查） |
 | [`04-numberfield-kubilius-and-2d-mrt/`](04-numberfield-kubilius-and-2d-mrt/) | **全数域移动 AP 双点 Kubilius 耦合、全尺度 EPS 上界与高斯二维短盒 MRT**：$`\mathcal{O}_K`$ 双点赋值全变差 $`O_{K,\mathcal{B}}(\ell^{-10})`$；全数域完整 EPS 上界 $`O(U^{-1/2}), O(U^{-1})`$；高斯二维短盒估计 $`\mathcal{E}\ll_B L^{-0.91}`$（覆盖零频与一般加法相位，对 $`\lambda_{\mathbb{Z}[i]},\mu_{\mathbb{Z}[i]}`$ 任意 $`D\to\infty`$ 给 $`o(1)`$）；二维 Bessel 剪切律 | 固定数域 $`K`$ 与 Minkowski Lipschitz 域 $`\mathcal{B}`$，$`N\mathfrak{a}\le X^{1/4}`$；二维短盒在明确非拟态距离条件及 $`\exp(L^{0.99})\le D\le X`$ 下成立；一般固定移位高斯双点 Elliott 闭合见伴随稿 `05` | [README](04-numberfield-kubilius-and-2d-mrt/README.md) · [纸笔手稿](04-numberfield-kubilius-and-2d-mrt/MANUSCRIPT.md) · [PDF (24 pp)](04-numberfield-kubilius-and-2d-mrt/paper/main.pdf) · [脚本](04-numberfield-kubilius-and-2d-mrt/scripts/verify.py)（纸面证明 + 确定性重放） |
 | [`05-gaussian-two-point-elliott/`](05-gaussian-two-point-elliott/) | **高斯整数 $`\mathbb{Z}[i]`$ 普通圆盘双点 Elliott 完整闭合与全尺度 EPS / 2D 联合 LLT**：任意剩余类与移动位移 $`N\eta\le L^{1/100}`$ 下的定量二点界 $`\lvert F(X)\rvert\ll L^{-b}`$（仅要求第一函数与相容 Hecke 角色远离，第二函数无距离假设）；全尺度完整计数差值 LLT（$`O(U^{-5/8})`$）、2D 联合 LLT（$`O(U^{-9/8})`$）、$`\tau(z)=\tau(z+1)`$ 渐近，以及 Liouville（$`1/4`$）与 Möbius（$`C_{\mathrm{sf}}/4`$）各四符号密度 | 依赖伴随稿 `04` 定理 1.1、1.3 与引理 5.1；允许移动位移与非互素余类；完整计数与符号在位移 $`1`$、模 $`1`$ 及所有充分大实尺度一致成立 | [README](05-gaussian-two-point-elliott/README.md) · [纸笔手稿](05-gaussian-two-point-elliott/MANUSCRIPT.md) · [PDF (28 pp)](05-gaussian-two-point-elliott/paper/main.pdf) · [脚本](05-gaussian-two-point-elliott/scripts/verify.py)（纸面证明 + 确定性重放） |
 | [`06-rankin-selberg-square-elliott/`](06-rankin-selberg-square-elliott/) | **非 CM Rankin–Selberg 平方权 $`F_\phi(n)=\lvert\lambda_\phi(n)\rvert^2`$ 固定移位模型替换、双新形式移位渐近与 $`\mathrm{Ad}\,\phi`$ 相关性**：$`\sum_{n\le X}(F_\phi(n)-M_{F,w}(n))g(n+h)\ll XL^{\rho-1-\delta+\eta}`$（$`\delta=(1-3\sqrt3/(2\pi))/50\approx 0.00346`$）；**无条件固定移位双平方渐近** $`\sum F_\phi(n)F_\psi(n+h)`$（覆盖 Walsh `2610.40439v2` §1.2.4 非 CM 情形）；$`F_\phi`$-加权 $`\Omega(n+h)`$ 一致局部高斯律；$`\mathrm{Ad}\,\phi`$ 任意移动 AP 界与满级 $`\mathrm{GL}(3)`$ 均方界；含级 27 CM 模 3 反例与 Saito–Kurokawa 反例 | 任意级、特征、权 $`\ge 2`$ 非 CM 全纯新形式 $`\phi`$，固定 $`h\ne 0`$；基于 Hughes v1 引理框架将短变量尺度重做至 $`M,N\ge\frac12\exp(L^{0.98})`$，配合 Thorner 伴随 PNT 与 Khale 无零区 | [README](06-rankin-selberg-square-elliott/README.md) · [纸笔手稿](06-rankin-selberg-square-elliott/MANUSCRIPT.md) · [PDF (27 pp)](06-rankin-selberg-square-elliott/paper/main.pdf) · [脚本](06-rankin-selberg-square-elliott/scripts/verify.py)（纸面证明 + 50,000 项 $`\Delta`$ 卷积与 30,000 组分解校验） |
@@ -64,8 +66,9 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 
 ## 研究背景与证明方法 / Context and proof method
 
-八项主要工具的证明思路 / Proof strategies for the eight flagship tools
+九项主要工具的证明思路 / Proof strategies for the nine flagship tools
 
+0. **整数双点基础 / Integer two-point foundation (00)**　自适应素数分带与图谱估计控制高频，再结合低频筛法和傅里叶反演得到局部极限。01–07 分别拓展函数类、尺度、数域及构型，证据范围各自独立。Adaptive prime bands and graph spectral estimates control high frequencies. Low-frequency sieving and Fourier inversion yield local limits. Papers 01–07 vary the functions, scales, number fields and configurations, each with its own evidence.
 1. **自守形式维度 (`01`)**：超越 Jiang–Lü（*IMRN* 2024）满级无 AP 的 $`L^{-1}`$ 界，借助勘误后的 Harcos 移位卷积与二维上界筛，在任意固定级/特征与移动等差数列上达到匹配下界的最优指数 $`L^{a-2+\eta}`$，并建立非 CM 形式的几乎所有移位联合 Sato–Tate × Erdős–Kac LLT。
 2. **高阶非交换傅里叶维度 (`02`)**：将 Teräväinen（`2610.03707v2`，针对素数 $`\Lambda`$）的非交换四角 Type-II 逆定理与自适应素数带 Ramaré 分解结合，把此前纯定性的高阶乘性一致性（MRTTZ / Frantzikinakis–Host）升级为全区间有效拟多项式界与显式减模定理，同时以 $`n^{2iX^2}`$ 刻画短窗时间截断壁垒。
 3. **短区间与移动参数局部化维度 (`03`)**：突破前缀相减的 $`X/L^{1-\varepsilon}`$ 天花板，通过直接局部化重审 Lichtman（`2611.28392v1`）与 Hughes（`2612.15815v1`）的行列式-圆法引擎并引入加权偶数阶 Bonferroni 筛，将有效窗口延拓至任意 $`H\ge X/L^D`$ 与移动 $`\lvert h\rvert,\ell\le L^B`$。
@@ -84,15 +87,17 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 ## 构建与核验 / Build and verification
 
 ### 程式化仓库验收门 / Programmatic repository acceptance gate
-`scripts/check_standard.py` 按编号检查根目录 8 项及 `intermediate-lemmas/` 下 3 项，共 11 项。The static gate checks all 11 tools across both locations without running Lean or replaying numerical scripts.
+静态验收覆盖根目录 9 项与归档 3 项，共 12 项。The static gate checks all 12 tools across both locations without running Lean or replaying numerical scripts.
 
-根目录提供零外部依赖的标准库验收脚本 [`scripts/check_standard.py`](scripts/check_standard.py)，检查轻量工具的双语章节和 Lean 源码禁用词，并校验论文工具的文件完备性、`\author{OurGoldbachProofs}` 署名、`paper/` 临时文件清理、PDF 完整性与页数、`MANUSCRIPT.md` 体量、组织规范双语章节，以及 `README.md` 登记的 SHA-256 与磁盘 `scripts/verify.log` 是否逐字节一致：
+[验收脚本](scripts/check_standard.py) 检查双语文档、Lean 源码、论文署名、PDF 页数及临时文件。00 另查工具链、依赖清单和 Python 脚本，01–07 另查手稿及日志摘要。The gate checks documentation, Lean source hygiene and paper artifacts, plus configuration and scripts for 00 and notebook size and log hashes for 01–07.
 
 ```bash
 python3 scripts/check_standard.py
 ```
 
 ### 各子目录独立复现 / Per-folder reproduction
+[00 独立复现 / Independent verification](00-all-scales-eps-elliott/#构建与核验--build-and-verification) · 28 页预印本及完整 Lean 4.36.0 形式化。编译与公理审计记录来自源提交 `c0eb4c8`。The 28-page preprint accompanies a complete Lean 4.36.0 development. Build and audit results refer to source revision `c0eb4c8`.
+
 在 01–07 的任一子目录 `0X-.../` 内均可单独复现脚本回放或重编 PDF（Python 3.13 + TeX Live `pdflatex` / `latexmk`）：
 
 ```bash
@@ -116,11 +121,12 @@ python3 -B scripts/verify.py | cmp - scripts/verify.log
 | 第二批 3 篇工具论文、纸笔手稿与核验脚本交付 | `OurGoldbachProofs`（`05`–`07` 新增 77 页 PDF、3 份 `MANUSCRIPT.md`、3 份规范 `README.md` 与 `verify.log`，全仓 7/7 通过 `check_standard.py`） | `2026-12-13 02:15 UTC+8`（`2026-12-12 18:15 UTC`，并行成稿、审稿复核与验收通过） |
 | 08–11 形式化交付 / Lean delivery | `OurGoldbachProofs` · Lean 4.36.0 · `VerifyAll.lean`（60、55、71、110 个声明 / declarations） | `2026-12-13 UTC+8` |
 | 目录重组与量级自评 / Reorganization and self-assessment | `OurGoldbachProofs` · [08–10](intermediate-lemmas/) 归档，11 保留顶层，更新验收脚本 / Archived 08–10, retained 11 at root and updated the gate | `2026-12-13 UTC+8` |
+| [00-all-scales-eps-elliott](00-all-scales-eps-elliott/) 整合 / Consolidation | OurGoldbachProofs · 引入源版本 `c0eb4c8`，重编论文并加入 P+L 验收 / Imported verified sources, rebuilt the paper and added P+L checks | `2026-12-13 14:02 UTC+8` |
 
 ---
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
 - 全部新生成论文均统一署名 **OurGoldbachProofs**（`\author{OurGoldbachProofs}`），遵循 [OurGoldbachProofs/math-repository-standard](https://github.com/OurGoldbachProofs/math-repository-standard)。
-- 具体单篇 BibTeX 引用见 01–07 的各子目录 `README.md`。
+- 具体单篇 BibTeX 引用见 00–07 的各子目录 `README.md`。
 - 本仓库采用 **Apache-2.0** 许可证，详见 [`LICENSE`](LICENSE)。
