@@ -1,0 +1,1775 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs}
+\IfFileExists{rsfs10.tfm}{\usepackage{mathrsfs}}{\let\mathscr\mathcal}
+\usepackage[margin=1.25in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Uniform torsion on abelian surfaces and cyclic subgroups in higher dimension},pdfauthor={OurGoldbachProofs}}
+\emergencystretch=1.5em
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem*{one}{Theorem 1}
+\newtheorem*{two}{Theorem 2}
+\newtheorem*{five}{Proposition 5}
+\newtheorem*{six}{Proposition 6}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\pp}{\mathfrak p}
+\newcommand{\bb}{\mathfrak b}
+\newcommand{\aaI}{\mathfrak a}
+\newcommand{\DD}{\mathfrak D}
+\newcommand{\Nm}{\mathrm N}
+\newcommand{\tors}{\mathrm{tors}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Sp}{Sp}
+\DeclareMathOperator{\GSp}{GSp}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\trd}{trd}
+\DeclareMathOperator{\nrd}{nrd}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Cl}{Cl}
+\allowdisplaybreaks
+
+\title[Uniform torsion on abelian surfaces]{Uniform torsion on abelian surfaces and
+Galois-stable cyclic subgroups in higher dimension}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\subjclass[2020]{Primary 11G10, 14K15. Secondary 11R52, 14G35, 14K02}
+\keywords{Uniform torsion, abelian surfaces, real multiplication,
+principal polarizations, quaternion ideal classes}
+
+\begin{document}
+\begin{abstract}
+We bound the order of the rational torsion group of an abelian surface
+in terms of the degree of the ground number field. In every dimension
+at least two we also bound Galois-stable cyclic subgroups when the
+geometric endomorphism ring is $\Z$. Neither bound involves a
+polarization degree. We use strong
+Bombieri--Lang to count principally polarized varieties with full level
+over a common field. A saturated sublattice controls coincidences among
+quotients of a Zarhin product. For real multiplication we first bound
+the field discriminant by counting quaternion ideal classes with a
+prescribed narrow norm. We then measure the local conductor loss and
+use the extended Riemann hypothesis for Dedekind zeta functions to
+construct inequivalent polarizations from a line of prime-power length.
+The bounds are non-effective.
+\end{abstract}
+\maketitle
+
+\section{Context, literature, and scope}
+
+A point of order $n$ on an abelian variety gives very little of the
+information in a full level-$n$ structure. Our approach keeps the
+level fixed. From a single cyclic subgroup we construct many points
+of one moduli space, all defined over the same extension of bounded
+degree. The main issue is to distinguish the resulting polarizations
+under \emph{geometric} isomorphisms. In the real multiplication case
+we need a second count, independent of the subgroup, before the first
+one can be made uniform.
+
+Write $G_K=\operatorname{Gal}(\bar K/K)$ and
+$L(M)=\lcm(1,\ldots,M)$ for a positive integer $M$. Stability of a
+subgroup means setwise stability. A polarization over a field is a
+polarization homomorphism defined over that field. All isomorphisms
+of abelian varieties preserve the origin.
+
+\begin{one}[Non-PPAV Uniform Cyclic-Subgroup Bound, All $g\ge2$]
+For every $g\ge2$ and $d\ge1$, there exists $M(g,d)<\infty$ such that
+for every number field $K$ with $[K:\Q]\le d$, every $g$-dimensional
+abelian variety $A/K$ with arbitrary polarization and
+$\End_{\bar K}(A)=\Z$, every $G_K$-stable finite cyclic subgroup
+$C\subset A(\bar K)$ satisfies
+\[
+ \#C\le M(g,d).
+ \qquad\text{Consequently}\qquad
+ \#A(K)_{\tors}\le L(M(g,d))^{2g}.
+\]
+\end{one}
+
+\begin{two}[Full $g=2$ Uniform Torsion / Two-Dimensional Merel Theorem]
+For every $d\ge1$, there exists $B_2(d)<\infty$ such that for every
+number field $K$ with $[K:\Q]\le d$ and every abelian surface $A/K$,
+\[
+                         \#A(K)_{\tors}\le B_2(d).
+\]
+The polarization and endomorphism order are arbitrary, there is no
+semistability assumption, and the real quadratic field $F$ and
+indefinite quaternion division algebra $B$ may vary.
+\end{two}
+
+Both bounds are existential. We make no assertion about polynomial
+dependence on $d$. We use PPAV for a principally polarized abelian
+variety. In Theorem~1 even the choice of an initial polarization is
+immaterial, since a projective embedding over $K$ supplies one.
+
+\begin{remark}[Scope counterexample]
+Take $K=\Q(i)$, $E:y^2=x^3-x$ and $A=E^2$. The automorphism
+$(x,y)\mapsto(-x,iy)$ realizes $i$ over $K$. Hence
+\[
+             C_a=\ker((2+i)^a)\times\{0\}
+\]
+is $G_K$-stable. The period lattice of $E$ is homothetic to $\Z[i]$
+since the latter is a principal ideal domain. Thus the first factor is
+additively $\Z[i]/(2+i)^a$. As $5$ splits, the completion at $(2+i)$
+is $\Z_5$, so $C_a$ is cyclic of order $5^a\to\infty$.
+Theorem~2 cannot bound stable cyclic subgroups of arbitrary surfaces.
+\end{remark}
+
+\subsection{Earlier results and the inputs used here}
+Merel's theorem \cite{Merel} settles dimension one. Cadoret and
+Tamagawa's uniform open image results \cite{CT} give control in
+families over a fixed curve for a fixed prime under their monodromy
+hypotheses. Gaudron and R\'emond \cite{GR} treat complex multiplication
+(CM) in every dimension. For quaternionic multiplication (QM) the
+local estimates of Clark and Xarles \cite{CX} already suffice.
+Laga, Schembri, Shnidman and Voight \cite{LSSV} give much sharper
+information over $\Q$ for maximal orders.
+
+Bakker and Tsimerman \cite{BT} proved geometric torsion bounds for
+non-isotrivial families with real multiplication (RM) by the full
+integer ring over complex curves, uniformly in the totally real
+field. Abramovich and V\'arilly-Alvarado \cite[Theorem~1.5]{AVA}
+studied high full prime-power level for PPAVs over a fixed number
+field, semistable outside a fixed set, under conjectural hypotheses.
+Looper and Yap \cite[Theorem~1.1]{LY} bound torsion over characteristic
+zero curve function fields with zero trace in terms of dimension and
+gonality. Gao and Gu \cite{GG} also treat function fields. Their
+number-field estimate in Theorem~1.8 retains arithmetic parameters,
+and Theorem~1.9 gives a conditional semistable result over a given
+number field.
+
+Our comparison as of 13 December 2026 covers these papers, the
+OpenAI 12 December catalogue \cite{Catalogue} (families 382--384)
+and the manuscripts \cite{Vojta,ERH}. Neither theorem above is proved
+in those release entries. In particular the curve-point consequence
+in \cite[lines 521--524]{Vojta} fixes the number field. Separately,
+claim~32 in Alp\"oge's 7 December statement-only Lean archive
+\cite{Alpoge} announces a polynomial-in-degree torsion bound in every
+dimension. That archive supplies statements with \texttt{sorry}
+placeholders and no readable proofs. We use none of the 7 December
+announcements. We give an independent, complete derivation from the two theorems
+below. Verification here consists of mathematical proofs of the
+reductions and separate finite checks of the algebra. We claim no
+global first-announcement priority or formal verification of this paper.
+
+We use two theorems of the December release. Strong Bombieri--Lang
+\cite[Theorem~C(i), \texttt{Vojta/main.tex}, lines 437--452]{Vojta}
+gives the following for a geometrically integral projective variety
+$Y$ of general type over a finitely generated field $k$ of
+characteristic zero. The union $E(Y,\varnothing)$ of the
+positive-dimensional geometric subvarieties failing to be of general
+type is proper closed (by the geometric theorem of the same paper),
+and its complement has finitely many points over each finitely
+generated extension of $k$. In particular rational points are not
+Zariski dense if $\dim Y>0$. General type throughout is tested on a
+smooth projective model. Restricting to a common open gives the same
+non-density on any birational model.
+
+For number-field weak Lang alone, \cite[Theorem~A, lines 253--266]{Vojta}
+suffices. On a smooth projective model take empty boundary, $r=1$,
+big bundle $K_Y$ and $\epsilon=1/2$. Off a proper closed subset the
+canonical height is bounded above by twice the sum of the fixed
+normalized logarithmic discriminant and the theorem's constant.
+Writing a multiple of $K_Y$ as ample plus effective gives a bounded
+ample height off the effective support, so Northcott finiteness
+\cite{HS} applies. This argument does not remove a varying field
+discriminant.
+
+The second input is the extended Riemann hypothesis for Dedekind
+zeta functions \cite[Theorem \texttt{r:main}, \texttt{ERH/main.tex},
+lines 104--107]{ERH}. For every number field $M$, every zero of
+$\zeta_M(s)$ in $0<\Re s<1$ has $\Re s=1/2$. We use this only
+in Section~7, for normal fields of degree at most eight. The file
+names above abbreviate the two source directories identified in
+the bibliography.
+
+\subsection{From pointwise finiteness to a uniform bound}
+Fix a prime $N>12h$ and a primitive root $\zeta_N$. Over
+$k_N=\Q(\zeta_N)$ write $X_h(N)$ for the fine moduli space of PPAVs
+of dimension $h$ with full symplectic level relative to this root.
+We shall use positive integers $U(h,N,D)$ such that
+\begin{equation}\label{eq:U}
+ \sup_{\substack{L\supset k_N\\ [L:\Q]\le D}}
+       \#X_h(N)(L)\le U(h,N,D)<\infty .
+\end{equation}
+An empty range may be assigned bound one. The supremum counts
+points separately in each field. A union over the fields would be
+a different assertion.
+
+The standard moduli and compactification theorems
+\cite{FC,BB} give a smooth geometrically integral space with normal
+projective minimal (Baily--Borel) compactification $Y=X_h(N)^*$.
+Indeed the fixed pairing gives the connected analytic quotient of
+Siegel space by the principal congruence subgroup, using symplectic
+lifting as below. Level at least three kills stabilizers.
+Brunebarbe \cite[Corollary~1.6]{Br} proves that \emph{every}
+positive-dimensional subvariety of this projective compactification
+is of general type. This includes Shimura subvarieties and
+positive-dimensional boundary strata. Thus $E(Y,\varnothing)$ is
+empty. Call a projective variety with this property GeM, following
+Abramovich and Voloch \cite{AV}. We keep the minimal compactification
+itself, since exceptional divisors on a resolution could contain
+rational curves.
+
+\begin{lemma}\label{lem:product}
+Every power $Y^e$ is GeM.
+\end{lemma}
+\begin{proof}
+Work over $\C$ and induct on $e$. Project a positive-dimensional
+integral subvariety $Z$ onto its image $B$ in the first $e-1$
+factors. If $B$ is a point use the last factor. If the projection is
+generically finite use the ramification formula on smooth projective
+models and the induction hypothesis. Otherwise resolve the map to
+a smooth projective model of $B$, take the Stein factorization,
+then resolve the finite intermediate base and the induced rational
+map from the total space. These operations are available in
+characteristic zero \cite{Hir,Har}. The new base is generically
+finite over $B$, hence of general type. The extension of function
+fields after Stein factorization is regular. A general smooth
+connected fiber is birational to a component of the original general
+fiber, a subvariety of $Y$. Indeed the birational identifications
+hold on dense opens meeting the generic point of each such component.
+Viehweg's subadditivity for a base of general type \cite{Vie}
+on these smooth projective models gives
+$\kappa(Z)\ge\dim B+(\dim Z-\dim B)$. This proves the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:family}
+Let $\mathcal X\to B$ be a projective family over a number field $k$
+with base of finite type and GeM geometric fibers. The numbers
+$\#\mathcal X_b(k)$ for $b\in B(k)$ are bounded.
+\end{lemma}
+\begin{proof}
+We give the fiber-power reduction of \cite[Theorems 1.5 and 1.7]{AV},
+including the stabilization and component choices. Assume the numbers
+are unbounded. In the $n$-fold fiber power, with zeroth power $B$,
+take the geometric closure $F_n(m)$ of the ordered tuples of $n$
+distinct $k$-points in one rational fiber extendible to $m$ distinct
+$k$-points there, $m\ge n$. These decreasing closed sets stabilize
+to nonempty $F_n$ at some index $m_n$. On each irreducible component
+the defining tuples for any fixed $m\ge m_n$ are dense, as is seen
+by deleting the other components. Any coordinate deletion maps
+$F_{n+1}$ onto $F_n$. Indeed use the same sufficiently large $m$
+at both levels and use projectivity to close the image.
+
+For a component $G$ of $F_n$ let $i(G)$ be the largest dimension of
+a component of the generic fiber of $F_{n+1}$ over $G$. If it is
+zero, on a nonempty open of $G$ away from the other components the
+number of geometric points in a fiber is bounded by some $c$
+(by generic finiteness and properness). In the argument of
+\cite[Lemma~2.6]{AV} take precisely
+\[
+                 m=\max\{m_n,m_{n+1},n+c+1\}.
+\]
+An extendible tuple on this open has at least $m-n>c$ possible next
+coordinates, all in the stabilized $F_{n+1}$. This is impossible.
+
+Choose $n,G$ realizing the least of all $i(G)$, say $i\ge1$.
+Starting there, at each step take a component dominating the previous
+one with maximal generic relative dimension. After $a$ steps the
+component $H\subset F_{n+a}$ has relative dimension at least $ai$
+over $G$. Each new coordinate separately can follow the initial
+$n$ coordinates. Thus over the generic point of $G$ this component
+lies in the $a$-fold power of the indicated fiber of $F_{n+1}$,
+of dimension at most $ai$. Equality holds. Over a geometric generic
+point a component of $H$ is therefore a product of $a$ components
+of dimension $i$. There are only $c'$ possible such factors,
+independently of $a$. At least $\lceil a/c'\rceil$ factors coincide.
+
+Here is the descent of that repetition. For each candidate choose
+the integral component $D$ over $G$ containing it and let
+$\widetilde G$ be a normal model of the relative algebraic closure
+of $\C(G)$ in $\C(D)$, finite over a dense normal open of $G$.
+We are working with complex components. The rational map
+$D\dashrightarrow\widetilde G$ has geometrically integral generic
+fiber. Its possible lifts of the geometric generic base point label
+the conjugate components. Project $H$ onto the repeated coordinates.
+Their maps to $\widetilde G$ agree generically, since equality of
+labels persists under simultaneous conjugation. Thus the projection
+factors rationally through the main fiber power over $\widetilde G$.
+It dominates that power, as after splitting the labels its image
+contains the whole product for the chosen label. This is the Stein
+labeling argument of \cite[Lemma~2.3]{AV}. It constructs a map
+\emph{from} $H$ itself and requires no descent of general type
+through a finite quotient.
+
+Take a smooth projective model of the regular generic fiber and
+spread it out, shrinking to a smooth irreducible base so the family
+is smooth projective with geometrically integral fibers. The
+birational maps also spread out on dense opens. General fibers are
+birational to positive-dimensional subvarieties of fibers of
+$\mathcal X$, hence of general type. Abramovich's fibered power
+theorem \cite[Theorem~0.1]{Abr} gives a power dominating a
+positive-dimensional variety of general type. Choose $a$ large
+enough for every one of the finitely many candidates, then forget
+surplus coordinates. We obtain a dominant rational map from $H$
+to a smooth projective model of such a target.
+
+The component, target and map use only finitely many coefficients,
+so are defined over some finitely generated extension of $k$ in
+$\C$. Geometric integrality, dominance and general type can be
+checked after extension to $\C$, the last by base change of
+pluricanonical sections. The original dense tuples on $H$ in the
+domain of the map now give dense points of the target over that
+field, contradicting Theorem~C(i) of \cite{Vojta}.
+\end{proof}
+
+For each $1\le e\le\lfloor D/[k_N:\Q]\rfloor$ use the open affine
+parameter space of monic separable polynomials of degree $e$.
+Its universal root algebra is finite \'etale. Restrict scalars of
+$Y$ over this algebra back to the parameter space. After the finite
+\'etale cover ordering the roots this is the constant family $Y^e$.
+The external product of a very ample bundle descends with its
+permutation action, giving a relatively projective family by
+descent \cite{BLR}. Its fibers are GeM by Lemma~\ref{lem:product}.
+By the primitive element theorem every required $L/k_N$ occurs as
+a fiber algebra, with $Y(L)$ exactly the $k_N$-points of the
+corresponding fiber. Apply Lemma~\ref{lem:family}, take the finite
+maximum and restrict to the open moduli space. This proves
+\eqref{eq:U}.
+
+When a collection of PPAVs has all $N$-torsion rational over one
+such $L$, each admits a symplectic basis over $L$. Identify the
+perfect Weil pairing with an alternating form via $\zeta_N^a\mapsto a$,
+rescale a companion vector by $u^{-1}$ for a pairing $\zeta_N^u$,
+and split off successive hyperbolic planes. Geometrically distinct
+polarized classes yield distinct points. No compatibility of these
+bases with intervening isogenies is needed.
+
+\subsection{Polarization descent and finite groups}
+We recall the lattice conventions from \cite{Mum,BL}. Fix a complex
+embedding, put $T=H_1(A(\C),\Z)$, and use the sign $E(x,Jx)>0$
+for the Riemann form of a polarization $\lambda$ and complex
+structure $J$. Write $T^\#=\{x\in T_\Q:E(x,T)\subset\Z\}$,
+where $T_\Q=T\otimes\Q$. For $H\subset T^\#/T=\ker\lambda$ let
+$T'/T=H$. The kernel pairing is $\exp(2\pi i E)$ on lifts, up to
+inversion. Thus isotropy is equivalent to integrality on $T'$.
+Positivity and complex invariance persist, so the quotient $q$ has
+a unique polarization $\nu$ pulling back to $\lambda$, with
+\begin{equation}\label{eq:descent}
+ \nu=(q^\vee)^{-1}\lambda q^{-1},\qquad
+ \deg\nu=\deg\lambda/|H|^2 .
+\end{equation}
+Inverses here are rational homomorphisms. Integrality can be tested
+on complex lattices, or by clearing a denominator and testing
+factorization through multiplication by it. If $H$ is stable the
+quotient descends, and uniqueness descends the homomorphism. No
+specified theta divisor has to descend.
+
+Put $m_s=|\GL_s(\F_3)|$. A positive definite real form on a lattice
+of rank $s$ has finite integral isometry group by compactness and
+discreteness. Any finite integral matrix group injects modulo three.
+Indeed for an odd prime $p$ a nontrivial torsion element in
+$1+pM_s(\Z_p)$ would yield an element $1+p^jD$ of prime order
+$\ell$, $j\ge1$, $D\not\equiv0\bmod p$. For $\ell\ne p$ reduce its
+$\ell$-th power modulo $p^{j+1}$. For $\ell=p$ reduce modulo
+$p^{j+2}$. In either case the linear term survives alone.
+This proves the Minkowski congruence assertion also for $p=5$.
+It bounds the isometry group by $m_s$ in any integral basis, even
+for a nonintegral form. Polarized automorphisms in dimension $h$
+preserve the metric $E(x,Jy)$, so their number is at most $m_{2h}$.
+
+\section{A family of isotropic kernels}
+
+We first construct the quotients on a PPAV $(A,\lambda)$ of
+dimension $g$. The construction works with extra endomorphisms.
+Only the subsequent count of coincidences needs a restriction on
+the endomorphism algebra.
+
+\subsection{Four squares and a flag}
+Let $n>1$ be any integer and $R_n=\Z/n\Z$. By Lagrange's four-square
+theorem \cite{HW} write $a^2+b^2+c^2+d^2=n-1$. Set
+\[
+ B=\begin{pmatrix}
+ a&-b&-c&-d\\ b&a&-d&c\\ c&d&a&-b\\ d&-c&b&a
+ \end{pmatrix},\qquad B^tB=BB^t=(n-1)I_4 .
+\]
+In $R_n^8$ with its dot product take $W=\{(x,Bx):x\in R_n^4\}$.
+Projection splits this graph. Orthogonality to it says
+$u+B^tv=0$, equivalent to $v=Bu$, so $W=W^\perp$.
+For each $t\in R_n$ put $a_t=(-t,0,0,1)^t$ and take
+\[
+ U_t=\{(x,Bx):a_t^tx=0\},\qquad
+ U_t^\perp=W\oplus R_n(a_t,0).
+\]
+Indeed $u+B^tv$ must lie in $R_na_t$. Since $B$ is invertible
+modulo $n$, the first coordinate block complements $W$. The last
+entry of $a_t$ is a unit, so these are free direct summands of
+ranks three and five. Taking $x_1=1$ reads $t$ from $x_4$.
+We obtain $n$ distinct flags $U_t\subset W\subset U_t^\perp$
+without dividing by two.
+
+\subsection{Symplectic lifting}
+Identify $T/nT$ with $V=A[n]$ by $x\mapsto x/n\bmod T$.
+An element of exact order $n$ is primitive over each local factor
+of $R_n$. Perfection of the pairing gives a companion of pairing
+one, and splitting off this pair recursively gives a symplectic
+basis. We record why one integral symplectic basis suffices for all
+our flags. Over a local factor, if $\langle x,y\rangle$ is a unit,
+the transvection
+\[
+ z\longmapsto z+c\langle z,w\rangle w,\qquad
+ w=y-x,\quad c=\langle x,y\rangle^{-1}
+\]
+sends $x$ to $y$. For arbitrary primitive $x,y$ go through a vector
+whose reduction avoids the two orthogonal hyperplanes. Their union
+is proper even over $\F_2$. Once the first vector $e$ is fixed,
+change its companion $f'$ along $e$ so that $f'+ae$ pairs to a unit
+with the desired $f$. This is a transvection fixing $e$, and the
+difference of the two companions is orthogonal to $e$, so the next
+transvection also fixes $e$. Repeat on the complement. By the
+Chinese remainder theorem one can make each coefficient zero on
+the other local factors. Arbitrary integral lifts of the direction
+and coefficient give integral symplectic transvections. This proves
+surjectivity of $\Sp_{2g}(\Z)\to\Sp_{2g}(R_n)$.
+
+\subsection{The quotient}
+Let $C$ be a stable cyclic subgroup of order $n$. Choose the basis
+above with $C=R_ne_1$ and write
+$V=R_ne_1\oplus V_0\oplus R_nf_1$. For $U=U_t$ put
+\begin{equation}\label{eq:kernel}
+\begin{aligned}
+ H_U&=V\otimes U+C^\perp\otimes W+C\otimes U^\perp\\
+    &=(e_1\otimes U^\perp)\oplus(V_0\otimes W)
+                         \oplus(f_1\otimes U).
+\end{aligned}
+\end{equation}
+Tensors here are over $R_n$. The first description is stable because
+Galois acts by symplectic similitudes and the multiplicity coordinates
+are constant. The second describes the kernel without assuming that
+the decomposition is stable. In the product pairing the end blocks
+pair trivially with one another, the middle block pairs trivially
+with itself, and the other terms vanish by symplectic orthogonality.
+The rank is $5+4(2g-2)+3=8g$. Thus $H_U$ has order $n^{8g}$,
+the square root of the order of the kernel of $n\lambda^{\boxplus8}$.
+By \eqref{eq:descent} the quotient $q_U:A^8\to B_U$ carries a
+principal polarization over $K$ pulling back to $n\lambda^{\boxplus8}$.
+
+For $S\subset R_n^8$ put
+$\Lambda_S=n^{-1}\{z\in\Z^8:z\bmod n\in S\}$.
+The rational inverse of $q_U$ places the target homology in a
+common rational space. By taking the full inverse image of
+\eqref{eq:kernel}, its lattice is
+\begin{equation}\label{eq:axes}
+ (e_1\otimes\Lambda_{U^\perp})\oplus
+ (T_0\otimes_\Z\Lambda_W)\oplus(f_1\otimes\Lambda_U),
+\end{equation}
+where $T_0$ is spanned by the middle $2g-2$ integral vectors.
+
+\subsection{Counting when the geometric endomorphism ring is trivial}
+Assume $\End_{\bar K}A=\Z$ and $g\ge2$. For a polarized isomorphism
+$\psi:B_U\to B_{U'}$, the rational map $q_{U'}^{-1}\psi q_U$
+acts as $1\otimes R_0$ with $R_0\in\GL_8(\Q)$ since
+$\End^0_{\bar K}(A^8)=M_8(\Q)$. Here and below a superscript zero
+means tensoring homomorphisms with $\Q$. Pullback of the two
+polarizations and cancellation of $n$ give $R_0^tR_0=1$.
+Intersect \eqref{eq:axes} with any one middle rational axis to see
+that $R_0\Lambda_W=\Lambda_W$. The last axis gives
+$R_0\Lambda_U=\Lambda_{U'}$. There are at most $m_8$ choices for
+$R_0$, and $n\Lambda_{U'}\bmod n$ recovers $U'$ uniquely. Thus
+there are at least $n/m_8$ polarized classes. This argument fails
+in dimension one precisely because the middle axis disappears.
+The next section replaces that axis by a subspace on which all
+possible rational matrices act faithfully.
+
+\section{Arbitrary polarizations and the proof of Theorem 1}
+
+\subsection{The Zarhin product with its integral inverse}
+Choose a $K$-polarization $\lambda$ on $A$ of type
+$d_1\mid\cdots\mid d_g=m$, with Riemann form $E$. Via
+$\lambda^{-1}$ the dual lattice becomes $T^\#$. In a type basis it
+has coordinate lattice $d_i^{-1}\Z$ on each axis of pair $i$.
+In particular $m$ annihilates the whole kernel and $[m]$ factors
+through $\lambda$, so $m\lambda^{-1}$ is integral.
+
+Use the four-square matrix $B$ now for $m-1$, including $B=0$ if
+$m=1$. Write $\kappa:A\xrightarrow{\sim}A^{\vee\vee}$ for canonical
+biduality. On $Z=A^4\times(A^\vee)^4$ use the following version of
+Zarhin's trick \cite[Theorem~1.1 and Remark~1.4]{Zar}. Identities
+on four copies are implicit in scalar blocks.
+\begin{equation}\label{eq:zar}
+\begin{aligned}
+ \mu_Z&=\begin{pmatrix}\lambda I_4&B\,1_{A^\vee}\\
+         B^t\kappa&m\kappa\lambda^{-1}I_4\end{pmatrix}
+                    :Z\longrightarrow Z^\vee,\\
+ \nu_Z&=\begin{pmatrix}m\lambda^{-1}I_4&-B\kappa^{-1}\\
+      -B^t1_{A^\vee}&\lambda\kappa^{-1}I_4\end{pmatrix}
+                    :Z^\vee\longrightarrow Z .
+\end{aligned}
+\end{equation}
+Both products have diagonal blocks $mI_4-BB^t$ and $mI_4-B^tB$
+and zero off-diagonal blocks. Thus $\nu_Z$ is an integral inverse.
+For $f=\diag(1,\lambda):A^8\to Z$, the identity
+$\lambda^\vee\kappa=\lambda$ gives
+\[
+ f^\vee\mu_Z f=
+ \begin{pmatrix}\lambda&\lambda B\\ \lambda B^t&m\lambda\end{pmatrix},
+ \qquad
+ Q_Z=\begin{pmatrix}I_4&B\\B^t&mI_4\end{pmatrix}.
+\]
+This proves symmetry $\mu_Z^\vee\kappa_Z=\mu_Z$ and identifies
+the rational Riemann form as $E\otimes Q_Z$. The mixed terms
+are $E(x,By')-E(x',By)$ with the pairing summed over coordinates.
+Since $Q_Z[x,y]=\|x+By\|^2+\|y\|^2$, it is positive definite
+of determinant one. Hence $\mu_Z$ is a principal polarization for
+every $m\ge1$, including arbitrary non-cyclic kernels of $\lambda$.
+In these coordinates the integral lattice is
+\[
+       L=T^{\oplus4}\oplus(T^\#)^{\oplus4}
+         \subset T_\Q\otimes\Q^8 .
+\]
+
+\subsection{An exact integral intersection}
+Choose a primitive lift $e\in T$ of a generator of $C$ using
+Section~2 with any auxiliary unimodular symplectic form. No
+nondegeneracy of $E$ modulo $n$ is needed. Place $C$ in the first
+copy of $A$, so $c=e\otimes u_1$ with $u_1$ the first coordinate
+vector. The kernel $T_e=T\cap e^{\perp_E}$ is saturated of rank
+$2g-1$. Extend $e$ to a basis of $T_e$ and take another basis
+vector $v$. Then $\Z e\oplus\Z v$ is jointly saturated in $T$.
+Let $E(v,T)=\delta\Z$ with $\delta>0$. We have
+\begin{equation}\label{eq:M}
+ M=L\cap(v\otimes\Q^8)=v\otimes P_v,\qquad
+ P_v=\Z^4\oplus\delta^{-1}\Z^4 ,
+\end{equation}
+since $av\in T^\#$ exactly when $a\delta\in\Z$.
+Consequently $\Z c\oplus M$ is a direct summand of $L$. In the
+first copy use joint saturation, in the next three use primitivity
+of $v$, and in the last four use primitivity of $v/\delta$ in
+$T^\#$. Also $M\perp c$ for $\mu_Z$ by $E(v,e)=0$.
+
+Apply \eqref{eq:kernel} to $(Z,\mu_Z)$ with $V=L/nL$ and
+$C=R_nc$. Denote the lattice of the resulting quotient of $Z^8$
+by $L_U$ in the common rational coordinates, and put
+$S_v=(v\otimes\Q^8)\otimes\Q^8$. We claim that
+\begin{equation}\label{eq:slice}
+             \boxed{L_U\cap S_v=M\otimes_\Z\Lambda_W.}
+\end{equation}
+Indeed $\bar M=M/nM$ embeds in $V$ inside $c^\perp$. The direct
+summand above gives a projection $\rho:V\to\bar M$ killing $c$.
+The three summands in the first line of \eqref{eq:kernel} map
+under $\rho\otimes1$ into $\bar M\otimes U$, $\bar M\otimes W$
+and zero. The second already contains $\bar M\otimes W$. Therefore
+\[
+          H_U\cap(\bar M\otimes R_n^8)=\bar M\otimes W.
+\]
+Now $nL_U$ is the full inverse image of $H_U$ in $L^{\oplus8}$,
+whose ambient intersection with $S_v$ is $M^{\oplus8}$. Taking
+the inverse image row by row in an integral basis of $M$ and
+dividing by $n$ proves \eqref{eq:slice}. This works for arbitrary
+composite $n$, including $p=2$, $p\mid d_1$ and $p\mid\delta$
+among its prime divisors.
+
+\begin{remark}[Sharpness]
+In a standard principally polarized lattice take $e=e_1$,
+$v=e_1+pe_2$ and $n=p$. The vectors are individually primitive
+and orthogonal, but their span is not saturated. Now $\bar c$
+belongs to $\bar M$, so the intersection modulo $p$ contains
+$\bar c\otimes U^\perp$, giving the extra direction
+$\bar c\otimes(U^\perp/W)$. Lifting with $v$ in the first copy
+shows that \eqref{eq:slice} fails.
+\end{remark}
+
+\subsection{Coincidences and a common level}
+A polarized isomorphism between two quotients pulls back rationally
+to $1_{T_\Q}\otimes R_0$ since $Z^8$ is isogenous to $A^{64}$
+and $\End^0_{\bar K}A=\Q$. For $G=Q_Z\otimes I_8$ the relation is
+$R_0^tGR_0=G$, by cancellation of the common factor $n$.
+The matrix can mix all 64 multiplicity axes. It preserves $S_v$,
+so \eqref{eq:slice} makes it an isometry of the fixed positive
+definite lattice $P_v\otimes_\Z\Lambda_W$. In an integral basis
+there are at most $m_{64}$ choices, even if $3\mid n\deg\lambda$.
+
+Given the source and $R_0$, the entire lattice
+$L_{U'}=(1\otimes R_0)L_U$ is determined. Reducing $nL_{U'}$
+modulo $nL^{\oplus8}$ recovers $H_{U'}$. Contracting its first
+tensor factor by $z\mapsto\langle c,z\rangle$ gives exactly $U'$
+by perfection and \eqref{eq:kernel}. No invariance of $L^{\oplus8}$
+or of $c$ under the isomorphism was assumed. Thus at least
+$n/m_{64}$ geometric polarized classes occur in dimension $64g$.
+
+We now reduce to Sylow subgroups. Each is characteristic in the
+original cyclic group, hence stable. Write $n=p^k>1$ for the order
+of one of them. Choose two distinct fixed primes $N_1,N_2>768g$
+depending only on $g$ and use one $N=N_i\nmid n$. For a general
+composite order both choices could have failed. Cartier duality
+\cite{Mum} gives
+\[
+ A^\vee[N]\simeq\Hom(A[N],\mu_N)
+\]
+as Galois modules, even if $N\mid\deg\lambda$. Thus all $Z^8[N]$
+are rational over $K(A[N],\mu_N)$, and the same holds for every
+quotient since the isogenies have degree $n^{64g}$ prime to $N$.
+By \eqref{eq:U},
+\begin{equation}\label{eq:power}
+ n\le M_0(g,d):=m_{64}\max_{i=1,2}
+ U\bigl(64g,N_i,d(N_i-1)|\GL_{2g}(\F_{N_i})|\bigr).
+\end{equation}
+The original order divides $L(M_0(g,d))$. Taking
+$M(g,d)=L(M_0(g,d))$ gives the asserted bound for the \emph{whole}
+cyclic group. Every rational torsion point generates a stable cyclic
+group, hence $A(K)_{\tors}\subset A[L(M_0(g,d))]$.
+This gives even $L(M_0(g,d))^{2g}$ for its order and proves
+Theorem~1.
+
+\begin{remark}[Powers]
+On $A^8$ with endomorphism algebra $M_8(\Q)$ an arbitrary generator
+can have columns spanning all of $T_\Q$ for a surface. A common
+orthogonal direction as above is then unavailable. For an arbitrary
+form up to isogeny of such an eighth power, with simple factor of
+dimension $g\ge2$, one can instead define all endomorphisms over
+the bounded extension of Section~4. Clearing denominators of
+idempotents gives a filtration by simple factors over that field
+(the induced rational endomorphisms on each quotient are defined
+there as well). Each factor has geometric endomorphism ring $\Z$.
+Intersect the cyclic group with each subvariety and take its image
+in the quotient. Both groups remain stable cyclic and their orders
+multiply, so eight applications of Theorem~1 suffice.
+\end{remark}
+
+
+\section{Endomorphisms of surfaces and the first reductions}
+
+\subsection{A field of definition}
+For an abelian variety over $K$ all geometric endomorphisms are
+defined over $k=K(A[3])$. Here is the argument for this case of
+Silverberg's theorem \cite{Sil}. The endomorphism group is a free
+integral lattice of finite rank by its faithful action on homology.
+Its Galois image is finite by taking a common field of definition
+of generators. The map
+\[
+          \End_{\bar K}(A)/3\End_{\bar K}(A)
+                      \longrightarrow\End(A[3])
+\]
+is injective, since an endomorphism killing $A[3]$ factors through
+$[3]$. Thus $G_k$ acts trivially modulo three on the endomorphism
+lattice and hence trivially by Section~1. For a surface,
+\[
+                 [k:\Q]\le d'=d|\GL_4(\F_3)|.
+\]
+A $k$-isogeny transports this conclusion for rational endomorphisms.
+The integral order on the new representative has to be determined
+anew. Its elements descend because their rational classes do.
+
+\subsection{The split case}
+If $A$ is geometrically non-simple, Poincar\'e reducibility
+\cite{Mum} gives a rational idempotent with elliptic image.
+Clearing denominators gives an elliptic subvariety over $k$ and
+an exact sequence $0\to E\to A_k\to E'\to0$ with elliptic quotient.
+Let $b(e)$ bound the order of a point in Merel's theorem
+\cite{Merel} for degree $e$. A finite abelian group contains a point
+of its exponent, and elliptic $n$-torsion has order $n^2$. Put
+\[
+ B_{\mathrm{ell}}(d')=\max_{1\le e\le d'}\lfloor b(e)\rfloor^2 .
+\]
+Taking the kernel and image on torsion gives
+\[
+ \#A(K)_{\tors}\le\#E(k)_{\tors}\,\#E'(k)_{\tors}
+                      \le B_{\mathrm{ell}}(d')^2 .
+\]
+This uses neither surjectivity on rational points nor a bound for
+the degree of a splitting isogeny.
+
+\subsection{The simple case}
+Let $D=\End^0_{\bar K}(A)$ for a geometrically simple surface.
+It is a division algebra, and its rational dimension divides four
+by its action on $V=H_1(A(\C),\Q)$. We use the Albert classification
+with positive Rosati involution \cite[Chapter~5]{BL}. A commutative
+$D$ is totally real or CM. A totally real quartic would leave each
+real summand of $V_\R$ one-dimensional, incompatible with a commuting
+complex structure $J$. A noncommutative $D$ must be a quaternion
+division algebra over $\Q$. We give the two further exclusions,
+using the fact that rational maps on homology commuting with $J$
+are rational endomorphisms. Indeed after clearing denominators they
+give complex torus homomorphisms, which are algebraic \cite{BL}.
+
+\smallskip
+\noindent\emph{Type III, relative dimension one.}
+Suppose $D_\R=\mathbb H$ and identify $V=D$ as a left module.
+Rosati must be quaternion conjugation. By Skolem--Noether
+\cite{Voi}, any other involution of the first kind twists conjugation
+by a pure quaternion (the twisting element is scalar or pure by
+squaring the involution). A nonzero pure quaternion perpendicular
+to that element is then self-adjoint with negative square,
+contradicting positivity. For $g_0(x,y)=\trd(x\bar y)$, the operator
+representing $E$ relative to $g_0$ commutes with left $D$, since
+both forms give the same adjoints. Thus
+\[
+          E(x,y)=g_0(xu,y),\qquad 0\ne u\in D,\quad \bar u=-u .
+\]
+The complex structure is right multiplication by $j\in\mathbb H$
+with $j^2=-1$, hence orthogonal for $g_0$. Invariance of $E$ under
+$J$ implies $ju=uj$. Right multiplication by $u$ is therefore a
+rational endomorphism. If it were left multiplication, evaluation
+at $1$ would make $u$ central, a contradiction.
+
+For clarity, the related trace-zero signature test concerns the
+form $x\mapsto g_0(ax,xj)$ for a nonzero pure left multiplier $a$.
+Its representing operator $-L_aR_j$ is symmetric, squares to
+$\nrd(a)$ times the identity and is conjugate to its negative by
+left multiplication by a pure unit perpendicular to $a$. Hence its
+trace is zero and its signature is $(2,2)$. This rules out positivity
+for that left-multiplier ansatz. The Rosati-compatible form above
+uses a right multiplier and gives the extra endomorphism instead.
+
+\smallskip
+\noindent\emph{Type IV with full algebra imaginary quadratic.}
+Write $D=F$, $V=F^2$. Rosati is conjugation. For
+$0\ne\theta\in F$ with $\bar\theta=-\theta$, define $h$ by
+\[
+ E(cx,y)=\Tr_{F/\Q}(c\theta h(x,y))\qquad(c\in F).
+\]
+Nondegeneracy of trace, alternation and
+$E(cx,y)=E(x,\bar c y)$ make $h$ nondegenerate Hermitian, linear
+in the first variable. The complex-linear $J$ on $F_\R^2=\C^2$
+preserves $h$. If scalar it commutes with all of $M_2(F)$.
+Otherwise its $i$ and $-i$ eigenlines are orthogonal and nondegenerate.
+In an $F$-basis diagonalizing $h$ as $\diag(a,b)$,
+$a,b\in\Q^\times$, set
+\[
+                     T(x,y)=(-b\bar y,a\bar x).
+\]
+This invertible rational antilinear operator sends a vector to its
+Hermitian orthogonal complement, so interchanges the two eigenlines.
+Antilinearity interchanges their eigenvalues, giving $TJ=JT$.
+Again there is an endomorphism outside the proposed full algebra.
+
+We are left with $\Q$, a real quadratic field, an indefinite
+quaternion division algebra, or a quartic CM field. In the first
+case the integral order is $\Z$ and \eqref{eq:power} applies.
+
+\subsection{Quartic CM}
+Gaudron--R\'emond \cite[Theorem~1(2)]{GR} require only geometric
+CM, namely a commutative semisimple subalgebra of dimension $2g$
+in the geometric rational endomorphism algebra. With $c(2)=4/3$
+their estimate gives
+\[
+ \varphi(\exp A(K)_{\tors})\le c(2)6^2\,2!\,[K:\Q]\le96d .
+\]
+Thus $\#A(K)_{\tors}\le X(96d)^4$, where
+$X(y)=\max\{n\ge1:\varphi(n)\le y\}$ is finite for $y\ge1$
+by the prime-power formula for $\varphi$. There is no maximal-order
+or field-of-definition condition here. We use this form in view
+of the 2018 erratum to Silverberg's 1988 paper \cite{SilCM}.
+Section~8 gives a second proof for this case.
+
+\section{Real multiplication and a bound for the field}
+
+\begin{five}[Uniform RM Discriminant Bound]
+For surfaces as in Theorem~2 with $\End^0_{\bar K}(A)=F$ real
+quadratic, $D_F=|\disc F|$ is bounded solely in terms of $d$.
+No torsion point is assumed.
+\end{five}
+
+The issue is that making a polarization principal by quotienting a
+line in its kernel might require an extension depending on $F$.
+We first match the polarization ideal by a quaternion norm. This
+produces many PPAVs over $k$ while keeping the field of full level
+independent of the ideal used.
+
+\subsection{Saturation and the polarization ideal}
+Write $R=\OO_F$, let $\Lambda_0$ be the original Betti lattice and
+put $V=\Lambda_0\otimes\Q$, of rank two over $F$. Choose $b>0$
+with $bR\subset\End_k(A)$. For an integral basis $\mathcal B$ of
+$R$ the lattice $\Lambda=R\Lambda_0$ satisfies
+\begin{equation}\label{eq:sat}
+ \Lambda/\Lambda_0=\sum_{\alpha\in\mathcal B}(b\alpha)A[b].
+\end{equation}
+Indeed $(b\alpha)(x/b)=\alpha x\bmod\Lambda_0$. The right side is
+stable, so the quotient $A_*$ is defined over $k$. Its integral
+endomorphism ring contains $R$ and hence equals $R$ by maximality.
+The lattice $\Lambda$ is projective of rank two over the Dedekind
+ring $R$ \cite{Neu}.
+
+Choose a $k$-polarization $\lambda$ \emph{on $A_*$} with form $E$.
+The old form need not remain integral on the enlarged lattice.
+Rosati on $F$ is the identity, as nontrivial conjugation would give
+$x^\dagger x=-x^2$ for a nonzero trace-zero element. The balanced
+form $E$ determines a unique alternating $F$-bilinear form $\omega$
+by trace duality. With $\DD_F$ the different, set
+\begin{equation}\label{eq:ideal}
+ \begin{aligned}
+ E(rx,y)&=\Tr_{F/\Q}\bigl(r\omega(x,y)\bigr)\qquad(r\in F),\\
+ \bb&=\DD_F\,\omega(\textstyle\bigwedge_R^2\Lambda)\subset R .
+ \end{aligned}
+\end{equation}
+Indeed testing against every $r$ gives linearity in either variable
+by balance, and interchanging the variables gives alternation.
+Locally in an $R_v$-basis write $\omega=\beta_v\det$.
+Integrality is equivalent to $\beta_vR_v\subset\DD_{F,v}^{-1}$
+by testing all integral multiples. Thus
+$\bb_v=\beta_v\DD_{F,v}$ and $\Lambda^\#=\bb^{-1}\Lambda$.
+Each real summand is $J$-invariant and positive by restriction.
+Scaling by $t\gg0$ (totally positive) replaces $\bb$ by $(t)\bb$
+and gives an integral polarization whenever this ideal is integral.
+
+\subsection{A definite quaternion algebra at the two real places}
+Set $\HH=(-1,-1)_F$, generated by $i,j$ with
+$i^2=j^2=-1$, $ij=-ji$. This auxiliary algebra acts on a
+multiplicity space. It is the scalar extension of the rational
+Hamilton algebra. Local invariants multiply by the local degree
+\cite{Voi}, so both real places ramify. The rational finite
+invariant is nonzero only at two, where it is $1/2$.
+The finite reduced discriminant $\mathfrak d_{\HH}$ is as follows.
+\[
+\begin{array}{ccc}
+\toprule
+ D_F & \text{behavior of }2 &\mathfrak d_{\HH}\\
+\midrule
+ 1\bmod 8 &\text{split}&\pp_1\pp_2\\
+ 5\bmod 8 &\text{inert}&R\\
+ 4\mid D_F &\text{ramified}&R\\
+\bottomrule
+\end{array}
+\]
+In the first case each ramified prime has norm two. In all three
+cases $\prod_{\mathfrak l\mid\mathfrak d_{\HH}}
+(\Nm\mathfrak l-1)=1$, where $\Nm$ denotes absolute ideal norm.
+
+Take a maximal order $\RR$ containing the Lipschitz order
+$\LL=R+Ri+Rj+Rij$. For
+$s(x,y)=\tfrac12\trd(x\bar y)$ the displayed basis has Gram matrix
+$I_4$, even at dyadic places. Thus $\LL$ is self-dual. Replacing
+it by a larger order can destroy integrality, as the pairing of
+$(1+i+j+ij)/2$ with $1$ illustrates. By multiplicativity of
+reduced norm and polarization,
+$s(ax,ay)=\nrd(a)s(x,y)$, and likewise on the right.
+
+Select one locally principal fractional right ideal $J$ from each
+right $\RR$-ideal class satisfying
+\begin{equation}\label{eq:narrow}
+ [\nrd(J)]^+=[\bb^{-1}]^+,\qquad
+                  \nrd(J)=\alpha_J\bb^{-1},\quad \alpha_J\gg0 .
+\end{equation}
+Here classes of right ideals are taken modulo left multiplication
+by $\HH^\times$, and the superscript $+$ denotes narrow ideal class.
+Choose $J_v=a_v\RR_v$ with $a_v$ invertible and $a_v=1$ almost
+everywhere. The ideal generated by the reduced norms locally is
+$\nrd(a_v)R_v$ because norms on $\RR_v$ are integral and include
+one. This also applies at dyadic division primes.
+
+In the diagonal copy of $\HH$ in its finite adeles put
+$M_J=\HH\cap\bigcap_{v\text{ finite}} a_v\LL_v$, meaning membership
+at every finite place, and $s_J=\alpha_J^{-1}s$. The prescribed
+lattices lie between $c\LL_v$ and $c^{-1}\LL_v$ for one integer
+$c>0$. The Chinese remainder theorem on their finite ambient
+quotient recovers exactly each prescribed localization. Hence $M_J$
+is projective of rank four and
+\begin{equation}\label{eq:local}
+ M_J\RR=J,\qquad
+ (M_J,s_J)_v\simeq(R_v^4,u_v I_4),\qquad
+ u_v=\alpha_J^{-1}\nrd(a_v).
+\end{equation}
+The first equality uses $1\in\LL_v\subset\RR_v$ and the second
+uses left multiplication by $a_v$. In particular $u_vR_v=\bb_v^{-1}$.
+
+\subsection{An integral tensor construction}
+Realize the Serre tensor $Y_J=A_*\otimes_R M_J$ directly
+(cf.~\cite{AK}). Write $M_J=eR^t$ for an integral idempotent
+$e\in M_t(R)$. Acting on $A_*^t$ it gives the actual product
+\[
+ A_*^t=Y_J\times Y_J',\qquad
+ Y_J=\operatorname{im}e,\quad Y_J'=\operatorname{im}(1-e).
+\]
+Addition has inverse $x\mapsto(ex,(1-e)x)$ over $k$. On homology
+this gives $\Lambda\otimes_R M_J$ in $V\otimes_F\HH$, of rational
+dimension 16. On torsion it gives $Y_J[N]=e A_*[N]^t$.
+Thus all these eightfolds have their entire $N$-torsion rational
+over $k(A_*[N])$ independently of $t,J$ and any denominators.
+There is no restriction on ramification at $N$.
+
+On pure tensors define
+\begin{equation}\label{eq:EJ}
+ E_J(x\otimes u,y\otimes w)=
+        \Tr_{F/\Q}\bigl(\omega(x,y)s_J(u,w)\bigr).
+\end{equation}
+By \eqref{eq:ideal} and \eqref{eq:local}, at $v$ we obtain four
+determinant forms with coefficient satisfying
+\[
+           (\beta_v u_v)R_v=\DD_{F,v}^{-1}.
+\]
+Each traced determinant is self-dual over $\Z_p$ for $v\mid p$,
+by the definition of the inverse different. Summing over $v\mid p$
+proves integrality and unimodularity at every $p$, so the global
+alternating determinant is $+1$. There is no separate integrality
+requirement on $s_J$. At both real embeddings $s_J$ is positive
+definite. In orthogonal coordinates the form is a sum of positive
+multiples of the corresponding original forms, with complex
+structure on the first factor. This proves the Riemann relations.
+An $F$-basis of $\HH$ identifies $Y_J$ up to $k$-isogeny with
+$A_*^4$ by clearing denominators. In these coordinates the form
+comes from $\lambda$ and an $F$-matrix, so its rational homomorphism
+is defined over $k$. The integral isomorphism just obtained therefore
+descends to a principal polarization $\lambda_J$ over $k$.
+
+\subsection{Recovering the ideal with two markings}
+Right multiplication by $i,j$ and their inverses preserves
+$a_v\LL_v$ and the form. Mark the resulting ordered pair
+$(r_i,r_j)$ of polarized automorphisms generating a quaternion
+group $Q_8$. In the common rational coordinates any geometric
+isomorphism between two such varieties is $1_V\otimes T$ for
+$T\in\GL_F(\HH)$. Indeed the two identifications with $A_*^4$
+are $F$-linear, and the full matrix algebra of rational maps is
+$M_4(\End^0_{\bar k}A_*)=M_4(F)$. It centralizes every scalar in
+$F$. A simultaneously $\sigma$-semilinear map for the nonidentity
+$\sigma$ would satisfy $(a-\sigma a)T=0$ for every $a\in F$,
+which is impossible. An embedding of $F$ into a larger endomorphism
+algebra would not suffice here.
+
+Preserving the markings forces $T$ to commute with all right
+multiplications, whence $T(x)=T(1)x$. The integral equality
+$(1_V\otimes T)(\Lambda\otimes_R M_J)=\Lambda\otimes_R M_{J'}$
+gives $TM_J=M_{J'}$ by choosing a basis of $\Lambda_v$ and
+projecting to its first coordinate at every finite place. This
+avoids any freeness assumption on $\Lambda$ globally. We recover
+\begin{equation}\label{eq:recover}
+           J'=M_{J'}\RR=T(1)M_J\RR=T(1)J .
+\end{equation}
+Transporting all markings on one geometric polarized class to a
+fixed representative gives at most $m_{16}^2$ ordered pairs.
+Thus forgetting the marking loses at most this factor.
+
+\subsection{Mass in a prescribed narrow class}
+For the left order $\RR_l(J)$ give $[J]$ weight
+$[\RR_l(J)^\times:R^\times]^{-1}$. With ordinary class number $h_F$,
+Eichler's mass formula \cite[Main Theorem~26.1.5 and (26.1.13)]{Voi}
+for a maximal order gives
+\begin{equation}\label{eq:mass}
+ \operatorname{mass}(\mathrm{Cls}\,\RR)
+ =\frac{2\zeta_F(2)}{(2\pi)^4}D_F^{3/2}h_F
+       \prod_{\mathfrak l\mid\mathfrak d_{\HH}}(\Nm\mathfrak l-1).
+\end{equation}
+We give the measure argument for equidistribution in the precise
+norm fibers used here, in agreement with the stable-class mass
+formula of Smertnig and Voight \cite[Theorem~5.11]{SV}.
+
+Use hats for finite completions and put
+\[
+ G=\widehat{\HH}^{\,\times}/\widehat R^\times,\qquad
+ U=\widehat{\RR}^{\,\times}/\widehat R^\times,\qquad
+ \Gamma=\operatorname{im}(\HH^\times\to G).
+\]
+The double quotient $\Gamma\backslash G/U$ parametrizes the classes
+via $a\mapsto\HH\cap a\widehat{\RR}$ by local generation and the
+lattice gluing above. The kernel on global elements is $R^\times$,
+and $\Gamma\cap aUa^{-1}=\RR_l(J)^\times/R^\times$ under this
+identification. This group is finite. Reduced norm maps it to the
+finite group of totally positive units modulo squares by Dirichlet's
+unit theorem \cite{Neu}. Its kernel has norm-one representatives,
+lying in a lattice and in a compact group at infinity. In particular
+$\Gamma\cap U$ is finite and $U$ compact open, so $\Gamma$ is
+discrete and closed.
+
+Left and right multiplication by $x$ on the local algebra both have
+determinant $\nrd(x)^2$, as one sees after splitting. Thus additive
+Haar measure multiplied by $|\nrd(x)|_v^{-2}$ is bi-invariant on
+the units of the algebra. The restricted product and quotient by
+the compact central subgroup $\widehat R^\times$ give a unimodular group.
+Normalize $\operatorname{vol}U=1$. The image of $aU$ in
+$\Gamma\backslash G$ has quotient volume the reciprocal of the
+stabilizer order, precisely the weight in \eqref{eq:mass}.
+
+The narrow class of the reduced norm ideal gives a homomorphism
+$G\to\Cl^+(F)$ trivial on $U$ and on $\Gamma$, the latter by total
+definiteness. It is onto. By weak approximation choose an ideal in
+each narrow class avoiding the finite ramified places, multiplying
+by a totally positive element with prescribed valuations there.
+At every remaining place realize the desired valuation $a$ by
+$\diag(\varpi_v^a,1)$ in the split algebra. Right translation on
+$\Gamma\backslash G$ now carries the whole inverse image of any
+class onto that of any other with equal volume. It need not act on
+individual double cosets. Each narrow class therefore has mass
+equal to \eqref{eq:mass} divided by the narrow class number $h_F^+$.
+
+The real sign group has order four and the units include $\pm1$,
+so $h_F^+\le2h_F$. All weights are at most one and $\zeta_F(2)>1$.
+The number of classes in \eqref{eq:narrow} is at least
+$D_F^{3/2}/(2\pi)^4$. Take $N=97>12\cdot8$. Over the single field
+$k(A_*[97],\mu_{97})$, use \eqref{eq:U} and \eqref{eq:recover}
+to obtain
+\begin{equation}\label{eq:DF}
+ \boxed{\frac{D_F^{3/2}}{(2\pi)^4}
+ \le m_{16}^2 U\bigl(8,97,d'\cdot96|\GL_4(\F_{97})|\bigr).}
+\end{equation}
+This proves Proposition~5. In particular no auxiliary torsion
+depending on the norm of $\bb$ has been adjoined.
+
+\section{Local conductor depth and surviving lines}
+
+Write $\End_{\bar k}(A)=\Z+fR$. The isogeny to $A_*$ may kill
+the entire cyclic subgroup of interest. We first measure the
+possible loss, then recover a residual line even in that event.
+
+\begin{six}[Uniform $p$-adic Conductor Depth Bound]
+There is an integer $S(d)$ such that $v_p(f)+1\le S(d)$ for
+every rational prime $p$ on the original RM surface.
+\end{six}
+
+\begin{proof}
+Fix $p$ and put $R_p=R\otimes\Z_p$, $T=\Lambda_0\otimes\Z_p$,
+$T^*=R_pT$ and $s=v_p(f)$. Via $x\mapsto x/p^a$ on each torsion
+level these are the Tate lattices in a common rational representation.
+The comparison is compatible with the $k$-isogeny \eqref{eq:sat},
+so both lattices are stable. We have
+\begin{equation}\label{eq:depth}
+ \End_{\bar k}(A)\otimes\Z_p=\Z_p+p^sR_p,\qquad
+ s=\min\{j\ge0:p^jT^*\subset T\}.
+\end{equation}
+Indeed the integral endomorphisms are the intersection of the
+rational scalar algebra with the integral matrix lattice, and
+localization of these linear conditions gives the local stabilizer
+ring. A scalar preserving $T$ is integral by its characteristic
+polynomial. Since $R_p/\Z_p$ is free of rank one, every full order
+has the indicated form, also in the split case. The condition
+$p^jR_pT\subset T$ proves the minimum formula. In particular
+$D=T^*/T$ has exponent $p^s$.
+
+For $0\le j\le s$ replace $T$ by $T_j=T+p^jT^*$ and leave every
+other rational prime unchanged. This gives a $k$-surface $A_j$ by
+quotienting by the image under $p^j$ of the $p$-primary part of
+\eqref{eq:sat}. Here $R_pT_j=T^*$, and the stabilizer is exactly
+$\Z_p+p^jR_p$. Indeed a smaller depth for $j>0$ would imply
+$p^{j-1}D=p^jD$, forcing $p^{j-1}D=0$ by iteration, contrary to
+\eqref{eq:depth}. The full conductor is $p^jf/p^s$. No local
+freeness over the original order has been used.
+
+Give $Z_j=(A_j\times A_j^\vee)^4$ the principal polarization of
+\eqref{eq:zar}. Identify the dual rationally via a polarization on
+$A_j$ and denote its Betti lattice by $\Lambda_j^\#$ in these
+coordinates, with $\Lambda_j$ the lattice of $A_j$. Since Rosati
+is the identity on $F$, for every $\alpha\in F$ we have
+\[
+ \alpha\Lambda_j\subset\Lambda_j
+ \quad\Longleftrightarrow\quad
+ \alpha\Lambda_j^\#\subset\Lambda_j^\# .
+\]
+The forward implication follows by moving $\alpha$ across the form,
+and the converse by taking the dual again. Thus
+$\End_{\bar k}(A_j^\vee)=\End_{\bar k}(A_j)$ in $F$.
+The center of the integral endomorphism ring of $Z_j$ centralizes
+its rational span $M_8(F)$ and consists exactly of the scalars
+preserving both lattices. Consequently
+\[
+ Z(\End_{\bar k}(Z_j))=\End_{\bar k}(A_j),\qquad
+ v_p(\disc\End_{\bar k}(A_j))=v_p(D_F)+2j .
+\]
+The discriminant formula follows by the square of the index in
+$R$. Ring isomorphisms preserve the trace discriminant, so the
+$Z_j$ are pairwise geometrically nonisomorphic even without
+polarizations.
+
+Take distinct fixed primes $N_i>192$ and one $N=N_i\ne p$.
+The isogenies from $A$ are of $p$-power degree. By Cartier duality
+all $Z_j[N]$ are rational over $k(A[N],\mu_N)$. Their dimension
+is 16, so \eqref{eq:U} gives
+\begin{equation}\label{eq:S}
+ s+1\le S(d):=\max_{i=1,2}
+ U\bigl(16,N_i,d'(N_i-1)|\GL_4(\F_{N_i})|\bigr).
+ \qedhere
+\end{equation}
+\end{proof}
+
+This bounds the $p$-adic valuation $v_p(f)$ at each prime.
+It does not by itself bound the global conductor $f$ before
+isogeny replacement. The integers $f=p\to\infty$ have $v_p(f)=1$
+and all other valuations zero. This logical observation makes no
+assertion about which orders occur.
+
+\subsection{The residual representation}
+Suppose $A$ has a $G_k$-stable cyclic subgroup $C$ of order $p^a$,
+$a\ge1$. Multiplication by $p$ on the exact sequence
+$0\to T\to T^*\to D\to0$ gives by the snake lemma
+\[
+ 0\longrightarrow D[p]\longrightarrow T/pT
+ \longrightarrow T^*/pT^*\longrightarrow D/pD\longrightarrow0 .
+\]
+First in the Grothendieck group of finite-length $p$-primary
+continuous $G_k$-modules the kernel-image and image-cokernel
+sequences give
+\[
+             [D[p]]=[D]-[pD]=[D/pD].
+\]
+The module $D$ need not be killed by $p$. Every simple factor is
+killed by $p$, since multiplication by $p$ is nilpotent.
+Reading Jordan--H\"older multiplicities now gives
+$[T/pT]=[T^*/pT^*]$ in $K_0(\F_p[G_k])$ for finite-dimensional
+continuous modules. The actions factor through a common finite
+quotient. Thus the one-dimensional constituent $C[p]$ occurs in
+$A_*[p]$.
+
+For $v$ corresponding to $\pp\mid p$ let $k_v=R/\pp$,
+$q=\Nm\pp$ and $pR_v=\varpi^{e_v}R_v$. The local summand of $T^*$
+is free of rank two over $R_v$. Filtering modulo $p$ by successive
+powers of $\varpi$ gives $e_v$ copies of the restriction of scalars
+of the two-dimensional $k_v$-module $A_*[\pp]$, by equivariant
+multiplication by powers of $\varpi$. Choose a summand containing
+the indicated constituent. If this two-dimensional module were
+simple over $k_v$, take any simple $\F_p[G_k]$-submodule. All its
+nonzero $k_v$-scalar translates are isomorphic simple submodules,
+and their sum is the entire module by simplicity over $k_v$.
+Thus restriction of scalars is semisimple isotypic. A one-dimensional
+constituent then gives a one-dimensional $\F_p$-submodule, whose
+$k_v$-span is a stable proper line, a contradiction. Reducibility
+over $k_v$ therefore supplies a stable line, including when
+$k_v=\F_{p^2}$ is inert.
+
+\subsection{The length retained}
+If $a>s$, the image of $C$ has order at least $p^{a-s}$ by
+\eqref{eq:depth}. Choose a component above $p$ on which the image
+of a generator has maximal additive order. This equals the order
+of the image, and the projection commutes with Galois. Locally
+the projected generator is represented by $\varpi^{-r}u$ modulo
+$T^*_v$ with $u$ primitive. Extend $u$ to a basis. Its $R$-span
+modulo the lattice is a stable free direct summand of rank one in
+$A_*[\pp^r]$. If $a\le s$, use the residual line with $r=1$.
+In either case we have obtained
+\begin{equation}\label{eq:line}
+ H\simeq R/\pp^r,\qquad \#H=q^r,\qquad
+                    \lceil r/e_v\rceil\ge a-s .
+\end{equation}
+Indeed $p^j$ kills a generator exactly when $je_v\ge r$.
+For a ramified prime the additive exponent is $p^{\lceil r/2\rceil}$,
+whereas for an inert prime the order of the line is $p^{2r}$ and
+the exponent is $p^r$. In the notation $p^k$ for the original
+order, the last inequality is $\lceil r/e_v\rceil\ge k-s$.
+Even when the entire image vanishes, the residual line will bound
+$p$ itself.
+
+\section{Lengths of lines over a fixed real quadratic field}
+
+\subsection{Two narrow-class normalizations}
+By \eqref{eq:DF} there are only finitely many $F$ to consider.
+Fix one. In each nontrivial narrow class preselect two prime ideal
+representatives, all over distinct rational primes away from two
+and the discriminant. Apply Chebotarev to the narrow Hilbert class field, using
+Artin reciprocity with both real places in the modulus \cite{Neu}.
+Use $R$ for the trivial class. At each selection avoid the rational
+prime $p$ of \eqref{eq:line}. Let $b_F$ be a common multiple of
+the norms in this finite table, with $b_F=1$ allowed.
+
+Choose $\bb_0$ in the class of $\bb$ and $t\gg0$ with
+$(t)=\bb_0\bb^{-1}$. By \eqref{eq:ideal}, $\lambda\circ t$ is
+integral and positive, with kernel
+$\bb_0^{-1}\Lambda/\Lambda=A_*[\bb_0]$ of order $(\Nm\bb_0)^2$.
+After adjoining $A_*[b_F]$ choose a line in this kernel, using
+zero for the unit ideal. In a local basis its lifts along one
+axis have zero alternating determinant, so it is isotropic and has
+order $\Nm\bb_0$. By \eqref{eq:descent} the quotient is a PPAV
+$(X,\lambda_X)$. The kernel is $R$-stable, hence $X$ still has full
+order $R$. The isogeny is prime to $p$, carrying $H$ isomorphically
+to a line in $X[\pp^r]$.
+
+Next select $\aaI$ in the inverse narrow class of $\pp^r$.
+Thus
+\[
+       I=\pp^r\aaI=(\pi),\qquad \pi\gg0,\qquad Q=\Nm I .
+\]
+After adjoining $X[b_F]$ choose an auxiliary line $H_0$ in
+$X[\aaI]$ in the same way. The resulting field $k_2$ satisfies
+\[
+ [k_2:\Q]\le d_0(d,F):=d'|\GL_4(\Z/b_F\Z)|^2
+\]
+with group factor one for $b_F=1$. Only stability of $H$ was used.
+The kernel of $\lambda_X\circ\pi$ is $X[I]$ of order $Q^2$.
+Different primary components are orthogonal by the self-adjoint
+Chinese remainder idempotents on this kernel. In the $\pp$-part
+we may lift $H$ along $\varpi^{-r}R_v e_1$ in a local basis.
+The alternating determinant vanishes identically there. Pairings
+with the old lattice are integral by membership in the kernel.
+This proves isotropy for every length, even at ramified dyadic
+places. The auxiliary line satisfies the identical test. Thus
+$H\oplus H_0$ has order $Q$ and gives a $k_2$-isogeny
+\[
+ \phi:X\longrightarrow X'=X/(H\oplus H_0),\qquad
+ \deg\phi=Q,\qquad \phi^*\lambda_{X'}=\lambda_X\circ\pi
+\]
+with $\lambda_{X'}$ principal. Again $X'$ has full order $R$.
+
+\subsection{Integral endomorphisms and alignment}
+Identify rational spaces by $\phi$. At $\mathfrak l^b\Vert I$
+the two lattices in suitable coordinates are
+$R_v^2\subset\varpi_v^{-b}R_ve_1\oplus R_ve_2$.
+Every rational homomorphism is a scalar in $F$ in these coordinates.
+The unchanged second axis forces integrality from $X$ to $X'$,
+and the first requires divisibility by $\varpi_v^b$ in reverse.
+Away from $I$ the lattices agree. Thus with $D_0$ the product
+polarization and $P$ its rational multiplicity matrix we have
+\begin{equation}\label{eq:Gamma}
+ \begin{aligned}
+ \End_{\bar k}(X\times X')&=\begin{pmatrix}R&I\\R&R\end{pmatrix},
+     &P&=\diag(1,\pi),\\
+ \Gamma&=\{\gamma\in\GL_2(R):\gamma_{12}\in I\},
+     &D_0&=\lambda_X\boxplus\lambda_{X'} .
+ \end{aligned}
+\end{equation}
+The adjugate formula gives exactly $\Gamma$ as unit group.
+Rosati is $U\mapsto P^{-1}U^tP$. If
+\[
+ S=\begin{pmatrix}a&\pi b\\\pi b&\pi c\end{pmatrix},
+ \qquad a,b,c\in R,\qquad ac-\pi b^2=1,
+\]
+is positive definite at both real embeddings, then
+\[
+ U=P^{-1}S=\begin{pmatrix}a&\pi b\\b&c\end{pmatrix},\qquad
+ U^{-1}=\begin{pmatrix}c&-\pi b\\-b&a\end{pmatrix}.
+\]
+This is a Rosati-symmetric totally positive unit, since it is similar
+to $P^{-1/2}SP^{-1/2}$ at each real place. The Riemann relations
+give the principal polarization $D_0\circ U$. All rational maps
+in these coordinates are defined over $k_2$ by $F$ and $\phi$,
+so this integral map is also defined there. Pullback by $\gamma$
+acts on $S$ by $\gamma^tS\gamma$.
+
+Let $\sigma$ be the nonidentity automorphism of $F$ and set
+$M=F(\sqrt{-\pi},\sqrt{-\pi^\sigma})$. Take a rational prime
+$\ell\le Q^{1/6}$ splitting completely in $M$, with $\ell\nmid2Q$.
+Choose $b_\ell^2\equiv-\pi\bmod\ell R$ by taking roots at both
+primes over $\ell$ and applying the Chinese remainder theorem.
+The totally positive definite matrix
+\begin{equation}\label{eq:Sell}
+ S_\ell=\begin{pmatrix}\ell&b_\ell\\
+ b_\ell&(\pi+b_\ell^2)/\ell\end{pmatrix}
+\end{equation}
+has determinant $\pi$. To meet the upper-right divisibility in
+\eqref{eq:Gamma}, use the shear
+\[
+ g_t=\begin{pmatrix}1&t\\0&1\end{pmatrix}\in\SL_2(R),
+ \qquad \ell t\equiv-b_\ell\pmod I .
+\]
+Set $z=b_\ell+\ell t\in I$ and
+\[
+ S'_\ell=g_t^t S_\ell g_t=
+ \begin{pmatrix}\ell&z\\z&(\pi+z^2)/\ell\end{pmatrix}.
+\]
+The bottom-right entry is integral by the congruence defining
+$b_\ell$, and lies in $I$ since $\ell$ is a unit modulo $I$.
+Consequently
+\[
+ \boxed{U_\ell=P^{-1}S'_\ell\in\Gamma},\qquad
+ \mu_\ell=(\lambda_X\boxplus\lambda_{X'})\circ U_\ell
+\]
+gives a $k_2$-rational principal polarization. The shear is a change
+of basis for the form and need not be an automorphism of the product.
+
+\begin{remark}
+For $F=\Q(\sqrt2)$ take $I=(3)^7$, $\pi=2187$, $Q=3^{14}$.
+The prime $7$ splits completely in $\Q(\sqrt2,\sqrt{-3})=M$
+and $7^6\le Q$. With $b_7=2$ one gets
+$S_7=\left(\begin{smallmatrix}7&2\\2&313\end{smallmatrix}\right)$.
+The raw lower-left entry of $P^{-1}S_7$ is $2/2187\notin R$.
+Taking $t=937\notin I$ yields $z=6561=3\pi$.
+Here $g_t\notin\Gamma$, and $S'_7$ itself has nonunit determinant.
+\end{remark}
+
+\subsection{Distinctness by an absolute minimum}
+For a form $S$ write $S[x,y]=(x,y)S(x,y)^t$ and use the minimum
+of $N_{F/\Q}(S[x,y])$ over $R^2\setminus\{0\}$. This is invariant
+under $\GL_2(R)$, hence unchanged by the shear. Completing the square,
+\[
+ S_\ell[x,y]=\ell(x+b_\ell y/\ell)^2+(\pi/\ell)y^2 .
+\]
+If $y\ne0$, multiply the two real lower bounds to get
+\[
+ N_{F/\Q}(S_\ell[x,y])\ge QN_{F/\Q}(y)^2/\ell^2
+                         \ge Q/\ell^2>\ell^2 ,
+\]
+since $\ell^4<Q$. For $y=0$ the minimum is $\ell^2$, attained
+at $x=1$ and unaffected by units of norm $-1$. Distinct primes
+therefore give forms inequivalent even under $\GL_2(R)\supset\Gamma$,
+hence geometrically distinct polarized classes on the same fourfold.
+
+\subsection{Enough splitting primes}
+The field $M$ is normal over $\Q$ of degree at most eight.
+For $L=F(\sqrt{-\pi})$ the relative discriminant divides $(4\pi)$,
+by the discriminant of the power basis. In a nontrivial second
+step it divides $(4\pi^\sigma)\OO_L$. The tower formula \cite{Neu}
+therefore gives
+\[
+ |D_L|\le D_F^2(16Q),\qquad |D_M|\le D_F^4(16Q)^4 .
+\]
+If the second root is already present omit that step. This estimate
+is independent of the size of a unit multiplying $\pi$.
+
+Write $\psi_M(x)=\sum_{(\Nm\mathfrak l)^j\le x}\log\Nm\mathfrak l$
+over prime ideals of $M$ and $j\ge1$. Theorem \texttt{r:main} of
+\cite{ERH} supplies the zero hypothesis for each $M$ in
+Greni\'e--Molteni \cite[Corollary~1.2, (1.5)]{GM}. For $x\ge100$
+their estimate is
+\begin{equation}\label{eq:psi}
+ |\psi_M(x)-x|\le\sqrt x\left[
+ \left(\frac{\log x}{2\pi}+2\right)\log|D_M|
+ +\left(\frac{\log^2 x}{8\pi}+2\right)[M:\Q]\right].
+\end{equation}
+Here $\pi$ in the analytic constants is the circle constant.
+For $x=Q^{1/6}$ the error in \eqref{eq:psi} is $O_F(Q^{1/12}\log^2(2Q))=o_F(x)$.
+Terms of total rational prime exponent $fj\ge2$, where $f$ is
+residue degree, lie over primes at most $\sqrt x$. Each rational
+prime contributes at most $8\log x$ including powers. The excluded
+and ramified degree-one first powers contribute at most
+$8\log(2Q|D_M|)$. Thus at least $x/2$ of the weight remains for
+all sufficiently large $Q$ depending only on $F$. An unramified
+degree-one prime in a normal extension lies over a completely split
+prime. We get at least $x/(16\log x)$ choices, in particular
+$\gg_F Q^{1/6}/\log(2Q)$. This works also when $\pp$ stays fixed
+and $r$ grows.
+
+Fix a prime $N>48$ and adjoin $(X\times X')[N]$ directly to $k_2$.
+The product polarization gives a degree bound
+$d_0(d,F)|\GSp_8(\F_N)|$ over $\Q$ and supplies the roots of
+unity. This works even if $N\mid Q$, since no level is transported
+through $\phi$. Each $\mu_\ell$ gets its own symplectic basis.
+By \eqref{eq:U} the count is at most
+$U(4,N,d_0(d,F)|\GSp_8(\F_N)|)$. The growing lower bound forces
+\begin{equation}\label{eq:T}
+ \begin{aligned}
+ q^r&\le Q\le T(d,F)\le T(d),\\
+ T(d)&=\max\bigl(\{2\}\cup\{T(d,F):F\text{ satisfies }\eqref{eq:DF}\}\bigr).
+ \end{aligned}
+\end{equation}
+Here $T(d,F)$ absorbs the entire initial range, where there may
+be no primes at all, as for $Q=2$. The maximum is finite by
+Proposition~5.
+
+\subsection{Why the flag argument alone does not transfer}
+In the split RM case each local factor has rank two. There is no
+middle axis in the chosen factor of \eqref{eq:axes}. The following
+two reflections exhibit the obstruction to inferring integrality
+on the standard lattice in a direct transplant of the construction
+of Section~2 (the C4 construction).
+
+Take $F=\Q(\sqrt2)$, $p=17$, $\eta=7+4\sqrt2$ of norm 17,
+$\pp_1=(\eta)$, and $B=-4I_4$ for the graph $W$ modulo 17.
+Let $z_i$ be the coordinate vectors and $S$ change signs on axes
+four and eight. Put $v=z_2+(2+\sqrt2)z_6$ and $w=z_2-4z_6$.
+Then $v^tv=\eta$, $w^tw=17$, and set
+\[
+ R_1=S(I_8-2vv^t/\eta),\qquad R_2=S(I_8-2ww^t/17).
+\]
+Modulo $\pp_1$, $\sqrt2=-6$, so $\bar v=\bar w\in U_t$ for
+every $t$. For $T=U_t$ or $U_t^\perp$, this vector belongs to
+$T\cap T^\perp$. On the local inverse image of $T$ its dot product
+with every vector is divisible by $\eta$. Thus the first reflection
+before $S$ preserves that inverse image, by reduction of the
+correction term and involutivity. It also preserves its rescaling
+by $\eta^{-1}$. The sign change carries $t$ to $-t$. The matrix
+$R_1$ has a denominator at $\pp_1$ but is integral at the other
+prime, covering the variant with no quotient there. For $R_2$
+the same argument works also on $W=W^\perp$ at the other prime.
+Its $(2,2)$ entry is $15/17$, with denominators at both primes.
+Thus even imposing the other graph lattice fails to force standard
+integrality. This observation concerns that inference alone.
+
+\section{Quaternionic multiplication and completion of the proof}
+
+\subsection{Potential good reduction}
+Suppose $B=\End^0_{\bar K}A$ is an indefinite quaternion division
+algebra over $\Q$. Over $k$ all endomorphisms are defined. At any
+finite place pass to a finite local extension giving semistable
+reduction \cite{SGA}. By the N\'eron mapping property \cite{BLR}
+endomorphisms extend and preserve the maximal geometric torus of
+the special fiber, since a map from a torus to an abelian variety
+is zero. If its rank $t$ is positive, we get a unital action
+\[
+ B\longrightarrow
+ \End_{\Q}\bigl(X_*(T_{\mathrm{tor}})\otimes\Q\bigr).
+\]
+For a nonzero vector $v$ the map $b\mapsto bv$ is injective since
+$B$ is a division algebra. This contradicts $t\le2<4$ both for an
+elliptic abelian quotient and for purely toric reduction. Thus $t=0$,
+which in the semistable case gives good reduction. The same proof
+works for a quartic CM field.
+
+Take $K''=k(A[5])$ and $d''=d'|\GL_4(\F_5)|$, so
+$[K'':\Q]\le d''$. At places over two and three inertia has finite
+image on $T_5A$ by potential good reduction. The image is trivial
+modulo five, hence trivial by the congruence argument of Section~1.
+The N\'eron--Ogg--Shafarevich criterion \cite{ST} now gives good
+reduction at both places. The odd part of rational torsion injects
+on reduction at two and the two-primary part at three, by the
+finite \'etale prime-to-characteristic torsion of an abelian scheme.
+Applying the Weil bound $\#A(\F_q)\le(1+\sqrt q)^4$ \cite{Weil}
+at each place yields
+\begin{equation}\label{eq:QM}
+ \#A(K)_{\tors}\le(1+2^{d''/2})^4(1+3^{d''/2})^4 .
+\end{equation}
+The degree bound is independent of $B$, its order and the polarization.
+
+This short proof recovers a known consequence of local uniformity.
+Potential good reduction implies anisotropic reduction, and
+Clark--Xarles \cite[Corollary~1.2(i)]{CX} already give a stronger
+bound using one such place over each of two and three. For surfaces
+over $\Q$ with potential QM by a maximal order,
+Laga--Schembri--Shnidman--Voight \cite[Theorem~1.2 and Lemma~4.1]{LSSV}
+give the order bound 18 and discuss potential good reduction.
+
+\begin{remark}[A separate prime-level polarization count]
+There is a structural complement to the local argument. On a
+maximal-order representative $A_0$ with all endomorphisms defined,
+let $p\nmid D_B$, where $D_B$ is the reduced discriminant of $B$.
+In the split local matrix lattice take a stable cyclic line generated
+by a rank-one matrix modulo $p$. After local changes of bases the
+quotient $X$ enlarges just the first matrix unit by $p^{-1}$.
+Its lattice at $p$ is
+\[
+ \begin{pmatrix}\Z_p&\Z_p\\p\Z_p&\Z_p\end{pmatrix}
+                    \diag(p^{-1},1).
+\]
+Thus its left order $\mathcal E$ is Eichler of level $p$ and
+reduced discriminant $m=D_Bp$. Enlarging the entire column would
+leave a maximal order. In this specific cyclic case there are at
+least $h(-4m)/2$ geometric classes of principal polarizations
+defined over the same field, where $h(-4m)$ is the proper ideal
+class number of $\Z[\sqrt{-m}]$. We include the argument since
+the maximal-order count in \cite{Rot} has a different hypothesis.
+
+The homology lattice is locally principal on the left, hence may be
+identified with $\mathcal E$ by \cite[Theorem~28.2.11]{Voi}.
+The field $L=\Q(\sqrt{-m})$ embeds in $B$ since every division
+prime ramifies in $L$. Embed $\mathcal S=\Z[\sqrt{-m}]$ optimally
+in $\mathcal E$. Indeed at division primes $\mathcal S$ is locally
+maximal, at ordinary split primes use the regular representation,
+and at level $p$ use
+$\left(\begin{smallmatrix}0&1\\-m&0\end{smallmatrix}\right)$.
+These local orders containing a fixed copy of $\mathcal S$ glue
+after local conjugation, and the Eichler genus has one type
+\cite[Theorem~28.2.11 and Section~30.7]{Voi}. For invertible
+$\mathcal S$-ideals $I$ write $I\mathcal E=a_I\mathcal E$ by
+the same principality theorem. The embeddings obtained by conjugating
+by $a_I^{-1}$ represent distinct unit-conjugacy classes for distinct
+ideal classes. Indeed the centralizer is $L$, and
+$I\mathcal E\cap L=I$ by local principality and optimality.
+
+For the image $\mu$ of $\sqrt{-m}$ use
+$E_\mu(x,y)=m^{-1}\trd(\mu x\bar y)$. This alternating form is
+invariant under the complex structure, which is right multiplication
+by a norm-one quaternion. For the reduced trace dual $\mathcal E^*$
+we have $\mu\mathcal E\subset m\mathcal E^*$. At division primes
+the dual is the inverse radical \cite{Voi} and $\mu$ has norm of
+valuation one. At level $p$, $m\mathcal E^*$ has rows
+$(p\Z_p,\Z_p)$ and $(p\Z_p,p\Z_p)$ by direct trace pairing, and
+$\mu$ is upper triangular nilpotent modulo $p$. Elsewhere the
+inclusion is immediate. The absolute trace determinant $m^2$ is
+cancelled by the determinant $m^{-2}$ of left multiplication by
+$\mu/m$. In real matrix coordinates put the right complex structure
+and $\mu/\sqrt m$ separately into standard form $J_0$ by right and
+left changes of basis. Up to a nonzero scalar the positivity test is
+$-\Tr(J_0xJ_0\operatorname{adj}(x))=\sum x_{ij}^2$.
+One sign gives a principal polarization, defined over the ground
+field since all rational endomorphisms are. Unit pullback replaces
+$\mu$ by $\bar u\mu u=\pm u^{-1}\mu u$. Thus at most two conjugacy
+classes coalesce after sign choice, proving the count. This argument
+is independent of \eqref{eq:QM}.
+\end{remark}
+
+\subsection{Assembly of the bounds}
+\begin{proof}[Proof of Theorem~2]
+For RM, apply \eqref{eq:line} to a stable cyclic group of order
+$p^a$. By \eqref{eq:T} we have $p\le q^r\le T(d)$ and
+\[
+ a\le s+\lceil r/e_v\rceil\le s+r
+        \le S(d)-1+\log_2 T(d).
+\]
+In particular the argument bounds $p$ even when $a\le s$.
+Put
+\[
+ M_{\mathrm{RM}}=\left\lceil T(d)^{S(d)+\log_2T(d)}\right\rceil,
+ \qquad M_{\Z}=M_0(2,d).
+\]
+These constants bound the individual prime powers. In each case
+the exponent of rational torsion divides the corresponding least
+common multiple, and geometric $n$-torsion has order $n^4$.
+Using \eqref{eq:S} and combining Sections~3 and 4 with the RM estimate and \eqref{eq:QM},
+one possible choice is
+\[
+ \begin{aligned}
+ B_{\mathrm{loc}}(d)&=(1+2^{d''/2})^4(1+3^{d''/2})^4,\\
+ B_2(d)&=\left\lceil\max\left\{
+ \begin{aligned}
+ &B_{\mathrm{ell}}(d')^2,\ X(96d)^4,\ B_{\mathrm{loc}}(d),\\
+ &L(M_{\Z})^4,\ L(M_{\mathrm{RM}})^4
+ \end{aligned}\right\}\right\rceil .
+ \end{aligned}
+\]
+All cases of the classification have been included. The expression
+records dependence on $d$ without computing the constants in
+\eqref{eq:U} or \eqref{eq:T}.
+\end{proof}
+
+\appendix
+\section{Deterministic Algebraic Stress Checks}
+
+The five suites provide finite algebraic checks. None replaces a
+proof above or verifies the external theorems. To reproduce the
+recorded output in \texttt{scripts/verify.log}, run the following
+command from the tool directory.
+\begin{center}
+\texttt{python3 scripts/verify.py}
+\end{center}
+
+\subsection*{A.1. Integral intersections}
+Seven full rank-256 ambient lattices for $g=2$ and three of rank
+384 for $g=3$ test \eqref{eq:slice} by exact Hermite normal form.
+The moduli include $4,6,8,10,12,15$, with cases of $p\mid d_1$
+and $p\mid\delta$. The computation uses the generators of
+\eqref{eq:kernel} together with $n$ times the ambient lattice,
+then extracts the intersection in a basis adapted to $M$ of \eqref{eq:M} and
+compares it with eight copies of $n\Lambda_W$. The negative test
+$v'=e+3w$ detects failure of joint saturation.
+
+\subsection*{A.2. Trace lattices and mass}
+The rank-16 matrices of \eqref{eq:EJ} have determinant one and
+the two integral $Q_8$ generators preserve the forms. For
+$F=\Q(\sqrt m)$ the radicands are $17,33,65$ for split two,
+$21,85$ for inert two, and $3,15$ for ramified two. In the
+conjugate-ideal test with $m=10$, $\mathfrak l=(3,\sqrt{10}-1)$,
+$\Lambda=R\oplus\bar{\mathfrak l}$ and $\omega=\det/(2\sqrt{10})$,
+the correct labels are $\bb=\bar{\mathfrak l}$ and
+$\nrd(M_J\RR)=\mathfrak l=(3)\bar{\mathfrak l}^{-1}$.
+The same distinction applies for $m=15$ with
+$\mathfrak l=(7,\sqrt{15}-1)$ and denominator $2\sqrt{15}$.
+For all 60 positive quadratic fundamental discriminants $D\le200$
+the program computes $B_{2,\chi_D}$ exactly by rational summation.
+The normalized mass in \eqref{eq:mass} divided by $h_F$ is
+$\zeta_F(-1)/2=B_{2,\chi_D}/48$ by the zeta functional equation
+and special values \cite{Neu,Was}. The comparison with the real
+lower bound uses floating point. No enumeration of adelic fibers
+is inferred from it.
+
+\subsection*{A.3. Intermediate orders}
+With composite conductor $c_0=972=2^2\,3^5$ and
+$D_F\in\{5,12,17,21\}$, the lattice multiplier rings and their
+duals test $\End(A_j^\vee)=\End(A_j)$ and the exact intermediate
+conductors $p^jc_0/p^s$ for $0\le j\le s$.
+
+\subsection*{A.4. Borel alignment}
+The 47 alignments of \eqref{eq:Sell} test the determinant and the divisibilities
+giving $U_\ell=P^{-1}S'_\ell\in\Gamma$. The input ideals include
+the ramified dyadic $\pp_2^{11}\pp_3$ in $\Q(\sqrt3)$ and products
+of nonprincipal ideals over $3,197$ in $\Q(\sqrt{10})$ and
+$2,163$ in $\Q(\sqrt{65})$. The algebraic test can use the wider
+window $\ell^4<Q$. Numerical searches on a finite box for selected minima are
+supplementary to the all-vector inequality of Section~7.
+The raw matrix for $\ell=7$ and the two reflections at 17 give
+additional checks, including 85 lattice maps.
+
+\subsection*{A.5. Involutions and congruences}
+The left-right quaternion test checks trace zero and even
+characteristic polynomial on 25 pairs, illustrating the signature
+$(2,2)$ calculation for nonzero pure multipliers. Four imaginary
+quadratic examples test the extra antilinear map. The final tests
+compare binomial valuations for the congruence kernels modulo
+three and five with the failure at two, where $-I$ has order two.
+
+
+\begin{thebibliography}{99}
+
+\bibitem{Abr} D. Abramovich,
+\emph{A high fibered power of a family of varieties of general type
+dominates a variety of general type},
+Invent. Math. \textbf{128} (1997), 481--494,
+\arx{alg-geom/9604024}.
+
+\bibitem{AVA} D. Abramovich and A. V\'arilly-Alvarado,
+\emph{Campana points, Vojta's conjecture, and level structures on
+semistable abelian varieties}, J. Th\'eor. Nombres Bordeaux
+\textbf{30} (2018), 525--532, \arx{1608.05651}.
+
+\bibitem{AV} D. Abramovich and J. F. Voloch,
+\emph{Lang's conjectures, fibered powers, and uniformity},
+New York J. Math. \textbf{2} (1996), 20--34,
+\href{https://nyjm.albany.edu/j/1996/2-2p.pdf}{journal text}.
+
+\bibitem{Alpoge} L. Alp\"oge,
+\href{https://alpo.ge/statements_only.tar.gz}{\texttt{statements\_only.tar.gz}},
+Lean statement archive, 7 December 2026, item 32.
+See also \href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/alpoge-statements.pdf}
+{\emph{Alp\"oge's 41 Lean files described}}, draft 0.5.
+
+\bibitem{AK} Z. Amir-Khosravi,
+\emph{Serre's tensor construction and moduli of abelian schemes},
+\arx{1507.07607}.
+
+\bibitem{BB} W. L. Baily, Jr., and A. Borel,
+\emph{Compactification of arithmetic quotients of bounded symmetric
+domains}, Ann. of Math. (2) \textbf{84} (1966), 442--528.
+
+\bibitem{BT} B. Bakker and J. Tsimerman,
+\emph{The geometric torsion conjecture for abelian varieties with real
+multiplication}, preprint (2015), \arx{1504.02090}.
+
+\bibitem{BL} C. Birkenhake and H. Lange,
+\emph{Complex Abelian Varieties}, 2nd ed., Grundlehren Math. Wiss.
+\textbf{302}, Springer, Berlin, 2004.
+
+\bibitem{BLR} S. Bosch, W. L\"utkebohmert and M. Raynaud,
+\emph{N\'eron Models}, Ergeb. Math. Grenzgeb. (3) \textbf{21},
+Springer, Berlin, 1990.
+
+\bibitem{Br} Y. Brunebarbe,
+\emph{A strong hyperbolicity property of locally symmetric varieties},
+Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{53} (2020), 1545--1560,
+\href{https://www.math.u-bordeaux.fr/~ybrunebarbe/Articles/A\%20strong\%20hyperbolicity\%20property.pdf}
+{author's text}, Corollary 1.6.
+
+\bibitem{CT} A. Cadoret and A. Tamagawa,
+\emph{A uniform open image theorem for $\ell$-adic representations, II},
+Duke Math. J. \textbf{162} (2013), 2301--2344,
+\href{https://webusers.imj-prg.fr/~anna.cadoret/UOI2.pdf}{author's text}.
+
+\bibitem{CX} P. L. Clark and X. Xarles,
+\emph{Local bounds for torsion points on abelian varieties},
+Canad. J. Math. \textbf{60} (2008), 532--555.
+
+\bibitem{FC} G. Faltings and C.-L. Chai,
+\emph{Degeneration of Abelian Varieties}, Ergeb. Math. Grenzgeb. (3)
+\textbf{22}, Springer, Berlin, 1990.
+
+\bibitem{GG} Z. Gao and K. Gu,
+\emph{Uniformity in rational torsion and small points on abelian
+varieties}, preprint (2026), \arx{2608.22285}.
+
+\bibitem{GR} \'E. Gaudron and G. R\'emond,
+\emph{Torsion des vari\'et\'es ab\'eliennes CM},
+Proc. Amer. Math. Soc. \textbf{146} (2018), 2741--2747.
+
+\bibitem{GM} L. Greni\'e and G. Molteni,
+\emph{Explicit versions of the prime ideal theorem for Dedekind zeta
+functions under GRH}, Math. Comp. \textbf{85} (2016), 889--906,
+\href{https://arxiv.org/abs/1312.4463}{arXiv:1312.4463}, published online in 2015.
+
+\bibitem{SGA} A. Grothendieck,
+\emph{Mod\`eles de N\'eron et monodromie}, SGA 7 I, Exp. IX,
+Lecture Notes in Math. \textbf{288}, Springer, Berlin, 1972,
+313--523.
+
+\bibitem{HW} G. H. Hardy and E. M. Wright,
+\emph{An Introduction to the Theory of Numbers}, 6th ed.,
+Oxford University Press, Oxford, 2008.
+
+\bibitem{Har} R. Hartshorne, \emph{Algebraic Geometry},
+Graduate Texts in Math. \textbf{52}, Springer, New York, 1977.
+
+\bibitem{HS} M. Hindry and J. H. Silverman,
+\emph{Diophantine Geometry: An Introduction},
+Graduate Texts in Math. \textbf{201}, Springer, New York, 2000.
+
+\bibitem{Hir} H. Hironaka,
+\emph{Resolution of singularities of an algebraic variety over a field
+of characteristic zero, I, II}, Ann. of Math. (2) \textbf{79}
+(1964), 109--203, 205--326.
+
+\bibitem{LSSV} J. Laga, C. Schembri, A. Shnidman and J. Voight,
+\emph{Rational torsion points on abelian surfaces with quaternionic
+multiplication}, Forum Math. Sigma \textbf{12} (2024), e92,
+\href{https://doi.org/10.1017/fms.2024.105}{doi:10.1017/fms.2024.105}.
+
+\bibitem{LY} N. Looper and J. W. Yap,
+\emph{Uniform boundedness of small points on abelian varieties over
+function fields}, preprint (2026), \arx{2603.23396}.
+
+\bibitem{Merel} L. Merel,
+\emph{Bornes pour la torsion des courbes elliptiques sur les corps
+de nombres}, Invent. Math. \textbf{124} (1996), 437--449.
+
+\bibitem{Mum} D. Mumford, \emph{Abelian Varieties},
+Tata Institute of Fundamental Research Studies in Mathematics
+\textbf{5}, Oxford University Press, London, 1970.
+
+\bibitem{Neu} J. Neukirch, \emph{Algebraic Number Theory},
+Grundlehren Math. Wiss. \textbf{322}, Springer, Berlin, 1999.
+
+\bibitem{Catalogue} OpenAI,
+\href{https://github.com/openai/math/blob/main/CONTENTS.md}{\emph{Mathematics
+release catalogue}}, 12 December 2026, families 382--384.
+
+\bibitem{Vojta} OpenAI, \emph{Vojta's conjecture and strong
+Bombieri--Lang}, 11 December 2026,
+\href{https://github.com/openai/math/tree/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026}
+{family 383, manuscript and source}, \texttt{main.tex},
+Theorems A and C(i), lines 253--266 and 437--452.
+
+\bibitem{ERH} OpenAI, \emph{The extended Riemann hypothesis for
+Dedekind zeta functions}, 11 December 2026,
+\href{https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026}
+{family 384, manuscript and source}, \texttt{main.tex},
+Theorem \texttt{r:main}, lines 104--107.
+
+\bibitem{Rot} V. Rotger, \emph{Quaternions, polarizations and class
+numbers}, J. Reine Angew. Math. \textbf{561} (2003), 177--197,
+\arx{math/0211120}.
+
+\bibitem{ST} J.-P. Serre and J. Tate,
+\emph{Good reduction of abelian varieties}, Ann. of Math. (2)
+\textbf{88} (1968), 492--517.
+
+\bibitem{Sil} A. Silverberg,
+\emph{Fields of definition for homomorphisms of abelian varieties},
+J. Pure Appl. Algebra \textbf{77} (1992), 253--262.
+
+\bibitem{SilCM} A. Silverberg,
+\emph{Torsion points on abelian varieties of CM-type},
+Compositio Math. \textbf{68} (1988), 241--249,
+\href{https://doi.org/10.1112/S0010437X17007643}{corrigendum},
+Compos. Math. \textbf{154} (2018).
+
+\bibitem{SV} D. Smertnig and J. Voight,
+\emph{Definite orders with locally free cancellation},
+\href{https://jvoight.github.io/articles/defcancel-fixed-errata-101422.pdf}
+{corrected version, 14 October 2022}, Theorem 5.11.
+
+\bibitem{Vie} E. Viehweg,
+\emph{Die Additivit\"at der Kodaira Dimension f\"ur projektive
+Faserr\"aume \"uber Variet\"aten des allgemeinen Typs},
+J. Reine Angew. Math. \textbf{330} (1982), 132--142.
+
+\bibitem{Voi} J. Voight, \emph{Quaternion Algebras},
+Graduate Texts in Math. \textbf{288}, Springer, Cham, 2021,
+\href{https://doi.org/10.1007/978-3-030-56694-4}{online edition}.
+
+\bibitem{Was} L. C. Washington,
+\emph{Introduction to Cyclotomic Fields}, 2nd ed.,
+Graduate Texts in Math. \textbf{83}, Springer, New York, 1997.
+
+\bibitem{Weil} A. Weil,
+\emph{Vari\'et\'es ab\'eliennes et courbes alg\'ebriques},
+Actualit\'es Sci. Indust. \textbf{1064}, Hermann, Paris, 1948.
+
+\bibitem{Zar} Yu. G. Zarhin,
+\emph{Abelian varieties, quaternion trick and endomorphisms},
+\arx{2010.07995}.
+
+\end{thebibliography}
+% Verbatim editorial record from MASTER_HOSTILE_REFEREE_REPORT.md,
+% section 3, column 'Exact Repair Applied' (report authors' wording).
+% Repair 1
+% Replace with: set $S'_\ell = g_t^t S_\ell g_t = \begin{pmatrix}\ell & z \\ z & (\pi+z^2)/\ell\end{pmatrix}$ ($z = b_\ell + \ell t \in I$, $g_t \in \mathrm{SL}_2(R)$); then **$U_\ell = P^{-1} S'_\ell \in \Gamma$** is a Rosati-symmetric totally positive unit, giving $k_2$-rational principal polarization $\mu_\ell = (\lambda_X \boxplus \lambda_{X'}) \circ U_\ell$. Distinct $\ell \le Q^{1/6}$ are inequivalent even under $\mathrm{GL}_2(R) \supset \Gamma$ via minimum norm $\ell^2$; small $Q$ is absorbed into $T(d, F)$.
+% Repair 2
+% Restate strictly as: **Uniform $p$-adic Conductor Depth Bound** $v_p(f) + 1 \le S(d)$ for every prime $p$. The main proof only needs $v_p(f)$ at the specific prime $p$ dividing the torsion order.
+% Repair 3
+% Explicitly preserve the exact quantifier split: Theorem 1 bounds all $G_K$-stable cyclic subgroups under $\operatorname{End}_{\bar{K}}(A) = \mathbb{Z}$; Theorem 2 bounds $\#A(K)_{\mathrm{tors}}$ for all abelian surfaces.
+% Repair 4
+% (i) Cite `ERH/main.tex#L104–107`. (ii) Cite **Brunebarbe Corollary 1.6** on the **projective Baily–Borel compactification $X_h(N)^*$** (every positive-dim subvariety, including boundary strata and Shimura subvarieties, is of general type for $N > 12h$). Closed self-contained proof of `(1.1)` via relative Weil restriction + Viehweg subadditivity on smooth models of subvarieties of $(X_h(N)^*)^e$ + Abramovich 0.1 + `383` C(i) in `codex_hostile_referee.md` §1.2.
+% Repair 5
+% All 5 closed verbatim from first principles: (a) $f = \operatorname{diag}(1, \lambda)$ gives $f^\vee \mu_Z f = \begin{pmatrix}\lambda & \lambda B \\ \lambda B^t & m\lambda\end{pmatrix}$; (b) reduce to Sylow $p^k$ first; (c) explicit 3-line proofs excluding Type III (trace-zero signature $(2,2)$ / extra right-$u$ endomorphism) and Type IV imaginary quadratic ($T(x,y)=(-b\bar{y}, a\bar{x})$ commutes with $J$); (d) take $k$-polarization on $A_*$; (e) take $K_0$ in finite-length $p$-primary $G_k$-modules.
+% Repair 6
+% Corrected label ($\mathfrak{b} = \bar{\mathfrak{l}}$) and ran brand-new adversarial stress tests on `moark` covering **all** missing regimes (Section 5 below).
+% Repair 7
+% Scope explicitly to: independent, complete, proof-verified derivation from proved `383` + `384`, isolating Alpöge `#32` and noting Clark–Xarles (2008) for §8.1.
+\end{document}
