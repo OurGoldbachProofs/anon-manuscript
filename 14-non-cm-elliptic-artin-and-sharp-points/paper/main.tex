@@ -36,9 +36,11 @@
 \title[Non-CM elliptic Artin densities]{Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points}
 \author{OurGoldbachProofs}
 \date{December 2026}
+\newtheorem*{thme}{Theorem E}
 \begin{document}
 \begin{abstract}
 For a free subgroup of rank at least seven on a non-CM elliptic curve over the rationals we obtain the density of surjective reductions with a power saving. The key is to count the lines containing all the columns of an affine Frobenius matrix after subtraction of the identity. At rank six we interpolate two moments of an index divisor. We determine the optimal constant of this procedure in terms of a lattice energy and bound it by a rational polynomial certificate. On each of two explicit curves we give thirteen points whose sets of generating primes have union of positive lower density. On the first curve any seventeen distinct integer parameters suffice. A configuration of sixteen parameters proves sharpness for the criterion.
+For rank at least seven we also obtain the full isomorphism-type distribution of the reduction quotient with the same power saving, using affine permutation tests and subgroup-lattice inversion.
 \end{abstract}
 \maketitle
 
@@ -846,6 +848,8 @@ $t$&$E$&$E'$&$t$&$E$&$E'$\\
 \end{center}
 The recorded full-list rates are $98.3771\%$ and $99.1916\%$, and the union rates $48.8233\%$ and $49.0613\%$. Individual rates range from $43.89\%$ to $44.06\%$ and from $44.09\%$ to $44.20\%$ after rounding. The cyclicity routine tries at most 200 auxiliary abscissae and the noncyclic routines have size cutoffs. These are program observations, with no completeness guarantee from those searches. No density argument uses the scan.
 
+\input{full-quotient}
+
 \begin{thebibliography}{99}
 \raggedright
 \bibitem{AGM} A. Akbary, D. Ghioca and V. K. Murty,
@@ -878,6 +882,7 @@ Invent. Math. \textbf{101} (1990), 225--235.
 Locally imprimitive points on elliptic curves, \arx{2304.03964}.
 \bibitem{AV} J. S. Milne, Abelian varieties, in \emph{Arithmetic Geometry}, Springer, 1986.
 \bibitem{Neu} J. Neukirch, \emph{Algebraic Number Theory}, Springer, 1999.
+\bibitem{GreMol} L. Greni\'e and G. Molteni, \emph{Explicit versions of the prime ideal theorem for Dedekind zeta functions under GRH}, Math. Comp. \textbf{85} (2016), 889--906, \arx{1312.4463}.
 \bibitem{ERH} OpenAI, \emph{The extended Riemann hypothesis for Dedekind zeta functions}, December 2026, family 384,
 \href{https://github.com/openai/math}{manuscript and Lean sources}.
 \bibitem{Voj} OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang}, December 2026, family 383, \href{https://github.com/openai/math}{Theorem A}.

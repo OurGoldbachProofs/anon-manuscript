@@ -1,0 +1,209 @@
+\clearpage
+\section{The full reduction quotient at rank at least seven}\label{sec:fullquotient}
+
+Let \(C_p=E_p/\Gamma_p\) at good primes. Choose compatible division points for
+the \(P_i\), and write \(H\) for the image of the resulting adelic affine
+representation in
+\(G_0=(\widehat{\mathbb Z}^{\,2})^r\rtimes\GL_2(\widehat{\mathbb Z})\).
+For \(\sigma=(g,v)\in H\) put
+\[
+ C_\sigma=\widehat{\mathbb Z}^{\,2}/
+       \bigl((g-I)\widehat{\mathbb Z}^{\,2}+\textstyle\sum_i\widehat{\mathbb Z}v_i\bigr).
+\]
+Changing the compatible lifts does not affect this quotient.
+
+\begin{thme}
+Assume the uniform Dedekind prime-ideal estimate in
+\eqref{eq:hall-prime-ideal}, as supplied by Dedekind ERH. For the non-CM
+\(E/\Q\) above and \(r\ge7\), \(C_\sigma\) is finite for Haar-almost every
+\(\sigma\in H\). For every \(\eps>0\) and every function \(f\) on the
+isomorphism types of finite abelian groups with \(|f|\le1\),
+\[
+ \sum_{\substack{p\le X\\p\ {\rm good}}}f(C_p)
+ =\Li(X)\mathbb E_H f(C_\sigma)
+  +O_{E,\Gamma,\eps}(X^{1-\kappa_r+\eps}),
+ \qquad \kappa_r=\frac{r-6}{6r+4}.
+\]
+The error is uniform in \(f\). In particular the empirical law of the
+whole quotient converges in total variation at rate
+\(O_{E,\Gamma,\eps}(X^{-\kappa_r+\eps})\).
+\end{thme}
+
+\subsection{The affine image at all levels}
+Let \(L\) be the linear projection of \(H\) and \(U\) its translation
+kernel. The latter is a closed additive subgroup and hence a
+\(\widehat{\mathbb Z}\)-submodule; the idempotents show that it is the
+product of its projections \(U_\ell\). Serre's open image theorem
+\cite{Ser} implies that \(L\) contains the principal congruence kernel
+modulo some integer \(N\). Choose a central scalar \(z\in L\) with
+\(z_\ell=2\) if \(\ell\nmid2N\) and
+\(z_\ell=1+\ell^{v_\ell(N)+1}\) otherwise.
+For large \(\ell\), a proper reduction of \(U_\ell\) in the direct sum
+of \(r\) standard simple modules would be killed by a nonzero row of
+scalars. The corresponding linear combination \(b\) of Kummer
+cocycles would vanish on the kernel of the full adelic linear
+representation and descend to \(L\). Commutation with \(z\) gives
+\((z_\ell-1)b(g)=(g-I)b(z)\). Since \(z_\ell-1=1\), this cocycle is
+a coboundary, making a nontrivial reduction of the row combination
+of \(P_i\) divisible by \(\ell\) in \(E(\Q)\). Mordell--Weil and Smith
+normal form rule this out outside finitely many primes. Nakayama's
+lemma gives full \(U_\ell\) there.
+
+For any remaining \(\ell\) apply the same argument over \(\Q_\ell\).
+The local linear image contains an open subgroup and thus spans
+the full matrix algebra, so a proper \(U_\ell\otimes\Q_\ell\)
+would be killed by a nonzero primitive row \(c\in\mathbb Z_\ell^r\).
+For the descended integral cocycle \((z_\ell-1)b\) the same identity
+gives an integral coboundary. Reducing modulo \(\ell^n\), the residue
+row of \((z_\ell-1)c\) describes a combination of the \(P_i\) divisible
+by \(\ell^n\) in \(E(\Q)\), for every \(n\). The map from
+\(\mathbb Z_\ell^r\) to the \(\ell\)-adic completion of the torsion-free
+Mordell--Weil group is injective by Smith normal form. This would
+give \((z_\ell-1)c=0\), impossible. Thus \(J=[G_0:H]<\infty\).
+
+\subsection{Quotient tests as permutation characters}
+Let \(A\) have at most two generators and exponent \(M\), and let
+\(V=(\mathbb Z/M)^2\). The affine group acts on
+\(\Omega_A=\operatorname{Sur}(V,A)\times A^r\) by
+\((g,v)(\phi,b)=(\phi g^{-1},b+(\phi g^{-1})v)\).
+The fixed-point count divided by \(|A|^r|\operatorname{Aut}A|\) is
+\[
+ W_A(C)=\#\operatorname{Sur}(C,A)/|\operatorname{Aut}A|,
+ \qquad C=V/\bigl((g-I)V+\textstyle\sum_i(\mathbb Z/M)v_i\bigr).
+\]
+This is also the number of subgroups of type \(A\) in \(C\), by
+finite abelian duality. The full affine group acts transitively.
+Indeed a surjection onto a primary group is equivalent under a
+source basis change to a fixed ordered list of cyclic generators
+followed by zeroes: lift the cyclic generators, complete their
+independent reductions to a basis, and subtract combinations
+from the remaining basis vectors. Apply CRT, then use
+translations on the \(A^r\) fiber. Hence the actual image has
+at most \(J\) orbits. Burnside's lemma gives
+\(
+ m_A:=\mathbb E_H W_A(C_\sigma)\le J/(|A|^r|\operatorname{Aut}A|).
+\)
+Maps from a profinite quotient are taken to be continuous.
+
+For good \(p\nmid M\) the Frobenius difference on division points
+identifies the test on \(C_p\) with this permutation test. More
+explicitly, \(E_p/ME_p\cong E[M]/(g-I)E[M]\): if the difference of
+a lift belongs to \((g-I)E[M]\), adjust the lift to a rational
+one; the two groups have the same order \(|\ker(g-I)|\).
+The images of the \(P_i\) are the translation columns.
+Each orbit yields one possibly nonnormal subfield of the full
+level field \(K_M\); its degree-one prime count realizes the
+orbit character. We use the uniform estimate
+\begin{equation}\label{eq:hall-prime-ideal}
+ |\psi_F(X)-X|\ll
+ \sqrt X\bigl(\log(2X)\log|\operatorname{disc}F|+[F:\Q]\log^2(2X)\bigr)
+\end{equation}
+for these subfields and \(\Q\); see \cite[Corollary~1.3]{GreMol}.
+The degree of \(K_M\) is at most \(M^{4+2r}\), and it is unramified
+away from the bad primes and primes dividing \(M\), by good reduction
+and prime-to-\(p\) \'etaleness. The local different bound
+\(d\le e-1+e v_p(e)\) \cite{Local} and the tower formula give
+\(\log|\operatorname{disc}F|\ll_{E,r}[F:\Q]\log(2M)\):
+for \(K_M\), sum over ramified \(p\), using that \(e_p\) divides
+\([K_M:\Q]\). Removing higher residue degrees and powers from
+\eqref{eq:hall-prime-ideal} costs \(O([F:\Q]\sqrt X\log(2X))\),
+by summing over rational primes at most \(\sqrt X\).
+Partial summation and the degree sum over orbits give
+\begin{equation}\label{eq:hall-mean}
+ \sum_{\substack{p\le X\\p\ {\rm good}}} W_A(C_p)
+ = m_A\Li(X)+O_{E,r}\bigl(D_A\sqrt X\log^2(2XM)\bigr),
+ \quad D_A=\#\operatorname{Sur}(V,A)/|\operatorname{Aut}A|.
+\end{equation}
+Good primes dividing \(M\) were excluded from the permutation
+interpretation and restored at cost \(O(\omega(M)D_A)\):
+\(E_p\) has at most two generators, so the same upper bound
+\(D_A\) applies to \(W_A(C_p)\).
+
+\subsection{Inversion and truncation}
+Write \(\mu(B,A)\) for the subgroup-lattice M\"obius function,
+\(a_f(A)=\sum_{B\le A}\mu(B,A)f(B)\), and
+\(B_f(A)=\sum_{B\le A}|a_f(B)|\).
+Here and below functions on groups are understood to depend only
+on their isomorphism types. Inversion gives
+\(f(C)=\sum_A a_f(A)W_A(C)\).
+Locally, \(\mu(B,A)=0\) unless \(A/B\) is elementary abelian of
+dimension \(i\), when it is \((-1)^i\ell^{\binom i2}\).
+Indeed the Gaussian binomial identity gives this value for
+vector spaces; in a non-elementary \(\ell\)-group the inductive
+sum is over elementary subgroups in its proper socle and is zero.
+Primary components multiply.
+
+For an \(\ell\)-group \(A\), write \(s_i\) for the number of cyclic
+factors of order at least \(\ell^i\) and put
+\(h_\ell(A)=\ell^{\sum_i\binom{s_i}2}\).
+For \(B\le A\) with counts \(t_i\le s_i\), counting homomorphisms
+from cyclic factors and dividing by automorphisms bounds the
+number of such subgroups by \(O(\ell^{\sum_i t_i(s_i-t_i)})\).
+Here \(|\operatorname{Aut}B|\asymp\ell^{\sum_i t_i^2}\): modulo
+\(\ell\) invertibility is equivalent to invertibility of the
+equal-exponent diagonal blocks of an endomorphism, and there
+are at most two factors in the resulting product.
+The absolute M\"obius sum inside \(B\) is
+\(\prod_{j<t_1}(1+\ell^j)\ll\ell^{\binom{t_1}2}\).
+Since \(t_1(s_1-t_1)+\binom{t_1}2\le\binom{s_1}2\) and
+\(t_i(s_i-t_i)\le\binom{s_i}2\), summing subgroup types and
+multiplying primary bounds yields, for \(n=|A|\) and
+\(h=\prod_{\ell\mid n}h_\ell(A)\),
+\[
+ B_f(A)\ll_\eps n^\eps h,\qquad
+ |\operatorname{Aut}A|\gg_\eps n^{1-\eps}h^2 .
+\]
+The absolute M\"obius sum factors for this bound even when \(f\)
+does not. The number of types of order \(n\) is \(O_\eps(n^\eps)\).
+Using \(D_A\le n^2/|\operatorname{Aut}A|\) gives
+\begin{equation}\label{eq:hall-cost}
+ \sum_{|A|=n}(2+B_f(A))m_A\ll_\eps Jn^{-r-1+\eps},
+ \qquad
+ \sum_{|A|=n}(2+B_f(A))D_A\ll_\eps n^{1+\eps}.
+\end{equation}
+In particular \(\sum_A m_A\) is finite. An infinite quotient of
+\(\widehat{\mathbb Z}^{\,2}\) has finite quotients of unbounded
+order (the quotients modulo \(n!\) separate points), so would
+have \(\sum_A W_A=\infty\). Thus \(C_\sigma\) is almost surely finite.
+
+Let \(T\ge1\), \(Z=T^2\), and \(f_T(C)=\sum_{|A|\le T}a_f(A)W_A(C)\).
+The following pointwise majorant is needed:
+\[
+ |f(C)-f_T(C)|\le
+ 2\,\mathbf1_{\exists\,\ell>Z:\ \ell\mid |C|}
+ +\sum_{T<|A|\le Z}(2+B_f(A))W_A(C).
+\]
+If the product of primary components at primes \(\le T\) has
+order \(>T\), each of its subgroups of order \(\le T\) extends to
+a subgroup of order in \((T,T^2]\) by a composition series.
+Charge it to such a subgroup, upper bounding by all choices; a
+witness also pays for \(|f(C)|\). Otherwise \(f_T\) is the test
+on that small-prime part. If a remaining prime is in \((T,Z]\)
+its order-\(\ell\) subgroup pays for an error of at most two;
+larger primes contribute the displayed indicator. Counting
+actual subgroups here, rather than merely divisors, is essential.
+
+Sum this majorant using \eqref{eq:hall-mean} and \eqref{eq:hall-cost}.
+The empirical truncation outside the large-prime indicator
+costs \(O_{E,\Gamma,\eps}(X^\eps(XT^{-r}+\sqrt X Z^2))\).
+The truncated tests themselves have analytic error
+\(O_{E,\Gamma,\eps}(X^\eps\sqrt X T^2)\); the Haar tail costs
+\(O_{E,\Gamma,\eps}(X^{1+\eps}T^{-r})\).
+For a prime in the indicator, \(|\Gamma_p|\ll X/Z\) by Hasse.
+For \(|\Gamma_p|\le Y\), pigeonholing the box of coefficient
+vectors of side \(\lfloor Y^{1/r}\rfloor+1\) gives a nonzero
+vector of sup norm at most \(Y^{1/r}\) whose point reduces to
+zero. There are \(O_r(Y)\) such vectors; independence makes
+each point nonzero, and the logarithm of its denominator is
+\(O_{E,\Gamma}(1+Y^{2/r})\) by the canonical height comparison
+\cite{Sil}. Thus at most \(O_{E,\Gamma}(Y^{1+2/r})\) primes
+are counted. The full error is bounded by
+\[
+ X^\eps\bigl(XT^{-r}+\sqrt X Z^2+(X/Z)^{1+2/r}\bigr).
+\]
+Take \(Z=X^{(r+4)/(6r+4)}\). The last two exponents equal
+\(1-\kappa_r\) and the first is no larger, proving Theorem~E.
+Normalization by the good prime count absorbs one logarithm
+into \(\eps\). This gives an absolute, not a relative, estimate
+at every isomorphism type; it does not extend the rank-six
+criterion or require Artin holomorphy.
