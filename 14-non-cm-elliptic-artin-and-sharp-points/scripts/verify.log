@@ -1,0 +1,43 @@
+Tool 14 | Non-CM Elliptic Artin, 6D Cohn-Elkies Criterion, 13-Point & Sharp 17-Point Theorems
+
+MODULE 1 - Borel quotient identity W = 1_{C_l} + l*1_{e}, exponents, and Weil-Poitou weights
+ [Artin-1] Exhaustive V^r \rtimes GL_2(F_l) identity W=1_C+l*1_e (10 cases, up to 300,000 els): PASS
+ [Artin-1] Exponents alpha=(r+4)/(6r+4), kappa_r=(r-6)/(6r+4) (kappa_7=1/46) & a_1..a_4 = (sqrt(3)/2, 7/12, sqrt(3)/6, 1/12): PASS
+
+MODULE 2 - Exact Laguerre Cohn-Elkies certificate (m_6 lower) and E_6 6D shell count (m_6 upper)
+ [Artin-2A] Laguerre Cohn-Elkies cert (Sturm roots=0,0): g=0.924980049580 (>0.92498), m_6 > 15.01691017 PASS
+ [Artin-2B] E_6 6D trial lattice shells (primal<=28, dual<=60): norm_sum=0.942021139, m_6 < 15.29357048 PASS
+
+MODULE 3 - Explicit curves E (rank 6) & E' (rank 7), saturation, 2-descent, and interval regulators
+ [Artin-3] E (rank 6): det_hi=2.491001 det_lo=2.483608 (>2.48) R^(1/6)<1.1650 C_cert<0.2250 PASS
+ [Artin-3] E'_6 (rank 7 sub): det_hi=12.118006 R^(1/6)<1.5160 C_cert<0.2630 PASS
+ [Artin-3] Saturation PASS: E (9 primes <=23, max_p=751), E'_6 (14 primes <=43, max_p=2389); E' 2-descent rank 7 PASS
+
+MODULE 4 - Exact rational 13-point theorem, 17-point backward DP (B4), and 16-point barrier
+ [Artin-4-DP] s=7 floor(10^7 * h[13..17]) = [5093938, 6860312, 7615870, 8025754, 8331047]
+ [Artin-4-DP] s=5 floor(10^7 * h[13..17]) = [4269946, 5750593, 6383932, 6883662, 7330729]
+ [Artin-4-DP] s=3 floor(10^7 * h[13..17]) = [2928998, 3944658, 4379101, 4721895, 5028563]
+ [Artin-4-DP] s=2 floor(10^7 * h[13..17]) = [1342457, 1807968, 2007088, 2164202, 2304758]
+ [Artin-4] 13-pt d_13=0.2661848 (>0.263), 17-pt d_17=0.2287758 (>0.225), 16-pt barrier=0.2212190 (<0.2213 < 0.2215 < C_*), 169-pt base=0.4306438 PASS
+
+MODULE 5 - Deterministic C++20 prime scan up to X = 2,000,000 on E (rank 6) & E' (rank 7)
+ [Artin-5] E (Rubinstein rank 6) (r=6, good p<=2e6: 148931)
+   cyclic_density      = 0.813773 (121196)
+   full_Gamma_gen_dens = 0.983771 (146514)
+   fail_ell>p^(1/4)    = 0 (0.000000%)
+   crit_[0.5,2]p^(1/4) = 0 (0.000000%)
+   crit_log_window     = 2417 (1.622899%)
+   union_13pt_gen_dens = 0.488233 (72713)
+   13-pt individual densities (t=6..78): 0.440029 0.439955 0.440110 0.438915 0.439271 0.440009 0.439841 0.440070 0.439203 0.439049 0.439103 0.440419 0.440587
+   13-pt min/max       = 0.438915 / 0.440587
+ [Artin-5] E' (Rubinstein rank 7) (r=7, good p<=2e6: 148930)
+   cyclic_density      = 0.814255 (121267)
+   full_Gamma_gen_dens = 0.991916 (147726)
+   fail_ell>p^(1/4)    = 0 (0.000000%)
+   crit_[0.5,2]p^(1/4) = 0 (0.000000%)
+   crit_log_window     = 1204 (0.808433%)
+   union_13pt_gen_dens = 0.490613 (73067)
+   13-pt individual densities (t=6..78): 0.440919 0.441993 0.441033 0.441429 0.441624 0.441845 0.442047 0.441825 0.441563 0.441724 0.440858 0.441738 0.441503
+   13-pt min/max       = 0.440858 / 0.442047
+
+ALL TOOL 14 CHECKS PASSED.

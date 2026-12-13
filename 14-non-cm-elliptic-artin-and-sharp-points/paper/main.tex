@@ -1,0 +1,897 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs}
+\IfFileExists{rsfs10.tfm}{\usepackage{mathrsfs}}{\let\mathscr\mathcal}
+\usepackage[margin=1.28in]{geometry}
+\numberwithin{equation}{section}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Non-CM elliptic Artin densities and finite sets of primitive points},pdfauthor={OurGoldbachProofs}}
+\emergencystretch=1.5em
+\allowdisplaybreaks
+\raggedbottom
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\newtheorem*{thma}{Theorem A}
+\newtheorem*{thmb}{Theorem B}
+\newtheorem*{thmc}{Theorem C}
+\newtheorem*{thmd}{Theorem D}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\cert}{\mathrm{cert}}
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\covol}{covol}
+\title[Non-CM elliptic Artin densities]{Non-CM Elliptic Artin Densities, a Six-Dimensional Variational Criterion and Finite Sets of Primitive Points}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+For a free subgroup of rank at least seven on a non-CM elliptic curve over the rationals we obtain the density of surjective reductions with a power saving. The key is to count the lines containing all the columns of an affine Frobenius matrix after subtraction of the identity. At rank six we interpolate two moments of an index divisor. We determine the optimal constant of this procedure in terms of a lattice energy and bound it by a rational polynomial certificate. On each of two explicit curves we give thirteen points whose sets of generating primes have union of positive lower density. On the first curve any seventeen distinct integer parameters suffice. A configuration of sixteen parameters proves sharpness for the criterion.
+\end{abstract}
+\maketitle
+
+\section{Introduction and main results}
+Let $E/\Q$ be non-CM and $\Gamma=\bigoplus_{i=1}^r\Z P_i$ with $r\ge1$.
+At good primes put $E_p=E(\F_p)$, $N_p=|E_p|=p+1-a_p$,
+$\Gamma_p=\overline\Gamma$ and $I_p=[E_p:\Gamma_p]$.
+Write $\pi_{E,\Gamma}(X)$ for the number of such $p\le X$ with $I_p=1$.
+All densities are relative to the rational primes. As in the companion notebook, formula tags identify the estimates independently of section numbers. For a point we use its cyclic subgroup and call a generating reduction primitive.
+
+\begin{thma}
+For $r\ge7$ and every $\eps>0$,
+\[
+ \pi_{E,\Gamma}(X)=D_\Gamma\Li(X)
+ +O_{E,\Gamma,\eps}(X^{1-\kappa_r+\eps}),
+ \qquad \kappa_r=\frac{r-6}{6r+4}.
+\]
+Here $\Li(X)=\int_2^X dt/\log t$, $\kappa_7=1/46$ and the constant in
+\eqref{density} may vanish. The indices are tight. In particular
+$|\Gamma_p|\ge p/f(p)$ with density one for every $f(p)\to\infty$.
+\end{thma}
+
+Normalize the canonical height by $h_x=2\widehat h+O_E(1)$ and set
+\[
+ Q_{ij}=\tfrac12(\widehat h(P_i+P_j)-\widehat h(P_i)-\widehat h(P_j)),
+ \qquad R=\det Q .
+\]
+\begin{thmb}
+For $r=6$ the generating primes have positive natural lower density if
+$D_\Gamma>C_*$, where
+\begin{equation}\tag{A1}\label{energy}
+\begin{aligned}
+ m_6&=\min_{\covol M=1}\sum_{0\ne v\in M}\|v\|^{-8}
+ \quad(M\subset\R^6\text{ a lattice}),\\
+ A_*&=\frac1{4\sqrt3},\qquad B_*=\frac{\pi^3 R^{1/6}}{8m_6},
+ \qquad C_*=A_*^{2/5}B_*^{3/5}.
+\end{aligned}
+\end{equation}
+This is the infimum for the independent moment bounds of Sections 5 and 6 followed by H\"older. In particular $D_\Gamma>C_{\cert}$ suffices, with
+\begin{equation}\tag{A2}\label{cert}
+\begin{aligned}
+ 15.016910&<m_6<15.293571,\\
+ B_{\cert}&=\frac{3R^{1/6}}{4\pi\cdot0.92498},
+ \qquad C_{\cert}=A_*^{2/5}B_{\cert}^{3/5}.
+\end{aligned}
+\end{equation}
+\end{thmb}
+
+For independent $T_1,\ldots,T_d$ write $P_d(t)=\sum_{i=1}^d t^{i-1}T_i$,
+$D_t=D_{\langle P_d(t)\rangle}$. Use the following two lists from
+Rubinstein \cite{Rub}, in the indicated order:
+\[
+\begin{aligned}
+ E:\quad y^2+y&=x^3-277x+4566,\\
+ (T_1,T_2,T_3)&=((-21,33),(1,65),(5,57)),\\
+ (T_4,T_5,T_6)&=((19,78),(21,89),(22,95)),\\[2pt]
+ E':\quad y^2+y&=x^3-1387x+68046,\\
+ (T_1,T_2,T_3)&=((-49,135),(-47,171),(-44,209)),\\
+ (T_4,T_5,T_6,T_7)&=((-16,293),(13,228),(21,219),(43,296)).
+\end{aligned}
+\]
+We denote the first six on $E'$ by $E'_6$ when referring to the lattice.
+No upper bound for either Mordell--Weil rank is needed.
+
+\begin{thmc}
+On any such curve with $d\ge7$, over any $M$ consecutive integers or $M$ consecutive terms of a progression of fixed nonzero step,
+\begin{equation}\tag{10.3}\label{mean}
+ \frac1M\sum_t\left|\frac{\pi_{E,P_d(t)}(X)}{\pi(X)}-D_t\right|
+ \ll X^{-1/46+\eps}+M^{-1}.
+\end{equation}
+The constant may depend on the curve, ordered points, step and $\eps$.
+On $E'$ any fourteen distinct integer parameters for $P_7$ suffice for the union of primitive prime sets to have positive natural lower density.
+On each of $E,E'$ the same holds for $P_6$ at any thirteen distinct integers congruent modulo six, in particular $6,12,\ldots,78$.
+\end{thmc}
+\begin{thmd}
+On $E$ any seventeen distinct integers suffice for $P_6$. Seventeen is the smallest uniform list size for \eqref{survive} with the optimal threshold \eqref{energy}.
+\end{thmd}
+Each finite union assertion implies positive natural upper density for some fixed member, by finite subadditivity. In Theorem D there are at most sixteen integers of zero upper density. We do not identify a winner or deduce a positive lower density for one member.
+
+\subsection{Comparison}
+Gupta and Murty \cite[Theorem 3]{GM86} gave the full non-CM asymptotic for $r\ge18$ under their Riemann hypothesis. Their later discussion \cite[Section 5]{GM90} gives rank eleven with Artin holomorphy. At rank seven their Theorem 4 guarantees a subset of density
+$(1-\log(20/9)-\eps)\delta(\Gamma)$, with $20/9$ replaced by $4/3$ under the extra holomorphy hypothesis. Their field of a division point has degree about $\ell^2$ and supplies at least $\ell$ linear primes in the relevant branch. The resulting $1/\ell$ main term costs the logarithm of the ratio of the exponents $2/9$ and $1/10$ (or $1/6$). Our quotient retains all translations with the same linear order of error and a summable main term.
+
+Akbary, Ghioca and V.~K. Murty \cite[Theorems 1.2, 1.4]{AGM} obtain the density-one size conclusion for $r>18$ or, with holomorphy, $r>10$ under their analytic hypotheses. See also Akbary and V.~K. Murty \cite{AM} for lower bounds on orders, David and Wu \cite{DW} for divisibility of $N_p$, and Jones, Pappalardi and Stevenhagen \cite{JPS} for local and composite obstructions. Bhargava's results \cite{Bh} concern CM pairs. This comparison is confined to the cited texts. We use the Dedekind ERH theorem \cite{ERH} directly. General Artin holomorphy is unnecessary. Effective truncated Vojta \cite{Voj} enters only the auxiliary order estimate.
+
+\section{Affine images and local obstructions}
+Choose $[\ell]Q_i=P_i$, put $V=E[\ell]$, and set
+$K_\ell=\Q(E[\ell],Q_1,\ldots,Q_r)$. All conjugates lie in this field.
+Writing $v_i=\sigma Q_i-Q_i$ and $g=\sigma|_V$ gives the law
+$(g,v)(g',v')=(gg',v+gv')$. A change of division point adds
+$(g-I)T$ to a column. At good $p\ne\ell$, properness extends every point to a section and pullback under $[\ell]$ is finite \'etale, even for points specializing to the origin \cite{Sil}. Thus denominators contribute no extra ramification.
+
+\begin{lemma}
+There is an initial segment $S=\{s\text{ prime}:s\le C_0\}$ such that for every finite $J$ disjoint from $S$,
+\begin{equation}\tag{2.1}\label{ind}
+ \Gal(K_S\textstyle\prod_{\ell\in J}K_\ell/\Q)
+ =G_S\times\prod_{\ell\in J}(V_\ell^r\rtimes\GL_2(\F_\ell)).
+\end{equation}
+Here $K_S$ denotes a compositum and $G_S$ its actual Galois group.
+\end{lemma}
+\begin{proof}
+Serre's open image theorem \cite{Ser} gives full linear image for large $\ell$.
+Mordell--Weil and Smith normal form give independence modulo $\ell$ outside finitely many primes. The translation kernel is a submodule of a sum of copies of the simple standard module $V$ with scalar endomorphisms. If proper, it is killed by some nonzero coefficient row, by semisimplicity of this direct sum. The corresponding cocycle $c$ descends to the linear group. Comparing products with $z=-I$ gives
+$(z-1)c(g)=(g-1)c(z)$, hence $c(g)=(g-1)(-c(z)/2)$ for odd $\ell$. Subtracting this torsion point produces a rational division point, a contradiction.
+
+Include $2,3$, all bad primes and all exceptions in $S$. Adjoin new primes in increasing order. Earlier group orders divide products of
+$s^{2r+1}(s-1)^2(s+1)$, prime to the new $\ell\ge5$. The intersection gives a quotient killing translations and the elementary unipotents generating $\SL_2$. By the Weil pairing it lies in $\Q(\mu_\ell)$, totally ramified at $\ell$, whereas the earlier fields are unramified there. This proves the assertion.
+\end{proof}
+
+At good $p\ne\ell$ the arithmetic Frobenius difference on division points induces $E_p/\ell E_p\simeq V/(g-I)V$. The kernel is trivial since a difference in the image can be removed by changing the lift, and both groups have order $|\ker(g-I)|$. Thus
+\[
+ \ell\mid I_p\iff (g,v)\in C_\ell
+ :=\{(g,v):\rank[g-I\mid v_1\mid\cdots\mid v_r]<2\}.
+\]
+For each image line the matrices with $(g-I)V$ in it are upper triangular with bottom row $(0,1)$. Removing $I$ leaves $\ell(\ell-1)-1$ choices, each determining its line. Thus $c_\ell=\ell^3-2\ell-1$ matrices have rank difference one, each allowing $\ell^r$ translations. At $I$ there are $1+(\ell+1)(\ell^r-1)$ failing tuples, including those of rank one. With $A_\ell=\ell(\ell-1)(\ell^2-1)$ we obtain in the full group $G_\ell$
+\begin{equation}\tag{2.3}\label{local}
+ \delta_r(\ell)=\frac1{(\ell-1)\ell^r}-\frac{\ell}{A_\ell\ell^{2r}},
+ \qquad b_\ell=\frac{c_\ell+1}{A_\ell}.
+\end{equation}
+Here $b_\ell$ tests $\ell\mid N_p$ alone. Inside $S$ intersect with the actual image. At $\ell=p\ge7$ failure implies $N_p=p$ by Hasse and $P_1$ reduces to zero, a finite exception for a fixed point.
+
+Let $\Delta_S$ be the proportion passing every test in $G_S$, and $\delta(d)$ the simultaneous failure proportion for primes dividing squarefree $d$. Then
+\begin{equation}\tag{2.6}\label{density}
+ D_\Gamma=\sum_{d\ {\rm squarefree}}\mu(d)\delta(d)
+ =\Delta_S\prod_{\ell\notin S}(1-\delta_r(\ell)).
+\end{equation}
+Absolute convergence follows from \eqref{ind} and \eqref{local}. Vanishing means a finite obstruction and only finitely many successes. For example a rational point of order two obstructs a subgroup contained in $2E(\Q)$ at good odd primes. For $R_y=\prod_{\ell\le y}\ell$, inclusion--exclusion for $(I_p,R_y)=1$ overcounts successes precisely by those survivors with $P^+(I_p)>y$, taking $P^+(1)=1$. By fixed-level Chebotarev, the full density formula is equivalent to vanishing upper density of this excess as $y\to\infty$. Removing the survival condition gives a stronger sufficient test.
+
+\section{Counting lines by prime ideals}
+For any subfield $F$ of a squarefree compositum at $d$, put $n_F=[F:\Q]$, $D_F=|\operatorname{disc}F|$ and $H_F=\log(2D_F)$. Then
+\begin{equation}\tag{3.1}\label{disc}
+ H_F\ll_{E,r} n_F\log(2d).
+\end{equation}
+Indeed the normal compositum has degree at most $d^{4+2r}$. The local different exponent is at most $e-1+e v_p(e)$ \cite{Local}. Since $e$ divides the normal degree, the logarithm of the root discriminant is bounded by the sum of $\log p$ over ramified primes plus the logarithm of that degree. Descend by the tower formula. Adjoining a fixed field changes only the implied constant.
+
+\subsection{Uniformity in the base}
+We use \cite[{\ttfamily cor:short}, lines 11456--11639]{ERH}.
+For a finite Galois extension $L/F$, a class $C$ of proportion $\delta_C$, $x\ge2$, $0<\eta\le1$, and fixed $w\in C_c^\infty((0,1))$,
+\[
+ \frac1{\delta_C}\sum_{\mathfrak p}
+ w\left(\frac{N\mathfrak p-x}{\eta x}\right)\log N\mathfrak p
+ =\eta x\int_0^1w+O_w\big(\sqrt x(H_L+n_L\log(1/\eta))\big).
+\]
+The sum requires rational prime norm coprime to $D_L$ and class $C$.
+The restriction $x\gg H_L^2$ for a useful existence result does not restrict this estimate. In the proof, for $g\in C$ one passes to $U=\langle g\rangle$ over $L^U$. The primitive Hecke factors multiply to $\zeta_L$, so the zero count is charged once. At inertia $I\subset U$ only characters trivial on $I$ occur. For Frobenius $a$ modulo $I$ their weighted sum at power $j$ is $|U/I|\1_{a^j=gI}$. Consequently all coefficients before deletion are nonnegative. For $x<H_L^2$ a fixed smooth majorant of $|w|$ bounds the entire deletion by
+$O_w(\eta x+\sqrt x(H_L+n_L\log(1/\eta)))$,
+which suffices since $x<\sqrt xH_L$ (lines 11603--11618). For $x\ge H_L^2$ even $n_L\log D_L$ suffices by Minkowski's discriminant bound.
+
+\subsection{The Borel quotient and its non-normal field}
+Outside $S$ fix a line $D\subset V$, write $G=G_\ell$ and let $H$ stabilize $D$.
+The map from $H$ to $(V/D)^r\rtimes\GL(V/D)$ is onto by lifting scalars and translations. Its kernel $N$ has order $\ell^{r+1}(\ell-1)$, and
+\[
+ k=[H:N]=\ell^r(\ell-1),\qquad F_\ell=K_\ell^N,\qquad
+ [F_\ell:\Q]=(\ell+1)k.
+\]
+The fibre over $xH$ of $G/N\to G/H$ has $k$ fixed points if
+$x^{-1}\sigma x\in N$, and none otherwise, by normality in $H$.
+Translation conjugation adds terms in $(g-I)V$, immaterial once this space lies in $xD$. Column ranks $2,1,0$ give $0,1,\ell+1$ witness lines. Therefore
+\begin{equation}\tag{3.3}\label{perm}
+ \operatorname{Ind}_N^G1=kW,\qquad W=\1_{C_\ell}+\ell\1_{\{(I,0)\}} .
+\end{equation}
+Only the affine identity needs correction. Frobenius cycles on embeddings give residue degrees even in a non-normal field \cite{Neu}. With common exclusions and superscript $(1)$ counting degree-one primes, pointwise in the rational primes,
+\begin{equation}\tag{3.4}\label{ideal}
+ \pi_{C_\ell}=\pi_{F_\ell}^{(1)}/k-(\ell/|G|)\pi_{K_\ell}^{(1)} .
+\end{equation}
+The mean is $1/k-\ell/|G|$. For an upper bound keep the first term and apply the smooth estimate to $F_\ell/F_\ell$. Cover the closed dyadic interval by finitely many positive interiors of scaled fixed bumps of length comparable to $X$, extending beyond the endpoints. Divide by $\asymp\log X$. By \eqref{disc}, for $\ell\le2X$,
+\begin{equation}\tag{3.5}\label{one}
+ \#\{X/2<p\le X:\ell\mid I_p\}
+ \ll \frac{X}{k\log X}+\ell\sqrt X .
+\end{equation}
+The bounded number of excluded primes per layer is harmless. Summing \eqref{one}, for $C_0\le y<Z\le2X$,
+\begin{equation}\tag{3.6}\label{small}
+ \sum_{y<\ell\le Z}\#\{X/2<p\le X:\ell\mid I_p\}
+ \ll \frac{Xy^{-r}}{\log X}+\frac{\sqrt X Z^2}{\log(2Z)} .
+\end{equation}
+
+\subsection{Characterwise cost}
+For a real class majorant $f\ge\1_{C_\ell}$ of mean $\mu_f$ we have
+\begin{equation}\tag{3.7}\label{little}
+ \lambda'(f):=\sum_{\chi\ne1}|\langle f,\chi\rangle|\chi(1)
+ \ge\ell(1-\mu_f).
+\end{equation}
+Indeed for every nontrivial complex irreducible $U$,
+$\dim U^N\le\dim U/\ell$. Nontrivial translation weights form one orbit with equal multiplicities. To vanish on $D^r$ all covectors must annihilate $D$, impossible for rank two and occurring with proportion $1/(\ell+1)$ for rank one. For trivial translation action the linear image of $N$ stabilizes a nonzero covector. Its permutation module splits by scalar characters as $\bigoplus_\xi\operatorname{Ind}_B^{\GL_2}\xi(d)$ with $B$ upper triangular and $d$ the lower right entry. The two Bruhat double cosets give inner product
+$\1_{\xi=\xi'}+\1_{\xi=\xi'=1}$ by Mackey's formula \cite{Rep}, since on the second intersection the two diagonal coordinates vary independently. Thus the trivial summand splits off leaving a constituent of degree $\ell$, and the other inductions are distinct irreducibles of degree $\ell+1$. Reciprocity proves the bound. Average $f$ on $N\subset C_\ell$ to obtain \eqref{little}. Conversely the full Littlewood norm of $W$ equals $W(1)=\ell+1$ by positivity of multiplicities. For a union in independent coordinates, averaging out all but one gives disjoint single-coordinate contributions, hence the lower bound $(1-\mu_f)\sum\ell$. This concerns the triangle inequality on characters \cite{Bella}, without giving a lower bound on prime errors.
+
+\section{The two truncations}
+Put $P_z=\sum z_iP_i$, $h(z)=\widehat h(P_z)=z^tQz$.
+On an integral minimal model write $x(P_z)=A_z/B_z^2$ in lowest terms for $z\ne0$. At good primes $P_z$ reduces to zero precisely when $p\mid B_z$, and $\log B_z\le h(z)+O_E(1)$ \cite{Sil}. If $|\Gamma_p|\le Y$, two points of $[0,\lfloor Y^{1/r}\rfloor]^r\cap\Z^r$ have the same image. There are $O_r(Y)$ possible nonzero differences, each of height $O_{E,\Gamma}(Y^{2/r})$. Consequently
+\begin{equation}\tag{4.1}\label{height}
+ \sum_{|\Gamma_p|\le Y}\log p\ll_{E,\Gamma}Y^{1+2/r}.
+\end{equation}
+On a dyadic prime interval this saves an additional $\log X$ in the count.
+
+\subsection{Composite moduli with sharp endpoints}
+For squarefree $d$ supported outside $S$, expand the product of \eqref{ideal} as a product of class functions. By \eqref{ind} each term is a scalar $c_{F'}$ times the permutation character of the compositum $F'$ of the selected fields. With $n'=[F':\Q]$,
+\[
+ \sum |c_{F'}|n'=\prod_{\ell\mid d}((\ell+1)+\ell)
+ \ll_\eps d^{1+\eps}.
+\]
+The extension $F'K_S/F'$ is Galois with group $G_S$, degree over $\Q$ equal to $n'[K_S:\Q]$, and $H_{F'K_S}\ll n'\log(2d)$. On degree-one primes the restriction to $K_S$ has the rational prime's class.
+
+Choose smooth $\chi$ on $[0,\infty)$ equal to one up to $1/8$ and zero from $1/4$. In $v=(t-x)/x$ take the middle weight $1-\chi(v)-\chi(1-v)$ on $(0,1)$ extended by zero. Put $b(v)=\chi(v)-\chi(2v)$ there. At lengths $h=2^{-j}x$, $j\ge0$, use $b$ based at $x$ and $b(1-v)$ based at $2x-h$, each in its own scaled coordinate. These three fixed weights telescope to the interval up to $O(1)$ integer norms when stopped at length one. The endpoints cost $O(n'\log(2x))$. Each scale costs
+$O(n'\sqrt x(\log(2d)+j+1))$ with logarithmic weights. Sum the scales, sum dyadically and partially sum to remove the logarithm. Common deletion of primes in $S$ or dividing $d$ costs at most $O(n'(1+\omega(d)))$ per unweighted term. Restoring exceptional rational primes separately, the count passing $S$ with $d\mid I_p$ is
+\begin{equation}\tag{4.2}\label{composite}
+ \Delta_S\Li(X)\prod_{\ell\mid d}\delta_r(\ell)
+ +O_{E,\Gamma,\eps}(d^{1+\eps}\sqrt X\log^2(2Xd)).
+\end{equation}
+
+\begin{proof}[Proof of Theorem A]
+Take $\alpha=(r+4)/(6r+4)$, $L=X^\alpha$, $T=\sqrt L$.
+Let $B(p)$ be the product of failing primes outside $S$ up to $T$.
+Replace $\1_{B(p)=1}$ by $\sum_{d\mid B(p),\,d\le T}\mu(d)$.
+Any discrepancy requires $B(p)>T$, hence a divisor in $(T,T^2]$ by the first partial product exceeding $T$. The pointwise cost is at most $1+\tau(N_p)\ll_\eps X^\eps$. Apply \eqref{composite} to both sums. The witness main terms and the extension of the truncated main term use $\prod_{\ell\mid d}\delta_r(\ell)\ll_\eps d^{-r-1+\eps}$. Use \eqref{small} dyadically up to $L$ (omitting $\ell>2x$ on blocks ending at $x$), and \eqref{height} with $Y=2X/L$ thereafter. The error is
+\[
+ \ll_\eps X^\eps\{XT^{-r}+\sqrt X L^2+(X/L)^{1+2/r}\}.
+\]
+Indeed $1/2+2\alpha=(1-\alpha)(1+2/r)=1-\kappa_r$ and $r\alpha/2>\kappa_r$. Rescale the intermediate epsilons.
+
+These tail estimates exclude large prime factors with arbitrarily small upper density. For fixed $\ell$, divisibility by $\ell^j$ implies $\det(I-g)=0\bmod\ell^j$ away from $p=\ell$. By finite Chebotarev and openness of the $\ell$-adic image \cite{Ser}, the limiting proportion tends to zero with $j$, since the zero set of a nonzero polynomial is Haar null by successive integration. Taking a finite union proves tightness. Now $N_p/p\to1$ gives the assertion on sizes.
+\end{proof}
+
+\section{Two moments in rank six}
+\begin{proposition}\label{base}
+Let $r=6$, $B_0=R^{1/6}/\pi$ and $C(R)=A_*^{2/5}B_0^{3/5}$.
+If $D_\Gamma>C(R)$ the generating primes have positive lower density.
+One may use the regulator of the saturation in the torsion-free quotient, keeping the original $D_\Gamma$.
+\end{proposition}
+
+\subsection{One witness per prime}
+Take a fixed window $Xe^{-H}<p\le X$, $H>1$, with $w_p=\log p/p$.
+Total weight is $H+o(1)$ and fixed Frobenius conditions multiply the leading term by their proportion. For $y>C_0$, $A>1$, failures at $\ell>y$ with $s=\ell/p^{1/4}$ outside $[e^{-A},e^A]$ cost at most
+\begin{equation}\tag{5.2}\label{ends}
+ O_{E,\Gamma}((H+1)(y^{-6}+e^{-2A}+e^{-4A/3}))+o_{A,H,y}(1).
+\end{equation}
+On $(Y/2,Y]$ use \eqref{small} up to $e^{-A}Y^{1/4}$ and
+\eqref{height} above $e^A(Y/2)^{1/4}$, then multiply by $O(\log Y/Y)$.
+For every remaining failure choose just one $\ell_p$ in the band. Denote this set of primes by $\mathcal B$ and write $s_p=\ell_p/p^{1/4}$.
+
+\subsection{The local different}
+For $F=F_\ell$, $k=\ell^6(\ell-1)$ and $n=(\ell+1)k$ we need
+\begin{equation}\tag{5.3}\label{font}
+ \log D_F\le n\big((1+1/(\ell-1))\log\ell+O_E(1)\big).
+\end{equation}
+At good $\ell$ extend all sections to $\mathcal E/\Z_\ell$. For standard representatives $0\le a_i<\ell$ take the disjoint union $\mathcal G$ of fibres $[\ell]x=\sum a_iP_i$. Each is finite locally free of rank $\ell^2$ by base change of multiplication on the abelian scheme \cite{AV}. With $[a+b]$ the reduced label and $c_i=\lfloor(a_i+b_i)/\ell\rfloor$ put
+\[
+ (a,x)+(b,y)=([a+b],x+y-\textstyle\sum c_iP_i).
+\]
+This morphism lands in the required fibre by multiplication by $\ell$.
+Both parenthesizations subtract the total carries. The inverse has point coordinate $-x+\sum_{a_i\ne0}P_i$ and label $[-a]$. Multiplication by $\ell$ gives $(0,[\ell]x-\sum a_iP_i)=(0,O)$. The label projection is faithfully flat, giving the fppf sequence
+\[
+ 0\longrightarrow\mathcal E[\ell]\longrightarrow\mathcal G
+ \longrightarrow(\Z/\ell\Z)^6\longrightarrow0 .
+\]
+The zero and unit labels recover torsion and all chosen division points, which conversely generate all fibres. Thus the local splitting field is $K_{\ell,w}$. Fontaine's bound \cite[Theorem 1.1]{Cal} gives different valuation $<1+1/(\ell-1)$ with $v_\ell(\ell)=1$, exactly the normalization per degree in the normal field.
+
+At a fixed bad $b$ choose a fixed extension $M/\Q_b$ giving semistable reduction. For $\ell\ne b$ inertia over $M$ acts unipotently on torsion \cite[Theorem 1.4]{Cal}. Its finite image is an $\ell$-group by Cauchy's theorem, also after adding translations. Hence $MK_{\ell,w}/M$ is tamely ramified and $v_b(e(K_{\ell,w}/\Q_b))\le v_b(e(M/\Q_b))$. The local different bound and descent to $F$ prove \eqref{font}.
+
+\subsection{The Weil--Poitou formula and the prime coefficient}
+For even compactly supported $f$ write
+$\Phi(s)=\int_\R f(t)e^{(s-1/2)t}\,dt=\Phi(1-s)$ and
+$\widehat f(\gamma)=\Phi(1/2+i\gamma)$. Put
+\[
+ \Gamma_\R(s)=\pi^{-s/2}\Gamma(s/2),\quad
+ \Gamma_{\mathbb C}(s)=2(2\pi)^{-s}\Gamma(s),\quad
+ G=\Gamma_\R^{r_1}\Gamma_{\mathbb C}^{r_2},
+\]
+where $n=r_1+2r_2$. For $b>1$ use upward integrals divided by $2\pi i$.
+Fourier inversion of the Euler product gives
+\[
+ S_f=\int_{(b)}^*-\frac{\zeta'_F}{\zeta_F}(s)\Phi(s)\,ds
+ =\sum_{\mathfrak p,m\ge1}\frac{\log N\mathfrak p}{(N\mathfrak p)^{m/2}}
+ f(m\log N\mathfrak p).
+\]
+For $\Lambda=D_F^{s/2}G\zeta_F$ the analogous integral is
+$J=S_f-\tfrac12 f(0)\log D_F-\int_{(b)}^*(G'/G)\Phi\,ds$.
+On shifting to $1-b$ the integral becomes $-J$ by the functional equation \cite{Neu}. Each pole contributes $+1$ and each zero its negative multiplicity to the residue of the negative logarithmic derivative. Thus
+$2J=\Phi(0)+\Phi(1)-\sum_\rho\Phi(\rho)$.
+
+For clarity, move the gamma integral to the centre. The duplication formula gives $G=\Gamma_\R(s)^{r_1+r_2}\Gamma_\R(s+1)^{r_2}$.
+For a shift $j=0,1$ put $a=1/4+j/2$. Substituting
+$\psi(z)-\psi(a)=\int_0^\infty(e^{-au}-e^{-zu})/(1-e^{-u})\,du$
+and setting $u=2t$, twice the corresponding integral is
+\[
+ (\psi(a)-\log\pi)f(0)
+ +2\int_0^\infty\frac{e^{-2at}}{1-e^{-2t}}(f(0)-f(t))\,dt .
+\]
+Use $\psi(1/4),\psi(3/4)=-\gamma_{\rm E}-3\log2\mp\pi/2$ respectively by reflection and duplication. The pole sum is twice the integral against $\cosh(t/2)$ on the whole line. We get the normalization of \cite[Section 2, (1)]{BF},
+\[
+\begin{aligned}
+ \sum_\rho\widehat f(\gamma)
+ ={}&-2S_f+4\int_0^\infty f(t)\cosh(t/2)\,dt\\
+ &+f(0)\{\log D_F-n(\gamma_{\rm E}+\log(8\pi))-r_1\pi/2\}\\
+ &+n\int_0^\infty\frac{f(0)-f(t)}{2\sinh(t/2)}\,dt
+ +r_1\int_0^\infty\frac{f(0)-f(t)}{2\cosh(t/2)}\,dt .
+\end{aligned}
+\]
+Here $\rho=1/2+i\gamma$ by \cite{ERH}. First shift for smooth tests on heights avoiding zeros as in \cite{ERH}. For piecewise linear tents convolve with smooth even autocorrelations of mass one shrinking to zero. At fixed field the $O_f((1+|\gamma|)^{-2})$ bound is summable by the unit interval zero count in \cite{ERH}. Uniform Lipschitz control at zero and a common compact support give the remaining limits.
+
+\subsection{Four shifts}
+Fix $T>4A$, $U(t)=(1-|t|/T)_+$ and $\tau=4\log\ell$. For $u_i=\sin((i+1)\pi/6)$, $0\le i\le4$, the sum of squares is three. Set
+\[
+\begin{aligned}
+ a_j&=\tfrac13\sum_{i=0}^{4-j}u_i u_{i+j},\\
+ (a_1,a_2,a_3,a_4)&=(\sqrt3/2,7/12,\sqrt3/6,1/12),\\
+ f(t)&=U(t)+\sum_{j=1}^4 a_j\{U(t-j\tau)+U(t+j\tau)\}.
+\end{aligned}
+\]
+The transform is $T\,\mathrm{sinc}^2(\gamma T/2)|\sum_{j=0}^4 u_j e^{ij\gamma\tau}|^2/3$, where $\mathrm{sinc}(x)=\sin(x)/x$. Both sides are nonnegative. For large $\ell$, $f(0)=1$, while $f(\log p)\ge a_1(1-4A/T)$ at the selected primes. The archimedean integrals are $O_T(1)$ each before multiplicities. The pole term is $O_T(e^{2\tau})=O_T(\ell^8)=O_T(n)$.
+Thus $2S_f\le n(\log\ell+O_{E,T}(1))$. Retaining $k$ linear primes at $m=1$ gives
+\[
+ \sum_{\ell_p=\ell} w_ps_p^{-2}
+ =\sum_{\ell_p=\ell}\frac{\log p}{\ell^2\sqrt p}
+ \le\frac{(\ell+1)(\log\ell+O_{E,T}(1))}
+ {2a_1(1-4A/T)\ell^2}.
+\]
+The pole alone costs $O_{A,T}(1/\ell)$. Between $X^{1/4}e^{-H/4-A}$ and $X^{1/4}e^A$ the sums of $\log\ell/\ell$ and $1/\ell$ are respectively $H/4+2A+o(1)$ and $o(1)$ by the prime number theorem. Hence
+\begin{equation}\tag{5.5}\label{negative}
+ \limsup_X\sum_{\mathcal B}w_ps_p^{-2}
+ \le\frac{H/4+2A}{2a_1(1-4A/T)} .
+\end{equation}
+Independently, the field of a nonzero covector has degree $\ell^2-1$ and at least $\ell-1$ linear primes whenever $\ell\mid N_p$. In its normal closure $v_\ell(e)\le1$ since $v_\ell(A_\ell)=1$. The preceding bad-place argument gives root discriminant logarithm at most $2\log\ell+O_E(1)$. One shift with $a_1=1/2$ has pole cost $O_T(\ell^2)$ and gives $2(H/4+2A)/(1-4A/T)$, hence the independent coarse constant $1/2$.
+
+\subsection{Optimal uniform window weight}
+We optimize the minimum on $[\tau-4A,\tau+4A]$ among continuous even nonnegative positive-definite $f_\ell$ with $f_\ell(0)=1$ and pole integral $O(\ell^8\log\ell)$. For a nonnegative trigonometric polynomial of degree $J$ and mean one, Fej\'er--Riesz factorization \cite{Trig} writes it as a squared modulus. Its real first Fourier coefficient is the Rayleigh quotient for the path matrix of size $J+1$ with off-diagonal $1/2$. The sine eigenvectors give maximum $\cos(\pi/(J+2))$.
+
+Convolve with a triangular probability density $b$ supported on $[-a,a]$, $0<a<4A$. The sequence $v_j=(b*f_\ell)(j\tau)$ is positive definite by the autocorrelation representation of $b$, with $v_0\le1$ and $v_1$ at least the window minimum. Disjointness of the translated supports for large $\ell$ gives
+\[
+ \sum_{j\ge5}v_j\ll_a e^{-5\tau/2}\ell^8\log\ell=o(1).
+\]
+The absolutely convergent Fourier series is nonnegative by positivity of its Fej\'er means. Truncate at four and add twice this tail to the constant coefficient. The path bound gives $v_1\le(\sqrt3/2)(1+o(1))$. The tents approach this value as $T$ increases after fixing $A$. Since $f_\ell(0)-f_\ell(t)\ge0$, the archimedean terms cannot lower the leading discriminant allowance. This proves optimality of $1/(8a_1)=A_*$ for this use of the formula.
+
+\subsection{The positive moment}
+Let $L_p=\ker(\Z^6\to\Gamma_p)$ and $V_p=\sqrt R\,N_p/\ell_p$.
+Then $Q^{1/2}L_p$ has covolume $\sqrt R|\Gamma_p|\le V_p$.
+For $0<\rho<1$ put
+\[
+ \Phi_\rho(t)=\frac{\pi^4}6\int_\rho^1 u^3e^{-\pi ut}\,du,\quad
+ c_\rho=\frac{\pi^4}6(3/4-\rho+\rho^4/4).
+\]
+With Fourier kernel $e^{-2\pi i x\cdot\xi}$ the Gaussian transforms to
+$u^{-3}e^{-\pi\|\xi\|^2/u}$. Poisson summation \cite{Fourier} on
+$V_p^{-1/6}Q^{1/2}L_p$ gives at least $u^{-3}-1$ off the origin by the dual zero term. Integrating and writing $v_p=V_p^{1/3}$ gives
+\[
+ c_\rho V_p^{-4/3}\le
+ \sum_{0\ne z\in L_p}v_p^{-4}\Phi_\rho(h(z)/v_p).
+\]
+Each summand is at most $h^{-4}$ by integration from zero to infinity, and at most $O_\rho(v_p^{-4}e^{-\pi\rho h/v_p})$.
+
+Multiply by $\log p$ and interchange sums. Each $z\ne0$ receives logarithmic weight at most $h(z)+O_E(1)$ by the denominator bound. Take $m_-=c(Xe^{-H})^{1/4}\le v_p\le C X^{1/4}=m_+$ with $c,C$ depending only on $A,R$. Unit cubes at the ellipsoid boundary give
+\[
+ \#\{z:h(z)\le u\}=\frac{\pi^3u^3}{6\sqrt R}+O_Q(1+u^{5/2}).
+\]
+Below $m_-$ use $O_\rho(m_-^{-4})$ times $O_Q(1+m_-^4)$.
+Above $m_+$ use $O_\rho(h^{-4}e^{-\pi\rho h/(2m_+)})$ on successive doubled shells. Both costs stay bounded as $H$ increases after the $X$ limit. In the middle partial summation gives
+\[
+ \begin{aligned}
+ \sum_{m_-\le h\le m_+}(h+O_E(1))h^{-4}
+ &=\frac{\pi^3}{2\sqrt R}\log(m_+/m_-)+O(1)\\
+ &=\frac{\pi^3 H}{8\sqrt R}+O_{E,Q,A}(1).
+ \end{aligned}
+\]
+Both signs of $z$ are included throughout. As $V_p^{-4/3}=(1+o_H(1))R^{-2/3}s_p^{4/3}/p$, this proves
+\begin{equation}\tag{5.7}\label{positive}
+ \limsup_X\sum_{\mathcal B}w_p s_p^{4/3}
+ \le\frac{\pi^3 R^{1/6}}{8c_\rho}H+O_{E,Q,A,\rho}(1).
+\end{equation}
+
+\begin{proof}[Proof of Proposition \ref{base}]
+Apply H\"older to \eqref{negative} and \eqref{positive} with weights $2/5,3/5$ since $-4/5+4/5=0$. Choose $y,A$ large in \eqref{ends}, then $T$ large and $\rho$ small so that $c_\rho$ approaches $\pi^4/8$, then $H$ large, finally $X$ large at fixed $H$. This gives
+\begin{equation}\tag{5.8}\label{tail}
+ \lim_{y\to\infty}\limsup_{H\to\infty}\limsup_{X\to\infty}
+ \frac1H\sum_{\substack{Xe^{-H}<p\le X\\P^+(I_p)>y}} w_p\le C(R).
+\end{equation}
+Fixed sieve survival has limiting weight at least $D_\Gamma H$. With strict slack fix one $H$ giving successful weight $\ge cH$ for all large $X$. Since $w_p\le e^H\log X/X$, this yields
+$\pi_{E,\Gamma}(X)\ge cHe^{-H}X/\log X$. The weighted slack itself is not a natural density. Saturation changes the large-prime tests only at divisors of the index or rational torsion order.
+\end{proof}
+
+\section{The radial optimum and a dual certificate}
+For bounded compactly supported $0\le\Phi(t)\le t^{-4}$ on $t>0$, replace $c_\rho$ by the infimum of $\sum_{v\ne0}\Phi(\|v\|^2)$ over lattices of covolume at most one. The preceding proof works unchanged, enlarging $m_+$ by a fixed factor for the support. The supremum of these infima is exactly $m_6$. The envelope gives the upper bound. Conversely take a continuous nonincreasing cutoff $\chi$ equal to one through one and zero from two, and use
+$\min(j,t^{-4})\chi(t/j)$. Dilation to covolume one only decreases the sum. If shortest lengths tend to zero as $j\to\infty$, the two shortest opposite vectors already force divergence. Thus near minimizers lie in a Mahler compact set \cite{Cassels}. Each fixed truncated sum is continuous there. Pass to a convergent subsequence, bound below by each fixed truncation, then use monotone convergence. This also proves attainment of the energy minimum. H\"older is exact for the two moment constraints, by mass $C_*$ at $s=(B_*/A_*)^{3/10}$. Thus \eqref{tail} holds with $C_*$ and the asserted scope of optimality follows.
+
+\subsection{Splitting the energy}
+For $\covol M=1$ set $x_v=\pi\|v\|^2$, $y_w=\pi\|w\|^2$ for $w\in M^*$.
+Split $\int_0^\infty u^3(\sum_{v\in M}e^{-ux_v}-1)\,du$ at one. Poisson on the lower part contributes $\int_0^1(1-u^3)\,du$ and dual terms with Jacobian $t^{-2}$ under $t=1/u$. Integration by parts above one gives
+\begin{equation}\tag{A3}\label{split}
+\begin{aligned}
+ \frac6{\pi^4}\sum_{v\ne0}\|v\|^{-8}
+ &=\frac34+\sum_{v\ne0}e^{-x_v}A(x_v)
+ +\sum_{w\ne0}e^{-y_w}D(y_w),\\
+ A(x)&=\frac{x^3+3x^2+6x+6}{x^4},\\
+ D(y)&=\int_0^\infty\frac{e^{-yu}}{(1+u)^2}\,du
+ =\int_0^\infty\frac{t e^{-t}}{y+t}\,dt .
+\end{aligned}
+\end{equation}
+The last equality follows by inserting the Laplace integral for $(1+u)^{-2}$. In particular $1/y$ is an upper bound.
+
+\subsection{Six-node rational estimates}
+For $a=1,2$ start with $(N_0,D_0)=(0,1)$, $(N_1,D_1)=(1,x+a+1)$ and for either sequence use
+\[
+ U_j=(x+2j+a-1)U_{j-1}-(j-1)(j+a-1)U_{j-2}.
+\]
+Write $R_a=N_6/D_6$. For $d\mu_a=t^ae^{-t}dt/a!$ and
+$p_j(t)=(-1)^jj!L_j^{(a)}(t)$ the Laguerre recurrence \cite{Szego} gives $D_j=(-1)^jp_j(-x)$. Integrating
+$(D_j-(-1)^jp_j(t))/(x+t)$ gives $N_j$ by the same recurrence, since the extra $p_{j-1}$ integrates to zero for $j\ge2$. This is the Gauss--Laguerre rule at the zeros of $p_j$ by polynomial interpolation. Orthogonality against $(p_j(-x)-p_j(t))/(x+t)$ gives the error
+\[
+ \int\frac{d\mu_a(t)}{x+t}-\frac{N_j}{D_j}
+ =\frac1{p_j(-x)^2}\int\frac{p_j(t)^2}{x+t}\,d\mu_a(t)>0 .
+\]
+As $1-xD(x)=2\int d\mu_2(t)/(x+t)$, we have
+$R_1(x)\le D(x)\le(1-2R_2(x))/x$.
+
+\subsection{A Cohn--Elkies polynomial pair}
+Use the Fourier dual construction of \cite{CE}. In this paragraph $Q$ denotes a polynomial. Put
+\[
+ P=\sum_{i=0}^{15}c_i L_i^{(2)}(2x),\qquad
+ Q=\sum_{i=0}^{15}(-1)^ic_i L_i^{(2)}(2x).
+\]
+The Gaussian generating function $(1-z)^{-3}\exp(-x(1+z)/(1-z))$ transforms by $z\mapsto-z$, so $e^{-x}P$ transforms to $e^{-y}Q$.
+For $a=1$ form
+\[
+ F=x^3+3x^2+6x+6-x^4P,\qquad G=N_6+D_6Q .
+\]
+Require both values and both derivatives to vanish at each of
+$27/5,119/10,92/5,263/10$. These sixteen rational linear conditions specify the certificate completely. For reproducibility use
+$[x^h]L_i^{(2)}(2x)=(-2)^h\binom{i+2}{i-h}/h!$.
+Eliminate the columns in increasing order using the first available nonzero pivot. There are sixteen pivots. Divide each residual by the product of the four squared linear factors. For each quotient $S$ start with $S,S'$ and append negative polynomial remainders until zero. By Sturm's theorem \cite{Sturm} the variation difference counts distinct positive roots. Writing $V$ for the number of sign changes, the exact checks (Module 2) are
+\[
+\begin{array}{c|ccc}
+ &\text{remainder}&\operatorname{sign} S(0)&
+ V(0^+)-V(+\infty)\\ \hline
+ F&0&+&0\\
+ G&0&+&0
+\end{array}
+\]
+Thus $P\le A$ and $Q\ge-R_1$ on the positive axis. Applying Poisson to the primal minorant leaves dual residual $D+Q\ge0$. The right side of \eqref{split} is at least
+\[
+ g=\tfrac34+Q(0)-P(0)=0.9249800495795\ldots>0.92498.
+\]
+Only the energy comparison uses this signed polynomial. The radial truncations above remain nonnegative.
+
+\subsection{An upper bound from the root lattice}
+Let $M_0$ have diagonal two and symmetric entries $-1$ on edges
+$12,23,34,45,36$, zero elsewhere. Its determinant is three. With $b=3^{1/6}$ the $E_6$ Gram matrix $M_0/b$ gives unit covolume.
+The multiplicities at even integral norms starting at two for $M_0$ through 28 and $3M_0^{-1}$ through 60 are given below, in order.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Form and indices $j$&\multicolumn{7}{c}{Counts at norm $2j$}\\
+\midrule
+Primal 1--7&72&270&720&936&2160&2214&3600\\
+8--14&4590&6552&5184&10800&9360&12240&13500\\
+Dual 1--7&0&54&72&0&432&270&0\\
+8--14&918&720&0&2160&936&0&2700\\
+15--21&2160&0&5184&2214&0&5616&3600\\
+22--28&0&9504&4590&0&9180&6552&0\\
+29--30&15120&5184&&&&&\\
+\bottomrule
+\end{tabular}
+\end{center}
+For either matrix $LDL^t$ with unit lower triangular $L$, descend from $i=6$ to one, taking all integers $z_i$ with
+$D_{ii}(z_i+\sum_{j>i}L_{ji}z_j)^2$ at most the remaining allowance, then subtract that square cost. Omit zero. This exhaustive recursion gives the table.
+
+Use $x=2j\pi/b$, $y=2j\pi b/3$. Both omitted tails have squared lengths above 24 and shortest lengths exceed one. Disjoint half-unit balls bound the total omitted contribution by
+$2\sum_{j\ge24}(1+2\sqrt{j+1})^6e^{-\pi j}<10^{-13}$
+(the ratio is below $0.06$). Here $A,D<1$.
+Enclose $\pi$ between $3.1415926535$ and $3.1415926536$ by Machin's arctangent series, and $b$ between $1.200936955$ and $1.200936956$ by sixth powers. Use lower arguments by monotonicity before replacing $D$ by its rational upper bound. Bound $e^{-x}$ above by the reciprocal exponential series truncated at 190 and round each term up to the next $10^{-16}$ before multiplying by multiplicity. Including $3/4$ gives less than $0.942021140$ before the tail. Multiplication by $\pi^4/6$ after adding the tail, and the lower estimate from $g$, prove \eqref{cert}. In particular
+$C_{\cert}/C(R)=(0.75/0.92498)^{3/5}\simeq0.881774$,
+an improvement of about $11.82\%$. This completes Theorem B without assuming that $E_6$ minimizes the energy.
+
+\section{Moving points and fixed lists}
+\subsection{A separate bound for one order}
+For a fixed nontorsion $P$, \eqref{height} gives
+$\operatorname{ord}_p(P)\ge p^{1/3}/f(p)$ with density one for every $f\to\infty$, by using the infimum on each dyadic block.
+Put $c=\widehat h(P)$ and $x(mP)=A_m/B_m^2$. Apply \cite[Theorem A]{Voj} to $(E,[O])$ with big divisor $[O]$, degree one, and fixed bad and infinite places. The canonical divisor is trivial, the relative discriminant term zero, and the exceptional set finite. Since $h_{[O]}(mP)=cm^2+O(1)$,
+\[
+ (1-\eps)cm^2-O_\eps(1)\le
+ \sum_{p\ {\rm good},\,p\mid B_m}\log p\le\log B_m\le cm^2+O(1).
+\]
+Writing $R_m$ for the log weight of primes of exact order $m$ gives $\sum_{d\mid m}R_d=cm^2+o(m^2)$. M\"obius inversion, dominated after normalization by $\sum k^{-2}$, gives
+$R_m=cJ_2(m)+o(m^2)$ with $J_2(m)=\sum_{k\mid m}\mu(k)(m/k)^2$.
+Summing squares first gives $\sum_{m\le M}J_2(m)\sim M^3/(3\zeta(3))$.
+Use $M=zX^{1/3}$, discard $p\le X/\log^2X$ and divide by $\log X-2\log\log X$. For fixed $z>0$,
+\begin{equation}\tag{10.1}
+ \liminf_X\frac{\#\{p\le X:\operatorname{ord}_p(P)>zp^{1/3}\}}{\pi(X)}
+ \ge1-\frac{cz^3}{3\zeta(3)} .
+\end{equation}
+
+In contrast, a sufficient test for the full single-point density is that only $o(\pi(X))$ primes in $(X/2,X]$ have an index divisor $\ell$ in
+\begin{equation}\tag{10.2}
+ (X^{1/4}/\log^2 X,\ X^{2/3}\log^2 X].
+\end{equation}
+This follows by applying \eqref{small} and \eqref{height} outside the interval, then letting the fixed sieve bound tend to infinity. The order estimate alone leaves this test open.
+
+\subsection{Large rational torsion}
+For $L$ between $X^{11/46}$ and $X^{1/4}$, discard primes with two independent rational $\ell$-torsion points for some $\ell>L$. Through $X^{1/3}$ this requires complete splitting in the torsion field. The sharp estimate of Section 4 for that field divided by $A_\ell$ gives total
+$O_E(X/L^3+X^{5/6}\log^2 X)$. Above $X^{1/3}$, $\ell^2\mid N_p$ and $p\equiv1\bmod\ell$ by the pairing, hence $a_p\equiv2\bmod\ell$ and $p\equiv a_p-1\bmod\ell^2$. Counting possible traces and then integers gives
+\[
+ \sum_{X^{1/3}<\ell\le\sqrt{2X}}
+ O((\sqrt X/\ell+1)(X/\ell^2+1))
+ \ll X^{5/6}+\sqrt X\log X .
+\]
+The case $\ell=p$ cannot have two such points by Hasse for large $p$.
+
+\begin{proof}[Proof of \eqref{mean}]
+Take the block of $\Lambda=\sum\Z T_i$, enlarged through the prime divisors of the step. Outside it the first coefficient one gives a surjective single-point projection. Inside it only finitely many coefficient residues matter. The discriminant bounds are uniform by properness. Restrict to $p>L=X^{11/46}$ at cost $O(L)$.
+With $Z_*=X^{1/32}$ the witness argument for rank one through $Z_*$ uses composites up to $Z_*^2$. Including individual tests through $L$, the count passing these tests is $D_t\Li(X)$ with uniform error
+\[
+ \ll_\eps X^\eps(X/Z_*+\sqrt X Z_*^4+\sqrt X L^2+L).
+\]
+For $\ell>L$ discard failure of $\Lambda$ by \eqref{height} at cost
+$O((X/L)^{9/7})=O(X^{45/46})$ and discard the preceding torsion exceptions. For every remaining $\ell\mid N_p$ above $L$, the quotient $E_p/\ell E_p$ is one-dimensional and the images of the $T_i$ give a nonzero polynomial of degree at most $d-1$. This argument uses only finite groups even for $\ell=p$. At most four such primes divide $N_p$ since $L^5>2X$. Each removes at most $(d-1)(1/\ell+1/M)$ of the progression. Average this nonnegative loss after bounding the small-sieve absolute error uniformly. Divide by $\pi(X)$ and use $\pi(X)-\Li(X)\ll\sqrt X\log^2 X$ from Section 4 for $\Q$. This gives \eqref{mean}.
+\end{proof}
+
+\subsection{Intersection lattices}
+Put $Z=X^{1/4}/\log^2X$. Outside $o(\pi(X))$ exceptions at most three distinct prime factors of $N_p$ exceed $Z$. Indeed count divisors $s$ prime in $(\log^{10}X,X^{1/24}]$. By \eqref{ind} their individual and paired means are $b_s,b_sb_t$ up to errors whose total before normalization is
+$O(X^{1/2+10/24}\log^2 X)$, even charging $(st)^4\sqrt X\log^2 X$ by the torsion-field class estimate. Thus with $\mu=\sum b_s\to\infty$ the count has mean $\mu+o(1)$ and variance $O(\mu)$, since the errors are power saving. Chebyshev supplies one such divisor almost always, and $Z^4\log^{10}X>2X$.
+
+Fix a finite set $\mathcal T$ of distinct integers. Except for the preceding negligible sets and primes with whole-lattice failure above $Z$, each large factor removes $k_i\le d-1$ parameters by the polynomial argument, as the residues are eventually distinct. For $d=6,7$ we claim, off another negligible set,
+\begin{equation}\tag{10.4}\label{intersection}
+ k_i+k_j\le d+2\qquad(i\ne j).
+\end{equation}
+The two sets of coefficient vectors have ranks $k_i,k_j$ by Vandermonde. A violation gives intersection dimension at least three. Clear denominators in three independent vectors to obtain a fixed rank-three subgroup in both integral spans. Both primes divide its reduction index since each span maps to zero in its respective quotient. Its image has size at most $2X/Z^2$. Only finitely many pairs of subsets occur, so \eqref{height} costs
+$O_{\mathcal T}((2X/Z^2)^{5/3})=X^{5/6+o(1)}$.
+Summing the three pair inequalities gives at most thirteen removals for $d=7$ and twelve for $d=6$. With fewer factors the bounds still hold.
+
+For $d=7$ whole-lattice failure above $Z$ costs $X^{27/28+o(1)}$ by \eqref{height}. Thus fourteen jointly admissible parameters suffice. Indeed the limiting proportion passing all finite tests simultaneously bounds the lower density of the union from below, by first testing to fixed $y$, then using \eqref{small} for each point up to $Z$ and sending $y$ to infinity.
+
+For $d=6$ let $d_{13}(\mathcal T)$ denote the decreasing limit of finite-level probabilities that at least thirteen members each pass every tested layer. Then
+\begin{equation}\tag{B1}\label{survive}
+ d_{13}(\mathcal T)>C_{\cert}(R)
+ \quad\Longrightarrow\quad
+ \underline{\operatorname{dens}}\{p:\exists t\in\mathcal T,
+ \overline{P_6(t)}\text{ primitive}\}>0 .
+\end{equation}
+The threshold may be lowered to $C_*$. Indeed at fixed $H$ the negligible sets cost $o_H(1)$ weight. The change from fixed $y$ to $Z$ costs $O_{\mathcal T}((H+1)/y)+o_H(1)$ by \eqref{small}. Charge the whole-lattice failure above $Z$ once by \eqref{tail} with the improved constant. Strict slack allows the same fixed-window conversion as in Proposition \ref{base}. No independence between this failure and the small sieve has been used.
+
+\subsection{The two curves}
+Write $y^2+y=x^3+Ax+B$, $c=4B+1$, $f(x)=4x^3+4Ax+c$.
+The discriminants $-64A^3-27c^2$ are $-7647224363$ and
+$-3527\cdot518717629$, respectively, with the displayed absolute factors prime by trial division through their square roots. Both are coprime to $c_4=-48A$. Thus the models are semistable with $v_b(j)=-1$ at each bad prime and non-CM by integrality of CM invariants \cite{CM}. In each case $N_2,N_3,N_5=5,7,10$ by enumeration. Serre \cite[Section 5.4, Proposition 23]{Ser} applies including the small primes by the valuation condition. A nonsurjective linear image would force $\ell\mid N_p$ at every good $p\ne\ell$, contradicted already by $2,3$ (use the other prime when necessary). Thus all linear images are full and rational torsion is trivial.
+
+For the seven points on $E'$ use the following pairs $(p,u)$ with $f(u)=0\bmod p$:
+\[
+ (5,0),(17,16),(19,4),(19,6),(23,16),(29,24),(31,30).
+\]
+On $Y^2=f(x)$ the square class of $x-u$ extends by $f'(u)$ at $(u,0)$ and one at infinity. Substituting a secant or tangent and evaluating at $u$ gives product one for the three classes since the leading coefficient is four. For a root intersection divide by $x-u$ first, and vertical lines pair equal abscissae. Thus each row is a homomorphism. Encoding nonsquares as one gives seven pivots by binary elimination (Module 3). Any integral relation could be divided to a primitive one by torsion freeness, contradicting this rank.
+
+\subsection{Simultaneous admissibility for the seven-point basis}
+Include layers two and three. Every nontrivial quotient of $S_3$ has a quadratic quotient, corresponding here to $\Q(\sqrt{\Delta'})$ by the discriminant of the cubic. At three the elementary unipotents have order three, so the only quadratic quotient is the determinant, giving $\Q(\sqrt{-3})$. The fields differ. Goursat's lemma therefore gives the full linear product. Its commutator subgroup is $A_3\times\SL_2(\F_3)$, since commutators with a diagonal sign supply both elementary root groups at three.
+
+Adjoin $\ell\ge5$ in increasing order. The old group has order prime to $\ell$, so the common quotient factors through the new determinant. Consequently the kernel acting on the new coordinate alone contains $\SL_2(\F_\ell)$. This group is perfect. Commutation with $\operatorname{diag}(a,a^{-1})$, $a^2\ne1$, multiplies upper unipotent parameters by $a^2-1$, and likewise supplies the lower group. Thus the isolated special linear group lies in the joint derived group. The latter surjects onto the old derived group and every lift there has new determinant one. Adjust its new coordinate to $-I$ using the isolated subgroup. Induction realizes a three-cycle at two and $-I$ at every odd layer, even across bad primes. These matrices have no eigenvalue one, so every affine lift passes for all parameters. Outside the fixed block each layer has positive success probability and failure at most $|\mathcal T|\delta_1(\ell)$, summable by \eqref{local}. This proves joint admissibility for every finite list and the fourteen-point assertion, including $t=1,\ldots,14$.
+
+\subsection{Saturation in both six-dimensional spans}
+For $x=a/b$ reduced with $b>0$, $M=\max(|a|,b)$, doubling gives
+\begin{equation}\tag{B2}\label{double}
+ (a,b)\mapsto ((a^2-Ab^2)^2-2cab^3,\ b(4a^3+4Aab^2+cb^3)).
+\end{equation}
+A common prime divisor cannot divide $b$ or be two. At an odd common divisor $t$, $f(x)=(2y+1)^2$ is divisible by $t^2$ locally. The first coordinate at $(x,1)$ is $(3x^2+A)^2-2xf(x)$, so $t\mid f'(x)$. Translation by $x$ gives a cubic with constant divisible by $t^2$ and linear coefficient divisible by $t$, forcing $t^2\mid16\Delta$, impossible.
+
+Write $M_j=M(2^jP)$. We have $M^4/D\le M_1\le U M^4$ with $(D,U)=(40,114000)$ and $(1000,3000000)$ respectively. The upper estimates follow by summing absolute coefficients. For $x\le0$ and $0\le x\le1$ use the numerator directly. On $E$, $f>10000$ on $[1,20]$ by differentiation and $f>x^3$ on $[20,40]$. Beyond 40 the numerator divided by $x^4$ is at least $1-36530/40^3$. On $E'$ use $f>190000$ on $[1,100]$ and $1-544370/100^3$ thereafter. Summing the geometric error gives
+\[
+ 4^{-j}(\tfrac12\log M_j-\tfrac16\log D)
+ \le\widehat h(P)\le
+ 4^{-j}(\tfrac12\log M_j+\tfrac16\log U).
+\]
+The six bit lengths at $j=2$ on $E$ are $82,71,74,78,79,79$ and at $j=3$ on $E'_6$ are $405,403,402,392,381,381$. Thus the heights are below $h_+=1.90,2.30$ respectively. All nonzero heights exceed $h_-=1.45,1.50$ respectively. Indeed $j=0$ suffices for $M\ge65,257$. For smaller $M$ write $b=z^2$ by comparing negative valuations, enumerate $1\le z\le\sqrt{M_{\max}}$, $|a|\le M_{\max}$, $(a,z)=1$, and retain squares $4a^3+4Aab^2+cb^3$ since $b^3$ is square. For $M_{\max}=64,256$ the counts are $25,46$ and minimum bit lengths of $M_3$ are $291,381$. Use one less than the bit length for a lower logarithm.
+
+For each prime $\ell\le23,43$ respectively, take good $5\le p\le751,2389$ respectively with $v_\ell(N_p)=1$. Multiplication by $N_p/\ell$ maps onto a cyclic group of order $\ell$ and kills $\ell E_p$. Take discrete logarithms of the six images to the first nonzero image, skipping zero rows. Row reduction gives six pivots in all nine and fourteen tests respectively. Explicit rows are reproducible by the prime lists in the notebook or the exhaustive loop of Module 3. This finite-group test permits $p=\ell$. At two it proves independence. By Hadamard and Minkowski's convex body theorem \cite{Cassels}, the saturation index satisfies
+\[
+ i\le\frac{384\sqrt R}{\pi^3 h_-^3}
+ <\frac{384h_+^3}{\pi^3 h_-^3}
+ <\begin{cases}28&E,\\45&E'_6.\end{cases}
+\]
+Indeed the saturated covolume is $\sqrt R/i$ and the open ball of radius $\sqrt{h_-}$ contains no nonzero vector. Any prime divisor of $i$ would give a nonzero relation modulo that prime. The tests exhaust the possibilities, so $i=1$ in both cases.
+
+For odd layers use the central scalar proof of Section 2. At two the normal $C_3$ in $S_3$ has no invariant vector and averaging kills its first cohomology. After subtracting a coboundary a cocycle vanishes there, hence takes invariant values by normality and vanishes everywhere. The standard module remains simple with scalar endomorphisms. Thus every individual six-point affine image is full. Even without independence,
+\[
+ D_\Gamma\ge1-\sum_\ell\delta_6(\ell)
+ >1-2\sum_{n\ge2}n^{-7}\ge47/48
+\]
+by the first term and the integral from two. On $E$ even $R^{1/6}<1.90$ gives $C(R)<0.341$ and the coarse version below $0.561$.
+
+\subsection{Interval determinants}
+Compute \eqref{double} for each point and each pair sum starting at
+$x_{ij}=((y_i-y_j)/(x_i-x_j))^2-x_i-x_j$.
+For bit length $k$ enclose the height in
+\[
+ 4^{-j}[(k-1)0.69314718/2-l,\ k\,0.69314719/2+u]
+\]
+using $(l,u)=(37/60,117/60)$ or $(15/6,15/6)$ respectively.
+The logarithm bounds follow from the series for $2\operatorname{arctanh}(1/3)$ with geometric tail. Polarize by interval subtraction and division by two, keeping the individual heights on the diagonal. Let $Q_0$ be the midpoint matrix and $\eta$ the maximum row sum of radii. Symmetry bounds the spectral error by $\eta$. The following outward bounds use rational determinants of $Q_0\pm\eta I$, checking all leading minors positive for the lower bounds.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Lattice &$j$&Lower&Upper&$R^{1/6}$ below\\
+\midrule
+$E$&8&2.48&2.491002&1.165\\
+$E$&9&2.4863440&2.4881966&1.165\\
+$E'_6$&5&0&12.118007&1.516\\
+\bottomrule
+\end{tabular}
+\end{center}
+The middle row repeats the first with one further doubling, since the eight-step upper endpoint rounds down in the log. In particular $2.483608<R_E<2.491001$. Raising to the fifth power in \eqref{cert} gives $C_{\cert}(E)<0.225$ and $C_{\cert}(E'_6)<0.263$.
+
+\subsection{Thirteen parameters}
+At two any nontrivial quotient of $V^6\rtimes S_3$ has a quadratic quotient. Factor out the translation image and use $S_3$, or the quotient is elementary abelian. Every quadratic character kills translations since the standard module has zero coinvariants. At three translations and elementary matrices have order three. Thus the two quadratic fields are again distinct and the affine layers independent. Apply the induction of Section 2 up through 10000 on $E$ and 3001 on $E'$, below the first bad prime in each case.
+
+For $d$ distinct parameter residues modulo $\ell$, a rank-one difference $g-I$ gives a uniform polynomial of degree at most five in the quotient. Vanishing at $j$ specified residues has probability $\ell^{-\min(j,6)}$ by Vandermonde, including the zero polynomial. At $g=I$ no single point passes. The probability all pass is
+\begin{equation}\tag{B3}\label{q}
+ q_\ell(d)=1-\frac1{A_\ell}
+ -\frac{c_\ell}{A_\ell}\sum_{j=1}^d(-1)^{j+1}\binom dj\ell^{-\min(j,6)} .
+\end{equation}
+The probability in \eqref{q} decreases weakly with $d$ by nesting evaluation sets.
+For thirteen distinct integers congruent modulo six use $d_\ell=1$ at two and three and $\min(13,\ell)$ elsewhere. By \eqref{local} the union tail beyond $Y$ costs at most $13\sum_{n>Y}1/(n(n-1))=13/Y$ for integral $Y$. Thus
+\[
+ d_{13}(\mathcal T)\ge\prod_{\ell\le3001}q_\ell(d_\ell)-13/3001
+ =0.2661848223\ldots>0.263 .
+\]
+This proves Theorem C by \eqref{survive}, with at most twelve zero-upper-density exceptions in each residue class modulo six for each six-point family.
+
+\section{Seventeen parameters and the obstruction at sixteen}
+On $E$ the individual lower bound
+$\prod_{\ell\le97}(1-\delta_1(\ell))-1/97=0.4306438\ldots$
+(to seven decimal places) already gives a longer list. Indeed each member passes to $Z$ with limiting window weight $D_t H$ by fixed-level approximation and \eqref{small}. Charge whole-lattice failure to every member using $0.341$ and at most fifteen further losses per prime by three degree-five tests. For $m=169$ the average surviving fraction is bounded below in the iterated limit by $0.43-0.341-15/m>0$. We now keep the distribution of the number surviving.
+
+Sieve in order $2,3,5,7$ and compute backwards. Given $n$ survivors after seven, the expected further loss through 10000 is below $0.033n$ since the rational sum of $1/(\ell(\ell-1))$ over $7<\ell\le10000$ is below $0.033$. Markov gives the initial lower bound
+$h(n)=\max(0,1-0.033n/(n-12))$ for $13\le n\le17$, zero below thirteen.
+At layer $s$ partition the current $n$ into positive residue multiplicities $b_1,\ldots,b_d$, $d\le s$. The number of nonzero polynomials vanishing precisely on a specified $i$ of these classes is
+\[
+ w_s(d,i)=\sum_{j=0}^{\min(d-i,5-i)}(-1)^j
+ \binom{d-i}{j}(s^{6-i-j}-1)
+\]
+for $i\le5$ and zero otherwise, by exclusion of the zero polynomial at each intersection. The zero polynomial and identity linear part give value zero. With $[d]=\{1,\ldots,d\}$ update simultaneously by
+\begin{equation}\tag{B4}\label{dp}
+\begin{aligned}
+ h_{\rm new}(n)=\min_b\bigg\{&
+ \frac{A_s-c_s-1}{A_s}h(n)\\
+ &+\frac{c_s}{A_s s^6}\sum_{J\subseteq[d]}
+ w_s(d,|J|)h\Big(n-\sum_{j\in J}b_j\Big)\bigg\}.
+\end{aligned}
+\end{equation}
+Independence of the next layer holds for every realized history. Minimizing over all partitions remains valid even if the worst histories cannot coexist. Enumerate parts in nonincreasing order, each from one through the smaller of the previous part and remaining sum. The entries are $\lfloor10^7 h_{\rm new}(n)\rfloor$ with no intermediate rounding.
+\begin{center}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$s$&13&14&15&16&17\\
+\midrule
+7&5093938&6860312&7615870&8025754&8331047\\
+5&4269946&5750593&6383932&6883662&7330729\\
+3&2928998&3944658&4379101&4721895&5028563\\
+2&1342457&1807968&2007088&2164202&2304758\\
+\bottomrule
+\end{tabular}
+\end{center}
+Subtract $17/10000$ for the remaining layers without independence.
+Thus $d_{13}(\mathcal T)\ge0.2287758>0.225$ for any seventeen parameters. This reduces the earlier list size by a factor $169/17$.
+
+Conversely put $W=\prod_{\ell\le997}\ell$ and take $i+jW$ for $0\le i,j\le3$. Through 997 the four members at fixed $i$ always share their fate. One failure leaves at most twelve, so
+\[
+ d_{13}(\mathcal T)\le\prod_{\ell\le997}q_\ell(\min(4,\ell))
+ =0.2212189790\ldots<0.2213 .
+\]
+By $R>2.48$ and \eqref{cert},
+\[
+ C_*^5=\frac{\pi^9\sqrt R}{48\cdot8^3m_6^3}
+ >\frac{3.14159^9\cdot1.574}{48\cdot8^3\cdot15.293571^3}
+ >0.2215^5 .
+\]
+Every sublist also fails this sufficient test. This proves Theorem D. It leaves open whether a different argument could handle every sixteen or identify a shorter specially chosen list.
+
+\section{What the estimates leave open}
+We use Type A for a specific implication disproved by a model or an exact limitation of an optimization problem. Type B denotes a missing arithmetic estimate. For rank six the following Type B assertion for every fixed $0<c<C$ would suffice for the full density:
+\begin{equation}\tag{11.1}\label{gap}
+ \#\{X/2<p\le X:\exists\,\ell\mid I_p,\
+ cp^{1/4}\le\ell\le Cp^{1/4}\}=o(\pi(X)).
+\end{equation}
+Indeed send $c$ down to zero and $C$ to infinity in the two outer bounds. The Type A limitation $m_6<15.293571$ implies $C_*>0$ at fixed $R>0$, so optimizing the kernels alone cannot yield this saving. For ranks one through five the distance from $1/4$ to $2/(r+2)$ is respectively $5/12,1/4,3/20,1/12,1/28$.
+
+For smoothed counts at $\ell\asymp L$ let $R_\ell$ denote the error after subtraction of the local main term. At $L\asymp X^{1/4}$ a bound
+$\sum |R_\ell|^2=o(XL^3/\log L)$ would suffice by Cauchy. More generally $O_\eps(X^{1+\eps}L^{3-\sigma})$ gives total error $O_\eps(X^{1/2+\eps}L^{2-\sigma/2})$, requiring $\sigma>(6-r)/2$ for power slack at the height endpoint. For nonnegative weights the negative part of each final error is bounded by its small main term. A cancellation argument needs finer information. Two simultaneous critical factors at rank six already cost only $O_{c,C}(X^{2/3})$ by \eqref{height}, which allows many isolated failures.
+
+\subsection{Four direct approaches}
+\paragraph{1A. Denominators}
+The truncated inequality gives $\log(B_m/\operatorname{rad}B_m)=o(m^2)$. The part supported on primes up to $X$ has logarithm at most
+$\min(cm^2+O(1),\vartheta(X)+o(m^2))$. At $m\asymp X^{1/3}$ this allows all the mass below $X$. Indeed choose $k$ with
+$k\log(5X/8)<cm^2<k\log(7X/8)$, possible since the interval of choices has length $\asymp m^2/\log^2 X$. Start with $k$ distinct primes from $[X/2,5X/8]$ and replace them one at a time by distinct primes from $[7X/8,X]$. The first crossing overshoots by at most $\log2$. This Type A example tests only the numerical radical bound. Moving the excluded places in \cite{Voj} changes its data.
+
+\paragraph{1B. Fixed levels}
+For a large full layer each point of $[\ell]^{-1}P_1$ has degree $\ell^2$ by transitivity, exceeding any preassigned bound eventually. Yet $g=\operatorname{diag}(a,1)$ with $a\ne0,1$ and zero translations gives simultaneous local divisibility and index failure at positive density by Chebotarev. This refutes the proposed passage from local solutions to bounded-degree global points. The fixed fibre is zero dimensional.
+
+\paragraph{1C. Prime packing}
+In the fixed normal field construction of \cite[conditions {\ttfamily a:regular}, {\ttfamily a:placeweight}, {\ttfamily a:excess}]{ERH}, the digit prime $q$ splits completely and the interval of logarithmic length $\log q$ lies in $[M^{-\xi},M^\xi]$ with $M\asymp X^{1/2-\delta}$, $0<\delta<10^{-3}$, $\xi=\delta/1000$. Even allowing variable $q$ forces $q\le M^{2\xi}$. Splitting in $K_\ell$ at good $q$ gives $\ell^2\le(\sqrt q+1)^2$, incompatible with the critical scale. Also a fixed normal test field is disjoint from $K_\ell$ for all sufficiently large $\ell$ by the proof of \eqref{ind}. Its classes allow both failure and success at that layer.
+
+\paragraph{1D. Traces}
+Deuring's ordinary trace formula \cite{DS} sums $1/|\operatorname{Aut}|$ across isomorphism classes over one finite field. It gives no such average for the reductions of one fixed model. Even in the same cyclic group a generator and its $\ell$-multiple have the same trace data and different indices for $\ell\mid N_p$. The congruence $p\equiv a_p-1\bmod\ell$ has a moving right side. Counting nonzero fixed covectors divided by $\ell-1$ gives $\1_{\ell\mid N_p}+\ell\1_{g=I}$ away from $\ell=p$. Correcting as in \eqref{ideal} gives main proportion $b_\ell$ and error $O_E(\ell\sqrt X\log^2(2X\ell))$. Hence the summed main proportion for $X^a<\ell\le X^b$, $0<a<b<1/4$, tends to $\log(b/a)$. This does not justify extrapolation across $1/4$.
+
+\subsection{A scalar model with the Hasse bound}
+For $1\le r\le6$ and primes $X<p\le2X$ we construct cyclic groups of orders $N'_p$ and indices $I'_p\mid N'_p$ with
+\[
+ |N'_p-p-1|\le\sqrt X,\qquad N'_p/I'_p\gg X^{r/(r+2)}.
+\]
+For every squarefree $d\le U=X^{1/4}$ the proportions of $d\mid N'_p$ and $d\mid I'_p$ equal $\prod_{s\mid d}b_s$ and $\prod_{s\mid d}\delta_r(s)$ respectively up to $O(X^{-1/2}\log^4 X)$. Yet a positive proportion have index a prime in $[2U,3U]$.
+
+Put $Y=\lfloor\sqrt X\rfloor$, $J_p=[p+1,p+Y]$. For primes $s\le U$ put
+$\beta_s=(sb_s-1)/(1-b_s)=1/s+O(s^{-2})>0$ and extend multiplicatively to squarefree products of these primes, zero elsewhere. Put
+\[
+ B=\prod_{s\le U}(1+\beta_s/s),\qquad
+ W(n)=\sum_{e\mid n,\,e\le Y}\beta_e .
+\]
+By Mertens $\sum_e\beta_e\ll\log X$. With $[d,e]$ denoting the least common multiple, expansion gives
+\[
+ \sum_{e\le Y}\frac{\beta_e}{[d,e]}
+ =B\prod_{s\mid d}b_s+O(\log X/Y),
+\]
+since the local ratio is $(1+\beta_s)/(s+\beta_s)$ and the omitted denominators exceed $Y$.
+
+Independently for each $p$ choose a uniform prime $q\in[2U,3U]$.
+Give each $qm\in J_p$ mass $qW(m)/(2BY)$ as a first branch. Its total is $t_{p,q}=1/2+O(q\log X/Y)$ by integer endpoint errors. Distribute the remaining mass proportionally to $W(n)$ on $J_p$. In this second branch the conditional divisibility probabilities have the required means up to $O(\log X/Y)$ pointwise.
+
+For the first branch average before normalizing. With $k=[d,e]$, $Q'=qk$, expand
+$V_k(p)=(q/Y)\#\{n\in J_p:Q'\mid n\}$ in Dirichlet characters on units modulo $Q'$. Its mean is
+$1/k+O(q\tau(Q')/(Y\varphi(Q')))=1/k+O(1/Y)$
+by counting offsets coprime to $Q'$ and using $(q,k)=1$ and bounded $\tau(k)/\varphi(k)$ for squarefree $k$. When $Q'\le Y$, $V_k-1/k=O(q/Y)$, so normalized Parseval and Cauchy bound the sum of absolute nonprincipal coefficients by $O(\sqrt{Q'}q/Y)$. Otherwise at most $Y$ classes have value $q/Y$, all others zero, giving $O(q/\sqrt Y)$. Both bounds are $O(1)$. Since $Q'\ll X$, the Dirichlet prime sum bound $O(\sqrt X\log^2(2XQ'))$ from \cite{ERH,IK} gives average error $O(X^{-1/2}\log^3 X)$, including omission of primes dividing $Q'$. Sum against $\beta_e$ to obtain half the desired main term. Taking $d=1$ also controls the average remaining mass, proving the order statistics.
+
+Independently mark each $s\le U$ dividing $N'_p$ with probability $\delta_r(s)/b_s$ and let $J$ be the marked product. Set $I'_p=J$ except that in the first branch with $J=1$ set $I'_p=q$. This preserves all tested divisibilities. Conditional on the first branch and averaged over primes, the expected sum of $-\log(1-\delta_r(s)/b_s)$ over eligible divisors is bounded, since the divisibility probabilities are $O(1/s)$ and the marking probabilities $O_r(s^{-r})<1$. Jensen gives a positive probability of no mark.
+
+Reset $I'_p$ to one if $J>X^{2/(r+2)}$. To justify this, for arbitrary squarefree $d$ supported up to $U$, even above $U$,
+\[
+ \Pr(d\mid N'_p)\ll d^{-1}\prod_{s\mid d}(1+\beta_s).
+\]
+Indeed any candidate integer occurs for $O(Y/\log X)$ primes by Brun--Titchmarsh \cite{IK}. Use
+$\sum_{m\le T,\,d\mid m}W(m)\le T\sum_e\beta_e/[d,e]$
+with $T=3X/q$ or $3X$ respectively, cancelling the branch factors after division by the prime count. Expanding $J^\lambda$ with $\lambda=0.9r$ bounds its expectation by
+$\prod_s(1+O_r(s^{\lambda-r-1}))\ll_r1$. The reset probability is $O(X^{-1.8r/(r+2)})=o(X^{-1/2})$.
+Now $I'_p\le3X^{2/(r+2)}$. Use the subgroup generated by $I'_p$ in $\Z/N'_p\Z$. Hoeffding's inequality \cite{Hoeff} and a union bound over $O(U)$ tests give simultaneous deviations $O(X^{-1/2}\log^2 X)$ and preserve a positive fraction of isolated failures. This proves existence of deterministic choices. The model imposes neither all residue-class data nor individual denominator constraints.
+
+\subsection{A separate model for signed character estimates}
+On the product of $m$ full affine layers at primes $\ell\asymp X^{1/4}$ start with independent uniform elements. With probability $\theta>0$ replace one uniformly selected coordinate by a random conjugate of a uniform element of $N$. The expectation of every nontrivial single-coordinate irreducible character is
+\[
+ \frac{\theta}{m}\dim U^N\le\frac{\theta\dim U}{m\ell}
+ \ll \dim U\,\frac{\log X}{\sqrt X}
+\]
+by the proof of \eqref{little}. Every irreducible tensor supported on at least two coordinates has zero expectation, since one nontrivial coordinate remains uniform. Fixed small layers may be appended independently. Yet the failure union has probability at least $\theta$. Thus even simultaneous signed character bounds at this scale permit coherent errors. This and the scalar model are separate Type A counterexamples to weakened deductions, not counterexamples to \eqref{gap}.
+
+\subsection{Interior divisor moments}
+For a basis of seven points the pattern $(5,4,4)$ respects \eqref{intersection}. Reducing fourteen candidates to ten by limiting the number of large factors to two would require control on the surviving primes. In six dimensions $(4,4,4)$ persists, and a rank-two intersection costs $(2X/Z^2)^2\asymp X\log^8 X$ in \eqref{height}. To exclude three factors by size alone needs a coprime extra divisor exceeding $2X/Z^3=2X^{1/4}\log^6 X$. The covector count and the composite argument give cost $\sqrt X D^{2+o(1)}$ up to modulus $D$.
+
+Scale $\log s$ by $\tfrac14\log X$. In fixed intervals away from zero, for tuples with total scaled size bounded strictly below one, the joint main terms $\prod b_s$ give factorial moment measures $\prod du_i/u_i$ by prime summation. These interior limits alone cannot force positive probability of total mass greater than one. Indeed let $C_j$ count cycles of length $j$ of a uniform permutation of $n$ letters. For $m=\sum ja_j\le n$, ordering the selected cycles gives $(n)_m/\prod j^{a_j}$ choices after dividing out rotations, each occurring with probability $(n-m)!/n!$. Hence
+\[
+ \mathbb E\prod_j(C_j)_{a_j}=\prod_j j^{-a_j},
+ \qquad \sum_j jC_j=n
+\]
+with falling factorials. Riemann sums at $j/n$ give all the same interior moments but normalized mass identically one. This Type A limitation concerns limiting moments only. It supplies no boundary error estimate and does not preclude shorter lists by other methods.
+
+\appendix
+\section{Finite certificates and the scan}
+The accompanying \texttt{scripts/verify.py} and \texttt{scripts/verify.log} separate exact rational tests from a deterministic C++20 experiment. This work is a paper proof with finite computations. It has no Lean 4 formalization.
+
+\paragraph{Module 1}
+The ten exhaustive tests of \eqref{perm} cover $\ell=2$ at ranks one to six and $\ell=3,5$ at ranks one and two, up to 300000 elements. The rank-one failure counts are $10/24,69/432,595/12000$. The module checks the balanced exponents and four autocorrelations.
+
+\paragraph{Module 2}
+The two positive root counts are zero. The logged values are $g=0.924980049580$ and normalized trial sum $0.942021139$ to display precision. The lower and upper calculations print $15.01691017$ and $15.29357048$. The outward rational statements are \eqref{cert}.
+
+\paragraph{Module 3}
+The logged eight-step determinant endpoints are $2.483608$ and $2.491001$ to six places. The five-step upper endpoint on $E'_6$ prints $12.118006$. The saturation searches reach $751$ and $2389$, and the separate descent has rank seven.
+
+\paragraph{Module 4}
+The exact recursion \eqref{dp} gives the table in Section 8. In order of list sizes $13,17,16,169$ the printed bounds are $0.2661848$, $0.2287758$, $0.2212190$, $0.4306438$. The third is an upper estimate. All decimals here describe finite calculations.
+
+\paragraph{Module 5}
+The scan uses good primes $5\le p\le 2000000$. The full lists have sizes six and seven respectively, while the thirteen individual points always use the first six basis elements. The narrow and logarithmic bands for $\ell/p^{1/4}$ are $[1/2,2]$ and $[(\log p)^{-2},(\log p)^2]$.
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Recorded statistic&$E$&$E'$\\
+\midrule
+Good primes scanned&148931&148930\\
+Cyclic&121196 (0.813773)&121267 (0.814255)\\
+Full list generates&146514 (0.983771)&147726 (0.991916)\\
+Failure above $p^{1/4}$&0&0\\
+Failure in narrow band&0&0\\
+Failure in log band&2417 (1.622899\%)&1204 (0.808433\%)\\
+Union of thirteen&72713 (0.488233)&73067 (0.490613)\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}rrr@{\qquad}rrr@{}}
+\toprule
+$t$&$E$&$E'$&$t$&$E$&$E'$\\
+\midrule
+6&0.440029&0.440919&48&0.440070&0.441825\\
+12&0.439955&0.441993&54&0.439203&0.441563\\
+18&0.440110&0.441033&60&0.439049&0.441724\\
+24&0.438915&0.441429&66&0.439103&0.440858\\
+30&0.439271&0.441624&72&0.440419&0.441738\\
+36&0.440009&0.441845&78&0.440587&0.441503\\
+42&0.439841&0.442047&&&\\
+\bottomrule
+\end{tabular}
+\end{center}
+The recorded full-list rates are $98.3771\%$ and $99.1916\%$, and the union rates $48.8233\%$ and $49.0613\%$. Individual rates range from $43.89\%$ to $44.06\%$ and from $44.09\%$ to $44.20\%$ after rounding. The cyclicity routine tries at most 200 auxiliary abscissae and the noncyclic routines have size cutoffs. These are program observations, with no completeness guarantee from those searches. No density argument uses the scan.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{AGM} A. Akbary, D. Ghioca and V. K. Murty,
+\href{https://personal.math.ubc.ca/~dghioca/papers/lt_revision.pdf}{Reductions of points on elliptic curves}.
+\bibitem{AM} A. Akbary and V. K. Murty,
+\href{https://www.cs.uleth.ca/~akbary/npr.pdf}{Reduction mod $p$ of subgroups of the Mordell--Weil group of an elliptic curve}.
+\bibitem{BF} K. Belabas and E. Friedman,
+\href{https://www.math.u-bordeaux.fr/~kbelabas/research/residue-mcom2843.pdf}{Computing the residue of the Dedekind zeta function},
+Math. Comp. \textbf{84} (2015), 357--369.
+\bibitem{Bella} J. Bella\"iche, Th\'eor\`eme de Chebotarev et complexit\'e de Littlewood, \arx{1308.1022}.
+\bibitem{Bh} Bhargava, \href{https://hexagonmath.org/pdf/2610.00294v1}{Hexagon 2610.00294v1}, Theorems 1--2.
+\bibitem{Cal} F. Calegari,
+\href{https://www.math.uchicago.edu/~fcale/papers/Semistable.pdf}{Semistable abelian varieties over $\Q$}, Theorems 1.1 and 1.4.
+\bibitem{Cassels} J. W. S. Cassels, \emph{An Introduction to the Geometry of Numbers}, Springer, 1959.
+\bibitem{CE} H. Cohn and N. Elkies, New upper bounds on sphere packings I,
+Ann. of Math. \textbf{157} (2003), 689--714.
+\bibitem{DS} C. David and E. Smith,
+Elliptic curves with a given number of points over finite fields,
+Compos. Math. \textbf{149} (2013), 175--203.
+\bibitem{DW} C. David and J. Wu, Almost prime values of the order of elliptic curves over finite fields, \arx{0812.2860}.
+\bibitem{GM86} R. Gupta and M. R. Murty,
+\href{https://www.numdam.org/item/CM_1986__58_1_13_0/}{Primitive points on elliptic curves},
+Compositio Math. \textbf{58} (1986), 13--44.
+\bibitem{GM90} R. Gupta and M. R. Murty,
+\href{https://mrammurty-ai.github.io/gupta-murty3.pdf}{Cyclicity and generation of points mod $p$ on elliptic curves},
+Invent. Math. \textbf{101} (1990), 225--235.
+\bibitem{Hoeff} W. Hoeffding, Probability inequalities for sums of bounded random variables, J. Amer. Statist. Assoc. \textbf{58} (1963), 13--30.
+\bibitem{IK} H. Iwaniec and E. Kowalski, \emph{Analytic Number Theory}, AMS Colloquium Publications 53, 2004.
+\bibitem{JPS} N. Jones, F. Pappalardi and P. Stevenhagen,
+Locally imprimitive points on elliptic curves, \arx{2304.03964}.
+\bibitem{AV} J. S. Milne, Abelian varieties, in \emph{Arithmetic Geometry}, Springer, 1986.
+\bibitem{Neu} J. Neukirch, \emph{Algebraic Number Theory}, Springer, 1999.
+\bibitem{ERH} OpenAI, \emph{The extended Riemann hypothesis for Dedekind zeta functions}, December 2026, family 384,
+\href{https://github.com/openai/math}{manuscript and Lean sources}.
+\bibitem{Voj} OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang}, December 2026, family 383, \href{https://github.com/openai/math}{Theorem A}.
+\bibitem{Rub} M. Rubinstein, Elliptic curve records,
+\href{https://www.math.uwaterloo.ca/~mrubinst/elliptic_curves/records/rank_6.html}{rank six} and
+\href{https://www.math.uwaterloo.ca/~mrubinst/elliptic_curves/records/rank_7.html}{rank seven}, first entries by naive height.
+\bibitem{Ser} J.-P. Serre, Propri\'et\'es galoisiennes des points d'ordre fini des courbes elliptiques, Invent. Math. \textbf{15} (1972), 259--331.
+\bibitem{Local} J.-P. Serre, \emph{Local Fields}, Springer, 1979.
+\bibitem{Rep} J.-P. Serre, \emph{Linear Representations of Finite Groups}, Springer, 1977.
+\bibitem{Sil} J. H. Silverman, \emph{The Arithmetic of Elliptic Curves}, second ed., Springer, 2009.
+\bibitem{CM} J. H. Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, Springer, 1994.
+\bibitem{Fourier} E. M. Stein and R. Shakarchi, \emph{Fourier Analysis}, Princeton University Press, 2003.
+\bibitem{Sturm} S. Basu, R. Pollack and M.-F. Roy, \emph{Algorithms in Real Algebraic Geometry}, second ed., Springer, 2006.
+\bibitem{Szego} G. Szeg\H{o}, \emph{Orthogonal Polynomials}, fourth ed., AMS Colloquium Publications 23, 1975.
+\bibitem{Trig} A. Zygmund, \emph{Trigonometric Series}, Cambridge University Press, 2002.
+\end{thebibliography}
+\end{document}
