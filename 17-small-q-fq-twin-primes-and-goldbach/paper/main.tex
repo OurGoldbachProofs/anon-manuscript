@@ -1,0 +1,2400 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs}
+\IfFileExists{rsfs10.tfm}{\usepackage{mathrsfs}}{\let\mathscr\mathcal}
+\usepackage[margin=1.25in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Uniform twin primes and binary Goldbach over small finite fields in all characteristics, and fixed-q=3 Hankel spectral bounds},pdfauthor={OurGoldbachProofs}}
+\emergencystretch=1.5em
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Roman{mainthm}}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\hexp}[1]{\href{https://hexagonmath.org/pdf/#1}{Hexagon #1}}
+\newcommand{\A}{\mathbb A}
+\newcommand{\G}{\mathbb G}
+\newcommand{\E}{\mathbb E}
+\newcommand{\M}{\mathcal M}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\Ss}{\mathfrak S}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\poly}{\operatorname{poly}}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\lc}{lc}
+\DeclareMathOperator{\Fr}{Fr}
+\DeclareMathOperator{\Cov}{Cov}
+\allowdisplaybreaks
+\title[Twin primes, Goldbach and Hankel spectra]{Uniform twin primes and
+binary Goldbach over small finite fields in all characteristics,
+and fixed-$q=3$ Hankel spectral bounds}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+We give uniform asymptotic formulae for prime pairs and binary Goldbach
+in the large-degree limit over fixed odd fields of order at least
+$1511$ and fixed binary extension fields of order at least $4096$.
+The odd-characteristic argument combines an ordered-root calculation
+with two estimates for configurations of multiple roots. In characteristic
+two we separate two ranges of squarefree progressions before passing to
+fourth powers. We also bound the exceptional set over the binary field.
+Over the ternary field we obtain a power saving in the fourth moment
+of a Newton--Hankel sign through half the available product precision.
+We give a separate mean-square bound for the full M\"obius sign averaged
+over targets and identify the correlation still needed at a fixed target.
+\end{abstract}
+\maketitle
+
+\section{Introduction and main results}
+
+Let $\M_n$ consist of the monic polynomials of degree $n$ over $\F_q$, where $q=p^a$ is fixed.
+Write $V_n=\F_q[T]_{<n}$, and let $P$ run over monic irreducibles. We use the multiplicative
+M\"obius function $\mu$, zero on nonsquarefree inputs, and put $\Lambda(P^v)=\deg P$ for $v\ge1$,
+with $\Lambda=0$ elsewhere. Divisors are monic. For $D\ne0$ put
+\[
+ \Ss_q(D)=\prod_{P\mid D}(1-|P|^{-1})^{-1}
+ \prod_{P\nmid D}\bigl(1-(|P|-1)^{-2}\bigr),\qquad |P|=q^{\deg P}.
+\]
+In an affine pair with unit slopes there are one or two forbidden residues according as $P\mid D$
+or $P\nmid D$. Dividing the remaining density by $(1-|P|^{-1})^2$ gives the displayed factors.
+Consequently the local condition is divisibility by every prime of norm two. On admissible targets
+the product is bounded below in terms of $q$, since $\sum_P(|P|-1)^{-2}$ converges.
+
+\begin{mainthm}[Odd characteristic]\label{odd}
+Let $p$ be odd. Take either $\sigma=1$, $0\ne D=h\in V_n$, $m=n$, or $\sigma=-1$, $D=N\in\M_{n+1}$,
+$m=n+1$. Uniformly in these data,
+\begin{equation}\label{oddform}
+ \sum_{F\in\M_n}\Lambda(F)\Lambda(D+\sigma F)
+ =q^n\Ss_q(D)+O_q(q^{(1-\delta)n}).
+\end{equation}
+The following are sufficient lower bounds on $q$.
+\[
+\begin{array}{c|rr|r}
+ \delta & p\ge5 & p=3 &\text{all odd fields}\\ \hline
+ 10^{-7}&1508&1758&1511\\
+ 1/24&249804&372899&249811
+\end{array}
+\]
+\end{mainthm}
+The first range includes the prime field of order $1511$ and $3^7,5^5,7^4,11^4,13^3$. The second
+includes $3^{12}$. Indeed the adjacent powers of three are $729,2187$ and $177147,531441$,
+respectively. Trial division up to the square root gives the first prime fields in the last column.
+In each formula for pairs one may divide by the product of the two degrees to count ordered primes.
+Before division the contribution from proper prime powers is $O_q(n^3q^{\max(n,m)/2})$ since either
+member determines the other.
+
+\begin{proposition}[Theorem I$'$, derivative fibers]\label{pellet}
+Write $s=\log(q)/2$, $\lambda=\theta+\beta-1$, $1/2<\beta<\theta\le4/5$, and set
+\[
+\begin{aligned}
+ \HH(x,y)&=x\log x-y\log y-(x-y)\log(x-y),\\
+ P(x)&=x\log2+\HH(1+x,1-x),\\
+ M(x,y)&=(x-y)\log2+\HH(x,x-y).
+\end{aligned}
+\]
+Use $0\log0=0$. For odd $p$, \eqref{oddform} holds with some $\delta>0$ if
+\[
+ (1-\theta)s>P(\theta),\qquad
+ (\theta-\beta)s>M(\theta,\beta),\qquad
+ s>\HH(2p/\lambda,1).
+\]
+This sufficient condition requires $q>4p^2$.
+\end{proposition}
+
+Here is a comparison of sufficient conditions in the indicated versions, as of December 2026. A
+dash means that the displayed condition depends on $p$ and excludes prime fields.
+\begin{center}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Work & Range & Prime fields & Scope or saving\\
+\midrule
+Sawin--Shusterman \cite{SS}&$q>685090p^2$&---&fixed or monic shifts\\
+Gou--Wang--Xu \cite{GWX}&$q>10^{200}$&yes&both, $1/24$\\
+Tong \cite{Tong}&$q\ge50000$&yes&both, $1/7000$\\
+ & $q\ge10^{10}$&yes&both, $1/24$\\
+Lichtman \cite{Licht}&$q>(600ep)^2$&---&uniform pairs\\
+Theorem I&$q\ge1511$&yes&both, $10^{-7}$\\
+ & $q\ge249811$&yes&both, $1/24$\\
+\bottomrule
+\end{tabular}
+\end{center}
+See also the Goldbach discussions in \cite[Remark 1.2]{SS} and \cite[Sections 4--5]{Licht}. The
+smaller threshold here comes with a smaller initial saving than in \cite{Tong}. The key issue is
+how many parameters remain after summing over divisors of \emph{both} polynomials. We expand the
+longer polynomial first, then use different cutoffs for the two divisors. This places the condition
+at infinity in a single M\"obius sum.
+
+\begin{mainthm}[Characteristic two]\label{even}
+Let $q=2^a\ge4096$, $N\in\{n,n-1\}$ and $\alpha,\beta\in\F_q^\times$. Take $H\ne0$ with
+$H-(\alpha+\beta)T^n\in V_n$ if $N=n$, or $H-\alpha T^n\in V_n$ if $N=n-1$. Uniformly, with
+$\delta=10^{-9}$,
+\begin{equation}\label{evenform}
+ \sum_{\substack{F\in\M_n,\ G\in\M_N\\\alpha F+\beta G=H}}
+ \Lambda(F)\Lambda(G)=q^N\Ss_q(H)+O_q(q^{(1-\delta)N}).
+\end{equation}
+For $\alpha=\beta=1$ and monic $H$ of degree $n$, the same estimate holds independently of the
+trace-slice lemma if $q\ge2^{13}$ and $N<n\le(1+10^{-8})N$.
+\end{mainthm}
+For equal degrees the choices $(1,1)$, $(c,1+c)$ with fixed $c\ne0,1$, and the sum over such $c$
+give G1, G2 and G3 respectively. G4 uses $(1,1)$ and unequal degrees. In G1 the field threshold is
+$2^{19}/2^{12}=128$ times smaller than the fixed-shift threshold in Conn \cite{Conn}. Our proof
+uses his fourth-power method after two applications of squarefree progression estimates. A separate
+quadratic-fiber estimate explains the difficulty with replacing fourth powers by squares. Over
+$\F_2$ we give an exceptional-set theorem and a consequence of Du's twisted correlation theorem.
+
+\begin{mainthm}[Ternary field]\label{ternary}
+Let $d=2h$, $Q=3^h$, $H=2T^d+H_0$, $H_0\in V_d$, and $F=H-mn$ for $m,n\in\M_h$. Define
+\[
+ \frac{F'}F=\sum_{i\ge0}S_iT^{-i-1},\quad
+ \Delta_k=\chi_3\bigl(\det(S_{i+j})_{0\le i,j<k}\bigr),
+\]
+and $J_K=\max\{0\le k\le K:\Delta_k\ne0\}$, where $\chi_3$ is quadratic, $\chi_3(0)=0$,
+$\Delta_0=1$. Put $T_4(X)=\sum_{i,j}|\sum_n X_{in}\overline{X_{jn}}|^2$.
+\begin{enumerate}
+\item[(a)] For $2K-2\le h$, as $K\to\infty$, uniformly in $H$ and
+preset $|w_j|\le1$,
+\[
+ Q^{-4}T_4(X)\le3^{-2K/15+o(K)}
+ \quad(X=\Delta_K\ \text{or}\ w_{J_K}\Delta_{J_K}).
+\]
+In particular $T_4(X)\le Q^{4-1/15+o(1)}$ at $K=\lfloor(h+1)/2\rfloor$.
+\item[(b)] For any one function $|w|\le1$ of the top $h$ free
+coefficients, used for all targets,
+\[
+ \E_{H_0}\bigl|\E_{m,n}\mu(F)w(F)\bigr|^2\le3^{-h+o(h)}.
+\]
+\item[(c)] For squarefree $F$, $Y_i=\sum_{F(x)=0}x^i/F'(x)^2$ and
+$1\le l<d$, one has $\Delta_{d-l}\Delta_d=\chi_3(\det(Y_{i+j})_{i,j<l})$. For independent uniform
+$Y_i$ the right side has mean zero for odd $l$ and $(-1)^{l/2}(2/3)3^{-l/2}$ for even $l$.
+\item[(d)] In the progression notation of Section~\ref{hooks},
+$g=T^5+2T+1$, $n=6$, $(a,b)=(2,T+1)$ give net degree $M=M_1\in\{192,196\}$ out of $196$. For
+squarefree $g$ of degree $m\ge8$, $n=m+1$, the hook sheaves $H_2,\ldots,H_m$ are geometrically
+irreducible and pairwise distinct on a dense open set.
+\item[(e)] The signed Haar renewal operator of Section~\ref{tree}
+has inverse dominant radius $(1+\sqrt2)/3$. For $3\nmid d$ the actual second Euclidean drop cannot
+equal two. Two rows synchronize through precision $h-\deg(m_1-m_2)$, and their joint
+complete-quotient cylinders at cumulative degree at least $s$ have total independent Haar mass at
+most $3^{h-4s}$ on the realized support.
+\end{enumerate}
+\end{mainthm}
+The uniform model in (c) is a comparison distribution. Part (a) uses no high-dimensional Betti
+estimate. It leaves open a fixed-target fourth-moment estimate for $\Delta_d=\mu(F)$.
+
+\section{Part I. Progressions and the asymmetric split}\label{split}
+We write $\poly$ for a fixed polynomial loss in the ambient degree. Uniformly for nonzero $D$ of
+degree $O(n)$ there are $q^{o(n)}$ divisors and even $q^{o(n)}$ monic polynomials of degree $O(n)$
+supported on its primes. Indeed primes of degree at most $\lfloor(\log_q n)/2\rfloor$ number
+$O_q(\sqrt n)$ and the remaining factors number $O_q(n/\log n)$. Count exponent vectors by
+$\binom{O(n)+\omega(D)}{\omega(D)}$.
+
+For a unit class modulo squarefree $g$ of degree $k\ge2$, write $\Sigma_l$ for summation over that
+class in $\M_l$, $D'=l-k\ge0$. Sawin \cite[Lemmas 8.2 and 8.15]{Sawin} gives
+\begin{equation}\label{progress}
+\begin{aligned}
+ \left|\Sigma_l\Lambda-\frac{A_l(g)}{\varphi(g)}\right|
+ &\le q^{D'/2}\sum_{v=0}^{k-2}2^{k-1-v}\binom{l+k-v}{D'}\\
+ &\quad+q^{(D'+1)/2}2^{k-1}\binom{l+k}{D'+1},\\
+ |\Sigma_l\mu|&\le q^{D'/2}\binom{l+k-2}{D'}
+ +q^{(D'+1)/2}\binom{l+k-2}{D'+1}.
+\end{aligned}
+\end{equation}
+The numerator $A_l(g)=\sum_{F\in\M_l,\ (F,g)=1}\Lambda(F)$ differs from $q^l$ by at most $k$, by
+the logarithmic derivative of $(1-qu)^{-1}$. For $k=0,1$ use the same zeta function and $L=1$ for
+nonprincipal linear-modulus characters. Only the first line pays $2^k$. Adjacent binomials cost at
+most $\poly$ in our ranges.
+
+Put $G=D+\sigma F$, $b=m-n$, $J=\lfloor\theta n\rfloor$, $K=\lfloor\beta n\rfloor$. Remove
+$(F,D)>1$, at cost $O(n^3)$ since only powers of primes dividing $D$ contribute. Expand
+$\Lambda(G)=-\sum_{C\mid G}\mu(C)\deg C$. Expanding $\Lambda(F)$ first would leave
+$[T^n]G=[T^n]N-1$ in the Goldbach progression for $\Lambda$, outside \eqref{progress}. For $j=\deg
+C\le J$, $(C,D)=1$, we have the unit class $F\equiv-\sigma D\bmod C$. Restoring the removed powers
+costs $O(n)$ per class before the divisor weight. The relative error after summing is bounded by
+$\poly$ times
+\[
+ q^{-(1-\theta)n}+\exp\{n(P(\theta)-(1-\theta)s)\}.
+\]
+Indeed $\binom xy\le e^{\HH(x,y)}$ and the derivative of the error exponent at $x=j/n$ is
+$s+\log((1-x^2)/(2x^2))>0$ up to $4/5$ in the stated ranges (the derivative-fiber condition gives
+$e^s>6$).
+
+The normalized main term is $-\sum_{j\le J}j[z^j]A_D(z)$, where
+\[
+ A_D(z)=(1-z)\prod_{P\mid D}(1-z^{\deg P}/|P|)^{-1}
+ \prod_{P\nmid D}\frac{1-z^{\deg P}/(|P|-1)}{1-z^{\deg P}/|P|}.
+\]
+On $|z|\le\sqrt q$ the last factors differ from one by $O_q(|P|^{-3/2})$ and the deleted factors
+cost $q^{o(n)}$. Cauchy's estimate gives tail $q^{-J/2+o(n)}$ and $-A_D'(1)=\Ss_q(D)$.
+
+For $j>J$ write $G=BC$ and use
+\[
+ \Lambda(F)=-\sum_{\substack{Q\mid F\\\deg Q\le K}}\mu(Q)\deg Q
+ -\sum_{\substack{Q\mid F\\\deg Q<n-K}}\mu(F/Q)(n-\deg Q).
+\]
+Write $F=QZ$, $k=\deg Q$. Necessarily $(BQ,D)=(B,Q)=1$. For fixed $B,Q$ choose $u\in V_k$ with
+$Bu\equiv D\bmod Q$. Then exactly
+\begin{equation}\label{box}
+\begin{gathered}
+ C=u+QV,\qquad Z=\sigma(Bu-D)/Q+\sigma BV,\\
+ V=V_0+w,\qquad w\in V_L,\qquad L=j-k-b .
+\end{gathered}
+\end{equation}
+Here $V_0$ is monic of degree $j-k$, with lower coefficients zero except that in Goldbach its
+second coefficient is $[T^n]N-1$ minus the second coefficients of $B,Q$ (zero for constants). This
+makes $Z$ monic of degree $n-k$. Conversely division gives these same conditions. We still need
+$(C,D)=1$, equivalent to $(Z,D)=1$. There are at most $q^{n-L}$ choices of $B,Q$. The first sum
+leaves $\mu(C)$ with $Q$ squarefree. The second leaves $\mu(C)\mu(Z)$, with arbitrary $Q$,
+$L\ge\lambda n-O(1)$ and $j+n-k=n+L+b$. Degrees and weights cost $O(n^4)$ in total.
+
+\section{Ordered roots and the sign summand}
+All cohomology is geometric and \'etale. We use compactly supported base change, the trace formula,
+duality and affine vanishing \cite{SGA}, the weight theorem \cite{Weil}, and perverse sheaves
+\cite{BBD}. Write $b^i,b_c^i$ for dimensions and $b_c$ for their compactly supported sum. Two forms
+of slicing will also be used with finite field coefficients of characteristic different from $p$.
+
+For quasi-finite $f:X\to\PP^M$, $\dim X\le D$, and a general hyperplane inverse image $X'$, there
+is a surjection
+\begin{equation}\label{slice}
+ H_c^{a-2}(X')(-1)\longrightarrow H_c^a(X)\qquad(a>D).
+\end{equation}
+Indeed $Rf_!$ of the constant sheaf is a sheaf with support of dimension at most $D$. General
+hyperplane purity gives $i^!=i^*[-2](-1)$ on this sheaf by smooth purity on the universal incidence
+and generic base change. Apply localization and Artin vanishing on the affine complement. For
+smooth varieties the dual statement gives weak Lefschetz, also for lisse coefficients. We use the
+middle-degree specialization argument of Wan--Zhang \cite[Sections 2--4]{WZ}. In an affine family
+over an affine curve with total space a pure $(D+1)$-dimensional local complete intersection and
+fibers pure $D$-dimensional local complete intersections, a lisse sheaf has $H_c^i=0$ below the
+respective dimensions by perverse affine vanishing. Thus $H_c^0(\A^1,R^D\pi_!)=0$ for base $\A^1$
+by Leray, also after shrinking to an affine open. The kernel of restriction to the generic open is
+point supported, hence zero. The special middle dimension is at most the generic one. For $c$
+equations in $D+c$ variables with special dimension at most $D$, deform to a general system of the
+same degree bounds. If nonempty, the special fiber has expected codimension by the height theorem.
+Adding the base parameter gives codimension $c+1$ there, hence the total space is a complete
+intersection nearby. Remove the finitely many other exceptional parameters. This proves the
+comparison needed below, including with finite coefficients. We only specialize the middle degree.
+
+\begin{lemma}\label{roots}
+Let $h=1$ or $2$ binary forms have affine-linear coefficients on $\A^l$, degrees
+$n_\nu\ge\max(3,l)$ and total degree $r$. In odd characteristic let $U$ be the open set of nonzero
+individual discriminants and $\LL$ the quadratic sheaf of their product. Then
+\begin{equation}\label{chern}
+ b^i(U,\LL)\le[z^i](1+2z)^{r-3h}(1+z)^{4h-1}
+ \le 2^i\binom{r+h-1}{i}\quad(0\le i\le l).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use $\Q_2$ coefficients. Restrict by a general affine flag to dimension $d=i$, retaining an
+injection on $H^i$. By duality we need $H_c^d$. Deform the coefficient maps to general affine maps,
+including the leading coefficients. The total principal open is smooth affine and the sheaf lisse,
+so the preceding comparison applies.
+
+On projective coefficient space the sign summand of the finite map $(\PP^1)^n\to\PP^n$ is extension
+by zero from distinct roots, since every repeated root has a transposition in its stabilizer. On
+that open it is the discriminant sheaf by the Vandermonde formula. Its cohomology is the
+alternating part of $H^*(\PP^1)^{\otimes n}$, zero for $n\ge3$ since both generators have even
+degree. The nonzero affine forms are a $\G_m$-bundle with constant compactly supported cohomology
+sheaves up to twists. K\"unneth and duality therefore give vanishing on the full affine open for
+all forms together. General linear sections have no ordinary cohomology below $d$ by weak
+Lefschetz, nor above $d$ by affineness. It remains to compute $(-1)^d\chi_c$.
+
+Homogenization gives simultaneous general embeddings $\ell_\nu:\PP^d\to\PP^{n_\nu}$. Pull back all
+ordered-root maps simultaneously. The projective pullback and its restriction at infinity are
+smooth of dimensions $d,d-1$ (negative dimension means empty). Indeed a stratum with $c_\nu$
+distinct roots per form has dimension $c=\sum c_\nu$. The differential on the full ordered source
+has rank $c$. Moving one coordinate at each distinct root gives the form divided by the
+corresponding linear factor, independent modulo the form by partial fractions. This calculation
+divides by no multiplicity. At a fixed parameter and root tuple the values impose $r$ equations and
+the first derivatives of the maps are arbitrary before the open embedding condition. If $c+d<r$ the
+stratum is missed. Otherwise failure of surjectivity onto the quotient of dimension $r-c>0$ costs
+at least $d-r+c+1$ further equations. After allowing $c+d$ parameters the bad locus still has
+positive codimension. The same count handles infinity.
+
+Choose good maps over a finite extension and lift over a mixed characteristic discrete valuation
+ring, avoiding the finitely many generic bad loci in characteristic zero. The Jacobian criterion
+gives relative smoothness near the special fiber and properness excludes other bad points. Smooth
+proper base change preserves the permutation actions on both varieties. Subtracting the infinity
+section, we can thus compute the sign Euler characteristic over $\mathbb C$, even when $p$ divides
+the group order.
+
+By equivariant triangulation each alternating trace is the Euler number of the fixed set. For cycle
+lengths $m_1,\ldots,m_c$ in one factor, the fixed map $g:(\PP^1)^c\to\PP^n$ repeats roots with
+these multiplicities. All corresponding pullbacks are transverse by smooth evaluation and generic
+smoothness in characteristic zero. Write $x$ for the hyperplane class. The coefficient of $x^{n-j}$
+in the pushforward of the total tangent Chern class capped with the fundamental class is
+$2^{c-j}j!e_j(m_1,\ldots,m_c)$, by expanding $(\sum m_i x_i)^j\prod(1+2x_i)$, $x_i^2=0$. Its sign
+average is
+\[
+ [u^n]j![v^j]\exp\left(\sum_{m\ge1}
+ \frac{(-1)^{m-1}u^m}{m}(2+mv)\right)
+ =[u^{n-j}](1+u)^{2-j}.
+\]
+Thus the average class is $(1-x)^{n-3}$. The transverse tangent sequence divides each factor by
+$(1+x)^{n_\nu+1}$, the Chern class of the normal bundle of the diagonal pulled back to the
+parameter. Subtraction at infinity replaces $(1+x)^{d+1}$ by $(1+x)^d$. Gauss--Bonnet and the
+projection formula \cite{Fulton} now give
+\[
+ (-1)^d[x^d](1+x)^{d-r-h}(1-x)^{r-3h}
+ =[z^d](1+2z)^{r-3h}(1+z)^{4h-1}
+\]
+by $x=-z/(1+z)$ in the coefficient residue. Coefficient comparison proves the last inequality.
+\end{proof}
+
+\section{The condition at infinity}\label{trace}
+We give a common boundary calculation for both characteristics. The root sum is the negative of the
+second coefficient.
+\begin{lemma}[Trace slice]\label{tracelemma}
+For squarefree $g$ of degree $k\ge1$ impose a unit residue and $[T^{l-1}]F=w$ on $F\in\M_l$, $l\ge
+r=k+1$. Put $d=l-r$. Then
+\[
+ \left|\sum\mu(F)\right|\le
+ q^{d/2}\binom{l+r-2}{2r-2}
+ +q^{(d+1)/2}\binom{l+r-2}{2r-3}.
+\]
+In odd characteristic, with or without the second coefficient, $r=k+1$ or $k$ respectively, one
+also has
+\begin{equation}\label{one}
+ \left|\sum\mu(F)\right|\ll_q (l+1)^{O(1)}q^{d/2}2^d\binom ld .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Over the algebraic closure let $C=\A^1-\{\gamma_1,\ldots,\gamma_k\}$ omit the roots of $g$. Use
+characteristic zero coefficients of residue characteristic different from $p$. Consider
+\[
+ \pi:C^l\to S=(\G_m)^k\times\A^1,\qquad
+ (x_j)\mapsto\left(\left(\prod_j(\gamma_i-x_j)\right)_i,
+ \sum_j x_j\right).
+\]
+Fibers are finite flat pullbacks over affine coefficient spaces of dimension $d$ by successively
+adjoining a root and dividing by its linear factor. They are affine complete intersections. On
+every fiber the sign summand gives $(-1)^l\mu$ by Frobenius permutation, including zero at
+collisions.
+
+\smallskip\noindent\emph{Boundary.}
+Take the graph closure in $(\PP^1)^l\times S$. At the boundary the infinite index set $I$ has at
+least two elements by the homogenized sum equation. Each set $I_i$ of coordinates equal to
+$\gamma_i$ is nonempty by the product equations. On an exact stratum use $v_j=1/x_j$ for $j\in I$,
+$y_j=\gamma_i-x_j$ for $j\in I_i$. Writing $\tau$ for the sum, the open equations are
+\[
+ \prod_{j\in I_i}y_j=e_i\prod_{j\in I}v_j,\qquad
+ \sum_{j\in I}1/v_j=b,\qquad b=\tau-\sum_{j\notin I}x_j ,
+\]
+where $e_i$ is the prescribed value divided by the other finite factors and the units $\gamma_i
+v_j-1$. Replace one $v_1$ by $v'_1=v_1/(1-bv_1)$, keeping the others. The new reciprocal sum is
+zero. Divide one chosen $y_j$ in each group by $e_i(1-bv_1)$, since $v_1=v'_1(1-bv_1)$. The
+simultaneous change is \'etale along the stratum, its changed coordinates being zero there with
+invertible diagonal derivatives. The new equations are independent of $S$. This gives a common
+\'etale neighborhood with the product model, including the open immersion, since flat pullback
+commutes with schematic closure. Choosing the least index in each group works on the entire stratum
+and fixes all free coordinates. In particular it works after fixing the finite values and varying
+only $\tau$.
+
+For the open immersion $u$ into the closure the boundary restriction of $Ru_*$ thus comes from the
+geometric stratum on each piece. Localization by strata and K\"unneth give successive extensions of
+geometrically constant sheaves after proper pushforward. The same product model gives universal
+local acyclicity for extension by zero at the boundary. In the ambient smooth product no nonzero
+pure base covector is in its singular support there. This persists under the finite symmetric
+quotient by the proper direct-image inclusion for singular support \cite[Section 2]{Sawin}, since
+such a covector pulls back unchanged.
+
+\smallskip\noindent\emph{Degrees.}
+Let $K=(R\pi_!\overline{\Q}_\ell[l])_{\mathrm{sgn}}$. Affineness puts $K$ in $ {}^pD^{\ge0}$ and the
+corresponding star image in $ {}^pD^{\le0}$. The boundary triangle makes each positive perverse
+cohomology sheaf a shifted lisse sheaf with unipotent geometric monodromy (in degree one it is a
+quotient). If the last such degree were $j>0$, its $H_c^r$ on the base would be nonzero by the
+constant quotient and duality. This upper right corner survives the perverse Leray sequence. Yet
+$H_c^*(C^l)_{\mathrm{sgn}}$ occurs only in $l,l+1$, as the even generator in $H_c^2(C)$ can occur only
+once. This excludes $l+j+r$ and proves perversity. The generic stalk is in degree $-r$. Restrict to
+a smooth curve through the given point meeting the lisse open. The non-locally-acyclic locus is
+closed in the proper compactification and lies in the affine part, hence finite over the curve. On
+the open total space of dimension $d+1$ the constant sheaf shifted by $d+1$ satisfies the perverse
+upper support bound. By exactness of shifted vanishing cycles \cite{BBD}, unshifted vanishing
+cycles on this finite support occur in degrees at most $d$. Proper base change and the
+specialization triangle therefore bound the special sign cohomology above by $d+1$. Affine complete
+intersection vanishing bounds it below by $d$.
+
+Alternatively, for fixed finite values and varying $\tau$, write $f$ for the resulting affine map
+and $K_\partial$ for the boundary term in $Rf_!\to Rf_*\to K_\partial$. Affine \'etale
+neighborhoods give $R^if_*=0$ for $i>d+1$. Generic base change makes $R^{d+1}f_*$ point supported,
+with zero map to the lisse boundary cohomology. Thus for $i>d+1$ the shriek image equals $\mathcal
+H^{i-1}K_\partial$. A nonzero sign part would give nonzero $H_c^2$ on the line, with no incoming
+differential since the next row has zero $H_c^0$. This contradicts the unsliced upper degree $d+2$
+of \cite[Lemma 4.6]{Sawin} for $k\ge2$. This also proves the degree assertion needed for
+\eqref{one} without characteristic cycles. Apply Lemma~\ref{roots} to the homogenized monic
+polynomial in degrees $d,d-1$, dualize and use weights. Bounded $l<3$ is trivial. For $k=1$ expand
+in linear residue characters and an optional additive second-coefficient character. Their product
+is multiplicative on monics. Nonprincipal combinations have no $L$ coefficients from degree two on
+by independence, and linear coefficient of modulus at most $\sqrt q$ by the Gauss sum. The
+principal series is $(1-z)/(1-qz)$. Taking reciprocals proves \eqref{one} in this case too.
+
+\smallskip\noindent\emph{Sharp dimensions.}
+Deform the second coefficient to $(t^l F(1/t)-1)/t=w$, polynomial at zero. Generically this
+prescribes an additional distinct finite unit value. After removing finitely many other parameters
+the coefficient spaces form an affine bundle. The ordered family is an affine complete
+intersection. Middle specialization, equivariant for the root action, and \cite[Proposition 5.10
+and Section 8.1]{Sawin} give $\binom{l+r-2}{2r-2}$ in degree $d$ as an upper bound.
+
+For the other degree use the intrinsic symmetric-power characteristic cycle of \cite[Lemma
+6.3]{Sawin}. For $\sum j w_j=l$ put $s=\sum w_j$, $F=\prod f_j^j$ with $f_j$ monic of degree $w_j$
+avoiding the finite marks. The component is pushed from the covectors annihilating $(F/\prod
+f_j)h$, $\deg h<s$. Its sign multiplicity is one, the dimension of the invariants of sign tensored
+with sign under the block subgroup. The indicated space is intrinsic even when $p\mid j$. The base
+differentials on it give the finite evaluations times units and $[T^{s-1}]h$ up to sign. Their rank
+is $\min(s,r)$ by interpolation. Thus off zero only $s<r$ contributes, with a rank $r-s$ bundle cut
+transversely with multiplicity one. On $\prod\PP^{w_j}$ the finite evaluations and the leading two
+coefficients give a map to $\PP^r$ without base points since a base point requires $k$ finite marks
+and infinity, exceeding $s$. The pullback $\sum jH_j$ is ample, so the map is finite onto its
+image. Our parameter space is the inverse image of the base open.
+
+Consequently the cotangent images have dimension at most $r$ and the map off zero is finite on the
+intersection. The boundary calculation permits the proper cycle formula \cite[Lemma 2.19 and Lemmas
+6.9--6.11]{Sawin}. The polar multiplicity bound for the stalk in degree $1-r$ in \cite[proof of
+Proposition 6.14]{Sawin} bounds it by the point multiplicity of the projected projectivized cycle
+divisor. Only $s=r-1$ can project to a divisor. Its degree, including inseparable multiplicity, is
+$(r-1)!\prod_j (j^{w_j}/w_j!)$ by the hyperplane calculation. Summing gives
+$[z^l](\sum_{j\ge1}jz^j)^{r-1}=\binom{l+r-2}{2r-3}$. Weights now give the assertion.
+\end{proof}
+
+In the first long sum of \eqref{box} remove coprimality by
+\begin{equation}\label{smooth}
+ \mu(C)\1_{(C,D)=1}=\sum_{\substack{E\mid C\\\rad E\mid D}}\mu(C/E),
+\end{equation}
+as follows prime by prime. Division subtracts the second coefficient of $E$ and preserves a unit
+class. For $e=\deg E>L$ there is at most one solution, otherwise apply \eqref{one} with dimension
+$L-e$ and $\binom{j-e}{L-e}\le\binom jL$. The case $k=0$ has zero weight. After summation the
+logarithmic saving per $n$ is at least
+\begin{equation}\label{muprice}
+ (\theta-\beta)s-M(\theta,\beta)-o(1).
+\end{equation}
+Indeed for $x=j/n,y=k/n$ the derivatives of the saving are $s-\log(2x/(x-y))$ and
+$-s+\log(2y/(x-y))$. The first is positive and the second negative throughout since
+$e^s>2\theta/(\theta-\beta)$, implied by positive saving at the corner.
+
+\section{Vanishing with common roots}
+Over an algebraically closed field of odd characteristic take
+\begin{equation}\label{family}
+\begin{gathered}
+ f_i=a_i w+b_i,\quad w\in V_l,\quad n_i=\deg b_i\ge l+\deg a_i,\\
+ (a_i,b_i)=(a_1,a_2)=1,\quad a_1a_2\ne0,\quad
+ a_1b_2-a_2b_1=-\sigma D_*\ne0,\quad r=n_1+n_2 .
+\end{gathered}
+\end{equation}
+Here $V_l$ denotes the base-changed coefficient space. Use $U,\LL$ as in Lemma~\ref{roots},
+allowing common roots.
+\begin{lemma}\label{vanish}
+One has $H^i(U,\LL)=0$ for $i<\kappa(l)=\max(0,\lfloor l/2\rfloor-5)$.
+\end{lemma}
+\begin{proof}
+Following the deformation of \cite[Section 7]{GWX}, on $X=\A^l\times V_r$ put $g_i=f_i'+a_i v$,
+$R=\prod_i\Res(f_i,g_i)$, $W=\{R\ne0\}$. Its square-root $\Z_2$-sheaf $\mathcal E$ restricts
+geometrically to the sign lattice on $U$ at $v=0$. For $G=(f_1,f_2)$ the compatibility is
+$(g_1-f'_1)/a_1\equiv(g_2-f'_2)/a_2\bmod G$. The derivatives themselves can differ, as for
+$T,T(T-1)$ at zero. At fixed $w$, the values of $v$ at all distinct roots are independent
+coordinates by interpolation. Each deletes at most two values. An odd-multiplicity root of $f_1$
+outside $D_*$ gives just one puncture with nontrivial quadratic sheaf, whose compact cohomology
+vanishes over $\Q_2$ by taking the sign part of the squaring cover. By K\"unneth the fiber then
+contributes nothing.
+
+The support thus lies in the finite union $f_1=cG_1H^2$ with $G_1\mid D_*$ squarefree and $H$
+monic. For fixed $G_1$ this is a closed parametrization since the coefficients of $H$ are recovered
+successively by division by two. Differentiation gives $a_1\dot w=2cG_1H\dot H$, hence
+$G_1H\mid\dot w$ even at shared roots. As $\deg(G_1H)\ge n_1/2$, the dimension is at most $\lfloor
+l/2\rfloor$. Compactly supported Leray yields $H_c^j(W,\mathcal E_{\Q_2})=0$ for $j>2r+2\lfloor
+l/2\rfloor$.
+
+We prove the required restriction comparison directly. A mark is a position $x$ with
+$f_i(x)=g_i(x)=0$ for some $i$, counted once. The marking map is finite since leading terms are
+fixed. For $j$ distinct marks put $H=\prod(T-x)$ and $h_H=H((v/H')\bmod H)$. This symmetric regular
+polynomial of degree $<2j$ has value zero and derivative $v(x)$ at each mark. For $2j\le l$
+translation $w\mapsto w+h_H$ identifies the reduced configuration over $V_r$ with the zero-section
+configuration times $V_r$, preserving every individual condition. On the zero section, choosing a
+witnessing index at each position fixes $w,w'$ there since $a_i(x)\ne0$. Hermite interpolation
+gives dimension at most $l-j$ after allowing the positions to vary. Take $K=\kappa(l)>0$. The loci
+of at least $K+1$ marks therefore have closure of codimension at least $K+1$ on both spaces.
+
+Let $\mathcal P$ be the finite direct image of $\F_2$ from the marking space. The complex with term
+$\bigwedge^j\mathcal P$ in degree $j$, starting with the constant sheaf, and differential exterior
+multiplication by the all-ones section resolves extension by zero from $W$. Stalkwise this is the
+exact Koszul complex for a nonzero vector whenever marks exist. Term $j$ is the shriek image from
+unordered distinct configurations. Indeed extend by zero from the ordered distinct locus in the
+finite fiber power and send an unordered subset to the sum of all its orderings. This is the
+alternating tensor embedding on stalks in characteristic two, without division by $j!$.
+
+Truncate brutally after $K$, obtaining $C$. The cone from extension by zero has a single cohomology
+sheaf in degree $K$ supported in dimension at most $D_X-K-1$, $D_X=l+r$. Its highest possible total
+degree is $2D_X-K-2$. The construction pulls back to the zero section $h$ by proper base change.
+For any constructible complex $A$ the fundamental class of the origin in $V_r$, tensored with $A$,
+gives
+\[
+ h_*h^*A(-r)[-2r]\longrightarrow A .
+\]
+For each configuration term this is multiplication on its source by the pulled-back class, by the
+projection formula and shriek base change. The product identification makes it an isomorphism on
+compact cohomology by K\"unneth, also in degree zero of the complex. Filter by terms and use the
+cone bounds on both spaces. We obtain $H_c^{a-2r}(U)(-r)\simeq H_c^a(W)$ for $a\ge2D_X-K$. On these
+smooth opens this is ordinary Gysin, dual to restriction through degree $K$. The sequences
+$0\to\mathcal E/2^{m-1}\xrightarrow{2}\mathcal E/2^m\to\F_2\to0$ give by induction isomorphisms
+below $K$ and injections at $K$. Pass to inverse limits using finiteness and invert two. Duality on
+$W$ and the preceding support bound prove the lemma.
+\end{proof}
+
+\section{Two ranges of multiple-root configurations}
+Fix $r\le N_0+l$, so $\deg D_*\le N_0$ and $\deg a_1+\deg a_2\le N_0-l$ by \eqref{family}. We may
+use $N_0=n+1$ in \eqref{box}. Reduction of the sign lattice modulo two and duality give
+$b^i(U,\LL)\le b_c^{2l-i}(U,\F_2)$. Now mark pairs $(\nu,x)$ with $f_\nu(x)=f_\nu'(x)=0$, counting
+both indices if both are chosen. Write $I_j$ for the unordered incidence of $j$ distinct such
+marks. We claim
+\begin{equation}\label{inc}
+ b^i(U,\LL)\le\sum_{j=1}^i b_c^{2l-i-j}(I_j,\F_2)
+ \qquad(0<i,\ i+1\le(1-1/p)l).
+\end{equation}
+
+First $\dim I_j\le l-j$ for $j\le(1-1/p)l$. There are $t$ doubly marked positions, roots of
+multiplicity at least two of $D_*$, with at most $\binom{\lfloor N_0/2\rfloor}t$ choices. They fix
+the corresponding first jets. Of the $A=j-2t$ single marks let $u$ have exact multiplicity
+divisible by $p$. If $2t+pu\ge l$, specifying $\lceil(l-2t)/p\rceil$ of these positions determines
+$w$ uniquely by interpolation, leaving finite choices. This costs at most $l-j$ dimensions.
+Otherwise fix those $u$ positions and impose their jets of length $p$. At each remaining mark of
+exact multiplicity $m$ one has $\dot w(x)=0$ and the differential of the Hasse derivative equation
+$f_\nu^{[m-1]}(x)=0$ determines $\dot x$ since $m f_\nu^{[m]}(x)\ne0$. Thus the dimension is at
+most $u+\max(0,l-2t-pu-(A-u))\le l-j$. Here $u\le l-j$ in the second case. Ordered positions and
+finite quotient have the same dimension. Apply the preceding Koszul construction through degree
+$i$. The cone has total compact degree at most $2l-i-2$. Term zero contributes nothing at $2l-i$,
+giving \eqref{inc}.
+
+Stratify by the common positions, whose product is $h_0$, and write $h_1,h_2$ for the monic
+single-mark polynomials of degrees $a,b'$ with $a+b'=A$. These are squarefree and pairwise coprime
+with each other and $h_0$. The conditions are $(h_0h_\nu)^2\mid f_\nu$. This coefficient
+description follows from the finite \'etale ordering torsor on squarefree polynomials. Localization
+bounds each degree by the sum over strata. Put $d=i-j$.
+
+\subsection*{Interpolation}
+If $2(j-t)\le l$, the shared jets agree because $h_0^2\mid D_*$. Exclude roots of $a_\nu$ from
+$h_\nu$. Chinese remaindering gives an affine bundle of rank $l-2(j-t)$, with regular particular
+solution by inversion modulo the coprime powers. The compact degree in \eqref{inc} therefore costs
+ordinary $b^d$ on the smooth configuration base. In particular $d\le A$, or $j\ge i/2+t$. Put
+$u=1/32$, $H=(1+u)/u=33$, $W=(1+4u)/(1-4u)=9/7$. The bound per stratum is
+\begin{equation}\label{interp}
+ \poly\, H^dW^{2A+t}(1+1/H)^{N_0-l}.
+\end{equation}
+Indeed first omit the exclusions involving $a_\nu$. With $h=h_1h_2$ use the graph $Ph+Qh'h_0=1$,
+$\deg P<A+t$, $\deg Q<A$. There are $c=2A+t$ auxiliary variables and equations, and a unique
+regular inverse on the coprime locus by monic division, even if $\deg h'$ drops. The case $A=0$ is
+immediate. On any affine subspace of the original parameters restrict by weak Lefschetz to
+dimension $D$ for ordinary degree $D$. The graph has bidegree at most $(2,1)$. Specialize its
+middle degree to a general system on $\PP^D\times\PP^c$. Very ampleness, affine weak Lefschetz and
+Artin vanishing leave at most one lower class. By adjunction and subtraction of the two infinity
+faces the bound is
+\[
+ 1+\left|[x^D z^c](1+x)^D(1+z)^c
+ \left(\frac{2x+z}{1+2x+z}\right)^c\right|.
+\]
+All general projective intersections with coordinate faces are transverse by Bertini, so the Euler
+calculation holds also for finite coefficients by lifting and smooth proper base change. Change
+signs and put $z=v/(1+v)$ in the residue. This leaves $(1+v)^{-1}$ and the $c$-th power of
+$(2x+(1+2x)v)/(1-2x-2xv)$. The latter has nonnegative coefficients. Bound the partial sum in $v$ at
+one and replace $(1-x)^D$ by $(1+x)^D$ at $x=u$. The cost is $H^DW^c$. Each of at most $N_0-l$
+excluded hyperplanes adds at most the degree $d-1$ bound on its section by Gysin. Induction on all
+affine subspaces gives \eqref{interp}.
+
+\subsection*{Beyond interpolation}
+Let $e_0=2(j-t)-l>0$. Now the marked polynomials determine at most one $w$. Project quasi-finitely
+to the Segre embedding of $\PP^a\times\PP^{b'}$ and apply \eqref{slice} $m_0=l-i$ times. The
+initial degree exceeds $l-j$ by $m_0$, so the last application still has excess one. We need
+$H_c^d$ and $A-m_0=d+e_0$. Discard impossible degrees, and write $f_\nu=(h_0h_\nu)^2g_\nu$, with
+prescribed leading coefficients. There are $r-2j$ quotient coefficients. In the affine space of
+coefficient pairs of dimension $r$, both this product locus and the $l$-plane $V_{\mathrm{sub}}$ of
+\eqref{family} lie in
+\[
+ W_{h_0}=\{(f_1,f_2):h_0^2\mid a_1f_2-a_2f_1+\sigma D_*\}.
+\]
+Indeed $h_0^2\mid D_*$ and the relation vanishes on the plane. Reduction of $a_1f_2$ is surjective
+on variations since $(a_1,h_0)=1$ and $n_2\ge2t$. Thus $W_{h_0}$ has dimension $r-2t$. Only
+$r-l-2t$ linear equations inside it are needed. Including the preceding B\'ezout graph, the
+auxiliary dimension and number of equations are exactly
+\[
+ c=r-2j+2A+t=r-3t,\qquad (r-l-2t)+(2A+t)=c+e_0.
+\]
+The $2t$ redundant equations must be removed before specialization. The degrees are at most
+$(2,2,1)$ besides $m_0$ cuts of degree $(1,1,0)$. Division recovers the quotients regularly and the
+plane has a linear inverse. Exclusions at roots of $a_\nu$ are automatic from divisibility. This
+presents the required reduced locus in expected dimension or gives the empty set.
+
+Put
+\[
+ T_0=79/100000,\quad V=91/5000,\quad
+ K_*=\frac{1+2T_0+2T_0/V}{1-2T_0-2T_0V},\quad A_*=2(1+T_0).
+\]
+We claim the bound
+\begin{equation}\label{beyond}
+ \poly\, A_*^A T_0^{-(A-m_0)}(1-T_0)^{-m_0}K_*^c(VK_*)^{e_0}.
+\end{equation}
+Specialize all equations to general ones. First cut the first two blocks by Segre hyperplanes, then
+multiply by $\A^c$ and cut by very ample sections. Since $A-m_0>d$, weak Lefschetz gives only the
+constant class below $d$. The same cutting order gives transverse or empty intersections on all
+infinity faces. With $P=x+y$, the Euler number is
+\[
+ [x^a y^{b'}z^c](1+x)^a(1+y)^{b'}(1+z)^c
+ \left(\frac P{1+P}\right)^{m_0}
+ \left(\frac{2P+z}{1+2P+z}\right)^{c+e_0}.
+\]
+After sign change and the same $z$ substitution, majorize the first two binomials by $(1+P)^A$. The
+last base becomes $(2P+(1+2P)v)/(1-2P-2Pv)$. Bound the $v^c$ coefficient including $(1+v)^{-1}$ by
+the positive part evaluated at $V$ times $V^{-c}$, and the $x^ay^{b'}$ coefficient by evaluation at
+$P=T_0$ times $2^AT_0^{-A}$. This gives \eqref{beyond}, absorbing one since $e_0\le A-m_0$ and
+$VK_*>T_0$.
+
+\section{Summing the geometric estimates}\label{costs}
+Freeze $s_0=\frac12\log q_0\le s$, $x_0=e^{-s_0}$. For $1/2<f\le1-1/p$ put
+$z=f\lambda/(2(1+\lambda-f\lambda))>x_0$ in the applications. We obtain five pairs $(C,B)$ such
+that
+\begin{equation}\label{rows}
+ \sum_i b^i(U,\LL)x_0^i\le\poly\sum_{\mathrm{rows}}\exp(CN_0-Bl).
+\end{equation}
+For bounded $l$ one can absorb polynomial losses. In particular if a degree is below three, use the
+graph of the inverse discriminant product, a hypersurface of degree $O(r+1)$ in dimension at most
+three, and the quadratic cover obtained by adjoining a square root. The fixed-dimensional
+polynomial bound follows from \cite[Theorem 1.1.2]{WZ}.
+
+For row G use \eqref{chern} from $\lfloor fl\rfloor$ on, evaluating the positive polynomial at $z$.
+This gives
+\[
+ C=\log(1+2z),\qquad B=f(s_0+\log z)-C.
+\]
+For $\kappa(l)\le i<\lfloor fl\rfloor$ apply \eqref{inc}. In the interpolation range the weighted
+factor in \eqref{interp} apart from the exclusions is
+\[
+ (x_0H)^i(W^2/H)^j W^{-3t}
+ \le(x_0\sqrt H W)^i(HW)^{-t}.
+\]
+Here $W^2<H$ and $j\ge i/2+t$. Since $x_0\sqrt H W<1$, summing the common positions by the binomial
+theorem gives row I,
+\[
+\begin{aligned}
+ C&=\log(1+1/H)+\tfrac12\log(1+1/(HW)),\\
+ B&=\log(1+1/H)+\tfrac12(s_0-\tfrac12\log H-\log W).
+\end{aligned}
+\]
+For the other range the factor per common position in \eqref{beyond} is
+$Y=T_0^2/(A_*^2K_*^3(VK_*)^2)$. Insert $r\le N_0+l$ and sum the choices. The remaining logarithm is
+affine in $(v,w)=(i/l,j/l)$ on $1/2\le w\le v\le f$. At the vertices $(1/2,1/2),(f,1/2),(f,f)$ we
+get rows N0, N1, N2 respectively,
+\[
+\begin{aligned}
+ C&=\log K_*+\tfrac12\log(1+Y),\\
+ B&=vs_0-w\log A_*+(v+w-1)\log T_0\\
+  &\quad +(1-v)\log(1-T_0)-\log K_*-(2w-1)\log(VK_*).
+\end{aligned}
+\]
+The remaining indices vanish by Lemma~\ref{vanish}.
+
+\subsection*{Coprimality}
+Insert $\sum_{E\mid(C,D)}\mu(E)$ in the double sign sum. For $e=\deg E\ge\eta n$ the absolute cost
+in one box is at most $q^{\max(L-\lceil\eta n\rceil,0)+o(n)}$ by the unit direction $Q$. For every
+$e<L$ put $w=w_E+Ew'$ in \eqref{box}. Both $C,Z$ are divisible by $E$. After division the pair
+$C_1,Z_1$ has $l=L-e$, directions $Q,\sigma B$, determinant $-\sigma D/E$ and degrees lowered by
+$e$. It satisfies \eqref{family}, since the directions are units at $E$ and were primitive before
+division. The sign product is $\mu(C_1)\mu(Z_1)\1_{(C_1Z_1,E)=1}$.
+
+Deleting the forbidden roots at these $e$ geometric positions multiplies each row of \eqref{rows}
+by at most
+\begin{equation}\label{deletion}
+ (1-2x_0\exp B)^{-e}.
+\end{equation}
+Indeed a position $\xi$ forbids at most two disjoint hyperplanes $w'(\xi)=c$. On each section write
+$w'=c+(T-\xi)w''$ and divide by $T-\xi$ in the nonempty set $J_\xi$ of forced polynomials. The new
+directions are $a_i(T-\xi)^{1-\1_{i\in J_\xi}}$. An undivided polynomial is a nonzero constant at
+$\xi$ and a divided one had unit direction there. Thus primitivity and mutual coprimality persist,
+the determinant changes by $(T-\xi)^{1-|J_\xi|}$ and the degree sum falls by at least one. The
+discriminant identity for a product changes the sheaf only by a square and a constant, with the
+residual root at $\xi$ still excluded. Gysin costs one degree on each branch. Repeating the same
+position $a$ times costs at most $(2x_0e^B)^a$. Sum the geometric series, or induct on dimension
+and then number of positions, using the polynomial factor only at the leaves. Dimension zero costs
+at most one. This proves \eqref{deletion} and preserves vanishing since
+$\kappa(l-1)+1\ge\kappa(l)$.
+
+By Pellet's formula (the Frobenius sign on the Vandermonde), duality and weights the normalized
+trace costs at most the weighted Betti sum with $q^{-i/2}$. The density $q^{-e}$ absorbs both
+\eqref{deletion} and $e^{Be}$ since $s_0-B>\log3$ below. There are $q^{o(n)}$ divisors, and $e\ge
+L$ costs one point each. Thus at the anchor the logarithmic saving per $n$ is at least
+\[
+ \min\{\lambda\log q_0,\ \min_{\mathrm{rows}}(B\lambda-C)\}-o(1).
+\]
+For larger fields keep the actual $q^{-e-i/2}$. Every surviving term has $e+i/2\ge L/4-O(1)$. Thus
+the extra saving per $n$ is at least $(\lambda/4-o(1))\log(q/q_0)$. The short and single-sign terms
+gain slopes $(1-\theta)/2$ and $(\theta-\beta)/2$, respectively. All three exceed the target
+exponents below. This last step is needed for a uniform exponent as $q$ increases.
+
+\section{Derivative fibers and numerical certificates}\label{intervals}
+\begin{proof}[Proof of Proposition~\ref{pellet}]
+Truncate the last inclusion-exclusion at $e<\eta n$ with $0<\eta<\lambda$ sufficiently small, using
+the preceding absolute bound for the tail. In the divided family put $t=\lceil l/p\rceil$ and write
+$w=r_0+v^p$, $v\in V_t$, one representative per derivative. The polynomials
+\[
+ D_i=a_if_i'-a_i'f_i=a_i^2r_0'+a_ib_i'-a_i'b_i
+\]
+are fixed. If either vanishes then $f_i\mid f_i'$ by primitivity and the sign vanishes. Otherwise
+use $\Res(f_i,D_i)=\Res(f_i,a_i)\Res(f_i,f_i')$ with fixed nonzero first factor on the right.
+Exchanging arguments, taking residue norms and using invariance under $p$-th powers gives, up to
+constant sign, local factors
+\[
+ \chi_P(v+c_{i,P})^{v_P(D_i)},\qquad
+ c_{i,P}^p=r_0+b_i/a_i\bmod P,\qquad P\mid D_i,\ P\nmid a_i .
+\]
+Here $\chi_P$ is quadratic on the residue field, extended by zero. Primes of $a_i$ contribute
+constants. Keep every deleted value, even with even combined exponent, and at most two more per
+prime of $E$. The total geometric number $M_0$ of punctures satisfies
+\[
+ M_0\le(k+j-e-1)+(m-j+n-k-e-1)+2e\le2n.
+\]
+
+For the local functions $u_P$ and their complete means $\bar u_P$, the comparison in \cite[Lemma
+3]{Licht} takes the form
+\[
+ \left|q^{-t}\sum_{v\in V_t}\prod_Pu_P(v)-\prod_P\bar u_P\right|
+ \le2\sum_{i\ge t-1}\binom{M_0}i q^{-i/2}.
+\]
+Indeed compare the product of punctured lines indexed by geometric points, descended by conjugacy,
+with the evaluation complement in $\A^t$. For at most $t$ points interpolation gives equality.
+Otherwise modulo two the cohomology of the complement is generated by the Kummer classes of the
+defining linear forms. Delete one hyperplane at a time, lifting the generators on its section by
+restriction and taking residues of their products with the new class. Classes at the same point
+have zero product since they come from one curve. For $i<t$ every choice of $i$ distinct points
+gives a transverse intersection contained in no further hyperplane, by interpolation at $i+1$
+points. Successive residues there separate all products. Thus restriction is an isomorphism below
+$t$ and both dimensions are bounded by $\binom{M_0}i$. The relative complex for the quadratic
+lattice reduced modulo two is acyclic below $t-1$. The multiplication-by-two sequence and finite
+generation give the same rational comparison there, and reduction bounds each dimension. Duality
+expresses normalized traces by inverse ordinary Frobenius eigenvalues, of modulus at most
+$q^{-i/2}$, proving the inequality.
+
+Put $A=\prod_{P\nmid QD,\ v_P(D_1)\ {\mathrm{odd}}}P$. At such primes any second puncture from the other
+form is distinct by the determinant and there is no $E$ exclusion. A single character sums to zero,
+deleting a point changes the sum by at most one, and two distinct linear factors give sum $-1$ by a
+fractional linear change. Hence the complete product costs at most $q^{-\deg A}$. Write
+$D_1=cAGY^2$ with $G\mid\rad(QD)$, $Y$ monic. For fixed $c,A,G$ the residue of $D_1$ modulo $Q^2$
+is fixed. Relative to one solution $Y_0$, for $P^a\Vert Q$ we get $P^{2a-1}\mid(Y-Y_0)(Y+Y_0)$,
+hence $Y\equiv\pm Y_0\bmod P^a$. Since $\deg D_1\le2k+l$, there are at most
+$2^{\omega(Q)}q^{l/2+O(1)}$ choices. Each determines $r_0'$. The $q^\nu$ candidates of degree $\nu$
+for $A$ cancel its weight. Restoring the fiber size costs $q^{l/2+t+o(n)}$, saving
+$l(1/2-1/p)-o(n)$ in the exponent.
+
+Choose $\eta$ so that $s>\HH(2p/(\lambda-\eta),1)$. With $M_0$ replaced by $2n$ the binomial tail
+has successive ratio at most $(2n/(t-1)-1)/\sqrt q<1$ bounded away from one for large $n$. Its
+first term is exponentially small by the same inequality and monotonicity of $\HH(\rho,1)$ in
+$\rho>1$. Together with Section~\ref{split} and \eqref{muprice} this proves the claim. Finally
+$\HH(2p/\lambda,1)>\log(2p)$.
+\end{proof}
+
+\subsection*{Thresholds and proof of Theorem I}
+For $d_0=0$ (positive saving) or $1/24$ define the margins
+\[
+\begin{aligned}
+ S&=(1-\theta-2d_0)s_0-P(\theta),\\
+ M_1&=(\theta-\beta-2d_0)s_0-M(\theta,\beta),\\
+ R_{C,B}&=B\lambda-C-2d_0s_0,\qquad
+ P_A=(\lambda/p)s_0-\HH(2,\lambda/p).
+\end{aligned}
+\]
+The first two rows below use $d_0=0$. The interval columns give the lower endpoint of an open
+bracket of width $10^{-4}$ for the critical real field size with the indicated fixed slicing
+parameters. All decimals specifying inputs are rational.
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+$f$&Lower endpoint&$q_0$&$\theta$&$\beta$&Limiting row\\
+\midrule
+$389/500$&1507.6859&1508&.643189&.559095&N1\\
+$2/3$&1757.4800&1758&.651310&.572050&G\\
+$3/4$&249803.4151&249804&.712488780&.549236084&I\\
+$2/3$&372898.7930&372899&.719701953&.559604323&G\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$q_0$&$10^9 S$&$10^9 M_1$&$10^9 R_{\mathrm{G}}$&
+$10^9 R_{\mathrm{I}}$&$R_{\mathrm{N0}}$&$10^6 R_{\mathrm{N1}}$&$10^6 R_{\mathrm{N2}}$\\
+\midrule
+1508&9544&3634&203962&132403568&.1959&25&172\\
+1758&8102&3460&40700&159088123&.2339&107080&107178\\
+249804&32&31&20506336&242&.0953&34636&34807\\
+372899&12&14&68&48856558&.1536&119775&119897\\
+\bottomrule
+\end{tabular}
+\end{center}
+Entries in the second table are strict lower bounds. Each row has $B>0$, $s_0-B>\log3$, $z>x_0$ and
+the three extension slopes exceed the required $\delta$. In the first two cases every unscaled
+margin exceeds $10^{-7}\log q_0$. The tails of the Euler product and the restored powers have
+larger savings. Thus all subexponential losses are absorbed for large $n$, and enlarging the
+constant covers the finitely many smaller degrees. This proves Theorem~\ref{odd}.
+
+For the derivative method replace the five geometric rows by $P_A$ and take $d_0=0$. The same
+bracket convention applies. The last columns give the first powers under Proposition~\ref{pellet}
+alone and after including Theorem~\ref{odd}.
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$p$&Lower endpoint&$q_0$&$\theta$&$\beta$&Derivative&Combined\\
+\midrule
+3&2993.0205&2994&.6775032919&.6133995285&6561&2187\\
+5&5534.3893&5535&.7042325886&.6545958000&15625&3125\\
+7&8682.5885&8683&.7217192093&.6808110215&16807&2401\\
+11&16693.1980&16694&.7443536089&.7136810425&161051&14641\\
+13&21520.0674&21521&.7523618462&.7249888684&28561&2197\\
+17&32755.1794&32756&.7647417102&.7421107237&83521&4913\\
+19&39145.0492&39146&.7696903524&.7488282874&130321&6859\\
+23&53433.1243&53434&.7779281139&.7598452171&279841&12167\\
+29&78552.1289&78553&.7874693637&.7723414765&707281&24389\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $S>3.6\cdot10^{-9}$, $M_1>2\cdot10^{-9}$ and $P_A>1.27\cdot10^{-7}$. Already $S>0$ at
+$\theta>1/2$ requires $q>729/4$ by taking the endpoint. This excludes $3,5,7,9,27,49,81,125$ from
+that budget. The combined integer cutoffs exceed $243,729$ by $1515,1029$, respectively. These
+limitations concern the estimates.
+
+To reproduce the brackets, first maximize $\theta$ at $S=0$ and then $\beta$ at $M_1=0$. Indeed
+$P(\theta)/(1-\theta)$ is increasing by writing it as
+$\theta\log2/(1-\theta)+\HH((1+\theta)/(1-\theta),1)$. Subtracting $2d_0$ in the denominator
+strengthens monotonicity. For $y=\theta-\beta$, $M_1/y$ increases with $y$, and at its zero
+$\partial_\theta M_1=s_0-\log(2\theta/y)>0$ with $\beta$ fixed. Thus both limiting cuts increase
+with $q_0$. Rows I and N improve with $\lambda$ when $B>0$, otherwise they fail. Optimizing G gives
+\[
+ (f\lambda-2d_0)s_0-f\lambda\log2-\HH(1+\lambda,f\lambda),
+\]
+convex in $\lambda$ and nonpositive at zero, hence increasing once positive. The same argument
+applies to $P_A$. Feasible cuts persist as $q_0$ grows by the positive slopes of the margins (the
+unweighted costs are nonnegative). At either endpoint bisect $S$ on $[.5,.8]$ and $M_1$ on
+$[.5,\theta]$ for 61 steps each, using the upper root enclosures at the lower endpoint and lower
+enclosures at the upper. The indicated row fails in the former test and all pass in the latter,
+with $P_A$ the failing row in the derivative table. For exact arithmetic reduce logarithms by
+powers of two to $1\le x\le2$. For $v=(x-1)/(x+1)$ use $2\sum_{j=0}^{49}v^{2j+1}/(2j+1)$ with upper
+error $2v^{101}/(101(1-v^2))$. All other operations can be rational. These tests optimize the cuts
+for the given bounds.
+
+\subsection*{Comparison with general bilinear systems}
+For a smooth pure $d$-fold in $\A^d\times\A^c$ given by $c$ equations of bidegree at most $(1,1)$
+the general middle estimate is $1+|\chi_c^{\mathrm{gen}}|$. As in \cite[Lemma 2.2]{Tong}, adjunction and
+$x=-u/(1+u),y=-v/(1+v)$ give
+\[
+\begin{gathered}
+ \left|[x^dy^c](1+x)^d(1+y)^c
+ \left(\frac{x+y}{1+x+y}\right)^c\right|\\
+ =\left|[u^dv^c]\frac{((u+v+2uv)/(1-uv))^c}{(1+u)(1+v)}\right|.
+\end{gathered}
+\]
+Bound the positive series at $0<u,v\le1$, $uv<1$. Minimizing $(u+v+2uv)/(v(1-uv))$ gives
+$v=1/(1+2u)$ and value $(1+2u)^2$. Thus $b^d\le1+u^{-d}(1+2u)^{2c}$. For $\rho=c/d\ge3/4$ take
+$u=1/(4\rho-2)$, giving base $2(2\rho-1)(2\rho/(2\rho-1))^{2\rho}\sim4e\rho$. Otherwise use $u=1$.
+Separate auxiliary blocks multiply these formal factors, but their line bundles need not be very
+ample on the whole product.
+
+For $b^i$ cut the full ambient space $d-i$ times and change the last power from $c$ to $c+d-i$
+before substitution. The resulting bound is $1+u^{-d}(1+2u)^{2c+d-i}$, since the extra base
+evaluates to $1+2u$. For a quasi-finite graph cut only the first block, giving
+$1+u^{-i}(1+2u)^{2c}$. Summation bounds total Betti numbers and absolute Euler numbers. If
+equations are dependent, cover the complement by the $c$ principal opens. Every intersection is a
+smooth graph $z\prod F_i=1$ of degree at most $2c+1$. With $M=d+c$ and $D=2c+1$ a bound for the
+closed locus by Mayer--Vietoris is
+\[
+ 1+(2^c-1)\sum_{i=0}^M
+ \left(1+\left|[x^{i+1}](1+x)^{i+1}Dx/(1+Dx)\right|\right)
+\]
+by affine flag slicing and general hypersurface specialization.
+
+For a quadratic sheaf in odd characteristic the free involution has zero alternating trace by
+\cite{DL}, so the Euler number equals the constant one on every section $Y_i$ of a general flag. If
+ordinary cohomology vanishes below $\kappa$ on $Y_d$, weak Lefschetz gives the same on $Y_i$ for
+$i\ge\kappa$. Hence $a_i=b^i(Y_i,\LL)\le|\chi_c(Y_i)|+\sum_{\kappa\le j<i}a_j$. Iteration gives
+coefficients $2^{i-j-1}$ for earlier terms, whence for $q>4$
+\[
+ \sum_{i\ge\kappa} b^i(Y_d,\LL)q^{-i/2}
+ \le(1+1/(\sqrt q-2))\sum_{i=\kappa}^d|\chi_c(Y_i)|q^{-i/2}.
+\]
+The ordered-root computation avoids this recurrence and the auxiliary dimension of the general
+inverse graph.
+
+\section{Part II. Berlekamp signs on square fibers}
+In characteristic two write $f=f_*+Ms^2$, $(f_*,M)=1$, with fixed leading term and positive degree.
+Subscripts denote Hasse derivatives. Set $P=fM^3$, $P_*=f_*M^3$ and $(Mf)'=Q_T(T)^2=Q_U(T^2)$. Thus
+the roots in the $U$ coordinate are squares of the roots in the $T$ coordinate. If the variable
+length before taking squares is $d$, write $s=A(T^2)+TB(T^2)$ of length $t=\lceil d/2\rceil$, with
+block lengths $\lceil t/2\rceil,\lfloor t/2\rfloor$. Coefficient comparison gives
+\[
+\begin{aligned}
+ P&=P_*+M^4s^2,&P_1&=M^2Q_T^2,\\
+ P_2&=P_{*,2}+M^4(s')^2,&P_3&=P_{*,3},\\
+ P_4&=P_{*,4}+M^4s_2^2+(M')^4s^2 .
+\end{aligned}
+\]
+If $Q_T=0$, $f\mid f'$ so the sign vanishes. Otherwise the squarefree condition is $(f,Q_T)=1$.
+
+Put $\psi(x)=(-1)^{\Tr_{q/2}x}$ and $\wp(x)=x^2+x$. For distinct roots $x_i$ of $f$, applying $\wp$
+to $\sum_{i<j}x_i/(x_i+x_j)$ gives $\sum_{i<j}x_ix_j/(x_i+x_j)^2$. Adjacent exchange adds one to
+the former. Thus $\mu(f)$ equals $(-1)^{\deg f}$ times $\psi$ of the latter sum. Following
+\cite[Section 4.4]{Conn} consider
+\[
+ R=\frac{T^3(P_2^3+P_1P_2P_3+P_1^2P_4)}{PP_1^2}.
+\]
+The sum of finite residues is $[T^{-1}]R$. At a root $x$ of $f$ write $V=P/(T-x)$. The residue is
+$x^3p_3(V,x)$ where
+\[
+ p_3(V,x)=\sum_{V(y)=0}(x+y)^{-3}
+ =(V_1/V)^3+V_1V_2/V^2+V_3/V
+\]
+at $x$, by Newton identities with multiplicity. At a simple root of $M$ put $P=z^3V$, $z=T-x$,
+$V=\sum v_i z^i$. The numerator inside parentheses modulo $z^7$ is $v_0^2(v_1z^4+v_3z^6)$ and
+$PP_1^2/z^7\equiv v_0^2V\bmod z^3$. This gives residue $x^3p_3(V,x)+\wp(xv_1/v_0)$. Pairing uses
+$(x^3+y^3)/(x+y)^3=1+xy/(x+y)^2$. Between disjoint stable root sets the fractional part has trace
+zero since it is $\wp(x/(x+y))$. At odd multiplicity at least three in $M$ the missing reverse
+terms $y^3p_3(f,y)$ are fixed by $f\bmod(T-y)^4$. All terms involving only $M$ are fixed.
+
+At a simple root $\tau$ of $Q_T$ away from $M$ put $\beta=\tau^2$, $b=P(\tau)$, $h=P_2(\tau)$,
+$j=P_3(\tau)\ne0$. If $b=0$ use zero extension. Otherwise modulo $z^4$, $z=T-\tau$, we have
+$P=b+hz^2+jz^3$, $P_2=h+jz$, $P_3=j$ and $(P_1/z^2)^2=j^2$. The residue is $h^3/(j^2b)+\wp(\tau
+h^2/(jb))$. Write $u^2=f_*(\tau)/M(\tau)$ and $v^2=P_{*,2}(\tau)/M(\tau)^4$. Taking a square root
+inside the absolute trace leaves the phase
+\begin{equation}\label{residue}
+ \frac{M(\tau)^4}{P_{*,3}(\tau)}
+ \frac{(B(\beta)+v)^3}{A(\beta)+\tau B(\beta)+u}.
+\end{equation}
+All trace simplifications are on complete conjugacy orbits. Thus after fixing the remaining
+residues and infinity the sign is a fixed sign times $\psi$ of the sum of \eqref{residue}.
+
+\subsection*{Freezing repeated roots}
+Let $J_T$ contain all nonsimple prime powers of $Q_T$ in full and its simple factors on $M$. At
+such a place write $e=\nu M$, $b=\nu Q_T^2=2l$. Either $e=0$ or $e\ge2$ by primitivity. A nonunit
+$f$ there makes the corresponding frozen class zero. If $J_T^2\mid\Delta s$, then $\nu(\Delta
+s),\nu((\Delta s)')\ge b$ since $b$ is even. For unit $f$ the product rule gives
+\[
+\begin{aligned}
+ \nu P&=3e,\quad \nu P_1=2e+b,\quad \nu P_2\ge2e,\\
+ \nu P_i&\ge\max(0,3e-i)\quad(i=3,4),\\
+ \nu\Delta P,\ \nu\Delta P_2&\ge4e+2b,\qquad
+ \Delta P_1=\Delta P_3=0,\\
+ \nu\Delta P_4&\ge4e+2b-4,\qquad \nu\Delta(1/P)\ge2b-2e .
+\end{aligned}
+\]
+Here $P_2=M^2(Mf_2+M_2f)+MM'(Mf)'$. For $K=P_2^3+P_1P_2P_3$, $\nu K\ge6e$ and $\nu\Delta K\ge8e+2b$
+since $P_2^2,P_1P_3$ have order at least $4e$. The two changes in $K/(PP_1^2)$ have orders at least
+$e,0$, and those in $P_4/P$ at least $e+2b-4\ge0$. This fixes all bad residues and reverse terms.
+The cost is $2\deg J_T$ in $s$ or $\deg J_T$ in the fourth-power variable $w$ of $w(T^2)^2$.
+
+This precision is necessary in general. Over $\F_2$ take $l\ge2$, $M=1$, $Q_T=T^l(T^{2l}+T+1)$,
+$f_*=1+T^2+TQ_T^2$ and $s=0,T^{2l-1}$. Both are legal at length $6l+1$. Here $J_T=T^l$, $\Delta
+P=T^{4l-2}$, $\Delta P_2=T^{4l-4}$ and $P_{*,2}(0)=1$. Since $P_1^2$ starts at $T^{4l}$, $T^3\Delta
+K/(PP_1^2)$ has residue one. Neither the inverse change nor $P_4/P$ contributes. For $l=2$ the
+irreducible $T^4+T+1$ divides neither $1+T^2$ nor $1+T^2+T^6$, so both signs are nonzero.
+
+At infinity let $p_0=\deg P$, $\deg P_1=p_0-1-g$. The coefficient of $T^{-1}$ in $T^3P_4/P$ is
+$\binom{p_0}4$. The other numerator has degree at most $3p_0-3$ and the denominator degree
+$3p_0-2-2g$. If $\deg\Delta P\le p_0-1-2g$, $\deg\Delta P_2$ drops two further degrees, so the
+difference starts at most at $T^{-2}$. Fixing $g+O(1)$ top square parameters, or $\lceil
+g/2\rceil+O(1)$ fourth-power parameters, suffices.
+
+\section{Quadratic fibers and their boundary}
+Write $\LL_\psi$ for the Artin--Schreier sheaf. For a term $Y^3/X$ on a line with nonconstant
+denominator the polynomial part at infinity has degree at most two and $at^2+bt$ reduces
+geometrically to $(\sqrt a+b)t$. For constant denominator the Swan conductor can be three. At the
+generic projective boundary the expression is $\bar Y^3/(z^2\bar X)$, whose leading coefficient
+need not be a square in the boundary function field, as its valuation at $\bar X=0$ shows. At
+$X=Y=0$ blowing up gives $X^2v^3$ and $Y^2/u$ in the two charts. Zero extension still removes the
+full inverse image of $X=0$.
+
+For one independent pair $(X,Y)$, $X\ne0$, set $X=t^3$, $Y=ty$. With $\overline{\Q}_3$ coefficients
+the cover has zero invariant cohomology for $\LL_\psi(y^3)$ on the product. Indeed the deck action
+on $H_c^*(\G_m)$ is trivial and the invariant part on the line is the cohomology of $\LL_\psi(y)$,
+zero by the translation cover. With $\F_3$ coefficients the projection to $X$ has only $R^1_!$, of
+rank two by Grothendieck--Ogg--Shafarevich (GOS), since the cubic has Swan three. Monodromy factors
+through the cyclic group of order three, so the coinvariants are nonzero. Thus $H_c^3\ne0$. For $D$
+distinct evaluations in \eqref{residue} with both block lengths $D$, the two Vandermonde changes
+give independent pairs. K\"unneth gives $H_c^{3D}\ne0$ over $\F_3$.
+
+There is also a rational-coefficient example with distinct parallel denominators,
+$Y^3(1/X+1/(X+1))$, and $2D-2$ free coordinates. Over $\F_4$ its core sum is eight since $X(X+1)=1$
+on the open and $\Tr_{4/2}1=0$. More precisely projection to $X$ has just $R^1_!$ as above. It has
+no geometric coinvariants since $1/(X(X+1))$ has simple poles, so the cube-root cover is connected
+and both nontrivial cubic characters occur (the invariant part vanishes as above). Thus the core
+contributes in degree two by affine vanishing and Leray, giving $H_c^{4D-2}\ne0$. Both examples
+exceed $2D+1$ for $D\ge2$. Coincident denominators require combining the numerators first. A sum
+$\sum c_j(B+v_j)^3$ vanishes precisely when $\sum c_jv_j^i=0$ for $0\le i\le3$, and the puncture
+remains.
+
+\begin{lemma}\label{quad}
+On the complement of $K$ affine denominators in $\A^d$ take a sum of fractions with numerators of
+degree at most three and a polynomial of degree at most two. Count nonzero constant denominators as
+entries. For $\overline{\Q}_3$ or $\F_3$ coefficients the total compact Betti number of its
+exponential sheaf is at most
+\[
+ B_{\mathrm{quad}}(d,K)=\sum_{i=0}^d\left\{
+ [u^i]\frac1{1-u}\left(\frac{1-u^2}{1-2u}\right)^K
+ +4\sum_{j=0}^i\binom Kj\right\}.
+\]
+If $K/d\to\rho>0$, the $d$-th root of this bound tends to
+\[
+ E_{\mathrm{quad}}(\rho)=\inf_{0<u<1/2}u^{-1}
+ \left(\frac{1-u^2}{1-2u}\right)^\rho .
+\]
+\end{lemma}
+\begin{proof}
+Dual weak Lefschetz bounds $b_c^{2d-i}$ by middle cohomology on an $i$-plane. Deform to general
+denominators, cubics and quadratic part using the smooth affine total complement and middle
+comparison. For the resulting phase $f$ on $U$ let $Y$ be a general level. We first prove
+\begin{equation}\label{gos}
+ b_c(U,\LL_\psi(f))\le b_c(U)+b_c(Y).
+\end{equation}
+For a constructible sheaf on the affine line of generic rank $r$ use primes for twisting by
+$\LL_\psi(t)$. The two $h_c^0$ agree by the punctual subobject. The twisted generic representation
+has maximal trivial quotient of dimension $w=h_c^{\prime 2}$. Untwisting this quotient adds Swan
+$w$ at infinity, whereas on the kernel the change is at most $r-w$ by the break decomposition.
+Hence $\Sw'-\Sw\le r-2w$. Finite conductors are unchanged. GOS gives
+$h_c^{\prime1}+h_c^{\prime2}+h_c^2\le h_c^1+r$. Apply to $R^jf_!$ and sum. In untwisted Leray the
+only possible differential goes from column zero to two and costs at most twice the dimension of
+column two. This is paid by the displayed inequality, and the ranks sum to $b_c(Y)$. This proves
+\eqref{gos}.
+
+The linear system contains the coordinates and the reciprocal denominators, giving a closed affine
+embedding. Weak Lefschetz and Artin give $b_c(Y)\le|\chi_c(U\setminus Y)|+3b_c(U)$ by bounding the
+lower cohomology by that of $U$ and subtracting Euler numbers. Deletion gives $b_c(U)\le\sum_{j\le
+i}\binom Kj$. We compute the remaining Euler number for $i>0$.
+
+On $\PP^i$ with hyperplane class $H$ write the equation as $Q_2+\sum C_{3,j}/L_j=0$, a meromorphic
+section of $\OO(2)$. Keep infinity and all polar hyperplanes as boundary. Principalize
+$\OO+\sum\OO(L_j)=\OO(B)$ successively, starting with $B=0$. For a new hyperplane $L$ blow up its
+intersections with the old components of $B$, deepest original strata first. In coordinates
+$b=\prod x_i$, $l=0$ for the new plane, blowing up $(x_1,l)$ principalizes $(b,l)$ on one chart and
+leaves $(\prod_{i>1}x_i,l/x_1)$ after cancellation on the other. Thus the transformed ideal is
+$\OO(-E)$ and $B_{\mathrm{new}}=B+H-E$ with old classes pulled back. At each center only one old
+component and the new plane meet generically, so the new polar divisor remains reduced with simple
+normal crossings.
+
+For transversality, the charts order the vanishing of the original linear forms. In fan coordinates
+an old ray is the indicator of a support, and subdivision adds the new coordinate to that support.
+Processing the old supports from largest to smallest subdivides each chain into chains with the new
+index inserted at each possible level. Thus locally the original forms are units times nested
+coordinate products. On each stratum the surviving terms after clearing poles correspond to tied
+maximal orders. Ratios of their coordinates are independent torus coordinates over the original
+stratum, since the differences $e_j-e_{j_0}$ generate a saturated direct summand of the character
+lattice annihilating the cone. If some surviving coefficient is nonzero at a zero, at least two are
+nonzero and a torus derivative is nonzero. If all vanish, the general cubics have independent
+differentials on the original stratum or no common zero, by surjectivity on first jets. The same
+holds on infinity. Away from poles the quadratic system separates first jets. This proves
+transversality in characteristic two, and the new level divisor has class $2H+B$.
+
+By adjunction and inclusion-exclusion over the boundary $\partial X$ on this compactification,
+\[
+ \chi_c(U\setminus Y)=\int_X\frac{c(T_X(-\log\partial X))}{1+2H+B}.
+\]
+Logarithmic differentials pull back under boundary blowups by unimodular changes of $d\log$
+coordinates. Adding the plane divides the old logarithmic class by $1+H$. For $z=1+2H+B+H$ the
+principalization map satisfies
+\[
+ \pi_*\frac1{z-E}=\frac1z-\frac{HB}{z(z-H)(z-B)}
+ =\frac{1+2H}{(1+2H+B)(1+3H)} .
+\]
+Indeed it factors through the blowup of the complete intersection $B\cap L$. The projective bundle
+formula for its normal bundle $\OO(B)\oplus\OO(H)$ gives $\pi_*E=0$ and
+$\pi_*E^k=-HB\sum_{j=0}^{k-2}H^jB^{k-2-j}$ for $k\ge2$, also for reducible $B$ by the Segre formula
+\cite{Fulton}. Beginning with infinity alone we obtain
+\[
+ [H^i]\frac{(1+H)^i}{1+2H}
+ \left(\frac{1+2H}{(1+H)(1+3H)}\right)^K
+ =(-1)^i[u^i]\frac{F(u)^K}{1-u},
+\]
+where $F(u)=(1-u^2)/(1-2u)$, by $H=-u/(1+u)$. All final coefficients are nonnegative. This proves
+the bound, with $i=0$ immediate.
+
+Since $1+u\le F(u)$, positive evaluation gives the upper exponential rate. Choose $u$ by
+$KuF'(u)/F(u)=d$. The logarithmic derivative of the left side is $K$ times the variance of the law
+$\Pr(J=j)=[x^j]F(x)u^j/F(u)$. Its mean increases from zero to infinity, so $u$ converges to the
+interior minimizer. The probability that $K$ copies sum to $d$ is asymptotic to $(2\pi
+K\operatorname{Var}J)^{-1/2}$ by Fourier inversion. Indeed the centered characteristic function is
+$1-\operatorname{Var}(J)t^2/2+O(|t|^3)$ uniformly, bounded by $e^{-ct^2}$ near zero and away from
+one in modulus elsewhere on $[-\pi,\pi]$ by the masses at zero and one. Rescale by $\sqrt K$ and
+apply dominated convergence. This gives the matching lower rate for the bound. As $\rho\to\infty$
+it is $2e\rho(1+O(1/\rho))$ by $u\sim1/(2\rho)$.
+\end{proof}
+
+\subsection*{A two-pole calculation over the field of four elements}
+Let $\omega^2+\omega+1=0$, $x=A+B$, $y=A+\omega B+1$ and $g=B^3/x+\omega^{-1}(B+1)^3/y$ on
+$xy\ne0$. We prove that $\LL_\psi(g)$ over $\overline{\Q}_3$ has only $H_c^2$, pure of weight two
+and dimension five. We use Katz's rank-two Kloosterman sheaf \cite[Chapters 7 and 11]{GKM}, with
+negative Kloosterman trace, geometric group $\SL_2$, tame at zero and both slopes $1/2$ at
+infinity.
+
+First project to $t=y/x$. Then $B=b_0+Dx$, $b_0=\omega$, $D=(1+t)/(1+\omega)$ and
+$g=Cx^2+Lx+R+T'/x$, where
+\[
+\begin{gathered}
+ C=D^3(1+\omega^{-1}/t),\quad L=D^2(b_0+\omega^{-1}(b_0+1)/t),\\
+ T'=b_0^3+\omega^{-1}(b_0+1)^3/t .
+\end{gathered}
+\]
+Here $R$ depends only on $t$. After purely inseparable base change replace $Cx^2$ by $\sqrt C x$.
+The function $(L+\sqrt C)T'$ is nonconstant since $C$ has a simple pole at zero. Generically the
+only direct image is $R^1_!$, the Kloosterman pullback by this function twisted by $\LL_\psi(R)$. A
+nonconstant curve map induces finite-index image after shrinking and removing the inseparable part.
+The connected group remains $\SL_2$, so there is no trivial quotient. Thus $H_c^2$ of this direct
+image vanishes, and $R^2_!$ is punctual. Leray and affine vanishing give the concentration.
+
+Next project to $B$. Put $h=(1+\omega)B+1$, $a=B^3$, $b=\omega^{-1}(B+1)^3$. Away from $0,1,b_0$
+the substitution $v=x/(x+h)$ gives $\G_m-\{1\}$ and $g=(a+b)/h+(a/h)/v+(b/h)v$. Restoring $v=1$
+identifies the first direct image up to a constant line with $\mathcal
+K=\LL_\psi((a+b)/h)\otimes\mathrm{Kl}_2(ab/h^2)$. The exceptional Euler numbers are $-2,-2,-1$ by
+GOS, since the first two fibers have one pole and a deleted point and the last one merged pole with
+$a+b\ne0$. Thus
+\[
+ h_c^2=3\cdot2-2-2-1+\Sw_{b_0}\mathcal K+\Sw_\infty\mathcal K .
+\]
+At these two poles $p'=ab/h^2$ has orders $e=2,4$ respectively, and $1/p'=cs^e(1+c's+\cdots)$ in a
+local parameter with $cc'\ne0$ by expansion of $(B(B+1))^3$. The local different exponent is $e$.
+For the original local representation $V$ put $W=\operatorname{Ind}1$. Artin conductor induction
+\cite{Serre} gives $\Sw W=1$ and $\Sw(V|_{\mathrm{upstairs}})=\Sw(V\otimes W)-2$. Wild inertia is
+transitive as its number of orbits divides $e$ and is odd. The nonconstant part of $W$ has just one
+break $1/(e-1)$ by integrality of each break summand's Swan conductor. Tensoring unequal breaks
+takes the larger, giving upstairs Swan $1,2$ respectively. Trivial geometric determinant forces
+equal slopes in rank two, hence both at most one. The scalar twist has a simple pole at $b_0$ and
+polynomial part of degree at most two at infinity, hence reduced Swan at most one. This proves
+$h_c^2\le5$.
+
+For each extension use its absolute trace and set $K(z)=\sum_{u\ne0}\psi(1/u+zu)$. Direct summation
+gives
+\[
+ -1+\sum_{B\ne b_0}\left(\psi((a+b)/h)K(ab/h^2)-1\right)
+ \quad\text{with }K(0)=-1 .
+\]
+For extension degrees one through six the values are $-1,17,71,-223,-3721,4145$. They can be
+reproduced by looping over binary polynomial residues modulo the polynomials with bit codes
+$7,19,67,285,1033,4179$, respectively, taking either root of $\omega^2+\omega+1$ and using $\Tr
+x=\sum_{j<2s}x^{2^j}$ at degree $s$ over $\F_4$. Newton's recurrence gives the full determinant
+\[
+ 1+z-8z^2-32z^3+64z^4+1024z^5
+ =(x+1)(4x^4-3x^3+x^2-3x+4)/4,\quad x=4z .
+\]
+The quartic gives $x+x^{-1}=7/4,-1$. Hence all roots have $|z|=1/4$, proving the claim.
+
+\section{Fourth powers and the two divisor cutoffs}\label{fourth}
+For $x>1$ put $\cC(x)=x^x/(x-1)^{x-1}$, $E(x)=2\cC(x)$. We record the geometric input of
+\cite[Section 5]{Conn}.
+\begin{lemma}\label{quart}
+In $\A^d$ group $K$ affine hyperplanes by proportional normals. Assume any at most $d$ distinct
+directions are independent. On the complement sum the additive character of a sum of constant
+multiples of reciprocal equations, with data stable under Frobenius. Combine equal poles but retain
+deleted zero terms. If at least $d-1$ directions have a nonzero pole, then for $\rho\ge\max(2,K/d)$
+\[
+ |S|\le q^{(d+1)/2}\sum_{j=0}^d2^j\binom Kj
+ \le(d+1)q^{(d+1)/2}E(\rho)^d .
+\]
+\end{lemma}
+\begin{proof}
+Induct simultaneously on the upper degree $d+1$ and the improved degree $d$ when no $d+1$
+directions meet at a point and at least $d$ are active. On a line the improved case follows from
+nontrivial simple-pole inertia. For the ordinary case project by a general linear form.
+Restrictions retain independence in dimension $d-1$ and distinct directions there when $d-1\ge2$.
+On a general fiber there are no collisions of $d$ directions since their intersections are finite.
+For $d=2$ the restricted points are distinct generically. Thus the top possible fiber row in degree
+$d$ is punctual and Leray gives the bound $d+1$.
+
+In the improved case project along an active equation, removing its whole parallel class
+temporarily. At one true pole value $t_0$ the remaining family is locally acyclic there including
+infinity. At a finite point the other incident equations are independent on the fiber and
+translation fixes them. At infinity the terms are multiples of $z/(b_j\cdot y+(a_jt+u_j)z)$. At
+most $d-2$ distinct directions pass through the point and their fiber normals are independent, so
+$y\mapsto y+v(t-t_0)z$ fixes them simultaneously by solving $b_j\cdot v=-a_j$. Other terms are
+regular. Thus extension by zero is locally a product up to lisse twist. Proper nearby cycles give
+trivial inertia before restoring the class. The generic fiber has at least $d-1$ active directions
+in general position, so its only degree is $d-1$. Twisting back kills the base $H_c^2$ of this row
+by nontrivial inertia. Higher punctual rows contribute at most in degree $d$ by the ordinary fiber
+bound. Lower degrees vanish by affineness.
+
+For total Betti numbers delete a plane and then twist by its reciprocal. Localization costs one
+lower-dimensional section and \eqref{gos} on the reciprocal coordinate costs another general
+parallel section (extend the base sheaves by zero at zero). With no activity assumption the
+recurrence is therefore $B(d,K)\le B(d,K-1)+2B(d-1,K-1)$, with initial bound one. Weights give the
+first inequality, and $\binom Kj\le\binom{\lfloor\rho d\rfloor}d\le\cC(\rho)^d$ for $j\le d$ gives
+the second.
+\end{proof}
+
+\subsection*{The first two ranges}
+For $R(z)=(1+z)/(1-z)$ define $L(z)=2^{z/(1-z)}\cC(R(z))$, $M(z)=\cC(R(z))$. By \eqref{progress}
+the errors for degree $l$, modulus degree $k$, $z=k/l<1$ cost $\poly\,q^{(l-k)/2}$ times
+$L(z)^{l-k}$ or $M(z)^{l-k}$ respectively. Both functions increase. Use $y=.6914$, $z=.636$ as
+divisor cutoffs in units of $N$.
+
+Remove $(F,H)>1$ at cost $O(n^3)$ and expand $\Lambda(F)$ with $F=AB$, $\deg A=l$. For $l\le yN$
+and squarefree $A$ prime to $H$, the only condition on monic $G$ after restoring the excluded
+powers is $\beta G\equiv H\bmod A$ by the leading hypotheses. Restoration costs $O(n)$ per $A$.
+Section~\ref{split} gives the same Euler product with relative tail $q^{-yN/2+o(N)}$ and relative
+error
+\[
+ \poly\left(q^{-(1-y)N}+(L(y)/\sqrt q)^{(1-y)N}\right).
+\]
+For $l>yN$ expand $\Lambda(G)$ with $G=CD$, $\deg C=k$. For $k\le zN$ fix $B,C$, $(B,C)=(BC,H)=1$,
+$C$ squarefree. Then $A\equiv H/(\alpha B)\bmod C$, $(A,H)=1$ and for $n=N+1$
+\[
+ [T^{l-1}]A=([T^N]H-\beta)/\alpha-[T^{\deg B-1}]B .
+\]
+These suffice for $D$ monic. Use \eqref{smooth} with divisor $R$. For $\deg R>10^{-6}N$ there are
+at most $q^{\max(0,l-\deg R-k)}$ quotients per divisor. Otherwise $(k+1)/(l-\deg
+R)\le(.636+1/N)/(.6914-.000001)<.92$ eventually. Apply \eqref{progress} or Lemma~\ref{tracelemma}
+after subtracting the second coefficient of $R$. Including the $q^{n-l+k}$ choices of $B,C$ the
+relative error is at most
+\[
+ q^{o(N)}\bigl(q^{-10^{-6}N}+(M(.92)/\sqrt q)^{.055N}\bigr).
+\]
+
+\subsection*{Two long divisors}
+Sort the complementary degrees $i\le j$, absorbing the scalars into the complements. Write
+$ab+cd=H$ with $a,c$ monic of degrees $n_a-i,n_c-j$, where $(n_a,n_c)$ is a permutation of $(n,N)$.
+Here $b,d$ have degrees $i,j$ and prescribed leading coefficients. Fix $(b,d)=(bd,H)=1$, retaining
+$(ac,H)=1$. Given a solution, all solutions before this last restriction are
+\[
+ a=a_*+du,\quad c=c_*+bu,\quad u\in V_m,\quad m=N-i-j,
+\]
+by coprimality and the two leading terms. There are at most $q^N$ triples. Put $m_0=m/N$,
+$v=(j-i)/N$, $k_1=(1+v)/2$, $k_2=(1-v)/2$. The cutoffs give
+\[
+ m_0\ge.3274-O(1/N),\quad j/N\le.364+O(1/N),\quad
+ m_0\ge.272+v-O(1/N).
+\]
+Write $W(M,f)=\sqrt{(Mf)'}$, $Q_1=W(d,a)$, $Q_2=W(b,c)$. Squaring verifies
+\begin{equation}\label{wronsk}
+ bQ_1+dQ_2=\sqrt{(bdH)'},\quad
+ \Delta Q_1=d\sqrt{(\Delta u)'},\quad
+ \Delta Q_2=b\sqrt{(\Delta u)'} .
+\end{equation}
+The degree ceilings are $Nk_\nu+O(1)$ and $\sqrt{u'}$ is uniform of length $s=\lfloor m/2\rfloor$.
+
+\section{Exceptional triples and active directions}\label{bad}
+Write $\operatorname{pow}(f)$ for the product of all prime powers in $f$ of multiplicity at least
+two, in full. Put $R=\lceil10^{-6}N\rceil$. With $O_q(q^{N-R/5+o(N)})$ exceptions we can impose
+\begin{equation}\label{good}
+\begin{gathered}
+ \deg\operatorname{pow}(b),\deg\operatorname{pow}(d)<R,\qquad Q_\nu\ne0,\\
+ |\deg Q_\nu-Nk_\nu|\le R+O(1),\quad
+ \deg\operatorname{pow}(Q_\nu)<8R,\\
+ \deg(Q_\nu,\rad H)<R .
+\end{gathered}
+\end{equation}
+These tests depend only on $b,d$ and the odd coefficients of $u$.
+
+Indeed powerful polynomials of degree $r$ number $O_q(q^{r/2})$ by writing them as $U^2V^3$ and
+summing over $\deg V$. This gives proportion $O_q(q^{-R/2})$ for the first exclusions. The top $R$
+variable coefficients in \eqref{wronsk} are triangular with nonzero diagonal. For each divisor of
+$\rad H$ of degree at least $R$ the multiplier is a unit, costing at least $\min(R,s)$ conditions.
+Summing these bounds gives the degree and gcd tests.
+
+For squarefree $M$ of degree $t$ and monic $f$ of degree $L\ge t$, $W(M,f)$ is uniform in a
+translate of $V_{\lfloor(L+t)/2\rfloor}$. Indeed the difference kernel is $Mh^2$ of size
+$q^{\lceil(L-t)/2\rceil}$, giving the full image by degree. For $b=\lambda u_b^2 b_{\mathrm{sf}}$,
+$e=\deg u_b$, the fixed factor $\sqrt\lambda u_b$ increases powerful degree by at most $2e<R$. For
+fixed $b,c$, $d$ is determined modulo $b$ since $(b,c)=1$, with at most $q^{j-i}$ choices. Thus the
+$Q_2$ exception costs $O_q(q^{n_c-7R/2})$ by $i+n_c-j+j-i=n_c$.
+
+If $Q_1$ has powerful degree at least $8R$ but no square of a prime of degree $>.01N$, split
+multiplicities into twos and threes and accumulate a powerful divisor $U$ of degree in
+$[8R,8R+.03N]$, below $s$. At a simple prime of $d$, $d'a+da'$ is a unit since $(a,d)=1$. So
+$\deg(U,d)<R$. By \eqref{wronsk} the proportion per $U$ is at most $q^{R-\deg U}$, in total
+$O_q(q^{-3R})$.
+
+\subsection*{Large prime squares}
+Let $P^2\mid Q_1\ne0$, $x=\deg P/N>.01$. Necessarily $P\nmid d$. We give relative exponents to base
+$q^N$, suppressing $o(1)$. The numbering allows comparison with the extended range below.
+
+\emph{Bound 1.} Fixing $b,d$ gives $x-\min(2x,m_0/2)$ by \eqref{wronsk}, enough for $x\le
+m_0/2-.002$. If $P\mid b$ one gains a further $x$ by counting those $b$.
+
+\emph{Bound 2.} For later use suppose $P\nmid b$. Fix $P,b,c$. Differences of two solutions have
+$d-d_0=bw$, $\deg w<j-i$, and subtraction of \eqref{wronsk} gives $wQ_2\equiv\sqrt{(Hw)'}\bmod
+P^2$. Counting a chosen initial solution by one per $P,b,c$ costs $x-v$. For nonzero differences
+take $t=\min(2,\nu_P w)$. There are at most $q^{j-i-t\deg P}$ such $w$ when nonempty. For fixed $w$
+uniformity in $c$ costs at least $\min((2-t)\deg P,Nk_2-e)-O(1)$ conditions by the preceding
+squarefree reduction. The loss $e$ is paid by $O_q(q^{i-e})$ choices of $b$ with that square
+degree. Thus the bound is $\max(x-v,-x,x-k_2)$.
+
+\emph{Bound 3.} Fix $P,d,a$. Then $b$ is unique modulo $d$ and its leading coefficient is fixed.
+Remove the maximal square from $d$ as above. A nonzero remaining Wronskian of degree below $2\deg
+P$ cannot qualify. Otherwise uniformity modulo $P^2$ costs $2\deg P$ conditions since $n_a-i\ge j$.
+This gives $v-x$, enough for $x\ge v+.002$.
+
+\emph{Bound 4.} In the gap between 1 and 3 we have $v>.264-o(1)$ and $x>.266-o(1)$ by the lower
+bound on $m_0$. Set $\ell=\deg P$, $V=Q_1/P^2$, $d_2=\deg Q_2$, $D_0=\lceil(i+j+\deg H+1)/2\rceil$.
+Fix $b,V,Q_2$ and write the monic associate of $Q_2/(Q_2,bV)$ as $A^2S$, $S$ squarefree,
+$M=\deg(AS)$. Then
+\begin{equation}\label{semi}
+ \#(P,d)\le q^{(\ell-M)_+}2^{\min(\ell,M)+(D_0-d_2)_+},
+ \qquad y_+=\max(y,0).
+\end{equation}
+Write $P^2=T^{2\ell}+p(T^2)$ with $\ell$ free coefficients. Divide $bVP^2$ by $Q_2$. The quotient
+differs from $d$ by a polynomial $w$ of length $(D_0-d_2)_+$ by \eqref{wronsk}. The remainder plus
+$wQ_2$ is affine linear in $(p,w)$ and the other side is affine inverse-Frobenius semilinear. The
+linear kernel has $w=0$ and $Q_2\mid bVp(T^2)$, or $AS$ divides the coefficient square root of $p$.
+Its dimension is $(\ell-M)_+$. Fix kernel coordinates. On a complement any binary independent
+homogeneous solutions are $\F_q$-independent. Indeed normalize a shortest relation to have one
+coefficient one and subtract the relations after applying the two maps. Injectivity of the linear
+map forces all coefficients fixed by Frobenius. Taking differences now gives \eqref{semi}.
+
+Split $(Q_2,bV)=g_1g_2$ with $g_1\mid b$, $g_2\mid V$. For fixed degrees the choices of $g_i$
+cancel the losses on their multiples, and $A,S$ cost $q^M$. Thus the triples cost at most
+$q^{i+Nk_1-2\ell+M+O(1)}$. Once $b,d,Q_1$ are fixed the odd coefficients are fixed. Using
+$i+Nk_1+m/2=N$ gives exponent
+\[
+ \max(M/N,x)-2x+
+ \frac{\min(x,M/N)+(D_0-d_2)_+/N}{a},
+\]
+where $a=\log_2 q$ in all exponent estimates. Raise both $M,d_2$ to $Nk_2+O(1)$. Since $M\le d_2$,
+the increases of the maximum and minimum together pay the decrease of the positive part. As
+$D_0/N-k_2\le j/N+o(1)$, the bound becomes
+\[
+\begin{gathered}
+ \max(k_2-2x,-x)+\frac{\min(x,k_2)+j/N}{a}+o(1)\\
+ \le-.164+(.368+.364)/12+o(1)<-.10 .
+\end{gathered}
+\]
+Thus 1, 3 and 4 alone prove \eqref{good}, without Fourier completion.
+
+\subsection*{Freezing and activity}
+For the remaining triples use $\sum_{E\mid(a,H)}\mu(E)$ since $b,d$ are units on $H$ and $a,c$
+vanish there together. For $\deg E>R$ the congruence on $u$ costs at least $R$ coefficients. For
+smaller $E$ fix the odd terms and write
+\[
+ u=u_{\mathrm{odd}}+T^2A(T^4)+w(T^2)^2,\qquad
+ A\in V_J,\quad w\in V_D,
+\]
+where $J=\lfloor(m+1)/4\rfloor$ and $D=\lceil m/4\rceil$. For fixed $A$ the congruence fixes one
+class of $w$ modulo the coefficient square of $E$ in $U=T^2$ by squarefreeness. Take the least
+common multiple $Q_0$ with both bad-root moduli $J_T$ transported to $U$. Its degree is at most
+$19R$ by \eqref{good}, since simple roots on a multiplier must lie in its powerful part. Freeze
+these residues and $4R+O(1)$ top coefficients. Indeed $p_0=n_a-i+3j$ and $\deg P_1=2j+2\deg Q_1$ in
+the first form give $g\le2R+O(1)$, and likewise in the second. On each class $w=w_0+Q_0w_1$ the
+free length and pole count satisfy
+\[
+ D'\ge m/4-23R-O(1)>.0818N,\qquad K\le N+O(1),\qquad K/D'<49/4.
+\]
+At frozen roots test squarefreeness separately. The condition $E\mid a$ alone does not imply a
+repeated root.
+
+For a simple root $\tau$ of $Q_1$ outside $Q_0$ (in the squared coordinate) and $H$, coincident
+forbidden values across the two forms would imply $a/d=c/b$, contradicting $H(\tau)\ne0$. By
+\eqref{residue} inactivity is $(da_2+d_2a)(\tau)=0$ with Hasse subscripts, since $(da)'(\tau)=0$.
+Changing $A$ changes this expression by $d(\tau)^2\Delta A(\tau^4)$, independently of $w_0$. There
+are at least $j+m/2-\deg Q_0-2R-O(1)$ candidate directions by \eqref{good}. Since $D'\le D-\deg
+Q_0$, fewer than $D'-1$ active directions forces $J_0=J-3R-O(1)$ prescribed evaluations of $A$. The
+Vandermonde rank is $J_0$ even over the splitting field, leaving at most $q^{J-J_0}$ base solutions
+by solving for pivot columns. The bad proportion is at most
+$\binom{N+O(1)}{J_0}q^{-J_0}\le(\cC(12.25)/q)^{J_0}$ since $J_0>.0818N$. Each such $A$ has at most
+$q^D$ choices for $w$. On the other classes the normals are Vandermonde evaluations in $w_1$, and
+all root operations commute with Frobenius. Thus Lemma~\ref{quart} costs relatively at most
+$(D'+1)\sqrt q(E(49/4)/\sqrt q)^{D'}$. Summing the classes restores at most the original volume per
+$E$.
+
+\subsection*{Integer inequalities}
+In the following order the three costs $L(.6914),M(.92),E(49/4)$ are $(U/V)^{1/c}$, where
+$U=2^hb^b$, $V=c^c(b-c)^{b-c}$. Direct integer powering gives $U^t<2^{6ct-1}V^t$ for
+\[
+ (b,c,h,t)=(8457,1543,3457,1),\quad(24,1,0,500),\quad(49,4,4,125).
+\]
+Thus at $a=12$ each saves at least $1/(1543\cdot12)$ per free coefficient in base $q$, increasing
+with $a$. Multiplication by $\min(.3086,.055,.0818)$ still saves more than $2\cdot10^{-6}$. The
+exceptional and large-divisor terms save at least $R/5$ in the exponent before subexponential
+losses. This proves \eqref{evenform} with the asserted $10^{-9}$. For $a=11$ the same three bounds
+require $L(y),M(z/y)$ and $E(4/(y+z-1))$ below $2^{5.5}$. The first two force $y<.66$, $z/y<.89$ by
+substitution, hence $y+z-1<.2474$, while $E(16)>2^{5.5}$. This rules out that particular estimate.
+
+\subsection*{A proof for nearby degrees independent of the trace slice}
+Let $q\ge2^{13}$, $0<n-N\le10^{-8}N$, $H$ monic of degree $n$. Use $y=.715$, $z=.54$. The first
+range still sums over $G$ alone and $L(y)<2^{6.42}$. In the second range fix $B,C$ and use the
+fourth-power argument for the single variable sign $\mu(A)$. Here the complementary degrees before
+sorting are $n-l,k$, the other variable is $D$, and $m=N-(n-l)-k\ge(.175-10^{-8})N$. Only $W(C,A)$
+contributes poles, at most $(l+k)/2$. In the double range the complements have degrees $n-l,N-k$,
+$m\ge(.255-10^{-8})N$, and $K\le(n+N)/2$. The higher fixed coefficients of the longer form leave
+exactly $V_m$ by the difference parametrization. In both ranges $j/N\le.54$.
+
+The ceilings $Nk_\nu$ increase by at most $10^{-8}N/2+O(1)$. The triangular free coefficients still
+reach $Nk_\nu+O(1)$ from below. The degree defect at infinity increases by at most $10^{-8}N$. The
+counts with $n_a,n_c$ in place of $N$ lose at most $10^{-8}N$ in the exponent, harmless for the
+powerful parts. Since $s>.087N$ the small-square proof is unchanged. Use Bound 1 through $x\le
+m_0/2-.001$ and Bound 3 for $x\ge v+.001$. Otherwise $x>.086$. If $v\ge.25$, $x>.226$, Bound 4
+gives at most $.375-.452+(.375+.54)/13+10^{-7}<-.006$. If $v\ge.25$, $x\le.226$, then $k_2\ge.23$
+and Bound 2 suffices. For $v<.25$, $x\le v-.001$ use Bound 2 again. When $P\mid b$ use the extra
+saving in Bound 1.
+
+\emph{Bound 5.} In the remaining strip $v<.25$, $|x-v|<.001$ put $D=\lceil.06N\rceil$. We have
+$k_1-2x>.123$, $j/N\ge v>.085$. Write $d=\lambda g^2d_0$ with $d_0$ squarefree, $s_g=\deg g<R/2$,
+$d'=j-2s_g>\max(i,D)$. Put $A'=n_a-i$, $K_W=\lfloor(A'+d')/2\rfloor$. Write $W(d_0,a)=P^2V$. Then
+$K_W-2\ell\ge D$ and
+\[
+ P^4V^2b\equiv Hd_0'\pmod {d_0}.
+\]
+The right side is a unit, so $V$ is a unit and $b$ is determined. The high part of $V$ has at most
+$q^{K_W-2\ell-D}$ choices, and for fixed $V$ at most $q^{A'-K_W}$ choices of $a$. Detect the
+prescribed leading term and degree of $b$ by averaging $q^{d'-i}$ additive characters, indexed by
+$\deg r<d'-i$ using the top coefficient of the remainder of $rb$ modulo $d_0$. This pairing detects
+exactly the affine translate of $V_i$ by triangularity. By Lagrange interpolation the phase on the
+low $D$ coefficients of $V$ is the absolute trace of
+\[
+ \sum_{d_0(\gamma)=0}
+ \frac{\sqrt{r(\gamma)H(\gamma)/P(\gamma)^4}}{V(\gamma)} .
+\]
+Indeed squaring the sum gives the top coefficient after substitution. It has $d'-\deg(r,d_0)$
+active directions. We may count all such unit $V$ since the completed indicator is nonnegative.
+
+Zero frequency has $q^{d'}$ possible moduli. Nonzero frequencies with $t=\deg(r,d_0)\ge d'-D$ give
+at most $(d'+1)q^{d'-i+D}$ pairs by factoring the gcd and summing $q^tq^{d'-t}q^{d'-i-t}$. Use
+$q^D$ for these sums and Lemma~\ref{quart} with $\rho=10$ otherwise. Multiplying by
+$q^{\ell+s_g+A'-2\ell-D-(d'-i)}$ gives respective relative exponents bounded, up to $10^{-7}+o(1)$,
+by
+\[
+ -x+s_g/N,\qquad .06-i/N-x+s_g/N,\qquad
+ v-x-.06(1/2-\log_2 E(10)/13).
+\]
+All are below $-.002$ with the error. There is no factor depending exponentially on $\deg H$.
+
+We can now take $D'\ge m/4-25R-O(1)$. In the single-sign case use the signed form for activity even
+if sorted second, replacing $j+m/2$ by $i+m/2$ in the candidate count. Then $J_0>.043N$ and
+$\cC(24)<64$ suffices. The ratios $K/D'$ are below $14.5$ and $4/.254$ respectively, by maximizing
+$2(l+k)/(l-k-(n-N)-100R)$ at minimum $l$ and maximum $k$ in the first case. Both costs $E$ are
+below $2^{6.4}$. This proves the independent assertion of Theorem~\ref{even}.
+
+\begin{corollary}[Moving shifts]\label{chow}
+For fixed $k\ge2$, if $\sqrt q>E(2k)$ then there exists $\delta_k>0$ such that
+\[
+ \sum_{F\in\M_n}\prod_{i=1}^k\mu(F+h_i)\ll_{q,k}q^{(1-\delta_k)n}
+\]
+uniformly over distinct $h_i\in V_n$.
+\end{corollary}
+\begin{proof}
+Each $b_i=\sqrt{(F+h_i)'}$ has uniform free length $\lfloor n/2\rfloor$. Discard zero, degree loss
+above $\eta n$ or powerful degree above $\eta n$ for any $i$, costing proportion $O_{q,k}(q^{-\eta
+n/2+O(1)})$. Also discard more than $\eta n$ distinct common roots of $b_1$ with
+$\prod_{i>1}(h_i-h_1)$ by summing over squarefree divisors, at cost $q^{-\eta n+o(n)}$. Freeze all
+powerful parts and $O_k(\eta n+1)$ top coefficients. Then $D'=n/4-O_k(\eta n+1)$, $K\le kn/2$, and
+at least $n/2-O_k(\eta n+1)$ first directions avoid coincident poles. The bad proportion is at most
+$\binom{\lceil n/2\rceil}{J_0}q^{-J_0}$ with $J_0=n/4-O_k(\eta n+1)$ by the same prescribed
+evaluations. For sufficiently small $\eta$ this saves a power since $q>4$, and the strict cost
+inequality persists in Lemma~\ref{quart}.
+\end{proof}
+For $k=2$, $E(4)=512/27$ gives $a\ge9$. Du \cite[Theorems 1.1--1.2]{Du} reaches every $q=2^a\ge2$
+including additive twists, with any two-point exponent below $1/4114$.
+
+\section{The four binary problems and the field of two elements}
+The ordered prime main terms of G1 and G2 are $q^n\Ss_q(H)/n^2$. G3 sums disjoint
+leading-coefficient choices and multiplies this by $q-2$. G2 and G3 require $q\ge4$ and monic $H$
+of degree $n$. G1 has nonzero $H$ of degree below $n$. Unordered G1 and G3 halve the count.
+Requiring distinct monic factors in G2 removes at most the solution with both equal to $H$. In G4
+with shorter monic degree $m=n-1$ the term is $q^{n-1}\Ss_q(H)/(n(n-1))$. The longer second
+coefficient is $[T^{n-1}]H+1$. For $m<n-1$ all coefficients above $m$ agree with $H$ and the $m$-th
+differs by one. Each individual trace occurs for degree $n\ge3$ since its fiber has $q^{n-1}$
+elements and proper subfields cover at most $\sum_{i\le n/2}q^i<q^{n-1}$. In degree two the trace
+must be nonzero. For both degrees at least two, admissibility over $\F_2$ requires $T(T+1)\mid H$.
+
+All linear polynomials are prime. Binary G1 has no admissible nonzero shift at $n=2$, and the two
+irreducible cubics sum to the sole admissible nonzero shift $T^2+T$ at $n=3$. Binary G4 for $m=1$
+requires exactly one zero among $H(0),H(1)$ and is decided by irreducibility of $H+T$ or $H+T+1$.
+In any even field for $n=2,m=1$ it fails exactly when $[T]H=1$, since for nonzero linear
+coefficient $b$ one may choose the constant $c$ with $\Tr_{q/2}(c/b^2)=1$. Both binary admissible
+cubics in G4 arise from the unique irreducible quadratic and the two cubics. Over $\F_4$ encode
+coefficients $0,1,\omega,\omega+1$ as base-four digits from the constant term up. G1 at degree
+three misses $\omega,\omega+1$. Adjacent G4 misses $69,81,106,127$ at degree three and $262,263$ at
+degree four. To reproduce these lists discard monics of degrees two through four with a field root,
+then discard products of two retained quadratics at degree four. Take all bitwise exclusive-or sums
+of the indicated lists and complement in the target set. Finally for fixed $m$ assign to each prime
+$P$ of degree $m$ a distinct prime $R_P$ of degree $>m+1$. Prescribe $H\equiv P\bmod R_P$ and
+binary admissibility if needed. Monic lifts of arbitrarily large degree exist by CRT and every
+$H+P$ is composite.
+
+\begin{proposition}[Theorem C]\label{exceptions}
+Over $\F_2$, for $n/2<m\le n$ the number of admissible nonzero targets without a representation in
+G1 ($m=n$) or G4 ($m<n$) is $O(n^3 2^{3n/2-m})$. In particular it is $O(n^3 2^{n/2})$ for equal or
+adjacent degrees.
+\end{proposition}
+\begin{proof}
+We give a common argument extending the equal-degree estimate of Pollack \cite{Pollack}. Put
+$X=2^n$, and on $V_n$ let $P_l$ be $l$ times the indicator of the tails of monic primes of degree
+$l=n,m$, supported on $V_l$. Write $e(x)=(-1)^{[T^{-1}]x}$ and $B_l(\xi)=\sum_xP_l(x)e(\xi x)$ for
+frequencies through $T^{-n}$. Then $\sum|B_l|^2\le Xl2^l$. The convolution at $H-T^n-T^m$ counts
+representations with weight $nm$.
+
+Let $L=\lfloor n/2\rfloor$. Write $\xi=b/g+\eta$ in reduced form, $\deg b<d=\deg g\le L$, with the
+first $L+d$ fractional places of $\eta$ zero. Solve the $L$ homogeneous conditions on negative
+coefficients of $g\xi$ in $L+1$ unknowns, take its polynomial part and reduce. Prefer an exact
+match through $n$ places if available, unique by the degree of a cross product. If $s$ is the first
+nonzero index of $\eta$ (possibly infinity), it uses only $a_l=\max(0,l+1-s)$ top free digits,
+$d+a_l\le\lceil n/2\rceil$. Fourier expand on the Hayes group
+\[
+ (\F_2[T]/g)^\times\times
+ (1+u\F_2[[u]])/(1+u^{a_l+1}\F_2[[u]]),\qquad u=T^{-1},
+\]
+using the reversed monic polynomial. The coefficient absolute sum is at most $2^{(d+a_l)/2}$ by
+Parseval. For nonprincipal characters the $L$ polynomial has degree at most $d+a_l$ by joint
+uniformity and inverse roots of modulus at most $\sqrt2$ by the function-field Riemann hypothesis
+\cite[Section 3]{Gor}. Logarithmic differentiation bounds the weighted sum by $(d+a_l+1)2^{l/2}$.
+Nonunits cost $O(d)$ and proper powers $O(l2^{l/2})$. The principal mean vanishes for a nontrivial
+top phase, otherwise it is the unit Ramanujan mean times the leading phase. Thus
+\[
+ B_l=M_l+O(n2^{l/2+\lceil n/2\rceil/2}),\qquad
+ M_l=\1_{s>l}2^l e(-bT^l/g)\mu(g)/\varphi(g).
+\]
+Only $M_n$ requires exact fractions. Hence $\sum|M_n|^2\le X^2\sum_{\deg g\le
+L}\mu^2(g)/\varphi(g)\ll nX^2$ by extracting $(1-u)^{-1}$ from $\prod_P(1+u^{\deg P}/(|P|-1))$,
+leaving absolutely summable coefficients at one. Put $E_l=B_l-M_l$. By Parseval applied to
+$E_nB_m+M_nE_m$ the squared error summed over targets is at most
+\[
+ X^{-1}2\bigl(\|E_n\|_\infty^2\sum|B_m|^2+
+ \|E_m\|_\infty^2\sum|M_n|^2\bigr)\ll n^3 2^{m+3n/2}.
+\]
+The main inverse transform is
+\[
+ 2^m\sum_{\deg g\le L}\frac{\mu^2(g)c_g(H)}{\varphi(g)^2},\qquad
+ c_g(H)=\sum_{b\bmod g}^*e(bH/g).
+\]
+At primes these sums are $|P|-1$ or $-1$ according to
+divisibility. CRT gives $\Ss_2(H)$ for the infinite series. Weighting absolute terms by $2^{\deg
+g/2}$ gives a convergent product outside $H$ and bounded factors at its $o(n)$ primes, hence tail
+$2^{-L/2+o(n)}$. Divide the squared error by a constant times $2^{2m}$ to conclude.
+\end{proof}
+
+For equal or adjacent degrees write $H=U^2+TV^2$. Allow all even free digits and an affine space of
+$r$ odd digits. Admissibility eliminates two even digits, for example the constant and quadratic
+terms. Thus among $\asymp2^{n/2+r}$ nonzero targets the failure proportion is $O(n^32^{-r})$,
+tending to zero for $r\ge(3+\eps)\log_2 n$. This says nothing for a fixed derivative.
+
+One may also prescribe separate prefixes of $b$ free digits on both degree-$n$ primes. Among
+compatible shifts the exceptional count is $O(n^32^{n/2+3b/2})$. Indeed take $D=n-b$ and repeat the
+proof on $V_D$ with $L=\lfloor D/2\rfloor$. Prefix detection adds $b$ infinity digits but support
+fraction $2^{-b}$ cancels the factor $2^{b/2}$ in the coefficient norm. The error is
+$O(n2^{n/2+\lceil D/2\rceil/2})$ and the exact-fraction main term uses $2^D$ and the fixed prefix
+phase. For $b\le n/5$ each physical squared norm is $O(n2^D)$ by the single-class estimate
+$2^D+O(n2^{n/2})$. The same Parseval calculation gives summed square error $O(n^32^{n+3D/2})$,
+proving the claim after division by $2^{2D}$. For larger $b$ the claim is trivial. At $n=2m$ zero
+prefixes of length $2\kappa-2$ force $\deg F_1\le m-\kappa$ in $F=F_0^2+TF_1^2$. Prescribing the
+next digit one forces equality. This saves a power for $\kappa/m<1/5$ with fixed slack.
+
+The coset data of Wang--Du--Song \cite[Theorem 1.4]{WDS} cannot detect primality. Take
+$d=\lfloor\theta m\rfloor$, $1/2<\theta<1$, and prescribe $2(m-d)-1=b$ top digits, all zero except
+the last one, and $F\equiv1+T\bmod T^2$. Hayes orthogonality gives weight $2^{2m-b-1}+O(m2^m)$, as
+the group has size $2^{b+1}$ and a single class has coefficient norm one. Since $2d>m$ with linear
+slack there is a prime after removing powers. Now $\deg F_1=d$, $F_1(0)=1$. Replacing $F_0$ by
+$F_0+F_1$ preserves $(F_1,F_0\bmod F_1)$ and squarefreeness by coprimality, but introduces a factor
+$T$.
+
+\begin{corollary}[Short complementary divisors]\label{du}
+Let $\eta=1/(8\cdot9000\cdot8^3)$, $q$ any fixed power of two, $0\ne h\in V_n$. If $i+j\le\eta
+n/2$, then
+\[
+ \sum_{b\in\M_i,d\in\M_j}
+ \left|\sum_{\substack{F\in\M_n\\b\mid F,\ d\mid F+h}}
+ \mu(F/b)\mu((F+h)/d)\right|\ll_q q^{(1-\eta/10)n}.
+\]
+\end{corollary}
+\begin{proof}
+For the Liouville function use $\lambda(F)=\sum_{u^2\mid F}\mu(F/u^2)$. In the two-point sum with
+arbitrary additive twist truncate both square roots at $n/50000$, costing $q^{n-n/50000+o(n)}$ by
+counting multiples and divisors. Compatible congruences give $F=F_*+L^2W$ with $L=[u,v]$, $\deg
+F_*<2\deg L$ and $n'=\deg W=n-2\deg L>.99n$. The slopes after division are $(L/u)^2,(L/v)^2$, with
+square roots of degree at most $n/50000<n'/9000$. Normalized intercepts $F_*/L^2,(F_*+h)/L^2$ are
+distinct and strictly below the variable leading degree. The pulled-back twist is additive up to a
+constant. Du's square-slope estimate \cite[Corollary 5.3]{Du} bounds each sum by $q^{n'(1-\eta)}$.
+The volumes $q^{n'}$ sum to at most $q^{n+o(n)}$ by divisor counting. Thus the twisted bound is
+$q^{n-.99\eta n+o(n)}$, also on any affine slice since its indicator has Fourier norm at most one.
+
+Now write $\mu(F/b)=\lambda(F)\lambda(b)\sum_{u^2\mid F/b}\mu(u)$ and likewise on the other side.
+Truncate at $\eta n/8$, losing $q^{n-\eta n/8+o(n)}$ by the same counting. The remaining
+$q^{i+j+\eta n/4+O(1)}\le q^{.75\eta n+O(1)}$ choices impose only affine congruences. Apply the
+preceding bound and sum.
+\end{proof}
+This removes a corner of the double-long range. The roughness restriction $z\to\infty$, $z=o(n)$ in
+\cite[Theorem 1.3]{DuR} still allows composite polynomials. Neither estimate proves the
+fixed-target binary prime asymptotic over $\F_2$.
+
+\section{Part III. Progression spectra over the ternary field}\label{hooks}
+For this section alone let $Q=3^s$, $g$ monic squarefree of degree $m\ge2$, $D=n-m\ge1$. Write
+$S_a(s)$ for the degree-$n$ Mangoldt sum in a unit class $a$ modulo $g$ over $\F_Q$. For two base
+classes write $d_s=S_a(s)-S_b(s)=\sum_\alpha c_\alpha\alpha^s$ after combining equal Frobenius
+eigenvalues. This expansion follows by the ordered-root trace formula below. Put
+$M_w=\sum_{|\alpha|=3^{w/2}}|c_\alpha|$, $M=\sum M_w$. For unreduced positive and negative
+determinants $U_{\pm,w}$,
+\[
+ M_w=\deg U_{+,w}+\deg U_{-,w}-2\deg\gcd(U_{+,w},U_{-,w}).
+\]
+We distinguish two averages. For $\Phi=\varphi_Q(g)$ and $\bar S=(Q^n-\sum_{\pi\mid g,\ \deg\pi\mid
+n}\deg\pi)/\Phi$ over extension primes, orthogonality and Keating--Rudnick \cite[Theorem 2.2]{KR}
+give, at fixed $m,n$,
+\[
+ \frac{\E_a|S_a-\bar S|^2}{Q^D}
+ =\frac1{\Phi^2Q^D}\sum_{\chi\ne1}
+ \left|[u^n]\frac{uL_\chi'}{L_\chi}\right|^2
+ \longrightarrow\min(n,m-1).
+\]
+The exact centering changes the unnormalized variance by at most $m^2/\Phi$. Geometrically a pure
+open contribution measures arithmetic Frobenius on geometric endomorphism invariants. Permuted
+components and multiplicity-space phases can affect this trace. Weight $D+1$ on a divisor could
+also contribute at this scale.
+
+For a fixed pair with $M_{D+1}=0$, on the other hand,
+\[
+ \lim_{L\to\infty}\frac1L\sum_{s=1}^L3^{-sD}|d_s|^2
+ =\sum_{|\alpha|=3^{D/2}}|c_\alpha|^2\in[M_D,M_D^2].
+\]
+Lower weights decay and ratios of distinct unit phases average to zero. If a higher weight occurs
+the average diverges, since after normalizing the top weight every consecutive block of length the
+number of distinct top roots has squared norm bounded below by the least singular value squared of
+their Vandermonde matrix times the squared coefficient norm. Apply this to the final block.
+
+\subsection*{Hook contributions}
+For the permutation on distinct roots remove one trivial line and take the exterior power of degree
+$j$. Denote its trace summed over the class by $A_j$. This is the hook $\rho_j=\bigwedge^j{\rm
+std}$ on ordered roots with collision stabilizer invariants. Indeed in each equal block selecting
+two letters kills invariants by exchange, and selecting one retains just the sum. Removing a
+trivial line commutes with this calculation by the exterior generating function. For cycles $C$ on
+distinct roots the generating polynomial is $\prod_C(1-(-u)^{|C|})/(1+u)$. Evaluation at $u=-1$
+gives $\Lambda$, including prime powers. For $j\le D$ the full permutation exterior traces are
+class independent by prescribing $j$ distinct roots away from $g$, leaving affine dimension $D-j$
+by CRT, then taking alternating parts. Division by $1+u$ preserves this independence.
+
+For $j\ge D+1$ Sawin \cite[Lemmas 4.5--4.6, Propositions 5.10 and 6.14]{Sawin} bounds the two
+compact degrees $D,D+1$ by $C_1,C_2$ respectively, only $D$ occurring generically. In the second
+bound twist by sign to get $\bigwedge^{n-1-j}{\mathrm{std}}$. On a Young subgroup with $m-1$ positive
+blocks the standard representation has $m-2$ trivial lines and the block standards, whose positive
+exterior powers have no invariants. Thus by the block formula \cite[Lemma 6.13]{Sawin},
+\[
+ C_2(\rho_j)=\binom{m-2}{n-1-j}[z^n]
+ \left(\frac z{(1-z)^2}\right)^{m-1}
+ =\binom{m-2}{n-1-j}\binom{n+m-2}{D+1}.
+\]
+The alternating sum vanishes for $m\ge3$, but the absolute sum at $m/n\to\theta=101/200$ has
+exponential base $2^\theta\exp\HH(1+\theta,1-\theta)\simeq3.68145$ by Stirling, against
+$3^{(1-\theta)/2}\simeq1.31246$. This is a bound for special cohomology, with no implied lower
+bound on net rank.
+
+\subsection*{Geometric irreducibility for a one-dimensional fiber}
+For $n=m+1$ consider $\phi(x)=-x-a(x)/g(x)$ on the open of simple ramification and distinct branch
+values. The $n$ poles are simple. The geometric group is transitive and generated by transpositions
+since the projective line has no nontrivial unramified cover, hence is $S_n$. A transposition has
+just one negative line, so its invariants commute with exterior powers. Let $H_j$ be first
+cohomology on the projective value line of the middle extension of $\rho_j$ (in ordinary sheaf
+normalization), $2\le j\le m$. It is the corresponding multiplicity space in the smooth projective
+Galois closure by finite pushforward and invariants. Thus it is pure of weight one with alternating
+pairing of multiplier three at a ternary point. Riemann--Hurwitz gives $2m$ branch points and GOS,
+with no global invariants or coinvariants, gives
+\[
+ b_j=2m\binom{m-1}{j-1}-2\binom mj=2(j-1)\binom mj,\qquad
+ \sum_{j=2}^m b_j=(m-2)2^m+2 .
+\]
+The first hook has zero first cohomology by the same calculation. The infinity fiber has a fixed
+point and other letters so its alternating trace is zero. Consequently
+\[
+ S_a(s)=1+Q+\sum_{j=2}^m(-1)^{j+1}\Tr(\Fr^s\mid H_j).
+\]
+
+We prove the parameter assertion of Theorem~\ref{ternary}(d). Over the algebraic closure jets of
+total length at most $m$ away from the poles are independent affine conditions by Hermite
+interpolation on $a$. A triple ramification requires two vanishing Hasse coefficients, and a
+collision of two simple critical values requires two derivative equations and one value equality.
+Subtract one dimension per moving source point to see that both are proper conditions. Index at
+least four, two triple points, three critical points of one value, a triple sharing a critical
+value, two disjoint collisions, or a triple and a separate collision all have codimension at least
+two, using lengths at most $4,6,6,5,8,7$ respectively. At a triple the additional vanishing of the
+fourth coefficient also has codimension at least two, using length five.
+
+At a general exceptional divisor the group is still $S_n$. The simple single branch transpositions
+and their conjugates generate a normal subgroup with equal-sized orbits. Such transpositions exist
+since a general wild triple has different exponent three by the fourth coefficient, and a double
+collision contributes two out of $2m$. The remaining inertia moves at most three letters in the
+triple case and cannot permute nontrivial blocks. In the other case it is a double transposition,
+so the block quotient could only ramify tamely at one point, impossible by Riemann--Hurwitz for a
+nontrivial connected cover. Thus the transposition graph is connected. In particular the
+nonconstant hook sums on these divisors are $O_m(\sqrt Q)$ by GOS and weights, with bounded local
+corrections and bounded conductor by the indicated inertia (at a triple the wild group acts on
+three letters and its different is bounded). Codimension at least two costs $O_m(Q)$ pointwise.
+Both discarded sets contribute $o(1)$ to the second moment divided by $Q$.
+
+For completeness the multiplicative Fourier numerator of $A_j$ is
+\[
+ [z^nu^j]\frac{L_\chi(z)}{(1+u)L_\chi(-uz)} .
+\]
+Indeed each prime occurring contributes $1-(-u)^{\deg\pi}$ once. For primitive odd characters the
+elementary and complete symmetric functions in normalized inverse roots give $(-1)^nQ^{n/2}$ times
+the Schur character of shape $(j+1,1^{n-j-1})$. Explicitly the hook expansion is
+$\sum_{i=0}^j(-1)^{j-i}e_{n-i}h_i$ after transposing the usual elementary hook identity. Its length
+$n-j\le m-1$. Katz's squarefree-conductor equidistribution \cite{KatzDir} and Schur orthogonality
+apply to the pair products, whose central weight is zero. The proportion of imprimitive or even
+characters is $O_m(Q^{-1})$ by CRT and their nonprincipal numerators are $O_m(Q^{n/2})$ by the
+Riemann hypothesis. The principal series $\prod_{\pi\mid g}(1-z^{\deg\pi})/(1-Qz)$ gives $\bar
+A_j=O_m(Q^{2-j})$ since the inverse series in $u$ contributes at most one power of $Q$. Hence
+\[
+ Q^{-1}\E_a(A_j-\bar A_j)\overline{(A_l-\bar A_l)}
+ \longrightarrow\1_{j=l}.
+\]
+On the simple open $A_j=-\Tr H_j+O_m(1)$ by the infinity fiber. Spreading out the smooth proper
+Galois closure and taking the representation summands gives pure lisse sheaves on a smaller dense
+open. Removed simple fibers still have the square-root bound. By the trace formula and weights the
+last limit is the limit of the traces of arithmetic Frobenius powers on geometric $\Hom(H_l,H_j)$
+plus $o(1)$. Along a subsequence all finitely many unit phases tend simultaneously to one by
+compactness of the torus. The dimensions are therefore $\1_{j=l}$. Geometric semisimplicity of pure
+sheaves \cite{Weil} proves irreducibility and distinctness. Their ranks exceed one, excluding
+geometric constancy.
+
+Even for connected $\SL_2$, the virtual difference $\operatorname{Sym}^N-\operatorname{Sym}^{N-2}$
+for odd $N\ge3$ has distinct irreducible symplectic constituents with orthogonal characters, but on
+$\operatorname{diag}(z,z^{-1})$ only $z^{\pm N}$ survive. Tate twists can equalize arithmetic
+weights. Thus one needs separation of actual torus weights and a further argument for degree-one
+points. A nonempty open such as $x^3-x\ne0$ need have no ternary point. Even exact zero pairs occur
+for $g=T^\epsilon h(T^2)$ squarefree by $F\mapsto(-1)^nF(-T)$, using classes $1,-1$ for odd $n$ or
+$1+T,1-T$ for even $n$ when these are distinct units. No conclusion on the asymptotic worst pair at
+$m=\lfloor101n/200\rfloor$ follows.
+
+\section{Finite spectral certificates}\label{cert}
+Encode ternary coefficients with the constant digit least significant. We give integer recipes for
+all finite claims in this section.
+
+\subsection*{A common factor}
+Take $g=T(T-1)$, $n=5$. Put $A(Q)=Q^3+2Q^2+3Q+4$. Every nonprincipal $L$ has degree at most one, so
+$uL'/L+1/L=1$ for these characters. For the principal character $L=(1-u)^2/(1-Qu)$. Taking
+coefficients and dividing by $(Q-1)^2$ gives $S_a=A(Q)-\sum_{F\equiv a}\mu(F)$. In
+$\exp(\sum_{s\ge1}(S_a(s)-A(3^s))z^s/s)$ the numerator degree is at most ten and denominator degree
+at most one. Indeed the sign dimensions in degrees three and four are at most $\binom53=10$ and the
+local polar multiplicity of the diagonal curve $t\mapsto(t^5,(1-t)^5)$ respectively, by the cycle
+argument in Section~\ref{trace} with just the two finite values. The curve is immersed away from
+$0,1$. For classes $4,8$ the fibers solve $t^5=-a(0)$, $(1-t)^5=a(1)$, with gcd degrees one and
+zero respectively by Euclidean division.
+
+To reproduce the count for $s=1,\ldots,11$, put $K(x,y)=\1_{x+y=1}$ on $(\F_Q^\times)^2$ with
+multiplicative convolution. Then
+\[
+ S_a=K^{*5}(-a(0),a(1))+\frac{Q^5-2-(Q-2)^5}{(Q-1)^2}.
+\]
+Indeed the linear coefficient of each nonprincipal $L$ is the Jacobi sum of the two characters
+times the first character at $-1$. Take the fifth power by logarithmic differentiation and replace
+the principal term. Equivalently sum $K^{*2}(x,y)K^{*3}(-a(0)/x,a(1)/y)$, where $K^{*2}$ counts
+roots of $t^2-(1+x-y)t+x$ and $K^{*3}$ convolves it once with $K$. For $a=4,8$ respectively the
+coefficients through degree eleven, in ascending order, are
+\[
+\begin{gathered}
+ (1,3,39,-37,-6,-1674,-1809,15147,-18225,6561,0,0),\\
+ (1,2,6,104,-59,1872,-4275,-58644,181278,-179334,59049,0).
+\end{gathered}
+\]
+Use $kc_k=\sum_{s=1}^k(S_a(s)-A(3^s))c_{k-s}$. Multiplying the displayed polynomials by a possible
+linear denominator and comparing through degree eleven proves exactness by the degree bounds. Both
+contain $1+3z+27z^2$, respectively twice and once. The other weight-three factor in the second is
+$1+5z+135z^3+729z^4$ (divide by $z^2$ and use $z^{-1}+27z$). The residual factors are
+$(1-z)^3(1-9z^2)$ and $(1-z)^3(1-3z)$ respectively. Thus the net weight-three degree is six and
+total degree seven. Classes $1,2$ give the same series as $8$ by the same convolution test, so this
+pair is maximal.
+
+\subsection*{Seven extension degrees}
+For $(g,a,b)=(33,1,10),(30,2,11)$ and $n=6$, the first seven differences are respectively
+\[
+\begin{gathered}
+ (-2,-456,-362,29400,-26162,5760,-681746),\\
+ (-24,-456,288,29400,-18024,5760,796632).
+\end{gathered}
+\]
+One direct enumeration loops over $F=g(T^3+xT^2+yT+z)+a$ and the corresponding $b$ class for
+$x,y,z\in\F_{3^s}$. For each $j\mid6$ add $j$ exactly if the product of distinct degree-$j$ factors
+has degree $j$ and its $(6/j)$-th power is $F$. Compute that product by taking $\gcd(F,T^{Q^j}-T)$
+and removing the previously found factors of proper divisor degrees.
+
+Here are alternative pure weight-three signed spectra agreeing through all seven terms. For each
+entry $u$ in column $j$ take $1-uz^j+27^jz^{2j}$ on the positive side and replace $u$ by $-u$ on
+the negative side. Superscripts in parentheses denote copies.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$g$&1&2&3&4&5&6&7\\
+\midrule
+33&$-1$&$-38^{(3)}$&$-87$&$1225^{(3)}$&$-1914$&$-27754$&$-66948$\\
+30&$-6^{(2)}$&$-38^{(3)}$&$-132$&$1225^{(3)}$&$-1608$&$-27754$&110640\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed $u^2\le4\cdot27^j$. At $s=jr$ the contribution before subtraction is $jP_r(u)$ with $P_0=2$,
+$P_1=u$, $P_r=uP_{r-1}-27^jP_{r-2}$, and zero otherwise. Substitution gives the two rows above.
+Degrees per side are $80,82$, within the hook budget $4(35-15+5-1)-(10-6+3-1)=90$ from
+\cite[Section 8.4]{Sawin}. Adding $1-9^8z^8$ to one side still fits and introduces weight four
+invisibly. The actual presence of weight four is undecided by these data.
+
+\subsection*{The degree-five modulus}
+For $g=T^5+2T+1$, classes $2,4=T+1$, the discriminants in $x$ of $(x+t)g(x)+a(x)$ are respectively
+\[
+ t^{10}+t^9-t^8-t^6+t^4+t^3-t-1,\qquad
+ t^{10}+t^9-t^8+t^7+t^6-t^5-t^4-t^3-t^2-t .
+\]
+Each has gcd one with its derivative. Hence the four ranks are $20,40,30,8$. Write
+$P_{a,j}(z)=\det(1-z\Fr\mid H_j)=z^rR_{a,j}(z^{-1}+3z)$, $2r=b_j$. The pairing gives this
+reciprocal form. Rational traces and algebraic integrality give monic integral $R$ with roots in
+$[-2\sqrt3,2\sqrt3]$.
+
+Here is the finite computation. For $s=1,\ldots,18$ run over $t\in\F_{3^s}$. For $F=(T+t)g+a$
+compute $d_i=\deg\gcd(F,T^{Q^i}-T)$ for $i=1,2,3$ by modular powering. There are
+$d_1,d_2/2-d_1/2,(d_3-d_1)/3$ cycles of lengths one, two, three. The distinct-root degree is
+$6-\deg(F,F')$ by simple branching. Any remaining letters form one cycle. Include the infinity
+permutation of the roots of $g$ plus one fixed point. Negate the sum of the hook coefficients
+described in Section~\ref{hooks} to obtain traces $t_s$. Compute $c_0=1$,
+$kc_k=-\sum_{s=1}^kt_sc_{k-s}$. The following are $c_1,\ldots,c_{\min(r,18)}$ in order.
+\begin{center}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrl@{}}
+\toprule
+$a$&$j$&Coefficients\\
+\midrule
+2&2&$-1,0,0,11,-11,5,-5,126,-31,-74$\\
+2&3&$1,-3,3,15,9,8,-26,53,320,98,-176,300,$\\
+ &&$1568,2965,-56,-54,8279,14636$\\
+2&4&$-1,5,-7,20,-22,56,-50,144,-45,$\\
+ &&$307,-153,933,-616,3472,-3336$\\
+2&5&$1,1,1,3$\\
+4&2&$0,-4,8,13,-47,19,151,-249,-208,1048$\\
+4&3&$0,2,4,0,4,-4,-3,-12,13,47,86,496,$\\
+ &&$1010,1986,2312,4083,2734,-3935$\\
+4&4&$-2,3,-3,3,5,-18,9,51,-182,$\\
+ &&$471,-1007,1125,-269,-1444,1074$\\
+4&5&$2,2,3,2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Recover $R$ by successively subtracting the leading multiple of $z^r(z^{-1}+3z)^{r-i}$ at
+coefficient $i$. Only the linear and constant terms of $A=R_{2,3},B=R_{4,3}$ remain unknown. The
+known positive product $R_{2,5}R_{4,2}R_{4,4}$ and negative product $R_{4,5}R_{2,2}R_{2,4}$ are
+coprime. Their irreducible degrees are $1,3,10,15$ and $4,10,15$. For a reproducible factor test
+one can remove $X-3$ from $R_{2,5}$ and trial-divide each remaining monic polynomial of degree $d'$
+by all monic integer polynomials of degrees $l\le d'/2$ with coefficient bounds
+$|t_i|\le\lfloor\binom li12^{i/2}\rfloor$ from the root interval. A faster test is given in the
+appendix. Reducing the opposite unknown polynomial with both missing coefficients set to zero
+modulo each known factor gives remainder degrees $0,2,9,14$ and $3,9,14$. Only $X-3$ can be shared.
+Thus the common degree is bounded by $\deg\gcd((X-3)A,B)$.
+
+Enumerate the four missing coefficients modulo eleven. Euclidean division gives counts
+$12200,2214,211,16$ in degrees $0,1,2,3$, summing to $11^4$. Monicity prevents degree loss of a
+common factor. For $l=2,3$ loop over the same integer boxes for $f=X^l+t_1X^{l-1}+\cdots+t_l$,
+retaining $t_1^2/l\le t_1^2-2t_2\le12l$ by the sum of squares. Reduce the known part of $B$ modulo
+$f$. Reject remainder degree above one, otherwise subtract the remainder to complete $B$. Require
+$B(\pm4)\ge0$ and $(B')^2-BB''\ge0$ at $i/10$, $-35\le i\le35$, necessary by logarithmic
+differentiation of a real-rooted polynomial and continuity. These integer tests after clearing
+denominators leave zero cubics and one quadratic. The quadratic does not vanish at three and fails
+the identical completion test for $A$. Thus the common degree is at most one. Each common real
+degree costs two reciprocal degrees on each side, including at endpoints. This proves
+$M=M_1\in\{192,196\}$ without deciding the last possible cancellation.
+
+\section{Singular-masked Hankel signs}\label{hank}
+Return to $d=2h$, $Q=3^h$ and Theorem~\ref{ternary}(a). We first allow all moments of $\alpha=\sum
+S_iT^{-i-1}$ to be free. If $B_k=(S_{i+j})_{i,j<k}$ is nonsingular, the first $2k$ moments give a
+unique monic $P$ of degree $k$ and $u\in V_k$ with $u/P$ matching them. Indeed the first $k$
+negative coefficients of $P\alpha$ give the system with matrix $B_k$, and the polynomial part gives
+$u$. Conversely the pairing $[T^{-1}]abu/P$ on $\F_3[T]/P$ is the pairing for $u=1$ composed with
+multiplication by $u$. The former has antidiagonal ones and zeros before it. Thus
+\begin{equation}\label{jacobi}
+ \Delta_k=(-1)^{\binom k2}(u/P)_2,\qquad
+ (u/P)_2=\chi_3(\Res(P,u)).
+\end{equation}
+This is the Jacobi symbol even for nonsquarefree $P$, and it vanishes exactly when the fraction is
+not reduced.
+
+Suppose the first discrepancy from $u/P$ is $S_t$, $t\ge2k$. In the basis formed by
+$1,\ldots,T^{k-1}$ together with $P,TP,\ldots,T^{t-2k}P$, the two blocks are orthogonal for the
+moment pairing. The
+second block vanishes for $i+j<t-2k$ and has the first discrepancy on $i+j=t-2k$ by monicity. Every
+proper leading enlargement is singular and the next normal index is $t-k+1$. If there is no
+discrepancy there is no next index. Hence $J_K=k>0$ means matching $L=K+k$ moments with the reduced
+fraction of degree $k$. For $k=0$ the first $K$ moments must vanish. At $k=K$ the unused last
+moment may be freely appended.
+
+\subsection*{A complete denominator sum}
+Write $e(x)=\exp(2\pi\mathrm i x/3)$, $\mathbf e(\alpha)=e([T^{-1}]\alpha)$ and
+\[
+ G(C,P)=\sum_{u\bmod P}(u/P)_2\mathbf e(Cu/P),\qquad
+ g_k=(-1)^{\binom k2}(\mathrm i\sqrt3)^k .
+\]
+Uniformly for $\deg C\le2K$, $k\le K$,
+\begin{equation}\label{gauss}
+ \left|\sum_{P\in\M_k}G(C,P)\right|\le3^{o(K)}
+ \begin{cases}
+ 3^k&C\notin\F_3\cdot\F_3[T]^2,\\
+ 3^{3k/2}&\text{otherwise}.
+ \end{cases}
+\end{equation}
+Indeed $a_C(P)=G(C,P)/g_k$ is multiplicative by CRT since the cross symbols multiply to $(-1)^{\deg
+A\deg B}$ by resultant symmetry. For a prime $\pi$ of degree $l$ and norm $N$,
+$G(1,\pi)=\sum_{x\bmod\pi}\mathbf e(x^2/\pi)=g_l$ by diagonalizing the antidiagonal pairing in
+\eqref{jacobi}. With $v=v_\pi(C)$ one has for $r\ge1$
+\[
+ a_C(\pi^{2r})=
+ \begin{cases}
+ (1-N^{-1})N^r&v\ge2r,\\
+ -N^{r-1}&v=2r-1,\\
+ 0&v<2r-1 .
+ \end{cases}
+\]
+For $r\ge0$ the odd power gives zero unless $v=2r$, when it gives $N^r((C/\pi^{2r})/\pi)_2$. For
+even powers subtract the sum on multiples of $\pi$ from the complete additive sum. For odd powers
+summing the lifts first forces $\pi^{2r}\mid C$, leaving the residue Gauss sum. These evaluations
+use $g_{2rl}=N^r$ and $g_{(2r+1)l}=N^rg_l$.
+
+For $C\ne0$ the good Euler factors are $1+(C/\pi)_2z^l$, equal to the quadratic $L$ factors times
+$1-z^{2l}$. Reciprocity gives a character modulo $\rad C$ up to $z\mapsto-z$. The full extra
+product is $1-3z^2$. On $|z|=3^{-1/2-\eps}$ the bad local polynomials and corrections
+$(1-z^{2l})^{-1}$ together are at most $3^{o_\eps(K)}$ by the geometric series in the local formula
+and $\omega(C)=o(K)$. For nonprincipal characters the Riemann hypothesis and Euler expansion give
+\[
+ |[z^j]\log L|\le\min(3^j,O(K)3^{j/2})/j .
+\]
+Splitting at $\lfloor\log_3 K\rfloor$ gives $\log|L|=o_\eps(K)$ in absolute value on that circle.
+Cauchy's estimate, restoring $g_k$ and letting $\eps$ decrease proves the first case. For principal
+characters use radius $3^{-1-\eps}$. At $C=0$ only square denominators contribute and each costs at
+most $3^k$. This proves \eqref{gauss}.
+
+\subsection*{The Newton constraints}
+Write $f=z^dF(1/z)$ with $z=T^{-1}$ and fix the first $r$ free coefficients. For uniform remaining
+digits, $S_0=d\bmod3$, $S_{3i}=S_i$, and the remaining moments above $r$ are independent uniform
+digits since $S_i=-if_i$ plus earlier terms. For the first $L$ moments the annihilator $\mathcal D$
+of the translation space is generated by $T^j$ for $0\le j\le r$, $j<L$, and $T^{3i}-T^i$ for
+$3i<L$. In particular
+\[
+ |\mathcal D|\le3^{L/3+2r/3+O(1)},\qquad
+ \#\{C\in\mathcal D:C=\lambda v^2,\ \lambda\in\F_3^\times\}
+ \le3^{r/2+o(K)}.
+\]
+For the second bound repeatedly replace positive triple indices by their thirds, collecting
+coefficients. The result has degree at most $r$. For nonconstant $v=u^{3^a}$ with $u'\ne0$, write
+$b=\deg u$, $l=1+\deg u'$. The highest nontriple index in $u^2$ is $b+l$ by $(u^2)'=2uu'$. Folded
+terms reach at most $2b/3$. Thus $b+l\le r$ and the number of free coefficients of $u$ is at most
+$b/3+2l/3+2\le(b+l)/2+2$, since above $l$ only multiples of three occur. The choices of indices
+cost a polynomial.
+
+By additive orthogonality and \eqref{jacobi} the conditional mean of $\1_{J_K=k}\Delta_k$ for $k>0$
+equals
+\[
+ 3^{-L}(-1)^{\binom k2}\sum_{C\in\mathcal D}\epsilon_C
+ \sum_{P\in\M_k}G(C,P),\qquad|\epsilon_C|=1.
+\]
+The Fourier normalization cancels the inverse density of the affine space. Thus \eqref{gauss}
+bounds the mean by
+\begin{equation}\label{low}
+ 3^{o(K)}(3^{k-2L/3+2r/3}+3^{3k/2-L+r/2})
+ \le3^{o(K)}(3^{-K/3+2r/3}+3^{-K/2+r/2}).
+\end{equation}
+The zero event at $k=0$ costs at most the first term by the count of free digits. Sum over $k$ with
+the prescribed weights, or keep only $k=K$. This step retains the zero value of every singular
+fixed-index matrix.
+
+\subsection*{Multiplicative Fourier analysis}
+In $G_h=(1+z\F_3[[z]])/(1+z^{h+1}\F_3[[z]])$ put $A=z^dH(1/z)$, $P=MN$ for the reversed factors and
+$f=A-P$. Both factors are uniform on the group and $\psi(P)=X(A-P)$ is well-defined when $2K-2\le
+h$. One unused moment may be supplied by an independent digit if necessary. For a multiplicative
+character of conductor $r$ (last digit needed), \eqref{low} bounds the normalized Fourier
+coefficient since fixing the first $r$ digits of $P$ fixes those of $f$.
+
+For $r>0$ multiply $f$ by $1+u$, supported in $u$ at $r/2<i\le r$ divisible by three. This
+preserves all moments by logarithmic differentiation and permutes the $P$'s. Modulo $z^{r+1}$ the
+deep unit group is additive, so the character ratio is $e(-[z^r]BYu)$ with $B(0)\ne0$ and $Y=A/P-1$
+uniform in $G_h$. Averaging $u$ forces $[z^{r-i}]BY=0$ for every such $i$. If $3\mid r$ this is
+impossible, otherwise triangularity gives probability $3^{-r/6+O(1)}$. Since $|X|\le1$ this bounds
+the coefficient. Splitting at $r=2K/5$ gives $\max|\widehat\psi|\le3^{-K/15+o(K)}$. Inversion of
+the column index changes the matrix into group convolution. Its singular values are
+$Q|\widehat\psi|$, so Parseval yields
+\[
+ Q^{-4}T_4(X)=\sum_\chi|\widehat\psi(\chi)|^4
+ \le\max|\widehat\psi|^2 .
+\]
+This proves Theorem~\ref{ternary}(a).
+
+\subsection*{Precision and unequal lengths}
+The last independent index needed for the moment table is $t(k)=\max(\{0\}\cup\{j\le2k-2:j>0,\ 3\nmid j\})$. Thus even $2k-2=h+1$ is allowed when $3\mid h+1$. Beyond this, take $H_*=2T^d+T+1$,
+$h=k=3$. The reversed pairs $(1+z,1+z^3)$ and $(1,1+z+z^3)$ agree in product through degree three.
+The moments begin $(0,1,1,1)$, but $S_4=0,2$ respectively and $\det B_3=1-S_4$ changes sign.
+
+For factor degrees $A\le B$, $A+B=d$, fixing the short factor gives a triangular bijection on the
+first $B$ digits of $F$. One row thus reaches $k=\lfloor B/2\rfloor+1$ apart from the repeated last
+digit. Full convolution on $G_A$ repeats each column $3^{B-A}$ times, giving $3^{-2K/15+o(K)}$
+after division by $3^{2d}$ for $2K-2\le A$. Alternatively restrict rows of the $G_B$ operator. Its
+norm is at most $3^B\max|\widehat\psi|$, and the squared Hilbert--Schmidt norm after restriction is
+at most $3^d$. Their squared-norm product bounds $T_4$, giving normalized bound
+$3^{B-A-2K/15+o(K)}$ for $2K-2\le B$. The row diagonal alone gives a lower bound $\gg3^{-A}$ if the
+mean square is bounded below, by Cauchy--Schwarz.
+
+Even the first $d-2$ digits need not decide the terminal sign. For primes $\ell\equiv-1\bmod12$ put
+$d=\ell+1$. Quadratic reciprocity gives $(3/\ell)=1$ and $(\ell-1)/2$ is odd, so Frobenius orbits
+on nontrivial $\ell$-th roots are disjoint from their inverse orbits. Pair them and partition their
+negatives to write $T^\ell+1=(T+1)UV$ with $\deg U=\deg V=h-1$. Then $T^hT^h$ and $(TU)((T+1)V)$
+yield $T^d+T+1$ and $T^d+1$ under $H_*$. The former has derivative one and the latter is a cube.
+The unmasked normalized quadratic sum $3^{-d/2}\sum_{x\in\F_3^d}e(x^tB_dx)$ on the latter cell has
+fourth power $Q^4$ since $B_d=0$. The sign there vanishes. At $d=3^l+1$ the choice
+$F=(T+1)^d$ is also realized since $H_*-F=T^{d-1}(T-1)$. Then $B_{d-1}$ has rank one
+by the repeated-root moment formula. The analogous unmasked sum at size $d-1$ already
+has fourth power $3^{2(d-2)}=Q^4/81$ by one-dimensional Gauss summation.
+
+\section{Complementary minors and target averaging}
+For squarefree $F$ set $V=(F')^{-1}\bmod F$. Partial fractions give $V/F=\sum Y_iT^{-i-1}$ with
+$Y_i$ as in the theorem. For a subset $I$ of $l$ roots let $V_I$ denote its Vandermonde. Then
+\[
+ \frac{V_I^2}{\prod_{x\in I}F'(x)^2}
+ =\frac{V_{I^c}^2}{\disc F},\qquad
+ \Delta_{d-l}\Delta_d=\chi_3\bigl(\det(Y_{i+j})_{i,j<l}\bigr).
+\]
+The first equality cancels within-set and crossing differences. Summing by Cauchy--Binet for the
+two weighted Vandermonde matrices gives the second since $\det B_d=\disc F$. For nonsquarefree $F$
+the left side is zero. At even $d$, $\Delta_d=\mu(F)$.
+
+For independent uniform $Y$ append one digit and use \eqref{jacobi} with $k=l$. The complete Jacobi
+sum vanishes unless $P$ is square, when it is $\varphi(P)$. For $l=2j>0$, use
+$\varphi(D^2)=3^j\varphi(D)$ and $\sum_{D\in\M_j}\varphi(D)=(1-1/3)3^{2j}$ by the Euler product.
+Division by $3^{2l}$ and the determinant sign prove (c). In particular, writing
+$p_k=\Pr(\Delta_k\ne0)$, the actual uncentered cosine at lag two, when defined, equals
+\[
+\begin{aligned}
+ \sqrt{p_d/p_{d-2}}\bigl(&-\Pr(Y_0=0,Y_1\ne0\mid{\mathrm{sf}})\\
+ &+\E[\1_{Y_0\ne0}\chi_3(Y_0Y_2-Y_1^2)\mid{\mathrm{sf}}]\bigr).
+\end{aligned}
+\]
+The uniform conditional model gives $-2/9$ inside parentheses, so even that model requires
+$p_d/p_{d-2}=81/64$ for cosine $-1/4$.
+
+\begin{proof}[Proof of Theorem~\ref{ternary}(b)]
+On the additive group of the low $2h$ digits use normalized Fourier coefficients of
+$b(F)=\mu(F)w(F)$. For frequency $\alpha=(\alpha_0,\ldots,\alpha_{2h-1})$ the bilinear part of $mn$
+has matrix $(\alpha_{i+j})_{i,j<h}$ of rank $R$. Summing one factor forces the other into an affine
+space of codimension $R$ or the empty set. Parseval in $H_0$ therefore bounds the requested mean by
+$\sum_\alpha|\widehat b(\alpha)|^2 3^{-2R}$.
+
+If $R<h$ a relation among the first $R+1$ rows gives a monic $g$ of degree $r\le R$ with $\sum_i
+g_i\alpha_{i+j}=0$ for $0\le j<h$. Thus on $V_h$ the frequency kills multiples of $g$. It factors
+through the quotient recording the top $h$ digits and residue modulo $g$, with $3^{h+r}$ equal
+cells. The Fourier energy of all characters of this quotient equals the squared norm of conditional
+expectation. Multiplying by $w$ cannot increase it.
+
+Group by $D_0=(F,g)$, necessarily squarefree on the support. Write $F=D_0f$. For nonzero
+contributions $(f,g)=1$ and the cell is indexed by a unit modulo $g/D_0$ and the first $h$ digits
+of $f$, triangularly equivalent to those of $F$. On these two multiplicative groups the Fourier
+transforms of the unnormalized cell sums of $\mu$ are, up to sign, coefficients of $1/L$ for Hayes
+characters lifted to modulus $g$ with the nonunit exclusion. Each has modulus $\le3^{(2h-\deg
+D_0)/2+o(h)}$. Indeed the nonprincipal log estimate of Section~\ref{hank} applies also to $1/L$
+since the conductor degree is $O(h)$ by \cite[Section 3]{Gor}. For the principal series remove
+$1-3z$ and bound the inverse bad factors on the same circle. Multiplicative Parseval therefore
+bounds the sum of squares in the group by $3^{2h-\deg D_0+o(h)}$. The divisor groups have disjoint
+cell support and number $3^{o(h)}$. Passing to conditional means gives energy at most
+$3^{h+r-4h}3^{2h+o(h)}$. Sum over $3^r$ moduli for $r\le R$, multiply by $3^{-2R}$ and sum over
+$R<h$. This costs $3^{-h+o(h)}$. Full rank costs at most $3^{-2h}$ by total energy.
+\end{proof}
+
+\subsection*{Normalization of the correlation}
+For $2K-2\le h$ and $K\to\infty$ one has $p_K\gg1$ uniformly. Indeed the first $h$
+free coefficients in any row are uniform by triangularity. Continue the nontriple
+digits independently. At a normal $i$ the moments through $2i-2$ are known.
+Append $S_{2i-1}$ to get the predicted fraction. The probability that the next jump
+exceeds $L$ is at most $3^{-\lfloor2L/3\rfloor}$ since every nontriple digit in the
+next $L$ positions must match. At zero use the zero prediction. For large fixed $C$
+the interval $[K-C,K-4]$ contains a normal index with probability at least half,
+by summing this geometric bound over possible earlier starting indices of a jump
+across it. From first entry, at $3\nmid i$ prescribe a mismatch at $2i$ to jump one.
+At a multiple of three a forced match there can be followed by a mismatch at $2i+1$
+to jump two. Thus we reach the largest multiple $j\le K$ of three via $j-1$.
+If necessary, $\det B_{j+1}$ is quadratic in the fresh digit $S_{2j-1}$ with
+leading coefficient $-\det B_{j-1}\ne0$ since $S_{2j}=S_{2j/3}$ is fixed.
+At least one choice works. A further unit jump reaches $j+2$ if required.
+There are boundedly many steps with success probability bounded below.
+
+Also $p_d\gg1$. For $\deg\pi\le h/2$ the row and column are uniform modulo $\pi^2$.
+Splitting the first factor by valuation zero, one or at least two gives probability
+at most $3/|\pi|^2$ of $\pi^2\mid F$. For any fixed finite initial set the events
+are independent for large $h$ by CRT. The product of the complementary lower bounds
+is positive, and the sum beyond a large fixed cutoff up to $h/2$ is arbitrarily
+small. For larger primes count $F$ divisible by $\pi^2$ first and use at most
+$3^{o(h)}$ factorizations of $H-F$ per polynomial, giving probability
+$3^{-h/2+o(h)}$. Thus the mean-square estimate in (b) also applies, up to a
+constant, to the normalized cosine with $\Delta_K$.
+
+\section{Bruhat--Tits cylinders and signed collisions}\label{tree}
+We use the continued-fraction coding at the infinity place of $\F_3(T)$, with distance $|T|=3$. A
+complete quotient $A$ of degree $D\ge1$ acts by the inverse branch $x\mapsto1/(A+x)$ on the Laurent
+unit ball $T^{-1}\F_3[[T^{-1}]]$. It scales distance by $3^{-2D}$ and maps onto the ball of that
+relative radius by inversion. Haar cylinder probability is $3^{-2D}$. There are $2\cdot3^D$
+choices, so successive quotients are independent with degree law $2\cdot3^{-D}$ and uniform leading
+sign.
+
+\subsection*{The eight-state renewal matrix}
+Record the degree parities $p_a,p_b$ of two successive remainders and the leading sign
+$u=\chi_3(\lc B)$ of the second. For a next remainder of parity $p_r$ and sign $v$ the transition
+to $(p_b,p_r,v)$ has weight
+\[
+ \tfrac12(-1)^{p_ap_b}u^{(p_a+p_r)\bmod2}
+ \begin{cases}
+ o=6z/(9-z^2)&p_r\ne p_b,\\
+ e=2z^2/(9-z^2)&p_r=p_b .
+ \end{cases}
+\]
+The parity series sum the degree law, with $z$ counting cumulative drop. The sign is the resultant
+recursion below. Acting on row vectors the image is uniform in the last sign. On that
+four-dimensional space summation kills $p_r\ne p_a$. The states $00,11$ give $e,-e$ and $01,10$
+interchange with weight $o$. Thus the Fredholm determinant is
+\[
+\begin{aligned}
+ \det(I-M(z))&=(1-e^2)(1-o^2)\\
+ &=\frac{3(z^2-3)(z^2+9)(9+6z-z^2)(z^2+6z-9)}{(z^2-9)^4}.
+\end{aligned}
+\]
+The nearest zero has modulus $3(\sqrt2-1)$, giving inverse radius $\rho_1=(1+\sqrt2)/3$ for the
+resolvent. The spectral radius of $M(1)$ itself is $3/4$. Specific observables can cancel poles.
+
+\subsection*{The genuine second step}
+Let $R_0=F$, $R_1=F'$, $R_{i+1}=R_{i-1}\bmod R_i$, $s_i=d-\deg R_i$, $D_i=s_i-s_{i-1}$ until
+termination. For clarity put $B_0=0$, $B_1=1$ temporarily for the coefficients of $F'$ in the
+Euclidean remainders, so $B_{i+1}=B_{i-1}-\lfloor R_{i-1}/R_i\rfloor B_i$. Writing $b_i=\lc R_i$,
+we have $\deg B_i=s_{i-1}$, $\lc B_i=(-1)^{i-1}/b_{i-1}$ by induction. The fractional part of
+$B_iF'/F$ is $R_i/F$. Hence for the moment pairing the successive blocks
+$B_i,TB_i,\ldots,T^{D_i-1}B_i$ are orthogonal to all preceding blocks. Within the block entries
+before the antidiagonal vanish and the antidiagonal is $(-1)^{i-1}b_i/b_{i-1}$. This proves that
+the $s_i$ are exactly the positive normal indices (the next coefficient polynomial annihilates the
+pairing after termination) and
+\[
+ \Delta_{s_j}=(-1)^{\sum_{i=1}^j(\binom{D_i}2+(i-1)D_i)}
+ \prod_{i=1}^j\chi_3(b_{i-1}b_i)^{D_i}.
+\]
+The observation of step $i$ needs precisely the first nonzero negative coefficient of $B_iF'/F$,
+hence precision $s_i+s_{i-1}$. Indeed $B_i$ is obtained from the previous normal fraction by
+matching $2s_{i-1}$ moments, with its scale fixed by the previous leading coefficients.
+
+When $3\nmid d$, $D_1=1$ and the first approximant is $S_0/(T-c)$ with $c=S_1/S_0$. Its prediction
+$S_0c^i$ itself satisfies the triple-index relation. Thus the first mismatch $t\ge2$ cannot be a
+multiple of three, and $D_2=t-1\ne2$. With uniform available digits the successive possible drops
+$1,3,4,6,7,\ldots$ have probabilities $(2/3)3^{-j}$ from $j=0$ until truncation. For $3\mid d$ the
+first drop is instead one plus the first nontriple index with nonzero reversed coefficient. This
+refutes the independent Haar rule already at the second step. The raw resultant phase before
+reducing $R_{j-1}$ by $R_j$ is
+\[
+ (-1)^{\binom d2+\sum_{1\le i<j}(d-s_{i-1})(d-s_i)}
+ \prod_{i=1}^{j-1}\chi_3(b_i)^{D_i+D_{i+1}}.
+\]
+It lacks the last leading sign in the normal determinant. For example $d=12$, $f=1\pm z+z^4$ give
+indices $2,3$ with $\Delta_3=1$ and opposite raw phases at the latter index.
+
+\subsection*{Synchronization}
+Fix distinct rows, $r=\deg(m_1-m_2)$, $L=h-r$. The identities
+\[
+ m_2F_1-m_1F_2=(m_2-m_1)H,\qquad F_1-F_2=(m_2-m_1)n
+\]
+give exactly $L$ shared top coefficients including the leading one. Thus $S_0,\ldots,S_{L-1}$ agree
+and $S_L$ differs if $3\nmid L$. The precision rule just proved synchronizes every accepted step
+with $s_i+s_{i-1}\le L$, including leading signs. Keeping the initial phase if no step is visible,
+the two stopped phases multiply to one. The complete quotient cylinder through cumulative degree
+$s$ needs $2s$ moments by the inverse-branch radius. Hence for $3\nmid L$ shared complete quotients
+reach at most $\lfloor L/2\rfloor$. For fixed rows the pair has at most $3^h$ realizations as the
+column varies. Stop each complete-quotient path on first reaching or exceeding $s$, giving early
+termination Haar mass zero. Each joint cylinder has independent Haar mass at most $3^{-4s}$,
+proving the support bound and the obstruction for $s>h/4$. This support count uses the full
+quotient polynomials.
+
+\subsection*{Terminal signs and the remaining estimate}
+Start with $(-1)^{\binom d2}$ by the discriminant formula. For $A,B$ of degrees $a,b$ and nonzero
+$R=A\bmod B$ of degree $t$, the step multiplies by
+\[
+ (-1)^{ab}\chi_3(\lc B)^{a-t}.
+\]
+Indeed exchange resultant arguments and evaluate $A$ at the roots of $B$. At the first $0<b\le k$
+perform this step too, then multiply by $\chi_3(\lc B)^t\chi_3(\lc R)^b$ and record the monic
+associates of $(B,R)$ as tail. A constant remainder gives the empty tail. If $B$ itself is constant
+use $\chi_3(B)^a$ and stop. A zero remainder with nonconstant divisor gives phase zero, as does
+initial $F'=0$. Thus $\mu(F)=e(F)\tau(t(F))$ with accumulated phase $e$ and tail sign the quadratic
+resultant of the monic pair, one for the empty state. For $H_*$, $h=4$, $m=T^4$, $n=T^4+T^3+2T^2$,
+the chain is
+\[
+ T^8+2T^7+T^6+T+1,\quad 2T^7+2T^6+1,\quad 2T+2,\quad 1.
+\]
+Dropping the terminal $(-1)^{7\cdot1}$ reverses the sign at $k=1$.
+
+For row indices $i,j$ and column $n$ write $e_{in},t_{in}$ for these data and set
+\[
+ B_{ij}(u,v)=\sum_{n:t_{in}=u,\ t_{jn}=v}e_{in}e_{jn},\qquad
+ C_k(H)=\frac{\sum_{i\ne j,u,v}B_{ij}(u,v)^2}{Q^2(Q-1)} .
+\]
+For $k=1$ all surviving tails are empty and exactly
+\[
+ T_4(\mu)=\sum_i\left(\sum_n\mu(F_{in})^2\right)^2+Q^2(Q-1)C_1(H).
+\]
+For $k=\max(2,\lfloor h/8\rfloor)$ there are $L_k=O(3^{2k})$ states by summing over the two
+degrees. Cauchy--Schwarz gives $T_4(\mu)\le Q^3+L_k^2 Q^2(Q-1)C_k(H)$. Equal columns cost at most
+$Q^3$ in its numerator. Hence a sufficient remaining one-sided estimate for some $0<\delta<1/2$ is
+\begin{equation}\label{open}
+ \sum_{\substack{i\ne j\\ n\ne n'}}
+ e_{in}e_{jn}e_{in'}e_{jn'}\,
+ \1_{t_{in}=t_{in'}}\1_{t_{jn}=t_{jn'}}
+ \le c_\delta Q^{7/2-\delta}.
+\end{equation}
+For a separate necessary and sufficient criterion for a full saving, take
+$K=\lfloor(h+1)/2\rfloor$, $X=\Delta_{J_K}$, $\beta=\mu X$, $Y=X_iX_j$, $Z=\beta_i\beta_j$ as
+column functions. Then $\E_n\mu_i\mu_j=(\E_nY)(\E_nZ)+\Cov_n(Y,Z)$. The first term has power-saving
+row-pair mean square by (a). The triangle inequality in both directions makes a full saving
+equivalent to $\E_{i,j}|\Cov_n(Y,Z)|^2\ll Q^{-\eta}$ for some $\eta>0$. The artificial choice
+$\beta=X$ yields the all-ones matrix even under tensor powers. Arbitrary bounded tails therefore
+cannot suffice. Both the signed estimate \eqref{open} and the covariance estimate for the true tail
+remain open.
+
+\appendix
+\section{Summary of deterministic verification checks}
+The following finite checks supplement the proofs. All polynomial codes use constant digit first.
+Arithmetic in an extension of degree $s$ may use the first monic irreducible in digit order,
+testing by trial division through degree $\lfloor s/2\rfloor$. The choice of model leaves the
+enumerated sums unchanged.
+
+\begin{itemize}
+\item The interval procedure in Section~\ref{intervals} uses rational logarithm
+bounds. The ordered-root calculation can be checked by summing cycle types with $a_j$ cycles of
+size $j$ with weight $\prod_j(-1)^{(j-1)a_j}/(j^{a_j}a_j!)$. For degrees three through thirteen
+there are 968 single and ordered double coefficient checks when dimensions run from zero to the
+minimum degree. For $q=3,n=3$ loop over the 26 nonzero shifts and 81 monic quartics, $2\le j\le m$,
+$0\le k<j-b$ and coprime $B,Q$ as in \eqref{box}. Comparing the parameter image with direct
+division gives 368 and 1593 boxes.
+\item The three integer inequalities in Section~\ref{bad} require
+only powers and shifts. The six two-pole traces determine the determinant only after the
+independent cohomological bound. The small-degree binary census uses exact polynomial division.
+\item In Section~\ref{cert} the six known real factors in order $(2,2)$, $(2,4)$, $(2,5)$, $(4,2)$,
+$(4,4)$, $(4,5)$, removing $X-3$ in the third, are irreducible modulo $43, 103, 2, 59, 31, 11$,
+respectively. For each indicated prime $p$ and factor $R$ of degree $r$, iterate $x_0=X$,
+$x_{i+1}=x_i^p\bmod R$. The checks are $x_r=X$ and $\gcd(x_i-X,R)=1$ through $\lfloor r/2\rfloor$,
+which exclude every proper factor. The last five differences at $s=14,\ldots,18$ are $49164$,
+$18594$, $63456$, $-130560$, and $-309204$.
+\item For $1\le k\le5$ enumerate all $3^{2k-1}$ moment vectors,
+transform the signs in $\Z[\zeta_3]$ and compare each unnormalized coefficient with $(-1)^{\binom
+k2}\sum_{P\in\M_k}G(C,P)/3$ for $\deg C<2k-1$, using the positive Fourier sign. The divisor three
+accounts for the unused moment. The largest transform has 19683 frequencies. Complementary minors
+can be checked on all squarefree monics of degrees $4,6,8$ using the inverse derivative modulo $F$.
+\item For $H_*$ the following values use unordered row pairs for
+both numerator and denominator. The last column omits equal columns in the numerator. Enumerate the
+$3^{2h}$ pairs of tails of $m,n$, apply the terminal rule, then square the sums grouped by the
+exact ordered tail pair. At $h=7$ there are 4782787 paths with a second step, none with drop two.
+\end{itemize}
+\begin{center}
+\small
+\begin{tabular}{@{}rrrc@{}}
+\toprule
+$h$&$k$&$C_k(H_*)$&Off-diagonal sum\\
+\midrule
+4&1&$145985/262440$&$-4862$\\
+4&2&$177845/262440$&$-776$\\
+5&1&$4038616/7144929$&$-4636$\\
+5&2&$4937159/7144929$&$5046$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The finite checks concern the indicated identities and input sizes. They give no asymptotic control
+of \eqref{open}.
+
+\begin{thebibliography}{99}
+
+\bibitem{BBD}
+A. A. Beilinson, J. Bernstein and P. Deligne, \emph{Faisceaux pervers}, Ast\'erisque \textbf{100}
+(1982), 5--171.
+
+\bibitem{Conn}
+Z. Conn, \emph{Report: The Chowla and twin primes conjectures over $\F_q[T]$ in characteristic 2},
+\hexp{2612.01091v1} (2026).
+
+\bibitem{Weil}
+P. Deligne, \emph{La conjecture de Weil. II}, Publ. Math. IH\'ES \textbf{52} (1980), 137--252.
+
+\bibitem{DL}
+P. Deligne and G. Lusztig, \emph{Representations of reductive groups over finite fields}, Ann. of
+Math. (2) \textbf{103} (1976), 103--161.
+
+\bibitem{Du}
+C. Du, \emph{Uniform exponential bounds for Chowla correlations with varying shifts over every
+finite field of characteristic two}, \hexp{2612.01386v1} (2026).
+
+\bibitem{DuR}
+C. Du, \emph{Bilinear sums up to the one-third range and fixed shifts of primes in characteristic
+two}, \hexp{2612.01583v1} (2026).
+
+\bibitem{Fulton}
+W. Fulton, \emph{Intersection Theory}, second edition, Ergebnisse der Mathematik (3), vol. 2,
+Springer, Berlin, 1998.
+
+\bibitem{Gor}
+O. Gorodetsky, \emph{Mean values of arithmetic functions in short intervals and in arithmetic
+progressions in the large-degree limit}, \arx{1810.00483}.
+
+\bibitem{GWX}
+H. Gou, V. Y. Wang and M. W. Xu, \emph{Landau's problems through ratios of $L$-functions},
+preprint, \arx{2611.18825v1} (2026).
+
+\bibitem{SGA}
+A. Grothendieck et al., \emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas} (SGA 4),
+Lecture Notes in Math. 269, 270, 305, Springer, 1972--1973. See also P. Deligne, \emph{Cohomologie
+\'etale} (SGA $4\frac12$), Lecture Notes in Math. 569, Springer, 1977.
+
+\bibitem{GKM}
+N. M. Katz, \emph{Gauss Sums, Kloosterman Sums, and Monodromy}, Annals of Mathematics Studies 116,
+Princeton University Press, 1988.
+
+\bibitem{KatzDir}
+N. M. Katz, \emph{On a question of Keating and Rudnick about primitive Dirichlet characters with
+squarefree conductor}, \href{https://web.math.princeton.edu/~nmk/dirichlet32.pdf} {Int. Math. Res.
+Not. IMRN} (2013), no. 14, 3221--3249.
+
+\bibitem{KR}
+J. P. Keating and Z. Rudnick, \emph{The variance of the number of prime polynomials in short
+intervals and in residue classes}, Int. Math. Res. Not. IMRN (2014), no. 1, 259--288,
+\arx{1204.0708}.
+
+\bibitem{Licht}
+J. D. Lichtman, \emph{A short proof of the twin prime and Goldbach conjectures over $\F_q[T]$},
+\hexp{2612.01398v1} (2026).
+
+\bibitem{Pollack}
+P. Pollack, \emph{The exceptional set in the polynomial Goldbach problem},
+\href{https://www.pollack-math.net/gcremarks-ijnt.pdf} {Int. J. Number Theory} \textbf{7} (2011),
+579--591.
+
+\bibitem{Sawin}
+W. Sawin, \emph{Square-root cancellation for sums of factorization functions over squarefree
+progressions in $\F_q[t]$}, Acta Math. \textbf{233} (2024), 285--418, \arx{2102.09730}.
+
+\bibitem{SS}
+W. Sawin and M. Shusterman, \emph{On the Chowla and twin primes conjectures over $\F_q[T]$}, Ann.
+of Math. (2) \textbf{196} (2022), 457--506.
+
+\bibitem{Serre}
+J.-P. Serre, \emph{Local Fields}, Graduate Texts in Mathematics 67, Springer, New York, 1979.
+
+\bibitem{Tong}
+M. Tong, \emph{Bidegree bounds for polynomial Goldbach and prime pairs}, \hexp{2612.01293v1}
+(2026).
+
+\bibitem{WZ}
+D. Wan and D. Zhang, \emph{Betti number bounds for varieties and exponential sums},
+\arx{2501.12623} (2025).
+
+\bibitem{WDS}
+H. Wang, C. Du and X. Song, \emph{Chowla correlations of the M\"obius and Liouville functions in
+$\F_q[T]$ over finite fields of characteristic 2}, \hexp{2612.01205v1} (2026).
+
+\end{thebibliography}
+\end{document}

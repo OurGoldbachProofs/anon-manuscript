@@ -1,0 +1,74 @@
+
+==========================================================================
+  PART 1 (Q1): Odd-Characteristic Rational-Interval Certificates & Identities
+==========================================================================
+  [1.1] Exact rational outward enclosures (scale=100000000000000000000000000000000000000000000):
+  all p>=5   critical in (1507.6859, 1507.6860) below fails ['N1'] -> first 1511
+    witness q0=1508 theta=0.643189000 beta=0.559095000 L=0.202284000 S=0.0000095 M=0.0000036 G=0.0002039 I=0.1324035 N0=0.1959149 N1=0.0000250 N2=0.0001728
+  p=3        critical in (1757.4800, 1757.4801) below fails ['G'] -> first 1759
+    witness q0=1758 theta=0.651310000 beta=0.572050000 L=0.223360000 S=0.0000081 M=0.0000034 G=0.0000407 I=0.1590881 N0=0.2339015 N1=0.1070806 N2=0.1071785
+    first 3-power >= 1758: 2187
+  24 p>=5    critical in (249803.4151, 249803.4152) below fails ['I'] -> first 249811
+    witness q0=249804 theta=0.712488780 beta=0.549236084 L=0.261724864 S=0.0000000 M=0.0000000 G=0.0205063 I=0.0000002 N0=0.0953870 N1=0.0346360 N2=0.0348079
+  24 p=3     critical in (372898.7930, 372898.7931) below fails ['G'] -> first 372901
+    witness q0=372899 theta=0.719701953 beta=0.559604323 L=0.279306276 S=0.0000000 M=0.0000000 G=0.0000000 I=0.0488565 N0=0.1536714 N1=0.1197750 N2=0.1198973
+    first 3-power >= 372899: 531441
+  [1.2] Pellet derivative-fiber Engine 2A vs merged Engine 2B (p=3..29):
+  2A p=3     critical in (2993.0205, 2993.0206) below fails ['P'] -> first 6561
+    witness q0=2994 theta=0.677503291 beta=0.613399528 L=0.290902820 S=0.0000000 M=0.0000000 P=0.0000291 av=0.3880820
+    merged q_min(3) = 2187
+  2A p=5     critical in (5534.3893, 5534.3894) below fails ['P'] -> first 15625
+    witness q0=5535 theta=0.704232588 beta=0.654595800 L=0.358828388 S=0.0000000 M=0.0000000 P=0.0000062 av=0.9278060
+    merged q_min(5) = 3125
+  2A p=7     critical in (8682.5885, 8682.5886) below fails ['P'] -> first 16807
+    witness q0=8683 theta=0.721719209 beta=0.680811021 L=0.402530230 S=0.0000000 M=0.0000000 P=0.0000019 av=1.3037842
+    merged q_min(7) = 2401
+  2A p=11    critical in (16693.1980, 16693.1981) below fails ['P'] -> first 161051
+    witness q0=16694 theta=0.744353608 beta=0.713681042 L=0.458034651 S=0.0000000 M=0.0000000 P=0.0000013 av=1.8218378
+    merged q_min(11) = 14641
+  2A p=13    critical in (21520.0674, 21520.0675) below fails ['P'] -> first 28561
+    witness q0=21521 theta=0.752361846 beta=0.724988868 L=0.477350714 S=0.0000000 M=0.0000000 P=0.0000010 av=2.0148722
+    merged q_min(13) = 2197
+  2A p=17    critical in (32755.1794, 32755.1795) below fails ['P'] -> first 83521
+    witness q0=32756 theta=0.764741710 beta=0.742110723 L=0.506852433 S=0.0000000 M=0.0000000 P=0.0000004 av=2.3248519
+    merged q_min(17) = 4913
+  2A p=19    critical in (39145.0492, 39145.0493) below fails ['P'] -> first 130321
+    witness q0=39146 theta=0.769690352 beta=0.748828287 L=0.518518639 S=0.0000000 M=0.0000000 P=0.0000004 av=2.4530831
+    merged q_min(19) = 6859
+  2A p=23    critical in (53433.1243, 53433.1244) below fails ['P'] -> first 279841
+    witness q0=53434 theta=0.777928113 beta=0.759845217 L=0.537773331 S=0.0000000 M=0.0000000 P=0.0000002 av=2.6726195
+    merged q_min(23) = 12167
+  2A p=29    critical in (78552.1289, 78552.1290) below fails ['P'] -> first 707281
+    witness q0=78553 theta=0.787469363 beta=0.772341476 L=0.559810840 S=0.0000000 M=0.0000000 P=0.0000001 av=2.9373784
+    merged q_min(29) = 24389
+  [1.3] PASS Lemma 3.1 cycle-index & Euler identities: 968/968 exact matches.
+  [1.4] PASS F_3 divisor-box parametrization: twin=(26, 368), Goldbach=(81, 1593).
+
+==========================================================================
+  PART 2 (Q2): Characteristic-2 q >= 2^12 Certificates, Polytopes & Counterexamples
+==========================================================================
+  [2.1] PASS L(3457/5000) : cost=5.997106454 < 6.000000000 (exact integer cert PASS)
+  [2.1] PASS M(23/25)     : cost=5.997175028 < 6.000000000 (exact integer cert PASS)
+  [2.1] PASS E(49/4)      : cost=5.996848257 < 6.000000000 (exact integer cert PASS)
+  [2.1] PASS a=11 wall: 2*min_env=11.998592 in (11,12); log2 C(12.25)=4.9968 < 12.
+  [2.2] PASS polytopes: a=12 (4512340 pts, max=-0.010000), a=13 backup (1195633 pts, max=-0.002693).
+  [2.3] repeated-root l=2: deg=13, mu(f_*)=-1, mu(f_*+T^6)=+1
+  [2.3] repeated-root l=3: deg=19, mu(f_*)=-1, mu(f_*+T^10)=+1
+  [2.3] repeated-root l=4: deg=25, mu(f_*)=+1, mu(f_*+T^14)=+1
+  [2.4] PASS parallel sum=8, E_quad(2)=12.69836, F_4 weight-2 factorization, F_4 misses=[2, 3]/[69, 81, 106, 127]/[262, 263], WDS witnesses n=[8, 10, 12].
+
+==========================================================================
+  PART 3 (Q3): Fixed q=3 Hankel DFT, Cauchy-Binet Complement, m=5 & Bruhat-Tits
+==========================================================================
+  [3.1] PASS k=1: all 3 exact Z[zeta_3] Hankel DFT frequencies match multiplicative Gauss factors.
+  [3.1] PASS k=2: all 27 exact Z[zeta_3] Hankel DFT frequencies match multiplicative Gauss factors.
+  [3.1] PASS k=3: all 243 exact Z[zeta_3] Hankel DFT frequencies match multiplicative Gauss factors.
+  [3.1] PASS k=4: all 2187 exact Z[zeta_3] Hankel DFT frequencies match multiplicative Gauss factors.
+  [3.1] PASS k=5: all 19683 exact Z[zeta_3] Hankel DFT frequencies match multiplicative Gauss factors.
+  [3.2] PASS Cauchy-Binet complement identity for all 54 squarefree monics of deg 4.
+  [3.2] PASS Cauchy-Binet complement identity for all 486 squarefree monics of deg 6.
+  [3.2] PASS Cauchy-Binet complement identity for all 4374 squarefree monics of deg 8.
+  [3.3] PASS m=5, n=6, D=1 (g=T^5+2T+1, (2,4)): mod-11 hist={0: 12200, 1: 2214, 2: 211, 3: 16}, Laguerre-Turan eliminates deg 2 & 3 -> M_1 in {192, 196}.
+  [3.4] PASS Q3c: Haar exact(h=4..7)={4: Fraction(23, 27), 5: Fraction(-19, 27), 6: Fraction(143, 243), 7: Fraction(-139, 243)}, h=4 D_2=2 count=0 (hist={1: 4374, 3: 1458, 4: 468, 6: 180, 7: 67}), terminal (-1)^(ab) witness verified.
+
+ALL TOOL #17 DETERMINISTIC VERIFICATION CHECKS PASSED 100%!

@@ -1,0 +1,39 @@
+
+============================================================================
+  PART 1 (Wave 12A): Diagonal-Form Local Factors, Ramanujan Moments, Shifts & Digits
+============================================================================
+  [1.1] PASS local factors: 55 forms, 30690 odd convolutions, 165 dyadic lifts.
+    double admissible mod 120 for (1,1): count=30, first=[2, 6, 10, 14, 18, 22, 26, 30]
+    double admissible mod 120 for (1,2): count=15, first=[2, 14, 20, 26, 38, 44, 50, 62]
+    double admissible mod 120 for (1,3): count=10, first=[2, 14, 26, 38, 50, 62, 74, 86]
+    double admissible mod 120 for (1,5): count=6, first=[2, 38, 50, 62, 98, 110]
+    double admissible mod 120 for (2,3): count=5, first=[10, 34, 58, 82, 106]
+    double admissible mod 120 for (4,3): count=5, first=[14, 38, 62, 86, 110]
+  [1.2] PASS Ramanujan 4-th moment: surviving=84, exact mean=4175406005/64
+  [1.2] PASS Ramanujan 6-th moment: surviving=2026, exact mean=1029484218565107/1024
+  [1.3] PASS bilinear shifts: {'all': 11520, 'equal': 1008, 'perp': 568, 'parallel': 960}
+  [1.4] PASS pos-assoc (21/128 >= 6561/65536), FI(2^18)=4882, borrow=1855, AP saving=1/150, margin=2/975, E_F2 saving=1/1300.
+
+============================================================================
+  PART 2 (Wave 12C · Q4): Farey Cover, Hankel Ranks, Flat Proxies, Eq.(7) & Kloosterman
+============================================================================
+  [2.1] PASS Farey cover & Hankel ranks: 548 dual points, 6506 rank checks (0 failures).
+  [2.2] PASS char-2/3 flat proxies (exact max=32 & 16.4851), Kloosterman (336 cases, err=1.38e-14), Eq.(7) (1024,-1016,-1024,1016), compact225/T12 thresholds.
+
+============================================================================
+  PART 3 (Wave 12C · S1): Bilinear Dual Counterexample, 3D Poisson & Shift Budgets
+============================================================================
+  [3.1] PASS 4-point dual matrix: v2 = 1/5 (exact), B(V) = 0 (Z_pp = 0, ZU = 5*mu, Zf = mu).
+  [3.2] PASS 3D composite-modulus Poisson: 1696 tests across 12 moduli, max_err=9.304e-13.
+  [3.3] PASS T12 shift envelopes: S1 tau=24695997/200000000 margin=+4.169378e-06, Q4 t_*=0.12347998 margin=+3.973366e-06.
+
+============================================================================
+  PART 4 (Wave 12C · S4): Exact Ruelle Certificates, Polynomials, PS, S_gamma & Carry DP
+============================================================================
+  [4.1] PASS Ruelle exact bracket: t=29/225 -> lambda_t in (1834133/10^8, 1834134/10^8).
+  [4.1] PASS Ruelle exact bracket: t=3087/25000 -> lambda_t in (1736517/10^8, 1736518/10^8).
+  [4.1] PASS gap > 667/2000 (0.333563206) & 1/beta in (2.99764307, 2.99764311).
+  [4.2] PASS polynomials k=2..25 strictly beat ACPP; PS all c>1 positive; b_A=0.1154491, b_B=0.1208580.
+  [4.3] PASS carry DP (n=13,17,21), exact isqrt (4 half-int c), and 10 50-digit Decimal S_gamma checks.
+
+ALL TOOL #18 DETERMINISTIC VERIFICATION CHECKS PASSED 100%!
