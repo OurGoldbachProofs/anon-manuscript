@@ -49,19 +49,18 @@ $`\Lambda_W(n)=1_{(n,\prod_{p\le W}p)=1}\prod_{p\le W}(1-1/p)^{-1}`$。其中 $`
 ```sh
 (
   cd paper || exit 1
-  export PATH="/Users/disillusion/.local/bin:$PATH"
   export TMPDIR="$PWD" TEXMFVAR="$PWD/.texmf-var" TEXMFCONFIG="$PWD/.texmf-config"
-  /Users/disillusion/.local/bin/latexmk -pdf -interaction=nonstopmode main.tex
+  latexmk -pdf -interaction=nonstopmode main.tex
 )
 set -o pipefail
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp - scripts/verify.log
+python3 -B scripts/verify.py | cmp - scripts/verify.log
 shasum -a 256 scripts/verify.log
 ```
 
 首次生成日志的命令如下。复核现有记录时只运行上面的比对，以保留基准。 / The initial log was generated with the following command. Use the comparison above to check the existing baseline.
 
 ```sh
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py > scripts/verify.log
+python3 -B scripts/verify.py > scripts/verify.log
 ```
 
 `scripts/verify.log` SHA-256  
@@ -84,7 +83,7 @@ shasum -a 256 scripts/verify.log
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
-作者 / Author **OurGoldbachProofs** · [论文 / Paper](paper/main.pdf) · [源码 / Source](paper/main.tex) · [Apache-2.0](../LICENSE) · [组织规范 / Publication standard](https://github.com/OurGoldbachProofs/math-repository-standard)
+作者 / Author **OurGoldbachProofs** · [论文 / Paper](paper/main.pdf) · [源码 / Source](paper/main.tex) · [Apache-2.0](../../LICENSE) · [组织规范 / Publication standard](https://github.com/OurGoldbachProofs/math-repository-standard)
 
 AI 辅助起草、核对及编写脚本。引用下列手稿版本时请保留预印本依赖与未评议状态。 / AI assisted with drafting, checking and coding. This citation identifies the unreviewed manuscript version with the preprint dependencies described above.
 

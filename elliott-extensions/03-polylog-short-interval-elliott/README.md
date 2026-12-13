@@ -42,21 +42,21 @@
 在本目录运行，Python 3.13.5 只用标准库，TeX Live 2026 使用 pdfLaTeX、amsart 与 Latin Modern。Run from this folder with assertions enabled. The first replay preserves the supplied log.
 
 ~~~sh
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp - scripts/verify.log
+python3 -B scripts/verify.py | cmp - scripts/verify.log
 shasum -a 256 scripts/verify.log
 (
   cd paper || exit 1
   export TMPDIR="$PWD" TEXMFVAR="$PWD/.texvar" TEXMFCONFIG="$PWD/.texconfig"
-  /Users/disillusion/.local/bin/latexmk -pdf -interaction=nonstopmode main.tex &&
-  /Users/disillusion/.local/bin/latexmk -c main.tex
+  latexmk -pdf -interaction=nonstopmode main.tex &&
+  latexmk -c main.tex
 )
 ~~~
 
 重建日志并复核 / Regenerate and compare independently
 
 ~~~sh
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py > scripts/verify.log
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp - scripts/verify.log
+python3 -B scripts/verify.py > scripts/verify.log
+python3 -B scripts/verify.py | cmp - scripts/verify.log
 ~~~
 
 - **verify.log SHA-256** — 249509ff14360e33d9daa0b806562d2485ca618977c2f78c07d8bf55f86f36b1
@@ -89,4 +89,4 @@ shasum -a 256 scripts/verify.log
 }
 ~~~
 
-本目录沿用仓库 [Apache-2.0 许可证](../LICENSE)。This folder follows the repository's [Apache-2.0 license](../LICENSE). Cited third-party works retain their own terms.
+本目录沿用仓库 [Apache-2.0 许可证](../../LICENSE)。This folder follows the repository's [Apache-2.0 license](../../LICENSE). Cited third-party works retain their own terms.

@@ -61,7 +61,6 @@ Run from this directory. Equivalent local executable paths may be substituted. T
 
 ```sh
 set -eu
-export PATH="/Users/disillusion/.local/bin:$PATH"
 export TMPDIR="$PWD"
 (
   cd paper
@@ -69,7 +68,7 @@ export TMPDIR="$PWD"
   if grep -E '^!|undefined|Missing character|Overfull' main.log; then exit 1; fi
   latexmk -c main.tex
 )
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py > scripts/replay.log
+python3 -B scripts/verify.py > scripts/replay.log
 cmp scripts/verify.log scripts/replay.log
 shasum -a 256 scripts/verify.py scripts/verify.log
 rm scripts/replay.log
@@ -103,6 +102,6 @@ Times refer to local execution only. The project's 2026-12-12 Gaussian two-point
 
 > OurGoldbachProofs. *Two-point Kubilius laws in number fields and short exponential sums over the Gaussian integers*. Preprint, December 2026. OurGoldbachProofs/anon-manuscript, 04-numberfield-kubilius-and-2d-mrt.
 
-本目录沿用仓库 [Apache-2.0 许可证](../LICENSE)。本预印本未提供独立 DOI。  
-This directory uses the repository's [Apache-2.0 license](../LICENSE). No separate preprint DOI is supplied.
+本目录沿用仓库 [Apache-2.0 许可证](../../LICENSE)。本预印本未提供独立 DOI。  
+This directory uses the repository's [Apache-2.0 license](../../LICENSE). No separate preprint DOI is supplied.
 

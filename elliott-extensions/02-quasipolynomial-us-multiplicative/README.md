@@ -82,5 +82,5 @@ shasum -a 256 scripts/verify.log
 
 > OurGoldbachProofs. *Quasipolynomial Higher-Order Uniformity and Explicit Pretentious Model Subtraction for General 1-Bounded Multiplicative Functions*. December 2026. Research preprint, `anon-manuscript/02-quasipolynomial-us-multiplicative`.
 
-本目录沿用仓库的 [Apache-2.0 许可证](../LICENSE)。 / This directory follows the repository’s [Apache-2.0 license](../LICENSE). Third-party publications retain their own rights. No release tag or DOI is asserted.
+本目录沿用仓库的 [Apache-2.0 许可证](../../LICENSE)。 / This directory follows the repository’s [Apache-2.0 license](../../LICENSE). Third-party publications retain their own rights. No release tag or DOI is asserted.
 

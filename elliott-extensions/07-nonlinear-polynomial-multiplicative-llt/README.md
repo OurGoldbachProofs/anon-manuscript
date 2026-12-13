@@ -71,10 +71,10 @@ L^{h/2}\Pr_V(\mathbf A=\mathbf a)=
 python3 -B scripts/verify.py | cmp scripts/verify.log -
 shasum -a 256 scripts/verify.log
 (cd paper && latexmk -c main.tex)
-python3 -B -c 'from pathlib import Path; import runpy; errors = runpy.run_path("../scripts/check_standard.py")["check_folder"](Path.cwd()); assert not errors, errors'
+python3 -B -c 'from pathlib import Path; import runpy; errors = runpy.run_path("../../scripts/check_standard.py")["check_folder"](Path.cwd()); assert not errors, errors'
 ~~~
 
-最后一条命令仅检查本目录。直接执行 `python3 -B ../scripts/check_standard.py` 会检查所有编号目录。 / The last command checks this folder only. Running `python3 -B ../scripts/check_standard.py` checks every numbered folder.
+最后一条命令仅检查本目录。直接执行 `python3 -B ../../scripts/check_standard.py` 会检查所有编号目录。 / The last command checks this folder only. Running `python3 -B ../../scripts/check_standard.py` checks every numbered folder.
 
 - [PDF](paper/main.pdf) 共 22 页，最终编译退出码 0，无 LaTeX 错误、未解析引用或超宽行。 / The final 22-page build exited 0 with no LaTeX errors, unresolved references or overfull boxes.
 - [日志 / Log](scripts/verify.log) · 5,628 行 / lines · 64,330 字节 / bytes · 独立重跑 / independent replay `cmp` exit 0.
@@ -106,4 +106,4 @@ python3 -B -c 'from pathlib import Path; import runpy; errors = runpy.run_path("
 
 > OurGoldbachProofs. *Multiplicative functions on polynomial progressions and a uniform joint Erdős–Kac local law*. December 2026. Research preprint, `anon-manuscript/07-nonlinear-polynomial-multiplicative-llt`.
 
-本目录沿用仓库的 [Apache-2.0 许可证](../LICENSE)，第三方论文权利归各自权利人。 / The repository’s [Apache-2.0 license](../LICENSE) applies here. Third-party publications retain their own rights. No version DOI or release tag is asserted.
+本目录沿用仓库的 [Apache-2.0 许可证](../../LICENSE)，第三方论文权利归各自权利人。 / The repository’s [Apache-2.0 license](../../LICENSE) applies here. Third-party publications retain their own rights. No version DOI or release tag is asserted.

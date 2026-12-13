@@ -565,8 +565,8 @@ $`1+(e^{is}+e^{it}-2)/P+O((|s|+|t|)/P^2)`$。
 **有限实验。** [脚本](scripts/verify.py) 与 [输出](scripts/verify.log) 只使用 Python 标准库。从本目录执行，第二次把标准输出直接交给 cmp，两次运行及比较的退出码均为 0。
 
 ~~~sh
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py > scripts/verify.log
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp scripts/verify.log -
+python3 -B scripts/verify.py > scripts/verify.log
+python3 -B scripts/verify.py | cmp scripts/verify.log -
 ~~~
 
 * 先检查固定生成元乘法、模 $`(1+i)^2`$ 的两个零类、单次素在站点限制下的非零混合差、复矩阵重组以及固定环境的四步倒推。

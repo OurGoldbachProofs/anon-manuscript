@@ -54,9 +54,8 @@ I_F(y) = \iint_{\substack{u \ge 2,\, v \in \mathbb{R} \\ 3 \le F(u, v) \le y}} \
 ```sh
 (
   cd paper || exit 1
-  export PATH="/Users/disillusion/.local/bin:$PATH"
   export TMPDIR="$PWD" TEXMFVAR="$PWD/.texmf-var" TEXMFCONFIG="$PWD/.texmf-config"
-  /Users/disillusion/.local/bin/latexmk -pdf -interaction=nonstopmode main.tex
+  latexmk -pdf -interaction=nonstopmode main.tex
 )
 set -o pipefail
 python3 -B scripts/verify.py | cmp - scripts/verify.log

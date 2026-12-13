@@ -87,16 +87,16 @@ Run from this directory with equivalent local paths if needed. The first compari
 
 ~~~sh
 set -eo pipefail
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp scripts/verify.log -
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py > scripts/verify.log
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp scripts/verify.log -
+python3 -B scripts/verify.py | cmp scripts/verify.log -
+python3 -B scripts/verify.py > scripts/verify.log
+python3 -B scripts/verify.py | cmp scripts/verify.log -
 shasum -a 256 scripts/verify.log
 (
   cd paper
-  /Users/disillusion/.local/bin/latexmk -pdf -interaction=nonstopmode main.tex
-  /Users/disillusion/.local/bin/latexmk -c main.tex
+  latexmk -pdf -interaction=nonstopmode main.tex
+  latexmk -c main.tex
 )
-/Users/disillusion/miniconda3/bin/python3 -B ../scripts/check_standard.py
+python3 -B ../../scripts/check_standard.py
 ~~~
 
 | 文件 / File | SHA-256 |
@@ -130,5 +130,5 @@ These are local verification events. No commit or release was created. The proje
 
 > OurGoldbachProofs. *Two-point Elliott correlations and local limits in the Gaussian integers*. Preprint, December 2026. OurGoldbachProofs/anon-manuscript, 05-gaussian-two-point-elliott.
 
-本目录沿用仓库 [Apache-2.0 许可证](../LICENSE)。未提供本预印本的独立 DOI 或发行标签。  
-This directory uses the repository's [Apache-2.0 license](../LICENSE). No separate DOI or release tag is supplied for this preprint.
+本目录沿用仓库 [Apache-2.0 许可证](../../LICENSE)。未提供本预印本的独立 DOI 或发行标签。  
+This directory uses the repository's [Apache-2.0 license](../../LICENSE). No separate DOI or release tag is supplied for this preprint.

@@ -52,14 +52,13 @@ $`B_0`$ 取充分大的固定常数，$`dt`$ 为概率 Haar 测度。$`d_C`$ 是
 set -eo pipefail
 (
   cd paper
-  export PATH="/Users/disillusion/.local/bin:$PATH"
   export TMPDIR="$PWD" TEXMFVAR="$PWD/.texmf-var" TEXMFCONFIG="$PWD/.texmf-config"
-  /Users/disillusion/.local/bin/latexmk -pdf -interaction=nonstopmode main.tex
-  /Users/disillusion/.local/bin/latexmk -c main.tex
+  latexmk -pdf -interaction=nonstopmode main.tex
+  latexmk -c main.tex
 )
-/Users/disillusion/miniconda3/bin/python3 -B scripts/verify.py | cmp scripts/verify.log -
+python3 -B scripts/verify.py | cmp scripts/verify.log -
 shasum -a 256 scripts/verify.log
-/Users/disillusion/miniconda3/bin/python3 -B ../scripts/check_standard.py
+python3 -B ../../scripts/check_standard.py
 ~~~
 
 **scripts/verify.log SHA-256**
@@ -84,7 +83,7 @@ shasum -a 256 scripts/verify.log
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
-作者 / Author **OurGoldbachProofs** · [论文 / Paper](paper/main.pdf) · [源码 / Source](paper/main.tex) · [Apache-2.0](../LICENSE) · [组织规范 / Repository standard](https://github.com/OurGoldbachProofs/math-repository-standard)
+作者 / Author **OurGoldbachProofs** · [论文 / Paper](paper/main.pdf) · [源码 / Source](paper/main.tex) · [Apache-2.0](../../LICENSE) · [组织规范 / Repository standard](https://github.com/OurGoldbachProofs/math-repository-standard)
 
 AI 辅助起草、审查和编写脚本。引用时请保留预印本依赖和未评议状态。 / AI assisted with drafting, review and implementation. The citation identifies an unreviewed manuscript with the preprint dependencies described above.
 

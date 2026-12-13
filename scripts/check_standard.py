@@ -216,7 +216,12 @@ def check_folder(folder: Path) -> list[str]:
 def main() -> int:
     folders = [
         p
-        for parent in (ROOT, ROOT / "intermediate-lemmas")
+        for parent in (
+            ROOT,
+            ROOT / "elliott-extensions",
+            ROOT / "conditional-reductions",
+            ROOT / "intermediate-lemmas",
+        )
         if parent.is_dir()
         for p in parent.iterdir()
         if re.match(r"^\d{2}-", p.name) and p.is_dir()
