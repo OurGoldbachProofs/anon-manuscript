@@ -155,7 +155,7 @@ pdflatex -interaction=nonstopmode main.tex
 
 | 时间 / Time (UTC+8) | 贡献者 / Contributor | 事件 / Milestone |
 | --- | --- | --- |
-| 2026-12-11 15:50 | Visio Vanitas | 源提交 `c0eb4c84dda75f7c2baaa7927cfa5b72f695a960` 完成八项接口证明 / Source revision closing all eight interfaces |
+| 2026-12-11 15:50 | OurGoldbachProofs | 源提交 `c0eb4c84dda75f7c2baaa7927cfa5b72f695a960` 完成八项接口证明 / Source revision closing all eight interfaces |
 | 2026-12-13 14:02 | OurGoldbachProofs | 整合为 00 并重编预印本 / Imported as tool 00 and rebuilt the preprint |
 
 ### 上游致谢 / Upstream acknowledgments
