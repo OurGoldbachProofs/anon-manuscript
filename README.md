@@ -47,9 +47,9 @@ P denotes a manuscript with finite deterministic checks, pending independent pee
 
 ## 理论工具与对应猜想映射 / Theoretical Tools and Conjecture Map
 
-下表按理论引擎归纳当前已入仓的主要工具（`00–07`、`11–14`）所对应的经典猜想与公开问题，并严格区分**完整解决 / 里程碑闭合**、**主要纪录刷新**与**条件归约**状态；每项的精确范围、假设输入与剩余边界见各子目录 `README.md`。
+下表按理论引擎归纳当前已入仓的主要工具（`00–07`、`11–14`）所对应的经典猜想与公开问题，并严格区分**完整解决 / 里程碑闭合**、**主要纪录刷新**与**条件归约**状态；逐项文献查重（截至 `2026-12-13`）与历史研究脉络详表见 **[`CONJECTURES_AND_DEDUP.md`](CONJECTURES_AND_DEDUP.md)**，每项的精确范围与剩余边界见各子目录 `README.md`。
 
-The table below maps the published flagship tools (`00–07`, `11–14`) to the classical conjectures and open problems they address, distinguishing **resolved / closed problems**, **major record advances**, and **conditional reductions**; exact hypotheses and open boundaries are documented in each tool folder.
+The table below maps the published flagship tools (`00–07`, `11–14`) to the classical conjectures and open problems they address, distinguishing **resolved / closed problems**, **major record advances**, and **conditional reductions**; see **[`CONJECTURES_AND_DEDUP.md`](CONJECTURES_AND_DEDUP.md)** for the full per-conjecture literature deduplication audit (`2026-12-13`) and research lineage tables.
 
 | 理论工具 / Tool | 核心理论引擎 / Theoretical Engine | 对应猜想与公开问题 / Conjectures & Open Problems Addressed | 状态 / Status |
 | --- | --- | --- | --- |

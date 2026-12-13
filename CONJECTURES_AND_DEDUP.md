@@ -1,0 +1,103 @@
+# 猜想查重与研究脉络总表 / Conjecture Deduplication and Research Lineage
+
+本文件汇总 [`OurGoldbachProofs/anon-manuscript`](README.md) 当前已入仓的主要工具（`00–07`、`11–14`）所对应的经典猜想与公开问题，逐项给出**文献查重范围（截至 `2026-12-13`）**、**最邻近先驱/同期文献对比**、**研究脉络演进**与**诚实剩余开放边界**。
+
+This document records the **literature deduplication audit (cutoff `2026-12-13`)**, **closest prior and concurrent works**, **historical research lineage**, and **explicit open boundaries** for every conjecture and open problem addressed by the published flagship tools (`00–07`, `11–14`).
+
+> **检索与声明口径 / Scope & Disclaimer**
+> - 定向查重覆盖 `arXiv`（`math.NT` / `math.AG` / `math.LO` / `cs.CC` / `cs.CR`）、主要数论与理论计算机期刊/会议、`IACR ePrint`、`ECCC`、`MathOverflow`、`Hexagon` 及公开开放问题目录，并逐行核对 2026 年 12 月 12 日 OpenAI 发布源码（`382`–`384`）。
+> - 检索阴性代表在截止日期前的定向核查中未发现同范围或更强陈述，不构成绝对历史排他性声明；各稿的精确假设与证明位置见对应子目录 `README.md` 与 `paper/main.pdf`。
+
+---
+
+## 一、总览速查表 / Master Deduplication & Lineage Summary
+
+| 猜想 / 公开问题 / Conjecture or Problem | 工具 / Tool | 既有最高纪录与最邻近文献 / Prior Record & Closest Literature | 查重结论与精确增量 / Dedup Verdict & Exact Increment | 剩余开放边界 / Open Boundary |
+| --- | --- | --- | --- | --- |
+| **一般 Skolem 问题（1934）**、有效 SML 与正性问题 | [13](13-general-skolem-decidability-and-positivity/) | Lipton 等 (LICS 2022, 可逆 $`\le 7`$ 阶 / 局部整体 5 阶)；Bilu 等 (MFCS 2022, 弱 $`p`$-进 Schanuel 单根)；Bacik 等 (`2504.14413v4`, `2609.16392`)；Luca–Ouaknine–Worrell (`2607.15510`, 加强 Cramér)；OpenAI Dec 12 (`383 Theorem A`, 经源码逐行核对未证 Skolem) | **无先例重合**：仅凭已证 `383 Theorem A` 独立闭合任意有限阶（含重根与零根）代数 Skolem 判定与有效 SML，并证固定阶 $`\mathsf{P}`$ 算法与主单根正性判定 | 一般重根正性壁垒 $`n(1-\cos n\theta)+c\sin n\theta`$ 与可变阶复杂度 |
+| **Fouvry–Iwaniec 与对角二元二次型正幂 BV**、单底 Artin 原根与移位 $`P_6`$ | [12](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/) | Fouvry–Iwaniec (1997, $`q = 1`$)；Lam–Schindler–Xiao (2020, $`q = 1`$)；Grimmelt (2022, *ANT* 16, `1809.10008`, $`q \le (\log x)^A`$)；Merikoski (2025, `2302.11331`, $`q = 1`$) | **无先例重合**：首破 $`\theta > 0`$ 正幂 BV（全部正定对角型任意类数 $`< 1/8`$，可分解模 $`< 3/22`$），并首证 FI 单底 Artin 原根、移位与 Goldbach $`P_6`$、$`P^+(p+a) > p^{0.34367}`$、Titchmarsh 量级与移位 Erdős–Kac | 端点 $`1/8, 3/22`$、精确 Artin 密度常数、FI 有界间隔、$`a^2+b^4`$ 与 $`x^3+2y^3`$ 正幂 BV |
+| **非 CM 椭圆曲线 Artin 原根猜想（Lang–Trotter 1977）** | [14](14-non-cm-elliptic-artin-and-sharp-points/) | Gupta–Murty (1986 *Compositio*, GRH 下 $`r \ge 18`$ 满密度)；Gupta–Murty (1990 *Inventiones*, GRH+AHC 下 $`r \ge 11`$ 满密度，$`r \ge 7`$ 仅真子集密度)；Bhargava (`Hexagon 2610.00294v1`, CM 曲线) | **无先例重合**：纯 Dedekind ERH（免 AHC）下压至全部 $`r \ge 7`$ 满幂余项渐近（$`\kappa_r = (r-6)/(6r+4)`$），$`r = 6`$ Cohn–Elkies 收紧 $`11.82\%`$，双曲线 13 点与锐利 17 点单点生成（配 16 点壁垒） | 一般 $`r \le 6`$ 临界窗、单点正下密度与 $`r = 1`$ 原始猜想 |
+| **全尺度 Erdős–Pomerance–Sárközy（EPS）方程族与二元 Elliott** | [00](00-all-scales-eps-elliott/) · [03](03-polylog-short-interval-elliott/) · [04](04-numberfield-kubilius-and-2d-mrt/) · [05](05-gaussian-two-point-elliott/) | Tao (2016, 对数密度 1)；Tao–Teräväinen (`2512.01739v2`, 几乎所有尺度)；Andreevski (`2610.28328`, 对数密度 1 联合 LLT)；Lichtman (`2611.28392v1`)；Hughes (`2612.15815v1`, 固定移位)；Järviniemi–Teräväinen (`2303.05822`) | **无例外尺度突破 + 全量 Lean 验证**：`00` 消除例外尺度并完成纯 Mathlib 377 模块零公理验证；`03` 扩至任意 $`H \ge X/L^D`$ 与移动参数；`04`–`05` 闭合全数域 EPS 上界与高斯整数 $`\mathbb{Z}[i]`$ 圆盘双点 Elliott 及 $`\tau(z) = \tau(z+1)`$ | 幂次短区间、无界移动移位及一般数域完整双点 Elliott |
+| **$`\mathrm{GL}(2)`$ 自守-乘性相关与 Walsh 非 CM 双平方移位渐近** | [01](01-gl2-automorphic-elliott/) · [06](06-rankin-selberg-square-elliott/) | Harcos (2001/2003 + 2023 勘误)；Kim (`2011.06142`, 同形式几乎所有移位)；Jiang–Lü (*IMRN* 2024, `2204.08215`, 满级无 AP 省 $`L^{-1}`$)；Walsh (`2610.40439v2` §1.2.4 提出双形式推广问题) | **覆盖 Walsh §1.2.4 非 CM 提问 + 最优指数**：`01` 任意级/AP 省 $`L^{a-2+\eta}`$ 匹配下界并给联合 Sato–Tate × Erdős–Kac LLT；`06` 重做短变量至 $`\frac{1}{2}\exp(L^{0.98})`$ 证固定移位双新形式平方渐近 | 固定移位完整 Sato–Tate × Erdős–Kac LLT、CM 形式与 Maass / 高秩情形 |
+| **高阶乘性 $`U^s`$ 定量化与非线性多项式联合 LLT** | [02](02-quasipolynomial-us-multiplicative/) · [07](07-nonlinear-polynomial-multiplicative-llt/) | Frantzikinakis–Host (`1403.0945`, 定性)；MRTTZ (`2007.15644`, 定性)；MTW (`2405.12190`)；Teräväinen (`2401.03174`, `2610.03707v2`, 针对 $`\Lambda`$)；MRSTT II (`2411.05770`)；MPPTW (`2610.09567`) | **有效拟多项式定量化 + 非线性槽位二分**：`02` 给出任意 1-有界乘性函数有效拟多项式 $`U^s`$ 界与显式减模；`07` 刻画满尺度槽与短差槽相变（附精确反例）并证族 $`\mathcal{D} \cup \mathcal{F}`$ 的 $`(k+1)`$ 维联合 LLT | 混合同次多项式族（如 $`0, y^3, y^3+y^2, y^3+2y^2+y`$）与短窗 $`H \le C X^{1-2/s}`$ |
+| **强哥德巴赫、孪生素数、Polignac 与完整 HL 的 `RCI` 复杂度-筛法归约** | [11](11-rci-hardness-implies-goldbach-and-hl/) | Pan (1982) / Murty–Vatwani (2017) / Huang–Li (`2005.03811v2`, 纯解析 $`\mathrm{EH}+\mathrm{EH}_\mu`$)；Tao (2007–2024 奇偶性-Natural Proofs 类比)；Kalai–Kumar–Volk (`2611.21201`, Nov 2026 全局 Möbius 伪随机，对哥德巴赫/孪生存在 $`1/\log H`$ 盲区) | **零先例跨界归约 + 零公理 Lean 验证**：首次以有限集命中守恒把 `RCI` 难解性归约至强哥德巴赫、孪生/Polignac/Sophie Germain 及完整 HL 极限 $`\rho \to 1`$，并证奇偶性对手下界 `NO-P-ADVERSARY`（56 条 Lean 4.36.0 定理） | `RCI` 复杂性下界本身、具体筛界形式化及平均情况 RSA 黑盒分离 |
+
+---
+
+## 二、分猜想研究脉络与查重细目 / Per-Conjecture Research Lineage & Dedup Notes
+
+### 1. 一般 Skolem 问题（1934）、有效 SML 与正性问题 — [Tool 13](13-general-skolem-decidability-and-positivity/)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 奠基 | Skolem (1934/1935) / Mahler (1935) / Lech (1953) | 证明任意特征零线性递推的零集为有限个孤立点并有限条算术级数（SML 定理） | 非构造性（使用 $`p`$-进 Strassmann 定理），无法判定孤立零是否存在 |
+| 低阶与条件判定 | Ouaknine–Worrell (`1309.1914`, `1307.2779`)；[Lipton 等 (LICS 2022)](https://people.mpi-sws.org/~joel/publications/skolem_five22.pdf)；[Bilu 等 (MFCS 2022)](https://arxiv.org/pdf/2204.13417) | 解决可逆 $`\le 7`$ 阶、局部整体下 5 阶、弱 $`p`$-进 Schanuel 下单根 Skolem 与单根最终非负性 | 依赖未证数论猜想（指数局部整体 / $`p`$-进 Schanuel）或限于低阶与单根 |
+| 近期障碍与进展 | [Bacik 等 (STACS 2026, `2504.14413v4`)](https://arxiv.org/abs/2504.14413v4)；[Bacik (`2609.16392`)](https://arxiv.org/pdf/2609.16392)；[Luca–Ouaknine–Worrell (`2607.15510`)](https://arxiv.org/abs/2607.15510) | 互素同时 Skolem；给出 $`(1+2^n)(1+(-4)^n)`$ 逐素幂局部整体反例；加强 Cramér–Granville 下的高度界 | 仍未在无局部整体 / 无 Cramér 假设下闭合任意阶一般 Skolem |
+| 底层算术突破 | OpenAI (Dec 12, 2026, `383 Theorem A`, `Vojta/main.tex`) | 建立带有效常数的截断 Vojta 不等式 | 逐行查重源码确认其未陈述或证明 Skolem 判定，§15 下降尚缺内部例外因子大性、精确接触与无误差高度呈示 |
+| **本文突破** | **[Tool 13](13-general-skolem-decidability-and-positivity/)** | 仅从已证 `383 Theorem A` 独立证明全阶（含重根与零根）代数 Skolem 判定与有效 SML、固定阶确定性 $`\mathsf{P}`$ 算法与主单根正性判定 | 一般重根正性壁垒与可变阶复杂度明确列为开放边界 |
+
+---
+
+### 2. Fouvry–Iwaniec 与对角二元二次型正幂 BV、单底 Artin 原根与移位 $`P_6`$ — [Tool 12](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 奠基 | [Fouvry–Iwaniec (1997, *Acta Arith.* 79)](https://matwbn.icm.edu.pl/ksiazki/aa/aa79/aa7935.pdf) | 证明 $`p = \ell^2 + m^2`$（$`\ell`$ 素数）在 $`q = 1`$ 下的渐近公式 | 仅限 $`q = 1`$，无等差级数平均分布 |
+| 二元型与稀疏坐标拓展 | [Lam (2018)](https://arxiv.org/abs/1812.08823)；[Lam–Schindler–Xiao (2020)](https://arxiv.org/abs/1809.10755)；[Merikoski (2025, *Compos. Math.*)](https://arxiv.org/abs/2302.11331) | 一般二元二次型 $`q = 1`$ 素坐标与稀疏坐标集渐近 | 仍停留在 $`q = 1`$（或无素数坐标限制） |
+| 此前 BV 世界纪录 | [Grimmelt (2022, *ANT* 16, `1809.10008`)](https://arxiv.org/abs/1809.10008) | 将 FI 素数推广至对数幂模数 $`q \le (\log x)^A`$ 并证明 FI 三素数定理 | 分布幂指数仍为 $`\theta = 0`$（对数级），传统逐特征路线撞上无穷阶 Hecke Grössencharacter 零点壁垒 |
+| **本文突破** | **[Tool 12](12-fouvry-iwaniec-bombieri-vinogradov-and-artin/)** | 发明物理空间保同余直线平均 $`P_{qw}`$ + 引理 G + 有限域圆锥色散（免无穷阶 Hecke GRH），对全部正定对角型（任意类数）证一致 $`\theta < 1/8`$、可分解模推至 $`< 3/22`$，首证单底 Artin 原根、移位/Goldbach $`P_6`$、$`P^+ > p^{0.34367}`$、Titchmarsh 与 Erdős–Kac | 端点 $`1/8, 3/22`$、精确 Artin 密度常数、FI 有界间隔及 $`a^2+b^4, x^3+2y^3`$ 正幂 BV 仍开放 |
+
+---
+
+### 3. 非 CM 椭圆曲线 Artin 原根猜想 — [Tool 14](14-non-cm-elliptic-artin-and-sharp-points/)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 猜想提出 | Lang–Trotter (1977) | 提出椭圆曲线上点 $`P \in E(\mathbb{Q})`$ 生成 $`E(\mathbb{F}_p)`$ 的素数密度猜想 | 单点情形 $`r = 1`$ 在 GRH 下至今未解 |
+| 高秩经典基准 | [Gupta–Murty (1986, *Compositio* 58)](https://www.numdam.org/item/CM_1986__58_1_13_0.pdf#page=4)；[Gupta–Murty (1990, *Inventiones* 101)](https://mrammurty-ai.github.io/gupta-murty3.pdf#page=2) | GRH 下 $`r \ge 18`$ 满密度；GRH+AHC 下 $`r \ge 11`$ 满密度，$`r \ge 7`$ 仅得真子集密度 | 分点子域引入 $`1/\ell`$ 级不可求和小素数主项，迫使依赖一般 Artin 全纯猜想（AHC）且丢失 $`r \ge 7`$ 满密度 |
+| 相关进展与 CM 区分 | [David–Wu (`0812.2860`)](https://arxiv.org/abs/0812.2860)；[Jones–Pappalardi–Stevenhagen (`2304.03964`)](https://arxiv.org/abs/2304.03964)；[Bhargava (`Hexagon 2610.00294v1`)](https://hexagonmath.org/pdf/2610.00294v1#page=2) | 椭圆原根统计密度结构与 CM 曲线情形进展 | 非 CM 曲线免 AHC 的 $`r \ge 7`$ 满幂余项渐近、$`r = 6`$ 最优变分与小点集单点生成尚未突破 |
+| **本文突破** | **[Tool 14](14-non-cm-elliptic-artin-and-sharp-points/)** | 利用非正规 Borel 商直线子域与已证 Dedekind ERH（免 AHC）实现全部 $`r \ge 7`$ 满幂余项渐近，$`r = 6`$ 以 15 次 Laguerre Cohn–Elkies 证书收紧判据 $`11.82\%`$，证双曲线 13 点与锐利 17 点单点生成（压降 `169 -> 17`，配 16 点壁垒） | 一般 $`r \le 6`$ 临界窗与单点正下密度仍开放 |
+
+---
+
+### 4. 全尺度 EPS 方程族、多对数短窗与数域/高斯二元 Elliott — [Tools 00, 03, 04, 05](README.md)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 乘性均值与对数密度突破 | Matomäki–Radziwiłł (2016, *Annals*)；Tao (2016) | 乘性函数短区间均值定理与对数加权二元 Chowla / Elliott | 对普通无权二元相关仍留对数密度 0 例外尺度集 |
+| 近期同步进展（2025–2026） | [Tao–Teräväinen (`2512.01739v2`)](https://arxiv.org/abs/2512.01739v2)；[Andreevski (`2610.28328`)](https://arxiv.org/abs/2610.28328)；[Lichtman (`2611.28392v1`)](https://arxiv.org/abs/2611.28392v1)；[Hughes (`2612.15815v1`)](https://arxiv.org/abs/2612.15815v1)；[Järviniemi–Teräväinen (`2303.05822`)](https://arxiv.org/abs/2303.05822)；[Kuś (`2605.19105v2`)](https://arxiv.org/pdf/2605.19105v2) | 几乎所有尺度 EPS 等值、对数密度 1 联合 LLT、固定非比例仿射式与相邻 Möbius 前缀界、窄扇区几乎素数 | 仍存在例外尺度、未覆盖移动移位或未闭合普通高斯圆盘二元 Elliott |
+| **本文突破** | **[Tool 00](00-all-scales-eps-elliott/) (`P+L`)** · **[Tool 03](03-polylog-short-interval-elliott/)** · **[Tool 04](04-numberfield-kubilius-and-2d-mrt/)** · **[Tool 05](05-gaussian-two-point-elliott/)** | `00` 消除例外尺度完成全尺度 EPS / 2D 联合 LLT / 4 符号密度并经纯 Mathlib 377 模块 Lean 4.36.0 全量验证；`03` 扩至任意多对数短窗 $`H \ge X/L^D`$ 与移动参数；`04`–`05` 建立全数域 Kubilius/EPS 上界并闭合高斯整数 $`\mathbb{Z}[i]`$ 圆盘双点 Elliott 与 $`\tau(z) = \tau(z+1)`$ | 幂次短区间、无界移动移位与一般数域完整二元 Elliott 仍开放 |
+
+---
+
+### 5. $`\mathrm{GL}(2)`$ 自守-乘性相关与 Walsh 非 CM 双平方移位渐近 — [Tools 01, 06](README.md)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 移位卷积与此前基准 | [Harcos (2001/2003 + 2023 勘误)](https://arxiv.org/abs/math/0101096)；[Kim (`2011.06142`)](https://arxiv.org/abs/2011.06142)；[Jiang–Lü (*IMRN* 2024, `2204.08215`)](https://arxiv.org/abs/2204.08215) | Harcos 移位卷积；同满级形式几乎所有移位界；满级无 AP 的 $`L^{-1}`$ 界 | 未达最优对数幂、未保留任意级/AP 密度、未给逐个固定移位的双新形式平方渐近 |
+| 明确提问与短变量框架 | [Walsh (`2610.40439v2` §1.2.4)](https://arxiv.org/abs/2610.40439v2)；[Hughes (`2612.15815v1`)](https://arxiv.org/abs/2612.15815v1) | Walsh 提出两全纯 Hecke 平方固定移位推广问题；Hughes 定理 28 需两长度 $`\ge x^{1/6}`$ | 短变量长度壁垒阻塞直接应用于 $`F_\phi(n) = \lvert\lambda_\phi(n)\rvert^2`$ |
+| **本文突破** | **[Tool 01](01-gl2-automorphic-elliott/)** · **[Tool 06](06-rankin-selberg-square-elliott/)** | `01` 在任意级/AP 达到匹配下界的最优 $`L^{a-2+\eta}`$（非 CM 省 $`1.15117`$、CM 省 $`1.36338`$）与联合 Sato–Tate × Erdős–Kac LLT；`06` 重做短变量至 $`\frac{1}{2}\exp(L^{0.98})`$ 证出非 CM 固定移位双平方渐近 $`\sum F_\phi(n)F_\psi(n+h)`$（覆盖 Walsh §1.2.4 非 CM 情形）与 CM/Saito–Kurokawa 反例 | 固定移位完整联合 LLT 与 CM 情形双平方渐近仍开放 |
+
+---
+
+### 6. 高阶乘性 $`U^s`$ 一致性定量化与非线性多项式联合 LLT — [Tools 02, 07](README.md)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 定性结构与素数定量逆定理 | [Frantzikinakis–Host (`1403.0945`)](https://arxiv.org/abs/1403.0945)；[MRTTZ (`2007.15644`)](https://arxiv.org/abs/2007.15644)；[Leng–Sah–Sawhney (`2402.17994`)](https://arxiv.org/pdf/2402.17994)；[Teräväinen (`2610.03707v2`)](https://arxiv.org/pdf/2610.03707v2) | 一般乘性函数的定性高阶一致性；拟多项式 $`U^s`$ 逆定理与针对 $`\Lambda`$ 的四角 Type-II 逆定理 | 一般 1-有界随尺度变化乘性函数缺乏全区间有效拟多项式界与显式光滑×粗糙减模 |
+| 非线性多项式位移相关 | [Teräväinen (`2401.03174`)](https://arxiv.org/pdf/2401.03174#page=9)；[MTW (`2405.12190`)](https://arxiv.org/pdf/2405.12190#page=3)；[Shao–Wang (`2505.16822`)](https://arxiv.org/pdf/2505.16822#page=3)；[MPPTW (`2610.09567`)](https://arxiv.org/abs/2610.09567) | 满尺度槽完整 Möbius/Liouville 乘积任意负对数幂节省与相位提取 | 缺乏满尺度槽 vs 短差槽的精确全局替换二分法及全格点高维联合 LLT |
+| **本文突破** | **[Tool 02](02-quasipolynomial-us-multiplicative/)** · **[Tool 07](07-nonlinear-polynomial-multiplicative-llt/)** | `02` 给出有效拟多项式界 $`\exp(-c_s m_0^{1/E_s})`$、显式减模、$`k`$-AP 联合 LLT 及短窗反例 $`n^{2iX^2}`$；`07` 以 $`n^{\pm i(\log X)^2}`$ 精确刻画满尺度/短差槽相变，并在族 $`\mathcal{D} \cup \mathcal{F}`$ 上建立全格点 $`(k+1)`$ 维联合 LLT 与全部 $`2^{k+1}`$ 种 Liouville 符号模式 | 混合同次多项式族明确列为开放情形 |
+
+---
+
+### 7. 强哥德巴赫、孪生素数与完整 HL 的 `RCI` 复杂度-筛法归约 — [Tool 11](11-rci-hardness-implies-goldbach-and-hl/)
+
+| 阶段 / Stage | 文献 / Reference | 核心进展 / Milestone | 遗留瓶颈 / Remaining Bottleneck |
+| --- | --- | --- | --- |
+| 经典筛界与采样/素性基础 | Bombieri–Vinogradov (1965)；Jurkat–Richert (1965)；BFI (1986)；Bach (1988)；Kalai (2003)；AKS (2004)；[Lichtman (2023)](https://arxiv.org/abs/2309.08522)；[Pascadi (2025)](https://arxiv.org/abs/2505.00653) | 线性筛上下界、非对称 Buchstab 改进与多项式时间预分解整数采样/素性判定 | 筛法受 Selberg 奇偶性障碍锁死，单独无法推出素数对 |
+| 邻近解析等价与哲学类比 | Pan (1982)；Murty–Vatwani (2017)；[Huang–Li (`2005.03811v2`)](https://arxiv.org/abs/2005.03811)；Tao (2007–2024)；[Kalai–Kumar–Volk (`2611.21201`, Nov 2026)](https://arxiv.org/abs/2611.21201) | 纯解析 $`\mathrm{EH}+\mathrm{EH}_\mu`$ 等价；奇偶性-Natural Proofs 类比；全局 Möbius 伪随机猜想 | 全局 Möbius 在 $`[1, H]`$ 上对哥德巴赫/孪生天然差一个 $`1/\log H`$ 密度盲区，此前零严格 `RCI ⇒ Goldbach/Twins/HL` 复杂度归约 |
+| **本文突破** | **[Tool 11](11-rci-hardness-implies-goldbach-and-hl/) (`L`, Lean 4.36.0)** | 以粗糙合数条件化把缺失素数放大为 $`\Omega(1/\log H)`$ 区分优势，在 Lean 4.36.0 零公理形式化有限集命中守恒（56 条定理）：由 `RCI` 与筛界假设推出强哥德巴赫、无穷多固定移位素数对（孪生/Polignac/Sophie Germain）、完整 Hardy–Littlewood 极限 $`\rho \to 1`$ 及奇偶性对手下界 `NO-P-ADVERSARY` | `RCI` 难解性假设本身与具体解析筛界作为显式类型假设输入 |
+
+---
+
+> **后续扩编说明 / Future Updates**：随新旗舰工具完成独立审稿并正式入仓后，本表将按同等查重口径同步增补对应章节。
