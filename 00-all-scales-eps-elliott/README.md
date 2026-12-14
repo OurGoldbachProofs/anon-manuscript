@@ -8,6 +8,18 @@
 
 The primary audit checks 21 unconditional declarations. The separate community package is optional. For the wider library audit, run `lake env lean lean/AllScalesEPSElliott/VerifyAll.lean` after building.
 
+<a id="verification"></a>
+## 形式化证明与任务记录 / Verification and tasks
+
+| 范围 | 证据 | 核验结论 |
+|---|---|---|
+| 一致定量二元 Elliott | [联合估计与对称形式](lean/AllScalesEPSElliott/UnconditionalMain.lean#L25-L52) | 两个定理均列入主工程审计。参数范围和非拟态条件见声明。 |
+| 全尺度局部律与 EPS | [局部极限及三个相等事件](lean/AllScalesEPSElliott/UnconditionalMain.lean#L122-L159) | 对所有充分大的实数 X，计重或不计重的相邻素因子计数差均对所有整数 m 一致成立。约数个数相等事件另有专门定理。 |
+| 主工程 | [审计清单](Audit.lean) · [验证脚本](check.py) · [构建日志](https://github.com/OurGoldbachProofs/anon-manuscript/actions/runs/49242188202) | 提交 `1257027d` 完成 19,006 项构建作业，输出 `PASS: 21 declarations`。21 项均通过 Lean 三条标准公理的白名单检查。 |
+| 社区拆分任务 | [18 项任务与源码哈希](CommunityTasks/TASKS.md) · [独立复现说明](CommunityTasks/README.md) | 2026 年 12 月 14 日逐项查询，18 项均为 `proved`。独立工程收录 17 项。[有限剩余类律](https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-oai007-finite-residue-law)缺少单独入口副本。主工程直接使用随仓证明，无需构建该子工程。 |
+
+The main CI run verified 21 Lean declarations, including binary Elliott and the all-scales local limit theorem. The task platform separately records 18 accepted tasks. The optional standalone package contains 17 of their entry files. These counts refer to different checks and should not be added together.
+
 ### 从干净检出复现 · Reproduce
 
 安装 [elan](https://github.com/leanprover/elan) 和 Python 3.9+。以下命令从仓库外开始，已检出时可从对应目录的 `lean --version` 开始。

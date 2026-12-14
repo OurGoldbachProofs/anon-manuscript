@@ -2,6 +2,8 @@
 
 **Lean 复现入口**　[00 · Elliott 与 EPS 的 21 项主定理](00-all-scales-eps-elliott/README.md) · [社区任务独立构建](00-all-scales-eps-elliott/CommunityTasks/README.md) · [Skolem](https://github.com/OurGoldbachProofs/integer-skolem-lean) · [Merel 已验收部件](https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/tree/main/Verified)。请从链接中的工程目录运行 Lake。
 
+**定量二元 Elliott 与全尺度局部律**　[两项核心定理与审计范围](00-all-scales-eps-elliott/README.md#verification) · [21 项主定理 CI 通过](https://github.com/OurGoldbachProofs/anon-manuscript/actions/runs/49242188202) · [18 项已验收社区任务](00-all-scales-eps-elliott/CommunityTasks/TASKS.md)。主工程可独立复现，另附 17 项社区任务的独立源码。
+
 [![S-Tier Flagships](https://img.shields.io/badge/S--Tier_Flagships-9-blue)](#主要结果--main-results)
 [![Elliott Extensions](https://img.shields.io/badge/Elliott_Extensions-7-indigo)](elliott-extensions/)
 [![Reductions & Lemmas](https://img.shields.io/badge/Lean_Reductions_%26_Lemmas-4-teal)](conditional-reductions/)
