@@ -1,5 +1,7 @@
 # 一般 Skolem 判定、固定阶确定性多项式时间算法与主单根正性判定 / General Skolem Decidability, Fixed-Order Deterministic Polynomial Time, and Dominant-Simple Positivity
 
+**数学影响力自评 · 菲尔兹奖级影响潜力（一般 Skolem 问题）**　任意阶零点判定把零集结构定理推进到有效计算。评级针对问题本身，已有更早公开的整数版证明。本文手稿另给出固定阶多项式时间论证，该复杂度结论未纳入 Lean 验证。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+
 ## 与 Baccetti 首版证明的区别
 
 双方都处理任意正阶整数递推，允许重根，并给出完整零集的有限描述。**最值得区分的是固定阶时的计算成本，以及正性判定允许哪些重根。** 以下比较[我们的手稿（定理 1–3）](https://github.com/OurGoldbachProofs/anon-manuscript/blob/74aa54e057/13-general-skolem-decidability-and-positivity/paper/main.tex)与 [Baccetti 首版论文](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/paper/skolem.tex)，仅列两篇论文直接陈述的结果。

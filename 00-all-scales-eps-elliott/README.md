@@ -1,5 +1,9 @@
 # 一致定量二元 Elliott 相关与全尺度 EPS 渐近式 / Uniform Quantitative Binary Elliott and All-Scales EPS Asymptotics
 
+**验证与优先权**　项目记录显示八项接口于北京时间 2026-12-11 15:50 完成。[21 个定理的独立构建和公理检查](https://github.com/OurGoldbachProofs/anon-manuscript/actions/runs/49242188202)于 12 月 14 日 16:38 通过。21 是审计入口数。下文列出 OpenAI 007 等上游输入，尚未确认哪些加强结论具有全球优先权。
+
+**数学影响力自评 · 菲尔兹奖级影响潜力（定量二元 Elliott）与四大刊级潜力（全尺度 EPS）**　定量二元相关估计可用于随尺度改变的位移和粗数限制。全尺度局部律进一步控制素因子计数在指定取值上的频率。两项评级取决于相对已有结果的新增范围。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+
 **先复现主定理**　[21 项定理原文](lean/AllScalesEPSElliott/UnconditionalMain.lean) 覆盖定量二元相关、粗数限制、全尺度局部极限、符号模式与移动位移等结论。另设[社区任务独立工程](CommunityTasks/README.md)，与主证明分开构建、分开审计。主定理无需下载或构建该子工程。
 
 The primary audit checks 21 unconditional declarations. The separate community package is optional. For the wider library audit, run `lake env lean lean/AllScalesEPSElliott/VerifyAll.lean` after building.
