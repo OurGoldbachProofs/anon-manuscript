@@ -1,5 +1,7 @@
 # 数论工具与形式化归约 / Number Theory Tools and Formal Reductions
 
+**Lean 复现入口**　[00 · Elliott 与 EPS 的 21 项主定理](00-all-scales-eps-elliott/README.md) · [社区任务独立构建](00-all-scales-eps-elliott/CommunityTasks/README.md) · [Skolem](https://github.com/OurGoldbachProofs/integer-skolem-lean) · [Merel 已验收部件](https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/tree/main/Verified)。请从链接中的工程目录运行 Lake。
+
 [![S-Tier Flagships](https://img.shields.io/badge/S--Tier_Flagships-9-blue)](#主要结果--main-results)
 [![Elliott Extensions](https://img.shields.io/badge/Elliott_Extensions-7-indigo)](elliott-extensions/)
 [![Reductions & Lemmas](https://img.shields.io/badge/Lean_Reductions_%26_Lemmas-4-teal)](conditional-reductions/)

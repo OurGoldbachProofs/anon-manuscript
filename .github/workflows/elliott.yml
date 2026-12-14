@@ -1,0 +1,25 @@
+name: 00-all-scales-eps-elliott Lean audit
+on:
+  workflow_dispatch:
+  push:
+    paths: ['00-all-scales-eps-elliott/**.lean', '!00-all-scales-eps-elliott/CommunityTasks/**', '00-all-scales-eps-elliott/lake*', '00-all-scales-eps-elliott/lean-toolchain', '00-all-scales-eps-elliott/check.py', '.github/workflows/elliott.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        working-directory: 00-all-scales-eps-elliott
+    env:
+      LEAN_NUM_THREADS: 2
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lean --version
+      - run: lake exe cache get
+      - run: lake build
+      - run: python3 check.py

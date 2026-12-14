@@ -1,0 +1,27 @@
+name = "conjectures"
+defaultTargets = ["Conjectures"]
+
+# Mathlib is pinned to one commit (the v4.36.0 release). The Lean version in
+# lean-toolchain is the one that commit names. Change both together or neither.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Conjectures"
+globs = ["Conjectures.+"]
+
+[[lean_lib]]
+name = "GRH"
+srcDir = "Migrated/lsernau/grh-lean/grh_show_term/src"
+globs = ["Lib.+", "New.+", "Main", "Statements"]
+roots = ["Main", "Statements"]
+moreLeanArgs = ["--tstack=400000"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+pp.unicode.fun = true
+maxHeartbeats = 4000000

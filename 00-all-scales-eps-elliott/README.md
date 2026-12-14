@@ -1,5 +1,26 @@
 # 一致定量二元 Elliott 相关与全尺度 EPS 渐近式 / Uniform Quantitative Binary Elliott and All-Scales EPS Asymptotics
 
+**先复现主定理**　[21 项定理原文](lean/AllScalesEPSElliott/UnconditionalMain.lean) 覆盖定量二元相关、粗数限制、全尺度局部极限、符号模式与移动位移等结论。另设[社区任务独立工程](CommunityTasks/README.md)，与主证明分开构建、分开审计。主定理无需下载或构建该子工程。
+
+The primary audit checks 21 unconditional declarations. The separate community package is optional. For the wider library audit, run `lake env lean lean/AllScalesEPSElliott/VerifyAll.lean` after building.
+
+### 从干净检出复现 · Reproduce
+
+安装 [elan](https://github.com/leanprover/elan) 和 Python 3.9+。以下命令从仓库外开始，已检出时可从对应目录的 `lean --version` 开始。
+
+```sh
+git clone https://github.com/OurGoldbachProofs/anon-manuscript.git
+cd anon-manuscript/00-all-scales-eps-elliott
+lean --version
+lake exe cache get
+lake build
+python3 check.py
+```
+
+预期 Lean 4.36.0。沿用 [依赖锁](lake-manifest.json)，无需 `lake update`。缓存只用于 Mathlib 等依赖。Windows 可用 `python check.py`。内存紧张时先设置 `LEAN_NUM_THREADS=1`，失败后保留 `.lake` 重跑即可。
+
+[check.py](check.py) 运行 `lake env lean Audit.lean`，逐一匹配 [Audit.lean](Audit.lean) 的 `#check` 与 `#print axioms`。成功时末行应为 `PASS: 21 declarations`。公理仅允许 `propext`、`Classical.choice`、`Quot.sound` 的子集。漏项、额外公理或 Lean 报错都会导致非零退出。请查看[本项目独立构建日志](https://github.com/OurGoldbachProofs/anon-manuscript/actions/workflows/elliott.yml)，以相应提交的运行结果为准。上游验收不等同于本次重新构建通过。
+
 [论文 / PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [参考文献 / References](paper/refs.bib) · [主定理 / Theorems](lean/AllScalesEPSElliott/UnconditionalMain.lean) · [公理审计 / Audit](lean/AllScalesEPSElliott/VerifyAll.lean)
 
 **00 · P+L**　本文从二元乘性相关的统一衰减推出相邻整数的素因子计数规律。全尺度指每个充分大的实数尺度均成立，无需剔除例外尺度。01–07 分别探索不同的函数、区间与算术结构。

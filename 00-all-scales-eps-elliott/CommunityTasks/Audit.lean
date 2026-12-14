@@ -1,0 +1,52 @@
+import Conjectures.Erdos.EpsColemanVkPrimeSum
+import Conjectures.Erdos.EpsExceptionalProductKernelTransfer
+import Conjectures.Erdos.EpsMarkedJointKernelTransfer
+import Conjectures.Erdos.EpsMarkedSmoothPairUnsmoothing
+import Conjectures.Erdos.EpsModFiveTheta
+import Conjectures.Erdos.EpsMrtHalaszBound
+import Conjectures.Erdos.EpsMrtL2ShortVariance
+import Conjectures.Erdos.EpsMrtMajorArc
+import Conjectures.Erdos.EpsMrtMinorArc
+import Conjectures.Erdos.EpsMrtShortExponential
+import Conjectures.Erdos.EpsOai007DeletedEnvelope
+import Conjectures.Erdos.EpsOai007ForestCoding
+import Conjectures.Erdos.EpsOai007RandomPrimeRank
+import Conjectures.Erdos.EpsOai007TruncatedSiteWeight
+import Conjectures.Erdos.EpsOai007WitnessCover
+import Conjectures.Erdos.EpsOai007WordwiseTrace
+import Conjectures.Erdos.EpsPrimeValuationMoment
+
+#check Conjectures.Erdos.EpsColemanVkPrimeSum
+#print axioms Conjectures.Erdos.EpsColemanVkPrimeSum
+#check Conjectures.Erdos.EpsExceptionalProductKernelTransfer
+#print axioms Conjectures.Erdos.EpsExceptionalProductKernelTransfer
+#check Conjectures.Erdos.EpsMarkedJointKernelTransfer
+#print axioms Conjectures.Erdos.EpsMarkedJointKernelTransfer
+#check Conjectures.Erdos.EpsMarkedSmoothPairUnsmoothing
+#print axioms Conjectures.Erdos.EpsMarkedSmoothPairUnsmoothing
+#check Conjectures.Erdos.EpsModFiveTheta
+#print axioms Conjectures.Erdos.EpsModFiveTheta
+#check Conjectures.Erdos.EpsMrtHalaszBound
+#print axioms Conjectures.Erdos.EpsMrtHalaszBound
+#check Conjectures.Erdos.EpsMrtL2ShortVariance
+#print axioms Conjectures.Erdos.EpsMrtL2ShortVariance
+#check Conjectures.Erdos.EpsMrtMajorArc
+#print axioms Conjectures.Erdos.EpsMrtMajorArc
+#check Conjectures.Erdos.EpsMrtMinorArc
+#print axioms Conjectures.Erdos.EpsMrtMinorArc
+#check Conjectures.Erdos.EpsMrtShortExponential
+#print axioms Conjectures.Erdos.EpsMrtShortExponential
+#check Conjectures.Erdos.EpsOai007DeletedEnvelope
+#print axioms Conjectures.Erdos.EpsOai007DeletedEnvelope
+#check Conjectures.Erdos.EpsOai007ForestCoding
+#print axioms Conjectures.Erdos.EpsOai007ForestCoding
+#check Conjectures.Erdos.EpsOai007RandomPrimeRank
+#print axioms Conjectures.Erdos.EpsOai007RandomPrimeRank
+#check Conjectures.Erdos.EpsOai007TruncatedSiteWeight
+#print axioms Conjectures.Erdos.EpsOai007TruncatedSiteWeight
+#check Conjectures.Erdos.EpsOai007WitnessCover
+#print axioms Conjectures.Erdos.EpsOai007WitnessCover
+#check Conjectures.Erdos.EpsOai007WordwiseTrace
+#print axioms Conjectures.Erdos.EpsOai007WordwiseTrace
+#check Conjectures.Erdos.EpsPrimeValuationMoment
+#print axioms Conjectures.Erdos.EpsPrimeValuationMoment
