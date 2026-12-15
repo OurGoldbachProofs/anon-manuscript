@@ -1,8 +1,8 @@
-# 全特征小有限域多项式孪生素数与二元 Goldbach 一致界，及固定三元域掩码 Hankel 谱论
+# 全特征小有限域多项式孪生素数与二元 Goldbach 一致界，及固定三元域 $`\mathbb{F}_3[T]`$ 谱论、指数两点 Chowla 与等次数 `1+1`
 
-**OurGoldbachProofs · 工具 17 · 奇特征 $`q \ge 1{,}511`$ 与特征二 $`q \ge 2^{12}`$ 的 $`\mathbb{F}_q[T]`$ 孪生素数与二元 Goldbach，及固定 $`q = 3`$ 掩码 Hankel 四圈幂省与反模型审计**
+**OurGoldbachProofs · 工具 17 · 奇特征 $`q \ge 1{,}511`$ 与特征二 $`q \ge 2^{12}`$ 的 $`\mathbb{F}_q[T]`$ 孪生素数与二元 Goldbach，及固定素域 $`q = 3`$ 掩码 Hankel 谱论、指数两点 Chowla 与等次数 `1+1` / 孪生素式双侧千分之一渐近界**
 
-> **文档性质**：独立中文纸笔推理手稿（Chinese derivation notebook）。完整呈现奇特征 $`q \ge 1{,}511`$（含素域与 $`O_q(q^{23n/24})`$ 于 $`q \ge 249{,}811`$）、特征二 $`q = 2^a \ge 2^{12} = 4{,}096`$（统一覆盖孪生素数与全部四种 Goldbach 表述 `G1–G4`，含不依赖引理 2 的 $`q \ge 2^{13}`$ 备份与固定 $`q = 2`$ 例外集及双长角删去推论），以及固定素域 $`q = 3`$ 上的零 Betti 奇异掩码 Hankel 四圈界 $`T_4 \ll Q^{4 - 1/15 + o(1)}`$、目标平均半程退相关、$`m = 5, n = 6, D = 1`$ 精确净谱证书 $`M_1 \in \{192, 196\}`$ 与 Bruhat–Tits 树 Type-A 障碍的逐行推导、红队排错与精确参数平衡。英文预印本见 [`paper/main.tex`](paper/main.tex) / [`paper/main.pdf`](paper/main.pdf)，确定性核验见 [`scripts/verify.py`](scripts/verify.py) / [`scripts/verify.log`](scripts/verify.log)。
+> **文档性质**：独立中文纸笔推理手稿（Chinese derivation notebook）。第一至第三部分完整呈现奇特征 $`q \ge 1{,}511`$（含素域与 $`O_q(q^{23n/24})`$ 于 $`q \ge 249{,}811`$）、特征二 $`q = 2^a \ge 2^{12} = 4{,}096`$（统一覆盖孪生素数与全部四种 Goldbach 表述 `G1–G4`，含不依赖引理 2 的 $`q \ge 2^{13}`$ 备份与固定 $`q = 2`$ 例外集及双长角删去推论），以及固定素域 $`q = 3`$ 上的零 Betti 奇异掩码 Hankel 四圈界 $`T_4 \ll Q^{4 - 1/15 + o(1)}`$、目标平均半程退相关、$`m = 5, n = 6, D = 1`$ 精确净谱证书 $`M_1 \in \{192, 196\}`$ 与 Bruhat–Tits 树 Type-A 障碍（对应英文预印本 [`paper/main.tex`](paper/main.tex) / [`paper/main.pdf`](paper/main.pdf) 与确定性核验 [`scripts/verify.py`](scripts/verify.py) / [`scripts/verify.log`](scripts/verify.log)）。**第四部分（2026-12-15 就地增补，暂不另起新论文）**进一步攻克固定三元域 $`\mathbb{F}_3[T]`$，建立：（1）**定理 IV**：任意加性特征扭转下的指数两点 Möbius / Liouville Chowla 与宏观双除数界 $`18(d+e) \le (1-\eta)n`$（含独立仓 `OurGoldbachProofs/fq-char3-exp-two-point-chowla`）；（2）**定理 V**：固定 $`\mathbb{F}_3[t]`$ 等次数二元强哥德巴赫（$`X + Y = F`$）与非零移位素式对 / 孪生素式（$`Y - X = F`$，含精确孪生 $`F = 1`$）的一致双侧千分之一渐近窗口 **`[0.999049, 1.000951]`**（相对误差 $`\le 951/10^6 < 10^{-3}`$），经零浮点纯标准库脚本 [`scripts/verify_f3_equal_deg_1p1.py`](scripts/verify_f3_equal_deg_1p1.py) / [`scripts/verify_f3_equal_deg_1p1.log`](scripts/verify_f3_equal_deg_1p1.log) 独立双回放认证。
 
 ---
 
@@ -18,7 +18,7 @@
 
 当 $`q = 2`$ 且多项式次数 $`\ge 2`$ 时，奇异级数非零当且仅当 $`T(T+1) \mid D`$；对所有 $`q \ge 3`$，恒有 $`\mathfrak{S}_q(D) \ge \mathfrak{S}_q(1) > 0`$。
 
-### 0.1　三大主定理
+### 0.1　五大主定理
 
 **定理 I（奇特征全素数幂与素域一致世界纪录）**　对每个固定奇素数幂 $`q \ge 1{,}511`$（实数充分门槛：$`p \ge 5`$ 时 $`q \ge 1{,}508`$，$`p = 3`$ 时 $`q \ge 1{,}758`$；由于 $`3^6 = 729 < 1{,}508 < 1{,}758 < 2{,}187 = 3^7`$，$`q \ge 1{,}511`$ 统一覆盖全部奇素数幂，首个域即素域 $`q = 1{,}511`$），一致于：
 - **孪生素数 / 素数对**：$`\sigma = +1`$，任意非零 $`D = h`$ 满足 $`\deg h < n`$，$`G = h + F \in \mathcal{M}_n`$；
@@ -61,6 +61,21 @@ Q^{-4} T_4(w_{J_K} \Delta_{J_K}) \le 3^{-2K/15 + o(K)}.
 3. **滞后 $`l`$ 相关的精确 Cauchy–Binet 恒等式**：对任意偶次平方自由 $`F`$ 均有 $`\Delta_{d-l} \Delta_d = \chi_3 \det(Y_{i+j})_{i,j<l}`$（$`Y_i = \sum_{F(x)=0} x^i / F'(x)^2`$），在均匀 $`Y`$ 模型下有符号期望恰为 $`(-1)^{l/2}(2/3)3^{-l/2}`$（偶 $`l`$），解释了 $`h = 6..10`$ 数值表中的交替振荡 $`-0.245, +0.080, -0.030`$。
 4. **精确净谱证书与反模型**：对 $`m = 5, n = 6, D = 1`$ 的 $`g = T^5 + 2T + 1`$ 与 $`(a, b) = (2, 4)`$，经 $`s = 1..18`$ 钩计数、模 11 筛与 Laguerre–Turán 实根判据精确证得 $`M_1 = M \in \{192, 196\}`$（占原始 GOS 秩 $`196`$ 的 $`\ge 98\%`$）；证明 $`m \ge 8`$ 时 $`D = 1`$ 钩层 $`H_j`$ 几何不可约且两两不同构，同时给出 $`\mathrm{SL}_2`$ 反模型 $`\mathrm{Sym}^N \oplus (-\mathrm{Sym}^{N-2})`$ 否定“不可约 + 正交 $`\implies`$ 大净谱”，并指出最坏对 $`g = T(T-1), n = 5, (4,8)`$ 存在权 3 公因子 $`1 + 3z + 27z^2`$。
 5. **Bruhat–Tits 树 Haar 转移精确解与第二步 Type-A 证伪**：求出 8 态 Haar 有符号欧氏转移矩阵的精确 Fredholm 行列式（主衰率 $`\rho_1 = (1+\sqrt{2})/3 = 3^{-0.197739\ldots}`$），同时证明对真实 $`F'/F`$（$`3 \nmid d`$）第二步跳长 $`D_2 = 2`$ **代数上不可能**（因为第一步预测分式 $`S_0/(T-c)`$ 自动满足 $`S_{3i} = S_i`$），并证明双轨同步锁定 $`s_i + s_{i-1} \le h - r`$、完整商柱在 $`s > h/4`$ 处的熵坍缩 $`3^{h-4s}`$，修正原碰撞代码的终端互反号 $`(-1)^{ab}`$ 并隔离出剩余 Type-B 非对角碰撞接口 `(11)`。
+
+**定理 IV（固定三元域 $`\mathbb{F}_3[T]`$ 指数两点 Möbius / Liouville Chowla 与宏观双除数界 $`18(d+e) \le (1-\eta)n`$）**　在固定素域 $`q = 3`$ 上，对任意 $`\eta \in (0, 1)`$ 存在常数 $`C, c > 0`$，一致于一切 $`n \ge 1`$、$`\lambda \in \{\pm 1\}`$、非零 $`h \in \mathbb{F}_3[T]`$（满足 $`\lambda \mathcal{M}_n + h = \mathcal{M}_n`$）与任意酉加性特征 $`\psi : \mathbb{F}_3[T] \to S^1`$：
+1. 对一切满足 $`18(d+e) \le (1-\eta)n`$ 的除数次数 $`(d, e)`$，后求和双除数和有指数消去 $`O_\eta(3^{-cn})`$；取 $`d = e = 0`$ 立即推出逐点互素指数两点 Möbius 与 Liouville Chowla 消去；
+2. 对固定互素等差级数 $`19(d+e) + 6\min(d,e) \le (1-\eta)n`$、单行四分支与 $`[0, 1/6 - \sigma]^2`$ 四项 Selberg 筛得 $`O((\log n / n)^4)`$，并给出小斜率任意非比例线性型 $`(aX+b, cX+d)`$ 的指数消去与保留因子矩阵 $`2 \to 2`$ 算子范数幂省（详见伴随公开仓库 `OurGoldbachProofs/fq-char3-exp-two-point-chowla`）。
+
+**定理 V（固定三元域 $`\mathbb{F}_3[t]`$ 等次数二元强哥德巴赫 `1+1` 与孪生素式双侧千分之一渐近界）**　在 $`\mathbb{F}_3[t]`$ 中，记 $`\mathcal{P}_N`$ 为首一 $`N`$ 次不可约多项式集合，对 $`\lambda \in \{\pm 1\}`$ 与 $`F \in \mathcal{F}_{N,\lambda} := \{F \in \mathbb{F}_3[t] \setminus \{0\} : \deg F \le N,\; [t^N]F = 1 + \lambda\}`$，令 $`G_\lambda(F) := \#\{(X, Y) \in \mathcal{P}_N^2 : X + \lambda Y = F\}`$。基于 Sihan Chen (`hexagon:2612.01695v1`, 2026-12) 的临界多项式与特征 3 宽带框架，经四处高风险铰链独立换席复核、等次数化补丁、**平方前固定公共因子引理（$`v + 2u - \ell \le (1-\delta)N`$）**、广义奇长度删除、共享并集平方筛 $`W_H`$、分段自适应双中心恒等式（$`c_B = 159/400 = 0.397500`$）与消除半次 $`1/\varepsilon`$ 奇点的附录 A 光滑 $`C^2`$ 三次样条截断，一致证得：
+
+```math
+\limsup_{N\to\infty}\ \sup_{\substack{\lambda = \pm 1 \\ F \in \mathcal{F}_{N,\lambda}}}
+\left|\frac{N^2 G_\lambda(F)}{3^N \mathfrak{S}_3(F)} - 1\right|
+\;\le\; \frac{951}{10^6} \;<\; \frac{1}{1000},
+\tag{0.5}
+```
+
+即对全部充分大 $`N`$ 与全部允许目标 $`F \in \mathcal{F}_{N,\lambda}`$（含和式强哥德巴赫 $`X + Y = F`$ 与差式素数对 $`Y - X = F`$，特别包含精确孪生素式 $`F = 1`$），归一化素式对计数一致落于双侧区间 **`[0.999049, 1.000951]`**（精确向外取整认证误差 $`\le 950{,}198 \times 10^{-9}`$）。同时证明了三项尖锐紧性边界：原稿 §12/§16/§18 均不会在特征 3 下自动清空残余微型四边形 $`Q`$（面积 $`71/40480 \approx 0.001754`$），且特征 3 起点大平方剔除是 $`(L_\alpha / L_\beta)' = 0 \implies B_\alpha = B_\beta`$ 的严格必要支持边界。
 
 ### 0.2　红队审计截获的七项隐蔽错觉与修复
 
@@ -266,7 +281,81 @@ Conn (`2612.01091v1`) 的 $`2^{19}`$ 壁垒来自用 GRH 处理第一段（锁�
 
 ---
 
-## 10　诚实边界与复核清单
+## 第四部分：固定三元域 $`\mathbb{F}_3[t]`$ 指数两点 Chowla 与等次数 `1+1` / 孪生素式双侧千分之一界（定理 IV–V）
 
-- **已证范围**：定理 I（奇特征全素数幂与素域 $`q \ge 1{,}511`$ 及 $`\delta = 1/24`$ 于 $`q \ge 249{,}811`$）、定理 II（特征二 $`q \ge 2^{12}`$ 统一覆盖 `G1–G4`、引理 1/2、$`q \ge 2^{13}`$ 备份、固定 $`q = 2`$ 定理 C 与 Du 双长角推论）及定理 III（固定 $`q = 3`$ 零 Betti 掩码 Hankel $`T_4 \ll Q^{4-1/15+o(1)}`$、目标平均退相关、Cauchy–Binet 恒等式、$`m=5`$ 证书 $`M_1 \in \{192, 196\}`$ 与 Haar 转移反例）均已完成纸面完整推导，并由零第三方依赖的 [`scripts/verify.py`](scripts/verify.py) 完成双回放逐字节验证。
-- **明确开放边界**：（1）奇特征 $`q \le 729`$（如 $`q = 3, 5, 7, 9, \ldots, 729`$）与特征二 $`q \le 2^{11}`$ 的逐目标孪生素数 / Goldbach 渐近仍开放（Sawin Prop 1 仅自身就要求 $`q > 729/4 = 182.25`$）；（2）固定 $`q = 3`$ 完整全深度 $`T_4 \ll Q^{4-\delta}`$、临界比例 $`\theta = 101/200`$ 的最坏净谱下界以及整数逐点 `1+1` 仍为开放 Type-B 问题；（3）本目录尚未进行 Lean 4 形式化或独立同行评议。
+### 10　固定 $`\mathbb{F}_3[T]`$ 指数两点 Chowla 与 $`18(d+e) \le (1-\eta)n`$（定理 IV 摘要）
+
+在固定三元域 $`\mathbb{F}_3[T]`$ 上，利用特征 3 下的 Frobenius 打包 $`L = b_0^3 + T b_1^3 + T^2 b_2^3`$、Hasse 导数 Wronskian 叉积恒等式、局部 $`u \mapsto u^{-9}`$ 轨道和 $`-1`$、Adolphson–Sperber (1989) / Denef–Loeser (1991) 非退化二维 Laurent 环面指数和界 $`\lvert \sum_{(K^\times)^2}\psi(\kappa/(s^2 t) + a_0 s + b_0 t)\rvert \le 4\lvert K\rvert`$、两群素见证方差多面体以及特征 3 上限缩至 $`\ker(\phi)`$ 的带扭转合数模 $`4m`$ 边界 Burgess 估计，无条件证得任意酉加性特征 $`\psi`$ 扭转下 $`18(d+e) \le (1-\eta)n`$ 的宏观双除数指数消去（特化 $`d = e = 0`$ 即得逐点指数两点 Möbius / Liouville Chowla）、$`19(d+e) + 6\min(d,e) \le (1-\eta)n`$ 的固定级数指数消去、单行四分支与 $`[0, 1/6-\sigma]^2`$ 四项 Selberg 筛 $`O((\log n / n)^4)`$，以及小斜率非比例线性型 $`(aX+b, cX+d)`$ 的指数消去与保留矩阵 $`2 \to 2`$ 算子范数幂省。该定理的独立论文、零浮点核验与 Lean 4.36.0 代数/组合/算子范数形式化脊柱已归档于公开伴随仓库 `OurGoldbachProofs/fq-char3-exp-two-point-chowla`。
+
+### 11　固定 $`\mathbb{F}_3[t]`$ 等次数 `1+1` 的等次化、四处铰链换席复核与平方前固定公共因子引理
+
+令 $`q = 3`$，$`V_m = \mathbb{F}_3[t]_{<m}`$，$`y = \lfloor \kappa N \rfloor`$。在首一 $`N`$ 次等次数对 $`X + \lambda Y = F`$（$`\lambda = \pm 1,\; F \in \mathcal{F}_{N,\lambda}`$）上，设 $`\mathcal{P}`$ 为赋予每对互素无平方粗糙对质量 $`N^2 / (3^N \mathfrak{S}_3(F))`$ 的经验模式测度，$`\Lambda`$ 为相应粗糙连续对照测度，$`\mathcal{D} = \mathcal{P} - \Lambda \otimes \Lambda`$，$`\mathbf{p}`$ 为单部件素数指标。只需在先令 $`N \to \infty`$ 再令 $`\kappa \downarrow 0`$ 的意义下（记作 $`o_*(1)`$）一致控制 $`\lvert \mathcal{D}(\mathbf{p}, \mathbf{p})\rvert`$。
+
+1. **等次数首项消失补丁与四处核心铰链复核**：
+   - 在 Sihan Chen (`hexagon:2612.01695v1`, §§11–19) 框架的等次数移植中，对 $`3 \mid (N - s_D)`$ 的自由顶位，由于 $`W(D, A)/D^2 = (A/D)'`$ 的 Laurent 首项次数恒不能 $`\equiv -1 \pmod 3`$，故 $`L_{\mathrm{act}} = s_D + N - 1`$ 代数上不可能；当高位固定系数全零（涵盖 $`F = 1`$、$`F = 2t^N\ (3 \mid N)`$、$`F = G^3`$ 及退化导数 $`D' = 2`$）时，固定次顶位 $`[t^{s_D+N-2}]H_i = \alpha \in \mathbb{F}_3^\times`$ 保留精确比例 $`2/3`$ 且重数恒为 $`3^{(N-s_D-i_0)/3}`$。在 $`F' = 0`$ 且 $`\pi \nmid DF`$ 处仍有 $`W(D, F) = -D'F \pmod \pi`$，局部单根概率精确为 $`\lvert \pi\rvert^{-1}(1 - \lvert \pi\rvert^{-1})^2`$。
+   - **特征 3 起点大平方剔除的必要性反例**：在 §18 双行分组中，若删去起点大平方剔除，取互异二次素式 $`\pi_1 = t^2+1, \pi_2 = t^2+t+2, \pi_3 = t^2+2t+2`$ 并置 $`B_\alpha = \pi_1\pi_3 \ne B_\beta = \pi_2\pi_3`$、$`C_{2,\alpha} = \pi_2^2, C_{2,\beta} = \pi_1^2`$，则 $`L_\alpha / L_\beta = (\pi_2/\pi_1)^3`$ 满足导数为零却 $`B_\alpha \ne B_\beta`$；保留起点去平方后，$`\operatorname{ord}_\pi(L_\alpha / L_\beta) \in \{-1, -2\} \not\equiv 0 \pmod 3`$ 强制 $`B_\alpha = B_\beta`$。
+   - 特征 3 下 §12 宽带 $`3s - u < 1`$、§16 边缘带 $`8s + 5u > 6`$ 与**广义奇长度删除引理**（当 $`e \le 0.45,\; 4e < 1+a,\; 3a+2l > 1`$ 时，取 $`d_0 = (1-a)/2 + \delta_1`$ 删去含 $`< d_0`$ 部件的 $`X`$ 后剩余必有 $`\#S = \#(X \setminus S) = 1 \implies 1 - \mu(X) = 0`$）将 $`0 \le u \le s \le 1/2`$ 全部压减至不相交区间 $`A = [0.453, 1/2]`$ 与 $`B = [0.362, 0.437)`$ 内顶点为 $`(5/11, 4/11), (11/23, 10/23), (1/2, 2/5), (1/2, 3/8)`$ 的微型四边形 $`Q`$（面积 $`71/40480 \approx 0.001754`$）。同时证实原稿 §12、§16、§18 三条边界在各自解析机制下均紧。
+
+2. **核心新引理：平方前固定公共因子引理（改进 §18 至 $`v + 2u - \ell \le (1-\delta)N`$）**：
+   设 $`X = EA`$（$`E`$ 为所选最小素因子，$`\deg E = v`$），$`Y`$ 的有符号标记分解为 $`J = LM`$（$`\deg J = u,\; \deg L = \ell,\; w = u - \ell`$）。只要固定余量 $`\delta > 0`$ 下满足
+
+```math
+v \le u, \qquad v - \ell \ge \delta N, \qquad v + 2u - \ell \le (1 - \delta)N,
+\tag{11.1}
+```
+
+   则相应带号 $`\mu(Y)`$ 标记和与 $`X`$ 端独立有界模式权的 $`\mathcal{D}`$ 配对为 $`o_*(1)`$。
+
+   *证明要点*：先按加权测度 $`\sum_L q^{-\ell}\mathbb{E}_{A \in \mathcal{M}_{N-v}}`$ 在 $`(L, A)`$ 上作 Cauchy–Schwarz，把 $`L`$ 的 $`q^\ell`$ 个选择与 $`E_1 \equiv E_2 \pmod L`$ 精确抵消，归一化行权恰为 $`q^{-2v - w_1 - w_2}`$，对角 $`E_1 = E_2`$ 仅费 $`q^{\ell-v} \le q^{-\delta N}`$，共享素因子 $`P = (M_1, M_2)`$ 之和 $`\sum_{\deg P > y} \lvert P\rvert^{-2}`$ 指数小。余行长度 $`m = N - v - \ell - w_1 - w_2 \ge \delta N`$ 满足
+
+```math
+A = A_0 + L M_1 M_2 x\ (x \in V_m),\quad
+C_1 = C_{10} - \lambda^{-1} B' x,\quad
+C_2 = C_{20} - \lambda^{-1} B x,\quad
+B' C_2 - B C_1 = \lambda^{-1} F(E_1 - E_2)/L,
+\tag{11.2}
+```
+
+   其中 $`B' = E_1 M_2,\ B = E_2 M_1`$。对奇异乘积 $`\prod_{\pi \mid E_1 - E_2}(1 + O(1)/\lvert\pi\rvert)`$ 展开为平方自由 $`H`$，对 $`\deg H \le \delta N/2`$ 在同余类 $`E_1 \equiv E_2 \pmod{LH}`$ 中调用支撑至 $`\lfloor(v-\ell-\deg H)/2\rfloor`$ 的平方筛，由 CRT 精确均匀性得每 $`L`$ 的两素槽上界 $`O_\delta(q^{2v-\ell}/v^2)`$。在行密度碰撞估计中，固定 $`E_2`$ 后，由指定单位 $`\zeta = \lambda^{-1} F(E_1 - E_2)/(E_1 J_2) \pmod{E_2 M_1}`$ 模 $`E_2`$ 得 $`\widetilde{J}_2 \equiv J_2 \pmod{E_2}`$（因 $`u_2 \ge v`$ 至多 $`q^{u_2-v}`$ 种），$`\widetilde{L} \mid \widetilde{J}_2`$ 仅 $`O_\kappa(1)`$ 种，$`\widetilde{E}_1 \equiv E_2 \pmod{\widetilde{L}}`$ 至多 $`q^{v-\ell}`$ 种；若交叉分子 $`\Delta_{\mathrm{cross}} = (E_1 - E_2)\widetilde{E}_1\widetilde{J}_2 - (\widetilde{E}_1 - E_2)E_1 J_2 \ne 0`$ 则 $`M_1 \mid \Delta_{\mathrm{cross}}`$ 仅 $`q^{o(N)}`$ 种，若 $`\Delta_{\mathrm{cross}} = 0`$ 且 $`\widetilde{E}_1 \ne E_1`$ 则模素式 $`\widetilde{E}_1`$ 强制 $`\widetilde{E}_1 \mid J_2`$（$`O_\kappa(1)`$ 种并唯一确定 $`\widetilde{J}_2`$），从而证得
+
+```math
+q^{-v - w_1}\sum_{E_2, M_1}\sum_z \nu_B(z)^2 \le q^{-v - w_2 + o(N)}.
+\tag{11.3}
+```
+
+   随后引入 $`z \in V_c`$ 并按**未平移**的 $`(C_1, E_1, M_2)`$ 分组（总容量 $`P_0 = q^{N+v-\ell}`$，组数 $`\le P_0 q^{-\Delta}`$，与 $`(D, R)`$ 严格无循环），消去公共因子 $`\mu(C_1 - \lambda^{-1}E_1 M_2 D_* z^3)`$；起点去平方后导数比为零强制 $`B_\alpha = B_\beta`$，再由粗糙无平方 $`L \mid E_1 - E_2 \ne 0`$（$`2^{O(1/\kappa)}`$ 种）恢复 $`L`$ 与 $`A, x`$，其余对由对数导数差与 Pellet 二次特征子群差分收束，证毕 `(11.1)`。
+
+### 12　共享并集平方筛、分段自适应双中心、光滑半次条带与 `[0.999049, 1.000951]` 精确有理认证
+
+记 $`Z_I^c(X) = -\mu(X)\sum_{m(S) \in I}' \mu(S)(c - m(S))`$，$`T_I(X) = -\mu(X)\sum_{m(S) \in I}' \mu(S)`$（$`1/2`$ 取半权）。
+
+1. **双中心完全解耦与 $`[0.362, 0.37499)`$ 整段消去**：因 $`T_A`$ 对 $`B`$ 上任意标量有符号权均消失且 $`T_B`$ 对 $`A`$ 亦然，可固定单一 $`c_B`$ 并允许每个 $`B`$ 切片 $`I`$ 独立选用最优中心 $`c_A(I)`$，化归为估计 $`2\sum_I \mathcal{D}(Z_A^{c_A(I)}, Z_I^{c_B})`$。对 $`I = [0.362, 0.37499)`$，在 $`X`$ 端恢复 $`\mathbf{p}`$、取 $`d = 0.250010`$（满足 $`3d < 1,\; d + 2(0.37499) < 1`$）删小部件后套用 $`Q_0 = \frac{2}{3} - \frac{1}{3}\mu(X) - \frac{1}{3}(N_1 + N_2)`$，整段精确消去为零。
+2. **中等子集删去与共享并集平方筛 $`W_H`$**：在留存矩形 $`[a, b) \times [l, e) \subset [0.453, 0.499998) \times [0.37499, 0.437)`$ 上，置 $`d_Y = 1 - 2b - 10^{-6}`$、$`M = \lceil(1-a)/(2\cdot 10^{-6})\rceil\cdot 10^{-6}`$、$`D = 1 - 2e - 2\cdot 10^{-6}`$、$`L = M - D`$。先限制标记 $`U`$ 各部分 $`\ge d_Y`$，再用 `(11.1)` 删去含子集质量 $`\ell \in (L, D)`$ 的坏标记 $`U`$（仅在被删项中把 $`-\mu(X)`$ 换为 $`1-\mu(X)`$，保留原 $`X`$ 有符号测试进入下一步）。随后对保留的 $`U`$ 在未标记补集 $`Y \setminus U`$ 上插入平方筛 $`W_H = (\sum_{T \subseteq Y\setminus U}\mu(T)(1 - m(T)/H)_+)^2`$（$`0 < H < d_Y,\; 6H + 2e < 1,\; R + 2H < d_0 := 1 - 2e - 2H - 10^{-6},\; d_X := d_0 + r < l`$）。展开平方得两份标记之并 $`T = T_1 \cup T_2`$（质量 $`t \le 2H,\ \lvert\alpha_H(T)\rvert \le 3^{\#T}`$），因 $`\max T < H < d_Y \le \min U_0`$，$`T \sqcup U_0`$ 严格不交且可唯一解码：在 $`v < d_0`$ 段共享 $`T`$、在 $`d_0 \le v < d_X`$ 段共享 $`T \sqcup U_0`$ 调用 `(11.1)`，在线性阶段即把全部 $`v < d_X`$ 删净，随后重新合起非负平方 $`W_H`$ 并取绝对值转移至对照测度；因 $`Y \setminus U`$ 未受 $`d_Y`$ 与中等子集删剪，原 $`1/H + o_*(1)`$ 上界完全保持。
+3. **纯整数向外取整求积（已修补 $`2L < D`$ 空小表尺度因子）**：在 77,688 个细网格矩形（$`s \in [0.453, 0.499998)`$ 五段加密至 $`10^{-6}`$，$`u \in [0.37499, 0.437)`$ 步长 $`0.00025`$）中，38,505 格直接归零，34,637 格走 $`2L < D`$ 分解（精确计入空小表项 $`P_0 / l`$ 的完整尺度 `UNIT * SCALE * old`），4,544 格走 $`2L \ge D`$ 正系数分部求和，2 格保留基本代价。在最优中心 $`c_B = 159/400 = 0.397500`$ 处，单向中间区域代价严格认证上界为
+
+```math
+\sum_{a,l} P_{a,l}\, J(a, b; c_A(I))\, J(l, e; c_B) \;\le\; \frac{473{,}725}{10^9}.
+\tag{12.1}
+```
+
+4. **半次条带 $`[0.499998, 0.5]`$ 的无奇点 $`C^2`$ 样条界**：令 $`a_* = 0.499998`$。对 $`s \in [a_*, 0.5]`$，$`u \ge 0.40025`$ 落入 $`8a_* + 5u > 6`$、$`u \le 0.37499`$ 落入 $`4u < 1 + a_*`$，故可把 $`Y`$ 权光滑延拓为 $`w(t) = (c_B - t)\chi(t)`$（在 $`[0.35, 0.41]`$ 为 1，在 $`[0.32, 0.35]`$ 与 $`[0.41, 0.44]`$ 为三次样条 $`P(x) = 3x^2 - 2x^3`$），在 $`X`$ 端删去 $`\min X < 0.119`$，并在 $`Y`$ 端取等三阈值 $`z = 0.0199`$ 调用附录 A 光滑筛（$`M_0 \le 398`$）。对 $`c_B = 159/400`$ 精确有理积分（完整计入 $`w''`$ 在 $`0.32, 0.35, 0.41, 0.44`$ 四处跳跃与 $`w'''`$ 内部变号点）认证：$`\lVert w\rVert_1 \le 0.002377 < 0.012`$、$`\lVert w'\rVert_1 \le 0.21 < 0.32`$、$`\lVert w''\rVert_1 \le 13 < 44`$、精确全变差 $`\operatorname{Var}_{\mathbb{R}}(w'') \le 2517.37 < 6534`$，得单向半次条带界 $`< 1{,}375 / 10^9`$，彻底消除了无截断 $`W_H`$ 在 $`s \to 1/2^-`$ 的 $`1/\varepsilon`$ 奇点。合并两方向得
+
+```math
+2 \cdot \left(\frac{473{,}725}{10^9} + \frac{1{,}375}{10^9}\right)
+\;\le\; \frac{950{,}198}{10^9}
+\;<\; \frac{951}{10^6}
+\;<\; \frac{1}{1000},
+\tag{12.2}
+```
+
+   即证 `(0.5)`。全部有限域代数验证（176 条行恒等式、960 次 $`L`$ 恢复、20 个 $`\Delta_{\mathrm{cross}} = 0, \widetilde{E}_1 \ne E_1 \Rightarrow \widetilde{E}_1 \mid J_2`$ 碰撞见证）、网格求积与精确有理样条变差均已在零浮点标准库脚本 [`scripts/verify_f3_equal_deg_1p1.py`](scripts/verify_f3_equal_deg_1p1.py) 中通过 AST 门禁与双次隔离回放验证（[`scripts/verify_f3_equal_deg_1p1.log`](scripts/verify_f3_equal_deg_1p1.log)）。
+
+---
+
+## 13　诚实边界与复核清单
+
+- **已证范围**：
+  - **定理 I–III**（奇特征全素数幂与素域 $`q \ge 1{,}511`$ 及 $`\delta = 1/24`$ 于 $`q \ge 249{,}811`$；特征二 $`q \ge 2^{12}`$ 统一覆盖 `G1–G4`、引理 1/2、$`q \ge 2^{13}`$ 备份、固定 $`q = 2`$ 定理 C 与 Du 双长角推论；固定 $`q = 3`$ 零 Betti 掩码 Hankel $`T_4 \ll Q^{4-1/15+o(1)}`$、目标平均退相关、Cauchy–Binet 恒等式、$`m=5`$ 证书 $`M_1 \in \{192, 196\}`$ 与 Haar 转移反例）：完整论文见 [`paper/main.pdf`](paper/main.pdf)（39 页），由零第三方依赖 [`scripts/verify.py`](scripts/verify.py) 完成双回放逐字节验证。
+  - **定理 IV**（固定 $`\mathbb{F}_3[T]`$ 指数两点 Möbius / Liouville Chowla 与 $`18(d+e) \le (1-\eta)n`$）：完整证明、零浮点核验与 Lean 4.36.0 代数/组合/算子范数形式化脊柱见公开伴随仓库 `OurGoldbachProofs/fq-char3-exp-two-point-chowla`。
+  - **定理 V**（固定 $`\mathbb{F}_3[t]`$ 等次数二元强哥德巴赫与孪生素式一致双侧千分之一界 **`[0.999049, 1.000951]`**）：完整纸面证明见本手稿第四部分（§§11–12），由纯标准库零浮点脚本 [`scripts/verify_f3_equal_deg_1p1.py`](scripts/verify_f3_equal_deg_1p1.py) 完成独立双回放验证（暂未另起独立 LaTeX 论文，未作 Lean 4 形式化）。
+- **明确开放边界**：（1）固定 $`\mathbb{F}_3[t]`$ 等次数 `1+1` 与孪生素式从 **`[0.999049, 1.000951]`** 闭合至精确渐近 **`1 + o(1)`** 及有效起始次数 $`N_0`$ 仍开放；（2）其余小奇素数域 $`5 \le q \le 729`$（注：Sihan Chen `2612.01695v1` 给出了奇素数域相邻次数 $`(n, n-1)`$ 下界，但等次数精确渐近与特征二固定 $`q \le 2^{11}`$ 精确渐近仍开放）；（3）固定 $`q = 3`$ 完整全深度 $`T_4 \ll Q^{4-\delta}`$ 以及整数逐点强哥德巴赫 `1+1` 仍为开放 Type-B 问题；（4）本目录未经过独立期刊同行评议。

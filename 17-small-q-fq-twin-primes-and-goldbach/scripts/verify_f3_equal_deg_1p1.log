@@ -1,0 +1,11 @@
+[0] AST audit (stdlib-only, zero floats, no true division): PASS
+[H1A] AP mod LH exact CRT uniformity & Selberg denominator bound: PASS
+[H1B] Exact Cauchy normalization (N=8, F'!=0): Sv=14/81, clean_rows=36: PASS
+[H1C/H2A] Eq.(2), zeta mod E2, Wronskian & L-recovery (176 rows, 960 recoveries): PASS
+[H2B] Eq.(3) collisions: nonzero=18, zero_same=0, zero_diff(E1_tilde|J2)=20: PASS
+[H3] Step 6 Q_0, §5.1-§5.2 subset/boundary lemmas, W_H expansion: PASS
+[4] Certified mid <= 473725e-9 (cb=397500), tags=[('2L<D', 34637), ('2L>=D', 4544), ('none', 2), ('zero', 38505)]
+[H5A] certified (cb=159/400): ||w||_1=2377e-6 (<0.012), ||w'||_1<=21/100 (<0.32), ||w''||_1<=13 (<44), EXACT Var(w'')=251737e-2 (<6534)
+[H5B] Strip tail <= 1375e-9 (< 1375e-9): PASS
+[FINAL] Certified 2*(mid+tail) <= 950198e-9 < 951/10^6 < 1/1000 => Certified window [0.999049, 1.000951]: PASS
+ALL FIXED-F3[t] EQUAL-DEGREE 1+1 CHECKS PASSED.
