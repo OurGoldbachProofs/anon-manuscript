@@ -1,0 +1,8 @@
+# goldbach-harvest configuration (v0.2.1) for Manuscript 19
+[harvest]
+api_base_url = "https://www.goldbach.tech"
+api_desks = ["erdos"]
+task_id_prefixes = ["L-erdos-ms19-"]
+target_dir = "19-full-1d-morton-silverman-and-dynamical-lang/lean/Harvested"
+require_verified_index = true
+max_tasks_per_pr = 10

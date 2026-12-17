@@ -1,0 +1,10 @@
+import FouvryIwaniecBV.Community.HarvestedBundle
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Goldbach.Ms12Type1ShortArcRootSpacingAndD3PellObstruction
+#print axioms Conjectures.Goldbach.Ms12PrimitiveConicLiftsAndProjectionSecondMoment
+#print axioms FouvryIwaniecBV.Community.CommunityHarvestBundle.ofTasks
+#print axioms FouvryIwaniecBV.Community.harvestedCommunityBundle

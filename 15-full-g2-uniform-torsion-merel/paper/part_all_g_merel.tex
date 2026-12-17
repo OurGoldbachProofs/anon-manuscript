@@ -2407,21 +2407,58 @@ of the formal implications. Such inspection concerns the
 Lean statements with their displayed hypotheses.
 
 The six standalone tasks in \texttt{community\_tasks/}
-each carry a base value of $480$ points. They provide the
-following division of the arithmetic inputs.
+each carry a base value of $480$ points. All six corresponding
+community proofs (\texttt{L-erdos-ms15-*}) have been completed and
+integrated verbatim under \texttt{lean/AllGMerel/Community/Harvested/},
+together with \texttt{HarvestStatements.lean},
+\texttt{GlueAssembly.lean}, \texttt{HarvestedBundle.lean}, and
+\texttt{VerifyCommunityGlue.lean}. These six modules formalize
+unimodular Zarhin block-shear factorization and two-prime Sylow
+$\lcm$ avoidance, the exact cardinality of $\GL_m(\F_p)$ and
+double-coset mass sums, the Prasad hyperspecial bound
+$\rho_{\mathrm{SO}}>1/2$ and Type~III $q^{32}$ sharpness, hyperbolic
+root-element multiplication and Cramer adjugate lattice spans, the
+common Morita multiplicity vanishing argument with column-surjection
+lifting, and Minkowski congruence torsion-freeness together with
+Hensel lifting for $\Z[i]\twoheadrightarrow\Z/5^a\Z$ and Frobenius
+Weil products. They discharge all six predicates of
+\texttt{CommunityInterfaces.lean} from lower-level arithmetic-geometry
+model hypotheses (pointwise moduli finiteness, adelic double-coset
+mass, Prasad local inequalities, prime-wise order control, one-column
+Morita models, and two-place Frobenius eigenvalues); the full geometric
+realizations of abelian varieties, Baily--Borel compactifications, and
+Prasad Tamagawa measures are proved in the mathematical sections above
+rather than constructed in Mathlib.
+
+The eight core modules in \texttt{lean/AllGMerel/} have a recorded
+Lean~4.36.0 (Mathlib \texttt{fc4f59e5}) build with zero errors and
+zero warnings, and all forty inspected declarations in
+\texttt{VerifyAll.lean} depend only on \texttt{propext},
+\texttt{Classical.choice}, and \texttt{Quot.sound}
+(\texttt{scripts/lean\_verify.log}). The six harvested community
+modules and four glue modules in \texttt{lean/AllGMerel/Community/}
+have been statically checked for zero forbidden trust-base primitives
+(\texttt{sorry}, \texttt{admit}, custom \texttt{axiom}, \texttt{Float},
+\texttt{native\_decide}, \texttt{bv\_decide}, \texttt{backward.*},
+\texttt{partial}, \texttt{unsafe}, \texttt{initialize}) and exact
+statement-signature compatibility against
+\texttt{CommunityInterfaces.lean} and \texttt{MainAssembly.lean};
+a fresh combined build replay of
+\texttt{AllGMerel.Community.VerifyCommunityGlue} has not yet been
+re-run on the combined tree.
 
 \begin{center}
 \small
 \begin{tabular}{@{}llr@{}}
 \toprule
-Task & Interface & Points\\
+Task & Discharged interface & Status\\
 \midrule
-\texttt{Task01} & Uniform full-level PPAV finiteness & 480\\
-\texttt{Task02} & Adelic Zarhin-genus mass & 480\\
-\texttt{Task03} & Prasad local mass bounds & 480\\
-\texttt{Task04} & Noncommutative order control & 480\\
-\texttt{Task05} & Morita extension-lattice decomposition & 480\\
-\texttt{Task06} & Maximal CM reduction and Weil bounds & 480\\
+\texttt{Task01} & Uniform full-level PPAV finiteness & Harvested + bridged\\
+\texttt{Task02} & Adelic Zarhin-genus mass & Harvested + bridged\\
+\texttt{Task03} & Prasad local mass bounds & Harvested + bridged\\
+\texttt{Task04} & Noncommutative order control & Harvested + bridged\\
+\texttt{Task05} & Morita extension-lattice decomposition & Harvested + bridged\\
+\texttt{Task06} & Maximal CM reduction and Weil bounds & Harvested + bridged\\
 \bottomrule
 \end{tabular}
 \end{center}

@@ -1,0 +1,12 @@
+import EllipticArtin.Community.HarvestedBundle
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Erdos.Ms14Gl2BruhatMackeyAndLittlewoodCost
+#print axioms Conjectures.Erdos.Ms14FourShiftTentFourierAndGeneralFejerOptimum
+#print axioms Conjectures.Erdos.Ms14MellinEnergyTailAndGaussLaguerreError
+#print axioms Conjectures.Erdos.Ms14HallSubgroupMobiusFormulaAndAbsSum
+#print axioms EllipticArtin.Community.CommunityHarvestBundle.ofTasks
+#print axioms EllipticArtin.Community.harvestedCommunityBundle

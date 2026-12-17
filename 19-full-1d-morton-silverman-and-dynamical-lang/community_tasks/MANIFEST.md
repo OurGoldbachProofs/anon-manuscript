@@ -12,6 +12,48 @@ Each task has a **480-point base**. The references below use the numbering in
 | [05](Task05_MinorHeightInterpolationInput.lean) | `proved_MinorHeightInterpolationInput` | 480 | Lemma 5, (11) | Signed-minor presentation and local row estimates with total archimedean weight at most one. |
 | [06](Task06_QuadraticHalfHeightAndDynatomicInput.lean) | `proved_QuadraticHalfHeightAndDynatomicInput` | 480 | §§8.1–8.3, (25)–(27), Doyle–Poonen Lemma 3.3, 383 Theorem A | Half-height primitive element, ramification recursion, curve height estimate off a finite set and bounded-height finiteness. |
 
+## Harvested Community Proofs & Integrated Glue (`6/6` Complete)
+
+All six 480-point community tasks (`L-erdos-ms19-*`) have been proved and
+integrated verbatim under `lean/MortonSilverman1D/Community/Harvested/`, wired
+directly into `MortonSilverman1D.CommunityInterfaces` and
+`MortonSilverman1D.MainAssembly` via `HarvestStatements.lean`,
+`GlueAssembly.lean`, `HarvestedBundle.lean`, and `VerifyCommunityGlue.lean`:
+
+| # | Community Task ID | Harvested Lean Module (`lean/MortonSilverman1D/Community/Harvested/`) | Discharged Core Interface & Concrete Proved Lemmas |
+| :---: | --- | --- | --- |
+| 01 | `L-erdos-ms19-segre-height-ramification-and-vojta-product-reduction` | `Ms19SegreHeightRamificationAndVojtaProductReduction.lean` | `VojtaProductInput`; Segre tensor coprime primitivity & exact logarithmic height additivity; ramified different counting transfer inequality; `ε = 1/2` reduction. |
+| 02 | `L-erdos-ms19-sylvester-resultant-bezout-and-canonical-height` | `Ms19SylvesterResultantBezoutAndCanonicalHeight.lean` | `SylvesterBadPrimeAndHeightInput`; explicit `2d × 2d` integer Sylvester adjugate divisibility `gcd(F₀, F₁) ∣ |Res|`, projective Weil height comparison, bad-prime log sum, and canonical height telescope. |
+| 03 | `L-erdos-ms19-mahler-vandermonde-discriminant-and-northcott-count` | `Ms19MahlerVandermondeDiscriminantAndNorthcottCount.lean` | `NonGrowingFieldDiscriminantInput`; `{0, ..., D²}^s` hyperplane-avoiding integer grid; Mahler–Vandermonde root discriminant upper bound; complex root count `≤ D(2U + 1)^{D+1}`. |
+| 04 | `L-erdos-ms19-baker-homogeneous-iterate-basis-and-collision-det` | `Ms19BakerHomogeneousIterateBasisAndCollisionDet.lean` | `BakerIterationDeterminantInput`; Baker Prop. 2.6 arbitrary-field homogeneous iterate basis homogeneity (`d^k - 1`) and `LinearIndependent K basis`; weighted collision determinant bound. |
+| 05 | `L-erdos-ms19-rational-frame-minor-interpolation-height` | `Ms19RationalFrameMinorInterpolationHeight.lean` | `MinorHeightInterpolationInput`; `(2d+1) × (2d+2)` rational-frame interpolation 1D kernel, signed maximal minor integer-multiple recovery `minor = m₀ · (a, b)`, and coefficient log-height bound `(11)`. |
+| 06 | `L-erdos-ms19-quadratic-half-height-horner-lattice-and-dynatomic` | `Ms19QuadraticHalfHeightHornerLatticeAndDynatomic.lean` | `QuadraticHalfHeightAndDynatomicInput`; quadratic `z² + c` preperiodic escape radius `2 max(1, ‖c‖^{1/2})`, non-monic partial-Horner order integrality (`IsIntegral ℤ`) & exact determinant `a₀^{e-1} det(Vandermonde)` `(24)`, and dynatomic finiteness closure. |
+
+### Verification Status & Scope
+
+- **Original 8 core modules (`lean/MortonSilverman1D/*.lean`)**: Compiled in Lean
+  `v4.36.0` (Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) with 0 errors and
+  0 warnings; all 38 public declarations in `VerifyAll.lean` are audited strictly
+  within `[propext, Classical.choice, Quot.sound]` (`scripts/lean_verify.log`).
+  The original specification files `community_tasks/Task01..06.lean` remain unchanged.
+- **Harvested proofs & glue modules (`lean/MortonSilverman1D/Community/`)**: All 6
+  harvested `.lean` files and 4 glue modules (`HarvestStatements.lean`,
+  `GlueAssembly.lean`, `HarvestedBundle.lean`, `VerifyCommunityGlue.lean`) pass
+  static TCB hygiene (zero `sorry`, `admit`, custom `axiom`, `Float`, `native_decide`,
+  `bv_decide`, `backward.*`, `partial`, `unsafe`, `initialize`) and exact 6/6
+  signature compatibility against `CommunityInterfaces.lean` and `MainAssembly.lean`
+  (bridging Theorems 1, 8, 11 and Corollary 9). A fresh full-tree
+  `lake build MortonSilverman1D MortonSilverman1D.VerifyAll MortonSilverman1D.Community.VerifyCommunityGlue`
+  replay has not yet been re-executed after adding `Community/` and is the reproducible
+  check command for the combined library.
+- **Remaining arithmetic-geometry realization boundary**: `HarvestedBundle.lean`
+  eliminates `CommunityHarvestBundle` and discharges all six `CommunityInterfaces`
+  predicates from lower-level model hypotheses (`truncated`, `model`, `primitive`,
+  `encode`, `comparison`, `localData`, `minors`, `half`, `ram`, `curve`, `north`,
+  `LineFamily.Laws`, and `realize`). Constructing number fields, global heights,
+  effective truncated Vojta exceptional loci, and dynatomic curves in Mathlib
+  remains outside the formalization scope.
+
 ## Integration
 
 1. Work in a standalone file with Lean 4.36.0 and Mathlib revision

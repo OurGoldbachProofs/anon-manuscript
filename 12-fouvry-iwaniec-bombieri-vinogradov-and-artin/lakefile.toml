@@ -1,0 +1,39 @@
+name = "fouvry_iwaniec_bv_artin"
+version = "0.1.0"
+defaultTargets = ["FouvryIwaniecBV", "HarvestedConjectures", "Harvested", "VerifyAll"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "HarvestedConjectures"
+srcDir = "lean/Harvested"
+roots = [
+  "Conjectures.Goldbach.Ms12Type1ShortArcRootSpacingAndD3PellObstruction",
+  "Conjectures.Goldbach.Ms12PrimitiveConicLiftsAndProjectionSecondMoment",
+]
+allowNonModules = true
+
+[[lean_lib]]
+name = "FouvryIwaniecBV"
+srcDir = "lean"
+globs = ["FouvryIwaniecBV", "FouvryIwaniecBV.+"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Harvested"
+srcDir = "lean"
+roots = ["Harvested"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "VerifyAll"
+srcDir = "lean"
+roots = ["VerifyAll"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }

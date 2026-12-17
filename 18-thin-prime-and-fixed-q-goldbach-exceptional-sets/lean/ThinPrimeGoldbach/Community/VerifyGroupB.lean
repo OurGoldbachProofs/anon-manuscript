@@ -1,0 +1,9 @@
+import ThinPrimeGoldbach.Community.HarvestedGroupB
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Goldbach.Ms18DoubleSieveSlotDualityAndFourPointSeparation
+#print axioms Conjectures.Goldbach.Ms18FqFareyBallPartitionHankelRankAndChar2Poisson
+#print axioms ThinPrimeGoldbach.Community.harvestedGroupBBundle

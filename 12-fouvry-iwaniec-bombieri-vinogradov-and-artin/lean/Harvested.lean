@@ -1,0 +1,6 @@
+import Conjectures.Goldbach.Ms12Type1ShortArcRootSpacingAndD3PellObstruction
+import Conjectures.Goldbach.Ms12PrimitiveConicLiftsAndProjectionSecondMoment
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false

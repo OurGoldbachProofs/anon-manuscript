@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{amsart}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,tikz}
 \IfFileExists{rsfs10.tfm}{\usepackage{mathrsfs}}{\let\mathscr\mathcal}
 \usepackage[margin=1.28in]{geometry}
 \usepackage[hidelinks]{hyperref}
@@ -16,6 +16,8 @@
 \newtheorem*{thmap}{Theorem A$'$}
 \newtheorem*{thmb}{Theorem B}
 \newtheorem*{corc}{Corollary C}
+\theoremstyle{definition}
+\newtheorem{example}[lemma]{Example}
 \theoremstyle{remark}
 \newtheorem{remark}[lemma]{Remark}
 \newcommand{\1}{\mathbf 1}
@@ -29,49 +31,50 @@
 \date{December 2026}
 \begin{document}
 \begin{abstract}
-We prove a Bombieri--Vinogradov theorem at every level below $1/8$ for primes represented by a primitive positive diagonal binary quadratic form with a prime first coordinate. The estimate permits a maximum over endpoints and residue classes and any fixed divisor weight, with no class number restriction. For Fouvry--Iwaniec primes and a common residue we reach every level below $3/22$ on factored moduli, including a positive proportion of the top dyadic interval. Every integer of nonsquare absolute value is a primitive root for a positive proportion of these primes. We obtain squarefree six-almost-primes in shifts and in representations of every sufficiently large even integer, and a prime factor exceeding $p^{0.34367}$ on a positive proportion of shifts. The shifted divisor sum has order $X/\log X$, with normalized limiting bounds $0.25$ and $8.60611$. We also prove quantitative normal laws and a sharp total variation approximation for small prime powers.
+We prove a uniform Bombieri--Vinogradov theorem at every level below $1/8$ for primes represented by a primitive positive diagonal binary quadratic form with a prime first coordinate, allowing maxima over endpoints and residue classes, arbitrary fixed divisor weights, and arbitrary class number. For Fouvry--Iwaniec primes and a common residue, we reach every level below $3/22$ on factored moduli, covering a positive proportion of the top dyadic interval. Every integer of nonsquare absolute value is a primitive root for a positive proportion of Fouvry--Iwaniec primes. We also obtain squarefree six-almost-primes in shifts and in representations of every sufficiently large even integer, together with a prime factor exceeding $p^{0.34367}$ on a positive proportion of shifts. Finally, we determine the order $X/\log X$ of the shifted divisor sum with explicit limiting bounds and establish quantitative shifted Erd\H{o}s--Kac laws and a sharp total-variation approximation for small prime powers.
 \end{abstract}
 \maketitle
+\tableofcontents
 \section{Introduction and main results}
 The prime coordinate in $p=\ell^2+m^2$ survives a Gaussian factorization as a linear functional of one factor when the other is fixed. The level of distribution depends on how much averaging remains along its fibres after prescribing $p$ modulo $q$. We keep the congruence throughout this averaging. For larger factored moduli we average along a longer progression and estimate the remaining congruence by a finite field operator.
 
 Fouvry and Iwaniec \cite{FI} obtained the prime asymptotic. Grimmelt \cite[Theorem 1.3 and Corollary 1.4]{Gr} treated progressions to any fixed power of the logarithm. Lam \cite{Lam} studied distribution for quadratic forms with unrestricted integral coordinates. Lam, Schindler and Xiao \cite{LSX} treated prime coordinates for more general forms. Merikoski \cite{Mer} studied sparse coordinate sets. Here the growing modulus acts on the value of the form while the first coordinate remains prime. This comparison concerns the cited works through 13 December 2026.
 
 \subsection{Normalizations}
-Let $F(u,v)=c_1u^2+c_2v^2$ with coprime positive integral coefficients, $D=c_1c_2$, $P=\operatorname{rad}(2D)$ and $\chi=\chi_{-4D}$ the Kronecker character. Write
+Let $F(u,v):=c_1u^2+c_2v^2$ with coprime positive integral coefficients, $D:=c_1c_2$, $P:=\operatorname{rad}(2D)$ and $\chi:=\chi_{-4D}$ the Kronecker character. Write
 \[
 \begin{aligned}
- \rho_{F,b}(q,a)&=\#\{v\bmod q:F(b,v)\equiv a\bmod q\},&
- S_F^*(q,a)&=\sum_{b\bmod q}^{*}\rho_{F,b}(q,a),\\
- r_F(d)&=\rho_{F,1}(d,0),&
- \psi_p&=(1-r_F(p)/p)/(1-1/p),\\
- \Psi_F(q)&=\prod_{p\nmid q}\psi_p,&
- H_F(q,a)&=\1_{(a,q)=1}\frac{\Psi_F(q)S_F^*(q,a)}{\varphi(q)^2}.
+ \rho_{F,b}(q,a)&:=\#\{v\bmod q:F(b,v)\equiv a\bmod q\},&
+ S_F^*(q,a)&:=\sum_{b\bmod q}^{*}\rho_{F,b}(q,a),\\
+ r_F(d)&:=\rho_{F,1}(d,0),&
+ \psi_p&:=(1-r_F(p)/p)/(1-1/p),\\
+ \Psi_F(q)&:=\prod_{p\nmid q}\psi_p,&
+ H_F(q,a)&:=\1_{(a,q)=1}\frac{\Psi_F(q)S_F^*(q,a)}{\varphi(q)^2}.
 \end{aligned}
 \]
 Stars restrict to units. At modulus one the unique class is a unit. Products are in increasing prime order. For $p\nmid2D$ one has $r_F(p)=1+\chi(p)$, so convergence follows from the prime number theorem in progressions. At primes dividing $c_2$ there are no roots, at primes dividing $c_1$ there is one, and $r_F(2)=1$ when $D$ is odd. In particular $\Psi_F(1)>0$. Counting the $\varphi(p^j)p^j(1-r_F(p)/p)$ allowed pairs gives $\sum_a H_F(q,a)=\Psi_F(1)$ by the Chinese remainder theorem (CRT).
 
 Use $\ell>0$, $m\in\Z$, $n=F(\ell,m)$ and define
 \[
- P_{1,F}(y;q,a)=\sum_{\substack{n\le y,\ n\equiv a\bmod q\\ n=F(\ell,m)}}\Lambda(\ell)\Lambda(n),
- \qquad M_{1,F}(y)=\frac{\pi y}{2\sqrt D}.
+ P_{1,F}(y;q,a):=\sum_{\substack{n\le y,\ n\equiv a\bmod q\\ n=F(\ell,m)}}\Lambda(\ell)\Lambda(n),
+ \qquad M_{1,F}(y):=\frac{\pi y}{2\sqrt D}.
 \]
 The sum runs over pairs. Let $P_{0,F}$ count such pairs with both $\ell,n$ prime, with weight $1/2$, and put
 \[
- I_F(y)=\iint_{\substack{u\ge2,\ v\in\R\\3\le F(u,v)\le y}}
- \frac{du\,dv}{\log u\log F(u,v)},\qquad M_{0,F}=I_F/2.
+ I_F(y):=\iint_{\substack{u\ge2,\ v\in\R\\3\le F(u,v)\le y}}
+ \frac{du\,dv}{\log u\log F(u,v)},\qquad M_{0,F}:=I_F/2.
 \]
-For $F=u^2+v^2$ omit the form subscript, writing $I=I_F$, $\Psi(q)=\prod_{p\nmid q}(1-\chi_4(p)/(p-1))$, and
+For $F(u,v)=u^2+v^2$ omit the form subscript, writing $I:=I_F$, $\Psi(q):=\prod_{p\nmid q}(1-\chi_4(p)/(p-1))$, and
 \[
- H(q,a)=\1_{(a,q)=1}\frac{\Psi(q)}{\varphi(q)^2}
+ H(q,a):=\1_{(a,q)=1}\frac{\Psi(q)}{\varphi(q)^2}
  \sum_{b\bmod q}^*\#\{v\bmod q:b^2+v^2\equiv a\bmod q\}.
 \]
 In this case we use $P_0(y;q,a)$ for the number of \emph{distinct} primes $p\le y$ in the class belonging to
-$\mathcal P_{\rm FI}=\{p\text{ prime}:p=\ell^2+m^2,\ \ell\text{ prime},\ m\in\Z\}$.
+$\mathcal P_{\rm FI}:=\{p\text{ prime}:p=\ell^2+m^2,\ \ell\text{ prime},\ m\in\Z\}$.
 The small discrepancy between conventions is evaluated in Section 4.
 Write
 \[
- \mathcal E_i(x;q,a)=\sup_{0\le y\le x}|P_i(y;q,a)-H(q,a)M_i(y)|,
+ \mathcal E_i(x;q,a):=\sup_{0\le y\le x}|P_i(y;q,a)-H(q,a)M_i(y)|,
  \qquad i=0,1,
 \]
 and similarly $\mathcal E_{i,F}$. Throughout $J>0$ and $C\ge0$ are arbitrary fixed numbers and $\tau$ counts positive divisors.
@@ -84,31 +87,87 @@ For $0\le\theta<1/8$,
 \]
 \end{thma}
 \begin{thmap}
-The same estimate holds for $\mathcal E_{i,F}$ with constants depending also on $F$, for every class number $h(-4D)\ge1$. For $F=u^2+Dv^2$, $D\le(\log x)^{E_0}$, the bound is uniform with right side $O_{\theta,J,C,E_0}(xD^{-1/2}(\log x)^{-J})$.
+The same estimate holds for $\mathcal E_{i,F}$ with constants depending also on $F$, for every class number $h(-4D)\ge1$. For $F(u,v)=u^2+Dv^2$, $D\le(\log x)^{E_0}$, the bound is uniform with right side $O_{\theta,J,C,E_0}(xD^{-1/2}(\log x)^{-J})$.
 \end{thmap}
+
+For $1/8\le\theta<3/22$ and $4\theta-1/2<\sigma<1/4-3\theta/2$, define the factored-modulus set
+\[
+ \mathcal Q_{\theta,\sigma}(x):=
+ \{rs:r\le x^{\theta-\sigma},\ s\le x^\sigma\},
+\]
+where factors are positive integers and each modulus occurs once.
 \begin{thmb}
 Let $1/8\le\theta<3/22$ and $4\theta-1/2<\sigma<1/4-3\theta/2$. Then
 \[
  \sup_{a\in\Z}\sum_{q\in\mathcal Q_{\theta,\sigma}(x)}
- \tau(q)^C\mathcal E_i(x;q,a)\ll_{\theta,\sigma,J,C} x(\log x)^{-J},
- \quad
- \mathcal Q_{\theta,\sigma}(x)=
- \{rs:r\le x^{\theta-\sigma},\ s\le x^\sigma\},
+ \tau(q)^C\mathcal E_i(x;q,a)\ll_{\theta,\sigma,J,C} x(\log x)^{-J}.
 \]
-where factors are positive integers and each modulus occurs once. In particular one may take $\sigma=1/22$, or insert in the sum the absolute value of a well-factorable weight of fixed order and level $x^\theta$.
+In particular one may take $\sigma=1/22$, or insert in the sum the absolute value of a well-factorable weight of fixed order and level $x^\theta$.
 \end{thmb}
-Here well-factorability means that at every split of the level the weight is a Dirichlet convolution of two sequences supported up to the respective factors and bounded by fixed divisor functions. A single such split gives the asserted support and divisor bound.
-\begin{corc}
-For $4\theta-1/2<b_1<b_2<1/4-3\theta/2$ the conclusion of Theorem B holds on
+Here well-factorability means that at every split of the level the weight is a Dirichlet convolution of two sequences supported up to the respective factors and bounded by fixed divisor functions. A single such split gives the asserted support and divisor bound. For $4\theta-1/2<b_1<b_2<1/4-3\theta/2$, define
 \[
- \mathcal D(x)=\{q\le x^\theta:\exists s\mid q,\ x^{b_1}\le s\le x^{b_2}\}.
+ \mathcal D(x):=\{q\le x^\theta:\exists s\mid q,\ x^{b_1}\le s\le x^{b_2}\}.
 \]
-This set contains $\gg x^\theta$ moduli above $x^\theta/2$.
+\begin{corc}
+For $4\theta-1/2<b_1<b_2<1/4-3\theta/2$ the conclusion of Theorem B holds on $\mathcal D(x)$, and $\mathcal D(x)$ contains $\gg x^\theta$ moduli above $x^\theta/2$.
 \end{corc}
 
+Figure~\ref{fig:regimes} displays the distribution-level region in the $(\theta,\sigma)$-plane governed by Theorems~A and~B: the lower boundary $\sigma=4\theta-1/2$ reflects the Vaughan constraint on the first factor $r$, while the upper boundary $\sigma=1/4-3\theta/2$ couples the finite-field dispersion across $s$ with Lemma~G, meeting at the apex $(\theta,\sigma)=(3/22,1/22)$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+  % Horizontal coordinate: [0,3.0] represents 0 <= theta < 1/8 (compressed);
+  % [3.0,6.2] is linear in theta on [1/8, 3/22]: x = 3.0 + 281.6*(theta - 1/8).
+  % Vertical coordinate: y = 64*sigma (so 1/16 -> 4.0, 1/20 -> 3.2, 1/22 -> 2.909).
+  % Shaded regions drawn BEFORE axes
+  \fill[black!7] (0,0) rectangle (3.0,4.2);
+  \fill[black!20] (3.0,0) -- (3.0,4.0) -- (6.2,2.909) -- cycle;
+  % Axes on top
+  \draw[->] (0,0) -- (7.4,0) node[right] {$\theta$};
+  \draw[->] (0,0) -- (0,4.6) node[above] {$\sigma$};
+  % Axis break marker on [0, 3.0]
+  \draw[fill=white,draw=none] (1.35,-0.12) rectangle (1.65,0.12);
+  \draw (1.35,-0.12) -- (1.47,0.12);
+  \draw (1.53,-0.12) -- (1.65,0.12);
+  % Region boundaries
+  \draw[dashed,thick] (3.0,0) -- (3.0,4.25);
+  \draw[thick] (3.0,0) -- (6.2,2.909);
+  \draw[thick] (3.0,4.0) -- (6.2,2.909);
+  % Reference dotted lines
+  \draw[dotted] (0,2.909) -- (6.2,2.909);
+  \draw[dotted] (6.2,0) -- (6.2,2.909);
+  % Ticks and labels
+  \draw (0,0) -- (0,-0.12) node[below,font=\footnotesize] {$0$};
+  \draw (3.0,0) -- (3.0,-0.12) node[below,font=\footnotesize] {$\tfrac{1}{8}$};
+  \draw (6.2,0) -- (6.2,-0.12) node[below,font=\footnotesize] {$\tfrac{3}{22}$};
+  \draw (0,2.909) -- (-0.12,2.909) node[left,font=\footnotesize] {$\tfrac{1}{22}$};
+  \draw (0,4.0) -- (-0.12,4.0) node[left,font=\footnotesize] {$\tfrac{1}{16}$};
+  % Region labels
+  \node[align=center,font=\small] at (1.5,2.05) {Theorem~A\\$0\le\theta<\tfrac{1}{8}$};
+  \node[font=\small] at (3.95,2.05) {Thm.~B};
+  % Boundary equation labels
+  \node[font=\footnotesize,above right] at (4.45,3.55) {$\sigma=\tfrac{1}{4}-\tfrac{3}{2}\theta$};
+  \node[font=\footnotesize,below right] at (4.85,1.55) {$\sigma=4\theta-\tfrac{1}{2}$};
+  % Apex (3/22, 1/22)
+  \fill (6.2,2.909) circle (1.8pt);
+  \node[right,font=\footnotesize] at (6.28,2.909) {$(\tfrac{3}{22},\tfrac{1}{22})$};
+  % Concrete witness (13/100, 1/20) -> (4.408, 3.20)
+  \fill (4.408,3.20) circle (1.8pt);
+  \draw[thin] (4.408,3.20) -- (3.85,4.28);
+  \node[above,font=\footnotesize] at (3.85,4.28) {$(\tfrac{13}{100},\tfrac{1}{20})$};
+\end{tikzpicture}
+\caption{Admissible distribution exponents $(\theta,\sigma)$ for Theorems~A and~B (with the horizontal axis expanded on $[1/8,3/22]$), showing the open region $4\theta-1/2<\sigma<1/4-3\theta/2$, the apex $(3/22,1/22)$, and the concrete witness $(13/100,1/20)$ evaluated in Example~\ref{ex:intro-calc}.}
+\label{fig:regimes}
+\end{figure}
+
+\begin{example}\label{ex:intro-calc}
+For $F(u,v)=u^2+v^2$ and $q=5$, the unit squares $b^2\in\{1,4\}\bmod5$ and $v^2\in\{0,1,4\}\bmod5$ give $S^*(5,1)=S^*(5,4)=2$ and $S^*(5,2)=S^*(5,3)=4$ (total unit count $12$, while $S^*(5,0)=8$ lies in the nonunit class where $H(5,0)=0$), so $H(5,a)/\Psi(1)$ equals $1/6$ for $a\equiv\pm1\bmod5$ and $1/3$ for $a\equiv\pm2\bmod5$. At $q=8$, Section~2.1 gives $H(8,a)/\Psi(1)=1/2$ for $a\equiv1,5\bmod8$ and $0$ otherwise. For the factored-moduli threshold of Theorem~B, take $\theta=13/100\in(1/8,3/22)$. The admissible $\sigma$-interval is $(4\theta-1/2,1/4-3\theta/2)=(1/50,11/200)=(0.02,0.055)$, which contains both $\sigma=1/22\approx0.0455$ and $\sigma=1/20=0.05$. At $(\theta,\sigma)=(13/100,1/20)$ with Vaughan parameters $(\alpha,\beta)=(59/100,1/100)$, every strict inequality in Section~6.4 holds with positive margin: $\theta-\sigma=2/25<1/8$, $\alpha=59/100>1/2+(\theta-\sigma)=29/50$, $\alpha+\beta+3\theta=99/100<1$, and $\theta+\sigma=18/100<1/4-\theta/2=37/200$.
+\end{example}
+
 \subsection{Consequences for distinct primes}
-Write $L=\log X$, $\mathcal P_{\rm FI}(X)=\mathcal P_{\rm FI}\cap[1,X]$,
-$g(d;c)=H(d,c)/\Psi(1)$, $\pi_F^*(X)=\Psi(1)M_0(X)$ and $\kappa_0=\pi\Psi(1)/2$. Thus $\#\mathcal P_{\rm FI}(X)\sim\pi_F^*(X)\sim\kappa_0X/L^2$. Shifts are fixed nonzero integers and we count only positive shifted values. Write $P^\pm$ for the largest and smallest prime factors respectively, with $P^-(1)=\infty$, $P^+(1)=1$, and $P_r$ for an integer having at most $r$ prime factors with multiplicity.
+Write $L:=\log X$, $\mathcal P_{\rm FI}(X):=\mathcal P_{\rm FI}\cap[1,X]$,
+$g(d;c):=H(d,c)/\Psi(1)$, $\pi_F^*(X):=\Psi(1)M_0(X)$ and $\kappa_0:=\pi\Psi(1)/2$. Thus $\#\mathcal P_{\rm FI}(X)\sim\pi_F^*(X)\sim\kappa_0X/L^2$. Shifts are fixed nonzero integers and we count only positive shifted values. Write $P^\pm$ for the largest and smallest prime factors respectively, with $P^-(1):=\infty$, $P^+(1):=1$, and $P_r$ for an integer having at most $r$ prime factors with multiplicity.
 
 \begin{corollary}
 For every integer $b$ with $|b|$ nonsquare,
@@ -116,11 +175,11 @@ For every integer $b$ with $|b|$ nonsquare,
  \#\{p\in\mathcal P_{\rm FI}\cap(X/2,X]:\operatorname{ord}_p(b)=p-1\}
  \gg_b X/L^2 .
 \]
-For every $|b|>1$ and every $\psi(t)\to\infty$, the inequality
+For every $|b|>1$ and every function $\psi$ satisfying $\displaystyle\lim_{t\to\infty}\psi(t)=\infty$, the inequality
 $\operatorname{ord}_p(b)>(p-1)/\psi(p)$ holds with relative density one. On the third family of Corollary 2 satisfying its roughness, squarefreeness and $P_6$ conditions, $2$ is a primitive root with relative density tending to one.
 \end{corollary}
-\begin{corollary}
-For $p\in\mathcal P_{\rm FI}(X)$ take one row of the table
+
+For $p\in\mathcal P_{\rm FI}(X)$, choose one row of the table
 \[
 \begin{array}{llll}
 \toprule
@@ -130,40 +189,42 @@ N-p&N=X\text{ even}&\pi_F^*(X)&N\\
 (p-1)/4&p\equiv5\bmod8&\pi_F^*(X)/2&1\\ \bottomrule
 \end{array}
 \]
-and put $h(2)=0$, $h(r)=g(r;c)$ at odd primes. For all sufficiently large $X$, at least
-\[
- 5.27\,\mathfrak S(h)X_{\mathcal A}/L,\qquad
- \mathfrak S(h)=\prod_r(1-h(r))/(1-1/r),
-\]
-of the values are squarefree $P_6$ with $P^-(n)\ge X^{1/56}$.
+and define the multiplicative local density by $h(2):=0$, $h(r):=g(r;c)$ at odd primes, together with the singular product $\mathfrak S(h):=\prod_r(1-h(r))/(1-1/r)$.
+\begin{corollary}
+For all sufficiently large $X$, at least $5.27\,\mathfrak S(h)X_{\mathcal A}/L$ of the values $n$ in the chosen row above are squarefree $P_6$ with $P^-(n)\ge X^{1/56}$.
 \end{corollary}
 \begin{corollary}
 For $0<c<1/2-(3/8)e^{-7/8}=0.3436767426\ldots$ a positive proportion of $p\in\mathcal P_{\rm FI}(X)$ satisfy $P^+(p+a)>p^c$.
 \end{corollary}
-\begin{corollary}
-Let $T_a(X)=\sum_{p\in\mathcal P_{\rm FI}(X),\,p+a>0}\tau(p+a)$ and put
+
+Define the shifted divisor sum $T_a(X):=\sum_{p\in\mathcal P_{\rm FI}(X),\,p+a>0}\tau(p+a)$ and its Hardy--Littlewood normalization
 \[
- C_{\rm HL}(a)=\kappa_0\mathcal D_a,\qquad
- \mathcal D_a=\prod_r(1-1/r)\left(1+\sum_{j\ge1}g(r^j;-a)\right).
+ C_{\rm HL}(a):=\kappa_0\mathcal D_a,\qquad
+ \mathcal D_a:=\prod_r(1-1/r)\left(1+\sum_{j\ge1}g(r^j;-a)\right).
 \]
+\begin{corollary}
 The lower and upper limits of $T_a(X)L/(C_{\rm HL}(a)X)$ lie in
 $[1/4,2(1/8+\log24+1)]\subset[0.25,8.60611]$ by Theorem A and the upper sieves, and in $[0.25934,8.591]$ on using Theorem B as well.
 \end{corollary}
+
+Set $\lambda:=\log\log X$, let $\Phi$ denote the standard normal distribution function, and define the limiting multiplicity excess
+\[
+ C_{\Omega-\omega}(a):=\sum_r\sum_{j\ge2}g(r^j;-a).
+\]
 \begin{corollary}
-Choose $p$ uniformly from the sample in Corollary 4. For either $f=\omega$ or $\Omega$ (distinct or repeated prime factors), with $\lambda=\log\log X$ and standard normal distribution function $\Phi$,
+Choose $p$ uniformly from the sample in Corollary 4. For either $f=\omega$ or $\Omega$ (distinct or repeated prime factors),
 \[
  \sup_t\left|\Pr\{f(p+a)\le\lambda+t\sqrt\lambda\}-\Phi(t)\right|
  \ll_a(1+\log\lambda)/\sqrt\lambda .
 \]
-The mean excess $\Omega-\omega$ tends to
-$C_{\Omega-\omega}(a)=\sum_r\sum_{j\ge2}g(r^j;-a)$.
+The mean excess $\Omega-\omega$ tends to $C_{\Omega-\omega}(a)$.
 For independent $Z_r$ with $\Pr(Z_r\ge j)=g(r^j;-a)$ for $j\ge1$, the total variation distance between $(\nu_r(p+a))_{r\le y}$ and $(Z_r)_{r\le y}$ tends to zero precisely when $\log y=o(\log X)$.
 \end{corollary}
 
 \subsection{Analytic inputs and notation}
 We use Dirichlet GRH \cite{GRH,ERH} and Dedekind ERH \cite{ERH} in the following form. Every zero in $0<\Re s<1$ of a primitive Dirichlet $L$-function or of the Dedekind zeta function of a number field has real part $1/2$. We use the classical explicit formulas, analytic continuation, functional equations, convexity and Hadamard products for Hecke functions \cite{IK}, and abelian class field factorization \cite{Neukirch}. Infinite angular frequencies will require a separate zero-free region. Our finite field inputs \cite{Weil,IK} are the $2\sqrt p$ bound for nondegenerate Kloosterman sums and the $O_d(\sqrt p)$ bound for quadratic character sums of degree $d$ polynomials which are not constant multiples of squares over the algebraic closure.
 
-Write $e(t)=\exp(2\pi it)$, $Nz=|z|^2$, $z\cdot w=\Re(z\bar w)$, and $\|t\|$ for distance to $\Z$. The symbol $\ll_{\log}$ allows a fixed power of $L$ at local scale $X$. We retain independent labels for the estimates used across the three distribution arguments.
+Write $e(t):=\exp(2\pi it)$, $Nz:=|z|^2$, $z\cdot w:=\Re(z\bar w)$, and $\|t\|$ for distance to $\Z$. The symbol $\ll_{\log}$ allows a fixed power of $L$ at local scale $X$. We retain independent labels for the estimates used across the three distribution arguments. The proofs in this manuscript are paper arguments accompanied by deterministic finite numerical verification in \texttt{scripts/verify.py} (Appendix~A); no Lean formalization of the full manuscript has been carried out.
 \section{Conics and cancellation near rational frequencies}
 
 \subsection{Local factors and lifts}
@@ -588,9 +649,9 @@ Fix $t$ and dyadic ranges $d\asymp D_0$, $h\asymp H_0$. Candidate centres in loc
 The second term saves a power for sufficiently small $\eps$ and the first suffices for $H_0>L^{C_3}$. Otherwise $h,d$ are logarithmically bounded. Use \eqref{eq:4.5plus} if $m_0<B^2L^{-C_4}$, and otherwise $D_*\gg m_0d$ improves the radius to $O_{\log}(1/A)$, as required by \eqref{eq:1.3}.
 
 \subsection{Short directions}
-Here $B\le\sqrt R X^\eta$, $K\gg R^2X^{18\eta}$ and $A\gg R^{7/2}X^{19\eta}$. Use a wider cutoff $Z_+=X^{\eta/4}$.
+Here $B\le\sqrt R X^\eta$, $K\gg R^2X^{18\eta}$ and $A\gg R^{7/2}X^{19\eta}$. Use a wider cutoff $Z_+:=X^{\eta/4}$. The following direction-covering lemma confines $t$ to a narrow disc about a rational center of bounded order.
 
-\begin{lemma}[Direction covering]
+\begin{lemma}
 If at least $B^2L^{-C_5}$ distinct retained directions have some witness $q_w\sim R$ with $\|q_wt\cdot w\|\le Z_+/K$, then
 \[
  |t-t_0|\ll L^{C_5}Z_+/A,\qquad
@@ -772,7 +833,7 @@ and $ad-bc=1$. For $i=0,1$ put
 $D_i=(ci+d)^2+3c^2$, $N_i=(ai+b)(ci+d)+3ac$.
 Expansion gives $D_i\mid N_i^2+3$ and
 $N_1D_0-N_0D_1=d^2+cd-3c^2=1$, while
-$D_1/D_0\to(\sqrt{13}+1)/(\sqrt{13}-1)<2$.
+$\displaystyle\lim_{j\to\infty}D_1/D_0=(\sqrt{13}+1)/(\sqrt{13}-1)<2$.
 This produces arbitrarily close pairs within a dyadic block.
 
 Set $P_q=\prod_{p\mid P,\ p\nmid q}p$, $r=qP_q$.
@@ -1299,9 +1360,9 @@ penalty divided by the lower sieve main term is bounded in the limit by
 \[
  \frac1{f(\eta/Z)}\int_Z^Y(1-t/Y)F((\eta-t)/Z)\frac{dt}t .
 \]
-For $Z=\eta/4$, $Y\uparrow\eta$, this tends to $\log4/\log3$
+For $Z=\eta/4$, letting $Y$ increase to $\eta$ gives the limit $\log4/\log3$
 by dominated convergence. Thus $8+\log4/\log3<10$ gives $P_9$
-as $\eta\uparrow1/8$, also the range of the Greaves criterion
+as $\eta$ increases to $1/8$, also the range of the Greaves criterion
 $9-0.124821>8$ \cite[Ch.~5]{Greaves}.
 
 \paragraph{A divisibility obstruction.}
@@ -1442,7 +1503,7 @@ $z$-rough terms divisible by $q$ satisfies
 This uses $2\mathcal L_0=\kappa_0$ and the quadrant count.
 
 Use the former linear sieve up to $X^W$, then \eqref{eq:1.16}.
-Let $\eta\uparrow\Theta$, $\eps\downarrow0$ and $\lambda\uparrow7-1/Y$
+Let $\eta$ increase to $\Theta$, $\eps$ decrease to $0$, and $\lambda$ increase to $7-1/Y$
 after taking the lower limit in $X$. The threshold is
 \[
  \mathcal R=\frac1Y+\frac1{f(7)}\left(
@@ -1486,7 +1547,7 @@ of logarithmic size $O(T^{1/k})$, hence $O(T^{1+1/k})$ exceptional
 primes per fixed subset. Sum over the finitely many subsets.
 Charge $At$ per factor, $A=56.1$, at total cost at most $A$.
 The same upper and lower linear sieve ratio for the excess $(m-At)_+$
-bounds the mean total charge, as $\rho\downarrow0$, by
+bounds the mean total charge, as $\rho$ decreases to $0$, by
 \[
  A+\frac{1}{\log(28/8-1)}
  \sum_{m=7}^{26}\int_{1/(m+2)}^{\min(1/(m+1),m/A)}
@@ -1550,7 +1611,7 @@ Theorem A and Mertens. From $X^\eta$ to $X^c$ the relative contribution
 is at most $\int_\eta^c K_G(t)\,dt+o(1)$ for $\eta<c<1/2$.
 Thus the proportion with a prime factor above $X^c$ has lower limit
 at least $1-\eta-\log((1/2-\eta)/(1/2-c))$.
-Taking $\eta\uparrow1/8$ gives Corollary 3 by monotonicity in $c$.
+Letting $\eta$ increase to $1/8$ gives Corollary 3 by monotonicity in $c$.
 
 \subsection{The shifted divisor sum}
 We first prove the missing uniform estimate
@@ -1639,7 +1700,7 @@ Hence the lower ratio is at least $2\eta$.
 For the upper bound extend to $\sqrt{X+|a|}$, using Theorem A to
 $X^\eta$, then $K_G$ up to exponent $1/2-1/64$, then $64+o(1)$.
 Partial summation gives the upper ratio
-$2(1/8+\log24+1)$ as $\eta\uparrow1/8$.
+$2(1/8+\log24+1)$ as $\eta$ increases to $1/8$.
 
 For the improvement let $u_0=1/8$, $u_1=3/23$, $c_0=5/92$.
 Partition $[u_0,u_1]$ in equal steps $\eps$, omitting the last two.
@@ -1663,7 +1724,7 @@ Indeed the exponent $y$ of $m$ has measure $dy$ by harmonic summation
 and each large prime has measure $dz/z$ by Mertens. Two primes at
 total exponent $w>2c_0$ contribute
 $\frac12\int_{c_0}^{w-c_0}dz/(z(w-z))=w^{-1}\log((w-c_0)/c_0)$,
-with repeated primes negligible. Letting $\eps\downarrow0$ and using
+with repeated primes negligible. Letting $\eps$ decrease to $0$ and using
 $t-y\ge u_0-4(u_1-u_0)$ in the limit leaves covered mass at least
 \[
  \rho_*=(u_1-u_0)\left(1-\frac2{19}(1+\log(7/5))\right).
@@ -1804,9 +1865,9 @@ shifted statistics and orders. At $X=2^{22}$, for example, the
 test of base 2 on the squarefree $P_6$ family with $p\equiv5\bmod8$
 and the experimental cutoff $P^-((p-1)/4)>300$ records 4975
 primitive roots among 4977 primes. This fixed cutoff differs from
-the growing cutoff in Corollary 2. These are tests of algebraic identities,
-counterexamples, numerical certificates and empirical scaling.
-They cannot establish the asymptotic estimates.
+the growing cutoff in Corollary 2. These computations test algebraic identities,
+counterexamples, numerical certificates, and finite-scale empirical statistics;
+the asymptotic estimates are proved in Sections~2--7.
 
 \paragraph{Authorship and data.}
 OurGoldbachProofs provides the mathematical manuscript and computation.

@@ -1,0 +1,8 @@
+import Conjectures.Erdos.Ms14Gl2BruhatMackeyAndLittlewoodCost
+import Conjectures.Erdos.Ms14FourShiftTentFourierAndGeneralFejerOptimum
+import Conjectures.Erdos.Ms14MellinEnergyTailAndGaussLaguerreError
+import Conjectures.Erdos.Ms14HallSubgroupMobiusFormulaAndAbsSum
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false

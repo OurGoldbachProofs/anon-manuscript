@@ -1,0 +1,14 @@
+name = "numberfield_kubilius_2d_mrt"
+version = "0.1.0"
+defaultTargets = ["NumberFieldKubilius2DMRT"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "NumberFieldKubilius2DMRT"
+srcDir = "lean"
+globs = ["NumberFieldKubilius2DMRT", "NumberFieldKubilius2DMRT.+"]
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }

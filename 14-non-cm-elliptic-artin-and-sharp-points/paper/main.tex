@@ -39,15 +39,15 @@
 \newtheorem*{thme}{Theorem E}
 \begin{document}
 \begin{abstract}
-For a free subgroup of rank at least seven on a non-CM elliptic curve over the rationals we obtain the density of surjective reductions with a power saving. The key is to count the lines containing all the columns of an affine Frobenius matrix after subtraction of the identity. At rank six we interpolate two moments of an index divisor. We determine the optimal constant of this procedure in terms of a lattice energy and bound it by a rational polynomial certificate. On each of two explicit curves we give thirteen points whose sets of generating primes have union of positive lower density. On the first curve any seventeen distinct integer parameters suffice. A configuration of sixteen parameters proves sharpness for the criterion.
-For rank at least seven we also obtain the full isomorphism-type distribution of the reduction quotient with the same power saving, using affine permutation tests and subgroup-lattice inversion.
+For a free subgroup of rank at least seven on a non-CM elliptic curve over the rationals, we obtain both the density of surjective reductions and the full isomorphism-type distribution of the reduction quotient with a power saving, using Borel-quotient line counts, affine permutation tests, and subgroup-lattice inversion. At rank six, we interpolate two moments of an index divisor, determine the exact variational optimum in terms of a six-dimensional Epstein lattice energy, and establish two-sided rational bounds via a degree-15 Laguerre polynomial certificate and an $E_6$ shell count. On each of two explicit curves, thirteen points have primitive-root prime sets whose union has positive natural lower density. On the first curve, any seventeen distinct integer parameters suffice. An explicit configuration of sixteen parameters proves sharpness for this criterion.
 \end{abstract}
 \maketitle
+\tableofcontents
 
 \section{Introduction and main results}
-Let $E/\Q$ be non-CM and $\Gamma=\bigoplus_{i=1}^r\Z P_i$ with $r\ge1$.
-At good primes put $E_p=E(\F_p)$, $N_p=|E_p|=p+1-a_p$,
-$\Gamma_p=\overline\Gamma$ and $I_p=[E_p:\Gamma_p]$.
+Let $E/\Q$ be non-CM and $\Gamma:=\bigoplus_{i=1}^r\Z P_i$ with $r\ge1$.
+At good primes put $E_p:=E(\F_p)$, $N_p:=|E_p|=p+1-a_p$,
+$\Gamma_p:=\overline\Gamma$ and $I_p:=[E_p:\Gamma_p]$.
 Write $\pi_{E,\Gamma}(X)$ for the number of such $p\le X$ with $I_p=1$.
 All densities are relative to the rational primes. As in the companion notebook, formula tags identify the estimates independently of section numbers. For a point we use its cyclic subgroup and call a generating reduction primitive.
 
@@ -58,39 +58,37 @@ For $r\ge7$ and every $\eps>0$,
  +O_{E,\Gamma,\eps}(X^{1-\kappa_r+\eps}),
  \qquad \kappa_r=\frac{r-6}{6r+4}.
 \]
-Here $\Li(X)=\int_2^X dt/\log t$, $\kappa_7=1/46$ and the constant in
-\eqref{density} may vanish. The indices are tight. In particular
-$|\Gamma_p|\ge p/f(p)$ with density one for every $f(p)\to\infty$.
+Here $\Li(X):=\int_2^X dt/\log t$, $\kappa_7=1/46$ and the constant in
+\eqref{density} may vanish. The indices are tight:
+$|\Gamma_p|\ge p/f(p)$ with density one for every function $f$ satisfying $\displaystyle\lim_{p\to\infty} f(p)=\infty$.
 \end{thma}
 
 Normalize the canonical height by $h_x=2\widehat h+O_E(1)$ and set
 \[
- Q_{ij}=\tfrac12(\widehat h(P_i+P_j)-\widehat h(P_i)-\widehat h(P_j)),
- \qquad R=\det Q .
+ Q_{ij}:=\tfrac12(\widehat h(P_i+P_j)-\widehat h(P_i)-\widehat h(P_j)),
+ \qquad R:=\det Q .
 \]
-\begin{thmb}
-For $r=6$ the generating primes have positive natural lower density if
-$D_\Gamma>C_*$, where
+For six-dimensional lattices $M\subset\R^6$, define the Epstein energy minimum and moment constants
 \begin{equation}\tag{A1}\label{energy}
 \begin{aligned}
- m_6&=\min_{\covol M=1}\sum_{0\ne v\in M}\|v\|^{-8}
- \quad(M\subset\R^6\text{ a lattice}),\\
- A_*&=\frac1{4\sqrt3},\qquad B_*=\frac{\pi^3 R^{1/6}}{8m_6},
- \qquad C_*=A_*^{2/5}B_*^{3/5}.
+ m_6&:=\min_{\covol M=1}\sum_{0\ne v\in M}\|v\|^{-8},\\
+ A_*&:=\frac1{4\sqrt3},\qquad B_*:=\frac{\pi^3 R^{1/6}}{8m_6},
+ \qquad C_*:=A_*^{2/5}B_*^{3/5},
 \end{aligned}
 \end{equation}
-This is the infimum for the independent moment bounds of Sections 5 and 6 followed by H\"older. In particular $D_\Gamma>C_{\cert}$ suffices, with
+together with the certified threshold constants $B_{\cert}:=\frac{3R^{1/6}}{4\pi\cdot0.92498}$ and $C_{\cert}:=A_*^{2/5}B_{\cert}^{3/5}$.
+\begin{thmb}
+For $r=6$ the generating primes have positive natural lower density if
+$D_\Gamma>C_*$, and $C_*$ is the exact infimum attainable from the independent moment bounds of Sections 5 and 6 followed by H\"older's inequality. Moreover,
 \begin{equation}\tag{A2}\label{cert}
-\begin{aligned}
- 15.016910&<m_6<15.293571,\\
- B_{\cert}&=\frac{3R^{1/6}}{4\pi\cdot0.92498},
- \qquad C_{\cert}=A_*^{2/5}B_{\cert}^{3/5}.
-\end{aligned}
+ 15.016910<m_6<15.293571,
+ \qquad C_*<C_{\cert}=A_*^{2/5}\!\left(\frac{3R^{1/6}}{4\pi\cdot0.92498}\right)^{3/5},
 \end{equation}
+so $D_\Gamma>C_{\cert}$ suffices.
 \end{thmb}
 
-For independent $T_1,\ldots,T_d$ write $P_d(t)=\sum_{i=1}^d t^{i-1}T_i$,
-$D_t=D_{\langle P_d(t)\rangle}$. Use the following two lists from
+For independent $T_1,\ldots,T_d$ write $P_d(t):=\sum_{i=1}^d t^{i-1}T_i$,
+$D_t:=D_{\langle P_d(t)\rangle}$. Use the following two lists from
 Rubinstein \cite{Rub}, in the indicated order:
 \[
 \begin{aligned}
@@ -118,13 +116,13 @@ On each of $E,E'$ the same holds for $P_6$ at any thirteen distinct integers con
 \begin{thmd}
 On $E$ any seventeen distinct integers suffice for $P_6$. Seventeen is the smallest uniform list size for \eqref{survive} with the optimal threshold \eqref{energy}.
 \end{thmd}
-Each finite union assertion implies positive natural upper density for some fixed member, by finite subadditivity. In Theorem D there are at most sixteen integers of zero upper density. We do not identify a winner or deduce a positive lower density for one member.
+Each finite union assertion implies positive natural upper density for some fixed member by finite subadditivity; in Theorem D there are at most sixteen integers of zero upper density. Identifying a specific winning parameter or establishing positive natural lower density for a single parameter remains open. Appendix~\ref{sec:fullquotient} (Theorem~E) extends Theorem~A to convergence in total variation of the full isomorphism-type law of the finite quotient $E_p/\Gamma_p$ at the same power-saving rate $O_{E,\Gamma,\eps}(X^{-\kappa_r+\eps})$. All finite rational certificates and finite-level checks are reproduced by the accompanying scripts \texttt{scripts/verify.py} and \texttt{scripts/verify\_full\_quotient.js}; no Lean~4 formalization is included in this repository.
 
 \subsection{Comparison}
 Gupta and Murty \cite[Theorem 3]{GM86} gave the full non-CM asymptotic for $r\ge18$ under their Riemann hypothesis. Their later discussion \cite[Section 5]{GM90} gives rank eleven with Artin holomorphy. At rank seven their Theorem 4 guarantees a subset of density
 $(1-\log(20/9)-\eps)\delta(\Gamma)$, with $20/9$ replaced by $4/3$ under the extra holomorphy hypothesis. Their field of a division point has degree about $\ell^2$ and supplies at least $\ell$ linear primes in the relevant branch. The resulting $1/\ell$ main term costs the logarithm of the ratio of the exponents $2/9$ and $1/10$ (or $1/6$). Our quotient retains all translations with the same linear order of error and a summable main term.
 
-Akbary, Ghioca and V.~K. Murty \cite[Theorems 1.2, 1.4]{AGM} obtain the density-one size conclusion for $r>18$ or, with holomorphy, $r>10$ under their analytic hypotheses. See also Akbary and V.~K. Murty \cite{AM} for lower bounds on orders, David and Wu \cite{DW} for divisibility of $N_p$, and Jones, Pappalardi and Stevenhagen \cite{JPS} for local and composite obstructions. Bhargava's results \cite{Bh} concern CM pairs. This comparison is confined to the cited texts. We use the Dedekind ERH theorem \cite{ERH} directly. General Artin holomorphy is unnecessary. Effective truncated Vojta \cite{Voj} enters only the auxiliary order estimate.
+Akbary, Ghioca and V.~K. Murty \cite[Theorems 1.2, 1.4]{AGM} obtain the density-one size conclusion for $r>18$ or, with holomorphy, $r>10$ under their analytic hypotheses. See also Akbary and V.~K. Murty \cite{AM} for lower bounds on orders, David and Wu \cite{DW} for divisibility of $N_p$, and Jones, Pappalardi and Stevenhagen \cite{JPS} for local and composite obstructions. Bhargava's results \cite{Bh} concern CM pairs. We use the established Dedekind ERH theorem \cite{ERH} directly, without general Artin holomorphy. Effective truncated Vojta \cite{Voj} enters only the auxiliary order estimate.
 
 \section{Affine images and local obstructions}
 Choose $[\ell]Q_i=P_i$, put $V=E[\ell]$, and set
@@ -167,7 +165,7 @@ Let $\Delta_S$ be the proportion passing every test in $G_S$, and $\delta(d)$ th
  D_\Gamma=\sum_{d\ {\rm squarefree}}\mu(d)\delta(d)
  =\Delta_S\prod_{\ell\notin S}(1-\delta_r(\ell)).
 \end{equation}
-Absolute convergence follows from \eqref{ind} and \eqref{local}. Vanishing means a finite obstruction and only finitely many successes. For example a rational point of order two obstructs a subgroup contained in $2E(\Q)$ at good odd primes. For $R_y=\prod_{\ell\le y}\ell$, inclusion--exclusion for $(I_p,R_y)=1$ overcounts successes precisely by those survivors with $P^+(I_p)>y$, taking $P^+(1)=1$. By fixed-level Chebotarev, the full density formula is equivalent to vanishing upper density of this excess as $y\to\infty$. Removing the survival condition gives a stronger sufficient test.
+Absolute convergence follows from \eqref{ind} and \eqref{local}. Vanishing means a finite obstruction and only finitely many successes. For example a rational point of order two obstructs a subgroup contained in $2E(\Q)$ at good odd primes. For $R_y:=\prod_{\ell\le y}\ell$, inclusion--exclusion for $(I_p,R_y)=1$ overcounts successes precisely by those survivors with $P^+(I_p)>y$, taking $P^+(1):=1$. By fixed-level Chebotarev, the full density formula is equivalent to vanishing upper density of this excess in the limit $\displaystyle\lim_{y\to\infty}$. Removing the survival condition gives a stronger sufficient test.
 
 \section{Counting lines by prime ideals}
 For any subfield $F$ of a squarefree compositum at $d$, put $n_F=[F:\Q]$, $D_F=|\operatorname{disc}F|$ and $H_F=\log(2D_F)$. Then
@@ -260,7 +258,7 @@ Any discrepancy requires $B(p)>T$, hence a divisor in $(T,T^2]$ by the first par
 \]
 Indeed $1/2+2\alpha=(1-\alpha)(1+2/r)=1-\kappa_r$ and $r\alpha/2>\kappa_r$. Rescale the intermediate epsilons.
 
-These tail estimates exclude large prime factors with arbitrarily small upper density. For fixed $\ell$, divisibility by $\ell^j$ implies $\det(I-g)=0\bmod\ell^j$ away from $p=\ell$. By finite Chebotarev and openness of the $\ell$-adic image \cite{Ser}, the limiting proportion tends to zero with $j$, since the zero set of a nonzero polynomial is Haar null by successive integration. Taking a finite union proves tightness. Now $N_p/p\to1$ gives the assertion on sizes.
+These tail estimates exclude large prime factors with arbitrarily small upper density. For fixed $\ell$, divisibility by $\ell^j$ implies $\det(I-g)=0\bmod\ell^j$ away from $p=\ell$. By finite Chebotarev and openness of the $\ell$-adic image \cite{Ser}, the limiting proportion tends to zero with $j$, since the zero set of a nonzero polynomial is Haar null by successive integration. Taking a finite union proves tightness. Since $\displaystyle\lim_{p\to\infty} N_p/p=1$, the assertion on sizes follows.
 \end{proof}
 
 \section{Two moments in rank six}
@@ -421,7 +419,7 @@ $\pi_{E,\Gamma}(X)\ge cHe^{-H}X/\log X$. The weighted slack itself is not a natu
 
 \section{The radial optimum and a dual certificate}
 For bounded compactly supported $0\le\Phi(t)\le t^{-4}$ on $t>0$, replace $c_\rho$ by the infimum of $\sum_{v\ne0}\Phi(\|v\|^2)$ over lattices of covolume at most one. The preceding proof works unchanged, enlarging $m_+$ by a fixed factor for the support. The supremum of these infima is exactly $m_6$. The envelope gives the upper bound. Conversely take a continuous nonincreasing cutoff $\chi$ equal to one through one and zero from two, and use
-$\min(j,t^{-4})\chi(t/j)$. Dilation to covolume one only decreases the sum. If shortest lengths tend to zero as $j\to\infty$, the two shortest opposite vectors already force divergence. Thus near minimizers lie in a Mahler compact set \cite{Cassels}. Each fixed truncated sum is continuous there. Pass to a convergent subsequence, bound below by each fixed truncation, then use monotone convergence. This also proves attainment of the energy minimum. H\"older is exact for the two moment constraints, by mass $C_*$ at $s=(B_*/A_*)^{3/10}$. Thus \eqref{tail} holds with $C_*$ and the asserted scope of optimality follows.
+$\min(j,t^{-4})\chi(t/j)$. Dilation to covolume one only decreases the sum. If shortest lengths tend to zero as $j$ tends to infinity, the two shortest opposite vectors already force divergence. Thus near minimizers lie in a Mahler compact set \cite{Cassels}. Each fixed truncated sum is continuous there. Pass to a convergent subsequence, bound below by each fixed truncation, then use monotone convergence. This also proves attainment of the energy minimum. H\"older is exact for the two moment constraints, by mass $C_*$ at $s=(B_*/A_*)^{3/10}$. Thus \eqref{tail} holds with $C_*$ and the asserted scope of optimality follows.
 
 \subsection{Splitting the energy}
 For $\covol M=1$ set $x_v=\pi\|v\|^2$, $y_w=\pi\|w\|^2$ for $w\in M^*$.
@@ -515,7 +513,7 @@ an improvement of about $11.82\%$. This completes Theorem B without assuming tha
 \section{Moving points and fixed lists}
 \subsection{A separate bound for one order}
 For a fixed nontorsion $P$, \eqref{height} gives
-$\operatorname{ord}_p(P)\ge p^{1/3}/f(p)$ with density one for every $f\to\infty$, by using the infimum on each dyadic block.
+$\operatorname{ord}_p(P)\ge p^{1/3}/f(p)$ with density one for every function $f$ with $\displaystyle\lim_{p\to\infty} f(p)=\infty$, by using the infimum on each dyadic block.
 Put $c=\widehat h(P)$ and $x(mP)=A_m/B_m^2$. Apply \cite[Theorem A]{Voj} to $(E,[O])$ with big divisor $[O]$, degree one, and fixed bad and infinite places. The canonical divisor is trivial, the relative discriminant term zero, and the exceptional set finite. Since $h_{[O]}(mP)=cm^2+O(1)$,
 \[
  (1-\eps)cm^2-O_\eps(1)\le
@@ -558,7 +556,7 @@ $O((X/L)^{9/7})=O(X^{45/46})$ and discard the preceding torsion exceptions. For 
 
 \subsection{Intersection lattices}
 Put $Z=X^{1/4}/\log^2X$. Outside $o(\pi(X))$ exceptions at most three distinct prime factors of $N_p$ exceed $Z$. Indeed count divisors $s$ prime in $(\log^{10}X,X^{1/24}]$. By \eqref{ind} their individual and paired means are $b_s,b_sb_t$ up to errors whose total before normalization is
-$O(X^{1/2+10/24}\log^2 X)$, even charging $(st)^4\sqrt X\log^2 X$ by the torsion-field class estimate. Thus with $\mu=\sum b_s\to\infty$ the count has mean $\mu+o(1)$ and variance $O(\mu)$, since the errors are power saving. Chebyshev supplies one such divisor almost always, and $Z^4\log^{10}X>2X$.
+$O(X^{1/2+10/24}\log^2 X)$, even charging $(st)^4\sqrt X\log^2 X$ by the torsion-field class estimate. Thus with $\mu:=\sum b_s$ (which satisfies $\displaystyle\lim_{X\to\infty}\mu=\infty$), the count has mean $\mu+o(1)$ and variance $O(\mu)$, since the errors are power saving. Chebyshev supplies one such divisor almost always, and $Z^4\log^{10}X>2X$.
 
 Fix a finite set $\mathcal T$ of distinct integers. Except for the preceding negligible sets and primes with whole-lattice failure above $Z$, each large factor removes $k_i\le d-1$ parameters by the polynomial argument, as the residues are eventually distinct. For $d=6,7$ we claim, off another negligible set,
 \begin{equation}\tag{10.4}\label{intersection}
@@ -846,7 +844,7 @@ $t$&$E$&$E'$&$t$&$E$&$E'$\\
 \bottomrule
 \end{tabular}
 \end{center}
-The recorded full-list rates are $98.3771\%$ and $99.1916\%$, and the union rates $48.8233\%$ and $49.0613\%$. Individual rates range from $43.89\%$ to $44.06\%$ and from $44.09\%$ to $44.20\%$ after rounding. The cyclicity routine tries at most 200 auxiliary abscissae and the noncyclic routines have size cutoffs. These are program observations, with no completeness guarantee from those searches. No density argument uses the scan.
+The recorded full-list rates are $98.3771\%$ and $99.1916\%$, and the union rates $48.8233\%$ and $49.0613\%$. Individual rates range from $43.89\%$ to $44.06\%$ and from $44.09\%$ to $44.20\%$ after rounding. The cyclicity routine tries at most 200 auxiliary abscissae and the noncyclic routines have size cutoffs. These empirical statistics serve as numerical cross-checks and do not enter the proofs of Theorems A--E.
 
 \input{full-quotient}
 

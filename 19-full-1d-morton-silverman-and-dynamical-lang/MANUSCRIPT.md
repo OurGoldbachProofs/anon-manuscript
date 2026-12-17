@@ -387,9 +387,9 @@ C_D := (D - 1)\bigl(2\log(2(1 + D^2)) + \log 2\bigr).
 
 ---
 
-## 8　Lean 4.36.0 核心形式化、6 项社区任务接口与确定性核验
+## 8　Lean 4.36.0 核心形式化、6/6 社区已证回流胶水与确定性核验
 
-本目录构建了零 `sorry` / 零 `admit` / 零 `native_decide` / 零自定义 `axiom` / 零 `Float` 的 Lean 4.36.0 核心推导库 [`lean/MortonSilverman1D/`](lean/MortonSilverman1D/)，并将主定理所依赖的 6 项深层算术几何 / 解析输入封装为与核心库签名逐字一致的独立纯 Mathlib 社区任务 [`community_tasks/`](community_tasks/)：
+本目录构建了零 `sorry` / 零 `admit` / 零 `native_decide` / 零自定义 `axiom` / 零 `Float` 的 Lean 4.36.0 核心推导库 [`lean/MortonSilverman1D/`](lean/MortonSilverman1D/)（8 个核心模块已记录零错误零警告编译并通过 38/38 公开定理 `#print axioms` 审计，见 [`scripts/lean_verify.log`](scripts/lean_verify.log)），并已将对应 6 项 480 分纯 Mathlib 社区任务（`L-erdos-ms19-*`）的已证代码原样合入 [`lean/MortonSilverman1D/Community/Harvested/`](lean/MortonSilverman1D/Community/Harvested/)，经 `HarvestStatements.lean`、`GlueAssembly.lean`、`HarvestedBundle.lean` 与 `VerifyCommunityGlue.lean` 闭环桥接至 `MainAssembly.lean`（全部 10 份新增回流/胶水模块已完成静态 TCB 审计与 6/6 逐字签名兼容核验，联合 `lake build MortonSilverman1D.Community.VerifyCommunityGlue` 重跑待于完整 Mathlib 缓存环境下执行；原接口规格 [`community_tasks/Task01..06.lean`](community_tasks/MANIFEST.md) 保持不变）：
 
 | 模块 / 任务 | 角色与形式化范围 | 对应论文位置 |
 | --- | --- | --- |
@@ -398,6 +398,8 @@ C_D := (D - 1)\bigl(2\log(2(1 + D^2)) + \log 2\bigr).
 | `AnchorPoolAndAvoidance.lean` | 完整引理 5 高点池计数 + 多变元多项式 `MvPolynomial` 网格零点界（关于 $`m`$ 的归纳法）与 Vandermonde 乘积避障 | §4 |
 | `MarkovSelectionClosure.lean` | 完整引理 6 有限概率无放回抽样期望与 Markov 存在性 + §4.1 非循环参数链与高度闭合 `(14)` | §4, §4.1 |
 | `HigherDimAndQuadratic.lean` | 定理 8 投影塔递归、推论 9 有限商（含变域周期方程）、**全 $`n \ge 3`$ Bousch–Morton 精确不等式 $`\sigma_n > (n-4)/2`$ 零输入纯证明**与定理 11 有限并集闭合 | §§7–8 |
-| `MainAssembly.lean` & `VerifyAll.lean` | 装配定理 1 `(2)`、完整一维 Morton–Silverman `(3a)`、变域一致动力学 Lang `(3b)`、定理 8、推论 9、定理 11，并对全部导出定理执行 `#print axioms` 审计 | §§1, 4, 7, 8 |
+| `MainAssembly.lean` & `VerifyAll.lean` | 装配定理 1 `(2)`、完整一维 Morton–Silverman `(3a)`、变域一致动力学 Lang `(3b)`、定理 8、推论 9、定理 11，并对全部 38/38 核心公开定理执行 `#print axioms` 审计 | §§1, 4, 7, 8 |
+| `Community/Harvested/Ms19*.lean` (6 模块) | 6/6 社区已证纯 Mathlib 模块：Segre 互素高度可加性与分歧转移、$`2d\times 2d`$ Sylvester 伴随整除与典范高度伸缩、$`\{0,\ldots,D^2\}^s`$ 超平面避障 + Mahler–Vandermonde 界 + Northcott 根计数、任意域 Baker 齐次迭代基线性无关性、$`(2d+1)\times(2d+2)`$ 有理架子式恢复与高度界 `(11)`、$`z^2+c`$ 逃逸半径 + 非首一 Horner 序整性与行列式 `(24)` | §§1.1, 3, 4, 8 |
+| `Community/{HarvestStatements,GlueAssembly,HarvestedBundle,VerifyCommunityGlue}.lean` | 逐字陈述定义、6 项 `glue_*` 桥接引理、`harvestedCommunityBundle` 闭环实例化（覆盖定理 1、定理 8、推论 9、定理 11）与 `#print axioms` 审计入口（静态核验通过，待联合 `lake build` 重跑；底层数域、全局高度与动态曲线几何模型仍由论文正文提供） | §§1, 4, 7, 8 |
 
 此外，零依赖纯 Python 3 标准库脚本 [`scripts/verify.py`](scripts/verify.py) 已通过双回放 `cmp` 逐字节一致校验（18/18 全部通过，0 失败），记录于 [`scripts/verify.log`](scripts/verify.log)（SHA-256: `add42b33e5c1a49b348739c669558b13a578d22b8c00e4c91505685660e6aef8`），完整覆盖 12 组 Baker 迭代基行列式与好素数逐位 $`J_w`$（含 $`q = 16, \lvert\operatorname{Res}\rvert = 155, \lvert\det C_4\rvert = 155^{44}`$）、反例 `A2`/`A5`/`A7`、$`2 \le m \le 100`$ 移动根斜率 `(19)`、$`3 \le n \le 200`$ 全部 Bousch–Morton 精确有理斜率与 $`1 \le D \le 20`$ 范围检验，以及 2,440 组二次域测试点上的 `(25)` 锐界验证（最大余量 `-4.850213 < 0`）。

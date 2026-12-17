@@ -1,0 +1,12 @@
+import ThinPrimeGoldbach.Community.HarvestedGroupA
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Goldbach.Ms18ModpBohrLiftRankAndConvexLatticePacking
+#print axioms Conjectures.Goldbach.Ms18RuelleDoublingTransferAndBinaryWeightEnergy
+#print axioms Conjectures.Goldbach.Ms18FlatModelParsevalBarrierAndChar23Proxies
+#print axioms Conjectures.Goldbach.Ms18Composite3dPoissonAndKloostermanCorrelation
+#print axioms Conjectures.Goldbach.Ms18BoseChowlaBhEnergyAndAffineEquidistribution
+#print axioms ThinPrimeGoldbach.Community.harvestedGroupABundle

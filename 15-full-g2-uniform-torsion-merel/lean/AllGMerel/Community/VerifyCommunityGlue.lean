@@ -1,0 +1,25 @@
+import AllGMerel.Community.HarvestedBundle
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Erdos.Ms15BailyBorelCyclotomicStrataAndZarhinSlice
+#print axioms Conjectures.Erdos.Ms15GlFqCardinalityAdelicCosetIndexAndZarhinMass
+#print axioms Conjectures.Erdos.Ms15PrasadParahoricMassExponentsAndM1Finiteness
+#print axioms Conjectures.Erdos.Ms15HyperbolicRootGenerationAdjugateSpanAndM2Order
+#print axioms Conjectures.Erdos.Ms15MoritaColumnIntersectionAndCommonMultiplicityLattice
+#print axioms Conjectures.Erdos.Ms15MaximalCmGoodReductionWeilAndGaussianCyclic
+
+#print axioms AllGMerel.Community.CommunityHarvestBundle.ofTasks
+#print axioms AllGMerel.Community.harvestedCommunityBundle
+#print axioms AllGMerel.Community.glue_uniform_ppav_moduli_finiteness_input
+#print axioms AllGMerel.Community.glue_universal_adelic_zarhin_mass_input
+#print axioms AllGMerel.Community.glue_prasad_local_mass_bounds_input
+#print axioms AllGMerel.Community.glue_noncommutative_order_control_input
+#print axioms AllGMerel.Community.glue_morita_extension_lattice_decomposition_input
+#print axioms AllGMerel.Community.glue_maximal_cm_good_reduction_weil_input
+#print axioms AllGMerel.Community.harvest_all_g_merel_stage1_and_cyclic_classification
+#print axioms AllGMerel.Community.harvest_u3_direct_zarhin_slice
+#print axioms AllGMerel.Community.harvested_all_g_merel_stage1_and_cyclic_classification
+#print axioms AllGMerel.Community.harvested_u3_direct_zarhin_slice

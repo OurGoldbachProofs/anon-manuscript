@@ -1,0 +1,41 @@
+name = "non_cm_elliptic_artin"
+version = "0.1.0"
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "HarvestedConjectures"
+srcDir = "lean/Harvested"
+roots = [
+  "Conjectures.Erdos.Ms14Gl2BruhatMackeyAndLittlewoodCost",
+  "Conjectures.Erdos.Ms14FourShiftTentFourierAndGeneralFejerOptimum",
+  "Conjectures.Erdos.Ms14MellinEnergyTailAndGaussLaguerreError",
+  "Conjectures.Erdos.Ms14HallSubgroupMobiusFormulaAndAbsSum",
+]
+allowNonModules = true
+
+[[lean_lib]]
+name = "EllipticArtin"
+srcDir = "lean"
+globs = ["EllipticArtin", "EllipticArtin.+"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Harvested"
+srcDir = "lean"
+roots = ["Harvested"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "VerifyAll"
+srcDir = "lean"
+roots = ["VerifyAll"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }

@@ -327,10 +327,14 @@ checks numerical identities, the cyclic subquotient argument and the
 induction for abstract families under explicit hypotheses.
 The recorded build of \texttt{VerifyAll.lean} reports only
 \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}
-among dependencies of the forty inspected declarations, with no
-\texttt{sorryAx}. Section~\ref{sec:examples} identifies the six
-arithmetic hypotheses and the additional family and slice assumptions
-in the accompanying sources \texttt{lean/AllGMerel/}.
+among dependencies of the forty inspected core declarations, with no
+\texttt{sorryAx}. Six completed community reduction modules and typed
+bridge glue are integrated under \texttt{lean/AllGMerel/Community/}
+(statically audited for trust-base hygiene and exact signature match;
+a fresh combined build replay of \texttt{VerifyCommunityGlue.lean}
+remains pending). Section~\ref{sec:examples} identifies the six
+arithmetic hypotheses, their community reductions, and the remaining
+family and slice assumptions in \texttt{lean/AllGMerel/}.
 
 \section{Uniform full-level moduli finiteness on Baily--Borel compactifications}
 \label{sec:moduli}
@@ -2343,6 +2347,26 @@ proof. The slice assembly uses the additional hypothesis
 passage from two levels to the least common multiple. The dependency
 record for \texttt{VerifyAll.lean} accompanies the sources in
 \texttt{scripts/lean\_verify.log}.
+
+The six completed community-proved modules in the directory
+\path{lean/AllGMerel/Community/Harvested/},
+together with \texttt{HarvestStatements.lean}, \texttt{GlueAssembly.lean},
+\texttt{HarvestedBundle.lean} and \texttt{VerifyCommunityGlue.lean},
+formalize the concrete algebraic and local-factor steps (unimodular
+Zarhin block-shear factorization, two-prime Sylow $\lcm$ avoidance,
+$\#\GL_m(\F_p)$, Prasad $\rho_{\mathrm{SO}}>1/2$ and Type~III $q^{32}$
+sharpness, hyperbolic root generation and Cramer adjugate spans,
+common Morita vanishing with column-surjection lifting, Minkowski
+congruence torsion-freeness, Hensel lifting for $\Z[i]\twoheadrightarrow\Z/5^a\Z$
+and Frobenius Weil products) and discharge all six predicates of
+\texttt{CommunityInterfaces.lean} from lower-level model hypotheses.
+These ten files pass static trust-base hygiene (zero \texttt{sorry},
+\texttt{admit}, custom \texttt{axiom}, \texttt{Float},
+\texttt{native\_decide}, \texttt{bv\_decide}, \texttt{backward.*},
+\texttt{partial}, \texttt{unsafe} or \texttt{initialize}) and exact
+statement-signature checks; a fresh combined build replay of
+\texttt{AllGMerel.\allowbreak Community.\allowbreak VerifyCommunityGlue}
+has not yet been executed on the integrated tree.
 
 The separate standard-library program \texttt{scripts/verify\_all\_g\_merel.py}
 has six suites. They evaluate rational local mass factors, enumerate

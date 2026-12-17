@@ -1338,12 +1338,13 @@ $m\lambda/2\le C+o(1)$, a contradiction.
 A7 rules out a pointwise transfer of collision costs. The simultaneous extraction required
 here remains open for general endomorphisms.
 
-\subsection{Lean 4.36.0 core formalization and community-ready interfaces}
-The development \texttt{MortonSilverman1D} separates the finite and numerical arguments from
-the arithmetic geometry. The Lean-verified core concerns implications between explicitly
-stated hypotheses. In particular, an implication assembled from those hypotheses does not
-certify the construction of a number field, height or exceptional locus realizing
-them.
+\subsection{Lean 4.36.0 core formalization and community-proved bridges}
+The development \texttt{MortonSilverman1D} (Lean~4.36.0, Mathlib revision
+\texttt{fc4f59e5}) separates the finite, combinatorial, and algebraic arguments from the
+arithmetic geometry. The eight core modules build with zero errors and zero warnings, and
+the thirty-eight inspected public declarations in \texttt{VerifyAll.lean} depend only on
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}
+(\texttt{scripts/lean\_verify.log}).
 
 \begin{center}
 \small
@@ -1358,28 +1359,52 @@ Module & Role in the proof\\
 \texttt{MarkovSelectionClosure.lean} & Selection by a nonnegative cost and the final inequalities.\\
 \texttt{HigherDimAndQuadratic.lean} & Numerical and logical reductions for the applications.\\
 \texttt{MainAssembly.lean} & Composition of the core implications with the input interfaces.\\
-\texttt{VerifyAll.lean} & Joint verification entry point.\\
+\texttt{VerifyAll.lean} & Joint axiom inspection for the core library.\\
+\texttt{Community/Harvested/Ms19*.lean} & Six community-proved pure-Mathlib reduction modules.\\
+\texttt{Community/HarvestStatements.lean} & Exact harvested statement definitions for Tasks~01--06.\\
+\texttt{Community/GlueAssembly.lean} & Typed bridges into Theorems~1, 8, 11 and Corollary~9.\\
+\texttt{Community/HarvestedBundle.lean} & Discharged bundle and closed-loop assembly wrappers.\\
+\texttt{Community/VerifyCommunityGlue.lean} & Axiom audit entry point for the integrated harvest.\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-The six standalone tasks use only Mathlib as their library dependency. We give their
-mathematical responsibilities to specify the boundary of the formal
-result.
+All six community tasks (\texttt{L-erdos-ms19-*}) are stored verbatim in the harvested
+directory of the library, alongside the four glue modules tabulated above; the original
+specifications in \texttt{community\_tasks/} remain unchanged. Each harvested module
+proves concrete algebraic or analytic estimates in pure Mathlib and discharges the
+corresponding interface predicate from lower-level model hypotheses:
 \begin{description}
-\item[\texttt{VojtaProductInput}] The product inequality (5), including its exceptional set
-and the single count of the union.
-\item[\texttt{SylvesterBadPrimeAndHeightInput}] The two estimates in (7) for a single choice of coordinates.
-\item[\texttt{NonGrowingFieldDiscriminantInput}] The bound in Lemma~3 independent of the
-number of generators.
-\item[\texttt{BakerIterationDeterminantInput}] The arithmetic determinant estimate on a sample
-before averaging.
-\item[\texttt{MinorHeightInterpolationInput}] Recovery of the coefficient vector and the
-height estimate (11).
-\item[\texttt{QuadraticHalfHeightAndDynatomicInput}] The arithmetic and curve-theoretic inputs in (24)--(27).
+\item[\texttt{VojtaProductInput}] Segre tensor coprime primitivity and logarithmic height
+additivity, the ramified different transfer inequality, and the $\varepsilon=1/2$
+reduction of (4)--(5).
+\item[\texttt{SylvesterBadPrimeAndHeightInput}] Explicit $2d\times2d$ integral Sylvester
+adjugate divisibility, single-step projective Weil height comparison, bad-prime log sum,
+and the canonical height telescope for (7).
+\item[\texttt{NonGrowingFieldDiscriminantInput}] An integer grid
+$\{0,\ldots,D^2\}^s$ avoiding prescribed hyperplanes, the Mahler--Vandermonde root
+discriminant bound, and the Northcott root count $\le D(2U+1)^{D+1}$ for Lemma~3.
+\item[\texttt{BakerIterationDeterminantInput}] Linear independence and homogeneity
+$d^k-1$ of Baker's $d^k$-dimensional iterate basis over an arbitrary field $K$, plus the
+weighted collision determinant reduction for (8)--(10).
+\item[\texttt{MinorHeightInterpolationInput}] One-dimensional kernel of the
+$(2d+1)\times(2d+2)$ rational-frame interpolation matrix, signed maximal minor recovery,
+and the coefficient log-height bound (11).
+\item[\texttt{QuadraticHalfHeightAndDynatomicInput}] The escape radius
+$2\max(1,\|c\|^{1/2})$ for $z^2+c$, non-monic partial-Horner order integrality and
+determinant identity (24), and the dynatomic finiteness closure for Theorem~11.
 \end{description}
-These are separate proof obligations for an end-to-end formalization. The mathematical proofs
-above use the cited geometric results directly.
+The six harvested proofs and four community glue files pass static trust-base hygiene
+(zero \texttt{sorry}, \texttt{admit}, custom \texttt{axiom}, \texttt{Float},
+\texttt{native\_decide}, \texttt{bv\_decide}, \texttt{backward.*}, \texttt{partial},
+\texttt{unsafe}, or \texttt{initialize}) and exact statement-signature compatibility
+against \texttt{CommunityInterfaces.lean} and \texttt{MainAssembly.lean}. A fresh
+combined build replay of
+\texttt{MortonSilverman1D.\allowbreak Community.\allowbreak VerifyCommunityGlue}
+has not yet been re-run on the integrated tree. Constructing actual number fields, global
+heights, Vojta exceptional loci, and dynatomic curves in Mathlib remains an external
+model realization; the mathematical proofs above invoke the cited geometric results
+directly.
 
 \appendix
 \section{Deterministic algebraic stress verification}

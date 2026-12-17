@@ -249,10 +249,9 @@ n_h(b)=\#\{x\bmod h:Q(x)=s,\ \xi^t x=b\bmod h\}.
 下面的定量版本同时解决非单位的移向范数。
 
 ```math
-\boxed{\displaystyle
  \sum_{b\bmod h} n_h(b)^2
  \le h\,(D,h)^6\prod_{p^e\parallel h}64(e+1)
- \ll_\epsilon (D,h)^6 h^{1+\epsilon}.} \tag{5.3}
+ \ll_\epsilon (D,h)^6 h^{1+\epsilon}. \tag{5.3}
 ```
 
 按 CRT 只须证 $`h=p^e`$。取可逆坐标以 $`b=\xi^t x`$ 为第一分量，第二基向量可取 $`(-\xi_2,\xi_1)`$，第一基向量选使行列式为 1。可在 $`\mathbb Z_p`$ 中操作。写
@@ -1007,8 +1006,8 @@ I\bar I=A_I\mathcal O,\qquad Q_I(x)=N(x_1e_1+x_2e_2)/A_I,\quad
 消去可逆理想得 $`(\bar w)=\bar{\mathfrak a}\mathfrak j\mathfrak d`$。于是 $`z\in\mathfrak a,\ w\in\mathfrak a\mathfrak j`$，且
 
 ```math
-\boxed{\quad Q_1(z)=Nz/A_0=b,\quad Q_2(w)=Nw/(A_0 c_1)=d,\quad
- z\bar w/A_0=c_1\ell+m\omega.\quad} \tag{8}
+ Q_1(z)=Nz/A_0=b,\qquad Q_2(w)=Nw/(A_0 c_1)=d,\qquad
+ z\bar w/A_0=c_1\ell+m\omega. \tag{8}
 ```
 
 反过来，从 (8) 取 $`(z)\mathfrak a^{-1},\ (\bar w)(\bar{\mathfrak a}\mathfrak j)^{-1}`$ 正好恢复上述两个理想。若 $`w`$ 在其基中可被整数 $`r>1`$ 整除，因 $`\mathfrak a\,\overline{\mathfrak a\mathfrak j}=A_0\mathfrak j`$，必有 $`u\in r\mathfrak j`$，矛盾。$`z`$ 也原始。给定 $`z`$ 后 $`w`$ 唯一。生成元的选择是自由的单位作用 $`(z,w)\mapsto(\varepsilon z,\varepsilon w)`$，其阶为
@@ -2387,10 +2386,10 @@ m_\rho(t)=\min\{m\ge0:t>1/(m+2)+\rho\}\le V-2.
 **直接筛 (5.18)。** 固定 $`A>N(N-1)`$，取 $`w(t)=(m_\rho(t)-At)_+`$。由 $`\sum_{q\mid n}t_q\le1`$，(5.18) 至多 $`A+W(n)`$。充分小的 $`\rho`$ 使权的右端与 $`1/N`$ 有严格距离，因为其极限至多 $`\max(1/(N+1),(N-1)/A)<1/N`$。令 $`\rho\downarrow0`$，在 $`(1/(m+2),1/(m+1))`$ 上极限计费为 $`m`$。由 (5.15) 和有界收敛，若整数 $`S`$ 满足
 
 ```math
-\boxed{\quad S> B_N(V,A)= A+
+ S> B_N(V,A)= A+
  \frac{\displaystyle\sum_{m=N-1}^{V-2}
   \left[m\log(b_m/a_m)+(m-A/N)\log\frac{1-Na_m}{1-Nb_m}\right]}
-      {\log(V/N-1)}\quad} \tag{5.19}
+      {\log(V/N-1)} \tag{5.19}
 ```
 
 即可。此处 $`a_m=1/(m+2),\ b_m=\min(1/(m+1),m/A)`$，略去 $`b_m\le a_m`$ 的项。式中方括号是 $`\int_{a_m}^{b_m}(m-At)/(t(1-Nt))\,dt`$。$`m<N-1`$ 时 $`m(m+2)<A`$，无贡献。使用时先固定小 $`\rho`$，再固定足够接近 $`1/N`$ 的内部水平，最后令 $`x\to\infty`$。由正的严格余量，(5.18) 小于 $`S`$ 的样本仍有 $`\gg x/L^3`$ 个。若其不同因子数为 $`t`$，则
@@ -2919,7 +2918,7 @@ G(U)=(1+o(1))\mathcal L_0^{-1}\prod_{r\mid d}(1-h_0(r))\log U .
 由 (1.13) 分子中的同一有限积消去。可预先丢掉小 $`\ell`$、高次幂及非单位坐标，费用见 §2.1。对半平面带权版本用 $`2\log\ell\le L`$。于是
 
 ```math
-\boxed{K_G(\gamma)=\frac1{1/2-\gamma}=\frac2{1-2\gamma}}
+K_G(\gamma)=\frac1{1/2-\gamma}=\frac2{1-2\gamma}
  \qquad(0\le\gamma<1/2).
  \tag{2.7}
 ```
@@ -3059,7 +3058,7 @@ $`2\int \sum_{d\le\sqrt{t+a}}g_a(d)\,d\pi_F^*(t)`$，积分限于 $`t+a\ge1,\ t\
 
 ```math
 T_a(x)\ge (2\eta+o(1))C_{\mathrm{HL}}(a)x/L,\qquad
- \boxed{\liminf_{x\to\infty}\frac{T_a(x)}{C_{\mathrm{HL}}(a)x/L}\ge2\Theta}
+ \liminf_{x\to\infty}\frac{T_a(x)}{C_{\mathrm{HL}}(a)x/L}\ge2\Theta
  \quad(0<\Theta\le1/2).
  \tag{3.5}
 ```
@@ -3173,11 +3172,10 @@ K_{\mathrm{lat}}(\gamma)=
 （分割区间后夹逼）。在 $`t_*=1/2-1/64`$ 切换，得到
 
 ```math
-\boxed{
  \limsup_{x\to\infty}\frac{T_a(x)}{C_{\mathrm{HL}}(a)x/L}
  \le 2\left(\Theta+\int_\Theta^{1/2}
        \min\{(1/2-t)^{-1},64\}\,dt\right)
- =2\big(\Theta+\log(64(1/2-\Theta))+1\big)}
+ =2\big(\Theta+\log(64(1/2-\Theta))+1\big)
  \tag{3.12}
 ```
 
@@ -3323,10 +3321,10 @@ h_a(d)={\mathbf{1}}_{(d,a)=1}G(d,-a),\qquad
 由 $`\Omega(n)-\omega(n)=\sum_{q^j\mid n,\ j\ge2}1`$，得到
 
 ```math
-\boxed{\ \mathbb E_x(\Omega(n)-\omega(n))
+ \mathbb E_x(\Omega(n)-\omega(n))
    = C_{\Omega-\omega}(a)+o(1),\qquad
  C_{\Omega-\omega}(a)=2{\mathbf{1}}_{a\equiv-1(4)}
-       +\sum_{\substack{q>2\\q\nmid a}}\frac{G(q,-a)}{q-1}\ }. \tag{4.6}
+       +\sum_{\substack{q>2\\q\nmid a}}\frac{G(q,-a)}{q-1}. \tag{4.6}
 ```
 
 证明分三个区域。

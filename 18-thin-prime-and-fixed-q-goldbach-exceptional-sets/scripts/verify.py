@@ -28,10 +28,10 @@ def banner(title: str) -> None:
 
 
 # ============================================================================
-# PART 1: WAVE 12A — THIN-PRIME, RANDOM & MISSING-DIGIT BINARY GOLDBACH
+# PART 1: THIN-PRIME, RANDOM & MISSING-DIGIT BINARY GOLDBACH
 # ============================================================================
-def verify_part1_wave12a() -> None:
-    banner("PART 1 (Wave 12A): Diagonal-Form Local Factors, Ramanujan Moments, Shifts & Digits")
+def verify_part1_thin_primes() -> None:
+    banner("PART 1: Diagonal-Form Local Factors, Ramanujan Moments, Shifts & Digits")
 
     def primes_up_to(n: int):
         good = bytearray([1]) * (n + 1)
@@ -207,10 +207,10 @@ def verify_part1_wave12a() -> None:
 
 
 # ============================================================================
-# PART 2: WAVE 12C (Q4) — FIXED-q F_q[T] EXCEPTIONAL SETS & PROXIES
+# PART 2: FIXED-q F_q[T] EXCEPTIONAL SETS & PROXIES
 # ============================================================================
-def verify_part2_q4() -> None:
-    banner("PART 2 (Wave 12C · Q4): Farey Cover, Hankel Ranks, Flat Proxies, Eq.(7) & Kloosterman")
+def verify_part2_function_field() -> None:
+    banner("PART 2: Fixed-q F_q[T] Farey Cover, Hankel Ranks, Flat Proxies, Eq.(7) & Kloosterman")
 
     def poly_deg(p):
         d = len(p) - 1
@@ -521,10 +521,10 @@ def verify_part2_q4() -> None:
 
 
 # ============================================================================
-# PART 3: WAVE 12C (S1) — 4-POINT DUAL, 3D POISSON & T12 SHIFT BUDGETS
+# PART 3: INTEGER EXCEPTIONAL SETS, 4-POINT DUAL, 3D POISSON & SHIFT BUDGETS
 # ============================================================================
-def verify_part3_s1() -> None:
-    banner("PART 3 (Wave 12C · S1): Bilinear Dual Counterexample, 3D Poisson & Shift Budgets")
+def verify_part3_integer_exceptional() -> None:
+    banner("PART 3: Bilinear Dual Counterexample, 3D Poisson & T12 Shift Budgets")
 
     # [3.1] Exact 4-point matrix separating v_2 = 1/5 > 0 from B(V) = 0
     mu = [F(1), F(1, 5), F(1, 5), F(18, 5)]
@@ -602,9 +602,9 @@ def verify_part3_s1() -> None:
     assert max_err < 1e-10 and checked == 1696
     print(f"  [3.2] PASS 3D composite-modulus Poisson: {checked} tests across 12 moduli, max_err={max_err:.3e}.")
 
-    # [3.3] Exact outward-rounded rational shift budgets (S1 tau = 0.123479985 & Q4 t_* = 0.12347998)
+    # [3.3] Exact outward-rounded rational shift budgets (integer tau = 0.123479985 & field t_* = 0.12347998)
     # Using the exact 7x7 outer-enclosure table and residual upper bounds from the 83,506-row T12 certificate
-    # (independently reconstructed from scratch across 5,025,561 simplices on moark).
+    # (independently reconstructed from scratch across 5,025,561 simplices).
     q4_table = [
         [(0, 2), (0, 2), (0, 2), (-1, 1), (-1, 1), (-1, 1), (-1, 1)],
         [(-2, 4), (-2, 4), (-2, 4), (-1, 3), (-1, 1), (-1, 1), (-1, 1)],
@@ -634,15 +634,15 @@ def verify_part3_s1() -> None:
     loss_q4 = (282 * sum(r_ub) + 690 * (F(5, 2) * r_ub[0] + F(9, 4) * r_ub[1] + 4 * sum(r_ub[2:])) + F(1, 1000)) * F(2, 10**8)
     margin_q4 = F(848, 10**7) - loss_q4
     assert loss_q4 < F(82, 10**6) and margin_q4 > F(28, 10**7)
-    print(f"  [3.3] PASS T12 shift envelopes: S1 tau=24695997/200000000 margin=+{float(margin_s1):.6e}, "
-          f"Q4 t_*=0.12347998 margin=+{float(margin_q4):.6e}.")
+    print(f"  [3.3] PASS T12 shift envelopes: integer tau=24695997/200000000 margin=+{float(margin_s1):.6e}, "
+          f"field t_*=0.12347998 margin=+{float(margin_q4):.6e}.")
 
 
 # ============================================================================
-# PART 4: WAVE 12C (S4) — RUELLE OPERATOR, POLYNOMIALS, PS, SUPERPOLY & CARRY DP
+# PART 4: RUELLE OPERATOR, POLYNOMIALS, PS, SUPERPOLY & CARRY DP
 # ============================================================================
-def verify_part4_s4() -> None:
-    banner("PART 4 (Wave 12C · S4): Exact Ruelle Certificates, Polynomials, PS, S_gamma & Carry DP")
+def verify_part4_sparse_targets() -> None:
+    banner("PART 4: Exact Ruelle Certificates, Polynomials, PS, S_gamma & Carry DP")
 
     def logbox(x: F):
         y = (x - 1) / (x + 1)
@@ -810,8 +810,8 @@ def verify_part4_s4() -> None:
 
 
 if __name__ == "__main__":
-    verify_part1_wave12a()
-    verify_part2_q4()
-    verify_part3_s1()
-    verify_part4_s4()
+    verify_part1_thin_primes()
+    verify_part2_function_field()
+    verify_part3_integer_exceptional()
+    verify_part4_sparse_targets()
     print("\nALL TOOL #18 DETERMINISTIC VERIFICATION CHECKS PASSED 100%!")

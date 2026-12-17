@@ -1,0 +1,54 @@
+name = "thin_prime_fixed_q_goldbach"
+version = "0.1.0"
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "HarvestedConjectures"
+srcDir = "lean/Harvested"
+roots = [
+  "Conjectures.Goldbach.Ms18ModpBohrLiftRankAndConvexLatticePacking",
+  "Conjectures.Goldbach.Ms18RuelleDoublingTransferAndBinaryWeightEnergy",
+  "Conjectures.Goldbach.Ms18DoubleSieveSlotDualityAndFourPointSeparation",
+  "Conjectures.Goldbach.Ms18FlatModelParsevalBarrierAndChar23Proxies",
+  "Conjectures.Goldbach.Ms18Composite3dPoissonAndKloostermanCorrelation",
+  "Conjectures.Goldbach.Ms18BoseChowlaBhEnergyAndAffineEquidistribution",
+  "Conjectures.Goldbach.Ms18FqFareyBallPartitionHankelRankAndChar2Poisson",
+]
+globs = [
+  "Conjectures.Goldbach.Ms18ModpBohrLiftRankAndConvexLatticePacking",
+  "Conjectures.Goldbach.Ms18RuelleDoublingTransferAndBinaryWeightEnergy",
+  "Conjectures.Goldbach.Ms18DoubleSieveSlotDualityAndFourPointSeparation",
+  "Conjectures.Goldbach.Ms18FlatModelParsevalBarrierAndChar23Proxies",
+  "Conjectures.Goldbach.Ms18Composite3dPoissonAndKloostermanCorrelation",
+  "Conjectures.Goldbach.Ms18BoseChowlaBhEnergyAndAffineEquidistribution",
+  "Conjectures.Goldbach.Ms18FqFareyBallPartitionHankelRankAndChar2Poisson",
+  "Conjectures.Goldbach.Ms18FqFareyBallPartitionHankelRankAndChar2Poisson.+",
+]
+allowNonModules = true
+
+[[lean_lib]]
+name = "ThinPrimeGoldbach"
+srcDir = "lean"
+globs = ["ThinPrimeGoldbach", "ThinPrimeGoldbach.+"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Harvested"
+srcDir = "lean"
+roots = ["Harvested"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "VerifyAll"
+srcDir = "lean"
+roots = ["VerifyAll"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
