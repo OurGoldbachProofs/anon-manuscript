@@ -1,2 +1,5 @@
 import Poisson.Main
-import Poisson.Fast
+import Poisson.Mixed
+import Poisson.Even
+import Poisson.Coupled
+import Poisson.Reflection

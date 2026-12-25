@@ -50,94 +50,72 @@ theorem discount (m d a b : ℝ) (hm : 0 < m) (hd : d^2 < m^2) :
   field_simp
   ring
 
-theorem reflected (q m t : ℝ) (hq : 2 ≤ q) (hu : q ≤ 23/5)
-    (hm : 213/100 ≤ m) (hr : t ≤ 1) :
-    2*(1-t/(2*m)) ≤ q*(1-q*t/(4*m)) := by
-  have h : 0 ≤ 4*m-(q+2)*t := by
-    nlinarith only [hm,hu,mul_le_mul_of_nonneg_left hr (show 0 ≤ q+2 by linarith)]
-  have hpos : 0 < m := by linarith
+
+theorem twoPrices (m n d u v a b : ℝ) (hm : 0 < m) (hd : 0 < m*n-d^2) :
+    2*(a*u+b*v)-m*u^2-n*v^2-2*d*u*v ≤
+      (n*a^2+m*b^2-2*d*a*b)/(m*n-d^2) := by
+  apply (le_div_iff₀ hd).mpr
+  apply le_of_mul_le_mul_left _ hm
+  nlinarith only [mul_nonneg hd.le (sq_nonneg (m*u+d*v-a)),
+    sq_nonneg ((m*n-d^2)*v+d*a-m*b)]
+
+theorem saving (m n d a b : ℝ) (hm : 0 < m) (hn : 0 < n)
+    (hd : 0 < m*n-d^2) :
+    a^2/m+b^2/n - (n*a^2+m*b^2-2*d*a*b)/(m*n-d^2) =
+    (2*d*a*b-d^2*(a^2/m+b^2/n))/(m*n-d^2) := by
   field_simp
-  nlinarith only [mul_nonneg (sub_nonneg.mpr hq) h]
+  ring
 
-theorem constants (m : ℝ) (hm : 213/100 ≤ m) :
-    0 < m-1/2 ∧ 1/(m-1/2) ≤ 614/1000 ∧
-    (1/(m-1/2)-1/(m+1/2))/2 ≤ 117/1000 ∧
-    (117/1000:ℝ)^2 < 4*(1/500)*(221/100-307/1000) ∧
-    (23/5:ℝ)^2*(1/20)*(19/20) > 1 := by
-  have h : 0 < m-1/2 := by linarith
-  have h' : 0 < m+1/2 := by linarith
-  refine ⟨h,?_,?_,by norm_num,by norm_num⟩
-  · rw [div_le_iff₀ h]
-    linarith
-  · have ht : 0 < m*2-1 := by linarith
-    field_simp
-    nlinarith only [hm,sq_nonneg (m-213/100)]
+theorem qDiscount (m n q a b : ℝ) :
+    2*(q*a*b/2)*a*b-(q*a*b/2)^2*(a^2/m+b^2/n) =
+      a^2*b^2*q*(1-q*(a^2/m+b^2/n)/4) := by ring
 
-theorem control (x y : ℝ) :
-    117/1000*x*y + 307/1000*y^2 ≤ 1/500*x^2+221/100*y^2 := by
-  nlinarith only [sq_nonneg (4*x-117*y),sq_nonneg y]
+theorem upperSlope (m n q u v : ℝ) (hm : 0 < m) (hq : 0 ≤ q)
+    (hv : 0 ≤ v) (ha : q*u ≤ 2*m)
+    (hd : 0 < m*n-u*v*q^2/4) :
+    (n-v*q/2)/(m*n-u*v*q^2/4) ≤ 1/m := by
+  rw [div_le_div_iff₀ hd hm]
+  nlinarith only [mul_nonneg (mul_nonneg hq hv) (sub_nonneg.mpr ha)]
 
-noncomputable def polyBudget (s : ℝ) : ℝ :=
-  let m := 213/100+(2/25)*s
-  let t := 1-2*s
-  ((208/1000+2/25*s)*2*m-1)*m^2*(1-s)^2+(2*m-t)*(t^3/6-1/400)
+theorem localVolume (r h x t : ℝ) :
+    let P := fun z => r*(r-h)*z + h*z^2/2-z^3/3
+    P x - P (x-t) = t*((r-x)*(r-h+x)-t*(h/2-x)-t^2/3) := by
+  dsimp
+  ring
 
-theorem budget (s : ℝ) (hs : 0 ≤ s) (ht : s ≤ 1/2) : 0 < polyBudget s := by
-  unfold polyBudget
-  by_cases h : s ≤ 1/4
-  · let u := 4*s
-    let v := 1-u
-    have hu : 0 ≤ u := by unfold u; linarith
-    have hv : 0 ≤ v := by unfold v u; linarith
-    rw [show ((208/1000+2/25*s)*2*(213/100+2/25*s)-1)*(213/100+2/25*s)^2*(1-s)^2+
-        (2*(213/100+2/25*s)-(1-2*s))*((1-2*s)^3/6-1/400) =
-        897773/48000000*u^6+4757403/80000000*u^5*v+22918293/400000000*u^4*v^2+
-        62024441/2000000000*u^3*v^3+13208899/250000000*u^2*v^4+
-        1417371/25000000*u*v^5+3438691/187500000*v^6 by unfold v u; ring]
-    rcases hu.eq_or_lt with h0|h0
-    · have : 0 < v := by unfold v; linarith
-      positivity
-    · positivity
-  · let u := 4*s-1
-    let v := 1-u
-    have hu : 0 < u := by unfold u; linarith
-    have hv : 0 ≤ v := by unfold v u; linarith
-    rw [show ((208/1000+2/25*s)*2*(213/100+2/25*s)-1)*(213/100+2/25*s)^2*(1-s)^2+
-        (2*(213/100+2/25*s)-(1-2*s))*((1-2*s)^3/6-1/400) =
-        19748953/250000000*u^6+224826669/500000000*u^5*v+973321853/1000000000*u^4*v^2+
-        6247372837/6000000000*u^3*v^3+233934643/400000000*u^2*v^4+
-        13198057/80000000*u*v^5+897773/48000000*v^6 by unfold v u; ring]
-    positivity
+theorem concave (A B C a b t : ℝ) (h : A ≤ 0) (ht : 0 ≤ t) (hu : t ≤ 1)
+    (hl : 0 ≤ A*a^2+B*a+C) (hr : 0 ≤ A*b^2+B*b+C) :
+    let s := (1-t)*a+t*b
+    0 ≤ A*s^2+B*s+C := by
+  dsimp
+  nlinarith only [mul_nonneg ht hr, mul_nonneg (sub_nonneg.mpr hu) hl,
+    mul_nonneg (neg_nonneg.mpr h)
+      (mul_nonneg (mul_nonneg ht (sub_nonneg.mpr hu)) (sq_nonneg (a-b)))]
 
-theorem parent (s : ℝ) (hs : 0 ≤ s) (ht : s ≤ 1/2) :
-    let m := 213/100+2/25*s
-    let t := 1-2*s
-    (1/(2*m)+1/500+2)*(1-s)^2-(1-t/(2*m))*(t^3/6-1/400)/m^2 <
-      (221/100+2/25*s)*(1-s)^2 := by
-  have h := budget s hs ht
-  unfold polyBudget at h
-  dsimp at h ⊢
-  have he : 0 < 213/100+2/25*s := by positivity
-  field_simp
-  linarith only [h]
+theorem payCross (D E C x y : ℝ) (hd : 0 < D) (he : C^2 ≤ 4*D*E) :
+    C*x*y ≤ D*x^2+E*y^2 := by
+  apply le_of_mul_le_mul_left _ hd
+  nlinarith only [sq_nonneg (2*D*x-C*y),mul_le_mul_of_nonneg_right he (sq_nonneg y)]
 
-theorem necessary (B x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (hb : B = 2*x/(1+2*x)) (h : F ≤ 221/100*G) (win : G < B*F) :
-    50/121 < x := by
-  have hb' : 0 ≤ B := hb ▸ (show 0 ≤ 2*x/(1+2*x) by positivity)
-  have ine := win.trans_le (mul_le_mul_of_nonneg_left h hb')
-  rw [hb, div_mul_eq_mul_div,lt_div_iff₀ (by positivity)] at ine
-  by_contra! hc
-  nlinarith only [ine,mul_le_mul_of_nonneg_right hc hg.le]
+theorem necessity (L x G F : ℝ) (hl : 1 < L) (hx : 0 ≤ x)
+    (hg : 0 < G) (h : F ≤ L*G) (win : G < (2*x/(1+2*x))*F) :
+    1/(2*(L-1)) < x := by
+  rw [div_mul_eq_mul_div,lt_div_iff₀ (by positivity)] at win
+  rw [div_lt_iff₀ (by linarith)]
+  apply lt_of_mul_lt_mul_right _ hg.le
+  nlinarith only [win, mul_le_mul_of_nonneg_left h hx]
+
 #print axioms pair
 #print axioms pairing
 #print axioms sumCost
 #print axioms coupled
 #print axioms discount
-#print axioms reflected
-#print axioms constants
-#print axioms control
-#print axioms budget
-#print axioms parent
-#print axioms necessary
+#print axioms twoPrices
+#print axioms saving
+#print axioms qDiscount
+#print axioms upperSlope
+#print axioms localVolume
+#print axioms concave
+#print axioms payCross
+#print axioms necessity
 end Poisson.Reflection

@@ -1,5 +1,4 @@
 import Poisson.Hankel
-import Poisson.Joint
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false
@@ -50,8 +49,8 @@ theorem completed (p a b y : ι → ℝ) (w z : ℝ)
     congrArg (fun u => p i*u) e]
 
 /-- Evaluate the discrepancy in a moment functional at a fixed support. -/
-theorem pay (c m : ι → ℝ) (hm : ∀ i, |m i| ≤ 7) :
-    form (fun _ => 1) c m ≤ 7 * ∑ i, |c i| := by
+theorem pay (c m : ι → ℝ) (hm : ∀ i, |m i| ≤ 2) :
+    form (fun _ => 1) c m ≤ 2 * ∑ i, |c i| := by
   rw [Finset.mul_sum]
   apply Finset.sum_le_sum
   intro i _

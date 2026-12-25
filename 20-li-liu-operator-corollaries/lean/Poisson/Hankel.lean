@@ -1,11 +1,9 @@
-import Poisson.OnLeft
-import Poisson.OnRight
+import Mathlib
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false
 set_option maxHeartbeats 3000000
 namespace Poisson.Hankel
-open Poisson.Packet
 
 /-- Two disjoint groups of square rows.  The mixed cubic monomials
 cancel because these are products of the same random variables. -/
@@ -41,35 +39,7 @@ theorem dirichlet (f df g dg : ℝ) :
 #print axioms correction
 #print axioms dirichlet
 
-def box (ks : List ℕ) (v : P) (lo : Bool) : ℚ :=
-  ((ks.zip v).map fun (k,x) =>
-    x*((k:ℚ)+(if (decide (x < 0)) == lo then 1 else 0))/10^26).sum
-
-def L := (54:ℚ)/125*(box leftRoots leftLinear true-box rightRoots rightLinear false)
-def M := ((60/100:ℚ)^2-(41/100:ℚ)^2)/2*
-    (rightCost*box leftRoots leftSquare false+leftCost*box rightRoots rightSquare false)
-def saving : ℚ := 16/10^7
-def x : ℚ := 41894628/10^8
-def b : ℚ := 2*x/(1+2*x)-1/10^10
-
-theorem rangeCheck :
-    left.a < left.b ∧ left.b < left.c ∧ left.c < right.a ∧ right.a < right.b ∧
-    right.b < right.c ∧ right.c < 41/100 ∧
-    1-left.c-right.c = 41/100 ∧ 1-left.a-right.a = 60/100 ∧
-    60/100+right.c ≤ 1 ∧ 2*right.c < 1 ∧ 0 < leftCost ∧ 0 < rightCost := by
-  decide +kernel
-
-theorem packetGain :
-    59669/10^11 < L ∧ 0 < M ∧ M < 21984/10^11 ∧
-    saving < 5*L-(5/2)^2*M := by decide +kernel
-
-theorem improved :
-    0 < b ∧ b < 2*x/(1+2*x) ∧ x < 41894634272455/10^14 ∧
-    b*Poisson.Mixed.B < Poisson.Mixed.G ∧
-    Poisson.Mixed.G < b*(Poisson.Mixed.B+10^16*saving/2) := by
-  decide +kernel
-
-#print axioms rangeCheck
-#print axioms packetGain
-#print axioms improved
+theorem reverseRow (t r d : ℝ) (ht : 0 < t) :
+    (r-d/t)^2 - d^2/t^2 = r^2-2*r*d/t := by field_simp; ring
+#print axioms reverseRow
 end Poisson.Hankel
