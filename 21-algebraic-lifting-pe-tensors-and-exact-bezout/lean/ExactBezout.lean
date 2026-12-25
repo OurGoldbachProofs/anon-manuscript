@@ -1,3 +1,4 @@
+import ExactBezout.ToricSpectrum
 import ExactBezout.SmoothFiberBound
 import ExactBezout.Block
 import ExactBezout.Torus
