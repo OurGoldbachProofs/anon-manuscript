@@ -1,0 +1,537 @@
+Fri Dec 25 09:48:52 PM UTC 2026
+CrtDiagonal CondensedDeepExt.Crt.profiniteIso CondensedDeepExt.Crt.profiniteIso_local CondensedDeepExt.Crt.profiniteIso_glue CondensedDeepExt.Crt.profiniteIso_diagonal CondensedDeepExt.Crt.quotientIso
+7a6318f9e6dc141b4b6c8f1b759b5c316fbfac67abc5c548102d2c8a67922f55  CondensedDeepExt/CrtDiagonal.lean
++ timeout 300 leanexport CondensedDeepExt.CrtDiagonal -- CondensedDeepExt.Crt.profiniteIso CondensedDeepExt.Crt.profiniteIso_local CondensedDeepExt.Crt.profiniteIso_glue CondensedDeepExt.Crt.profiniteIso_diagonal CondensedDeepExt.Crt.quotientIso
+
+real	0m8.343s
+user	0m7.600s
+sys	0m0.747s
++ wc -lc <build-dir>
+  4003189 212555375 <build-dir>
++ sha256sum <build-dir>
+12cec4c1acccbcab7f1db486d910a43b7038df5a32ca3457bc1c65d454c634ee  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1432
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2213
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 2799
+checked 28743 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 28742 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 28742 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	2m34.174s
+user	0m5.245s
+sys	0m0.123s
++ set +x
+PASS CrtDiagonal
+Fri Dec 25 09:39:26 PM UTC 2026
+HomQuotient CondensedDeepExt.profiniteEnd CondensedDeepExt.profiniteSelfExt CondensedDeepExt.quotient_completion_orthogonal CondensedDeepExt.quotientEndRing CondensedDeepExt.quotientSelfExt
+121e56f3233b7864458fff797ad41cf8a69e985fa091b4037f491cfbcf97b039  CondensedDeepExt/HomQuotient.lean
++ timeout 300 leanexport CondensedDeepExt.HomQuotient -- CondensedDeepExt.profiniteEnd CondensedDeepExt.profiniteSelfExt CondensedDeepExt.quotient_completion_orthogonal CondensedDeepExt.quotientEndRing CondensedDeepExt.quotientSelfExt
+
+real	0m13.668s
+user	0m12.905s
+sys	0m0.764s
++ wc -lc <build-dir>
+  7039443 373961923 <build-dir>
++ sha256sum <build-dir>
+7ddaa3349b64f6046c6830c42c0cf179dbf8091c3d4bc4bb1369f7eed3e50d6d  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1496
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2209
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3086
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1075
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1102
+checked 43750 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 43749 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 43749 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	9m29.730s
+user	0m9.302s
+sys	0m0.172s
++ set +x
+PASS HomQuotient
+Fri Dec 25 09:51:15 PM UTC 2026
+HomTable CondensedDeepExt.integer_row CondensedDeepExt.profinite_row CondensedDeepExt.rational_row CondensedDeepExt.adele_row CondensedDeepExt.quotient_row CondensedDeepExt.quotientEndRing CondensedDeepExt.rational_colimit CondensedDeepExt.adeleInteger
+008f722211251bbae74d7c40c46d6284cfe86ef8b2de1e1f7563dc86ccd30144  CondensedDeepExt/HomTable.lean
++ timeout 300 leanexport CondensedDeepExt.HomTable -- CondensedDeepExt.integer_row CondensedDeepExt.profinite_row CondensedDeepExt.rational_row CondensedDeepExt.adele_row CondensedDeepExt.quotient_row CondensedDeepExt.quotientEndRing CondensedDeepExt.rational_colimit CondensedDeepExt.adeleInteger
+
+real	0m14.049s
+user	0m13.270s
+sys	0m0.782s
++ wc -lc <build-dir>
+  7152818 380210494 <build-dir>
++ sha256sum <build-dir>
+29608beaee8a449a45bfe7c74c23dea69450bbb58c773b989ad075aa2828d18a  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1519
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2318
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3169
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1037
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1200
+checked 44294 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 44293 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 44293 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	16m35.910s
+user	0m11.942s
+sys	0m0.163s
++ set +x
+PASS HomTable
+Fri Dec 25 09:40:41 PM UTC 2026
+OrdinalLimit CondensedDeepExt.OrdinalTower.surjective_counterexample CondensedDeepExt.OrdinalTower.class_ne_zero
+82c7aacb41b1df9013c0e94c256d1e6cd1525971d3c3a5fa603b521aab63540c  CondensedDeepExt/OrdinalLimit.lean
++ timeout 300 leanexport CondensedDeepExt.OrdinalLimit -- CondensedDeepExt.OrdinalTower.surjective_counterexample CondensedDeepExt.OrdinalTower.class_ne_zero
+
+real	0m4.177s
+user	0m3.759s
+sys	0m0.422s
++ wc -lc <build-dir>
+ 1800248 95796684 <build-dir>
++ sha256sum <build-dir>
+1f223d07cb98fc96ee2a112f6c47aa71bfcb8648e8b57ce98d1aa9d1e66374d2  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 17194 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 17193 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 17193 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	0m54.460s
+user	0m2.653s
+sys	0m0.066s
++ set +x
+PASS OrdinalLimit
+Fri Dec 25 09:43:50 PM UTC 2026
+PriceBound CondensedDeepExt.Price.composition CondensedDeepExt.Price.ratio_upper CondensedDeepExt.Price.decimal
+c27992e6f2ffa9cf1b8ffba6097c5d01eb21b703c89a01bb8f742c6e6a995f47  CondensedDeepExt/PriceBound.lean
++ timeout 300 leanexport CondensedDeepExt.PriceBound -- CondensedDeepExt.Price.composition CondensedDeepExt.Price.ratio_upper CondensedDeepExt.Price.decimal
+
+real	0m8.871s
+user	0m7.868s
+sys	0m1.004s
++ wc -lc <build-dir>
+  3543760 189618749 <build-dir>
++ sha256sum <build-dir>
+02ecb0494124a3fb8a36edad18c87a8e6ae6b145dbc09460f5deb7490fc1a28a  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 30896 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 30895 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 30895 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m49.595s
+user	0m6.080s
+sys	0m0.134s
++ set +x
+PASS PriceBound
+Fri Dec 25 09:54:41 PM UTC 2026
+CrtTowers CondensedDeepExt.adeleColimitIso CondensedDeepExt.rationalColimitIso
+563edf5f354264f0fc9a2c070039f1b37bc980b3074826e09746044e01dd7557  CondensedDeepExt/CrtTowers.lean
++ timeout 300 leanexport CondensedDeepExt.CrtTowers -- CondensedDeepExt.adeleColimitIso CondensedDeepExt.rationalColimitIso
+
+real	0m14.196s
+user	0m13.405s
+sys	0m0.792s
++ wc -lc <build-dir>
+  7064172 374624010 <build-dir>
++ sha256sum <build-dir>
+14f21cf6797f472c10fe7b546b75a6474e3df75ad0b15ec6211ed02de9fc87ac  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1424
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2234
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3017
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1176
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1700
+checked 43914 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 43913 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 43913 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	10m13.326s
+user	0m9.552s
+sys	0m0.177s
++ set +x
+PASS CrtTowers
+Fri Dec 25 09:59:12 PM UTC 2026
+HomLocal CondensedDeepExt.local_integer CondensedDeepExt.local_self CondensedDeepExt.local_cross CondensedDeepExt.localInteger CondensedDeepExt.localEnd CondensedDeepExt.primaryInteger
+aa73b33ff34ac315dce7c8b9e02185820eaa1011550eb1517e8200da6e5f01b4  CondensedDeepExt/HomLocal.lean
++ timeout 300 leanexport CondensedDeepExt.HomLocal -- CondensedDeepExt.local_integer CondensedDeepExt.local_self CondensedDeepExt.local_cross CondensedDeepExt.localInteger CondensedDeepExt.localEnd CondensedDeepExt.primaryInteger
+
+real	0m14.785s
+user	0m13.801s
+sys	0m0.891s
++ wc -lc <build-dir>
+  7094753 377012228 <build-dir>
++ sha256sum <build-dir>
+01c2a5741ce5bc44bd47bb264d9835a60c36688cef60518506a18490962fd176  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1539
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2442
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3304
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1175
+checked 44148 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 44147 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 44147 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	13m24.114s
+user	0m14.922s
+sys	0m0.152s
++ set +x
+PASS HomLocal
+Fri Dec 25 10:02:51 PM UTC 2026
+TensorIntegral CondensedDeepExt.Solid.distinctPrimes CondensedDeepExt.Solid.adicSquare CondensedDeepExt.Solid.prodSquare CondensedDeepExt.Solid.solenoidSquare CondensedDeepExt.Solid.factorial_zero CondensedDeepExt.Solid.presented_reads
+2ef9a58cb0660d55b1fc6d44a358033156362d2500c49c0c7266495ec2a8576f  CondensedDeepExt/TensorIntegral.lean
++ timeout 300 leanexport CondensedDeepExt.TensorIntegral -- CondensedDeepExt.Solid.distinctPrimes CondensedDeepExt.Solid.adicSquare CondensedDeepExt.Solid.prodSquare CondensedDeepExt.Solid.solenoidSquare CondensedDeepExt.Solid.factorial_zero CondensedDeepExt.Solid.presented_reads
+
+real	0m26.488s
+user	0m24.757s
+sys	0m1.712s
++ wc -lc <build-dir>
+  8849605 469844748 <build-dir>
++ sha256sum <build-dir>
+c155516f9194bcb24fa9c3b0630b563ec89eed6505bd3ce33791e6ec1363975d  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1466
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2321
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3123
+checked 53725 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 53724 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 53724 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Classical.choice, propext, Quot.sound
+
+real	32m38.912s
+user	0m11.709s
+sys	0m0.234s
++ set +x
+PASS TensorIntegral
+Fri Dec 25 10:04:27 PM UTC 2026
+HomDerived CondensedDeepExt.derivedHomDegree CondensedDeepExt.derivedHomExt CondensedDeepExt.PureExt.single CondensedDeepExt.NullExt.vanishes CondensedDeepExt.integer_derived_row CondensedDeepExt.profinite_derived_row CondensedDeepExt.rational_derived_row CondensedDeepExt.adele_derived_row CondensedDeepExt.quotient_derived_row CondensedDeepExt.local_derived_integer CondensedDeepExt.local_derived_self CondensedDeepExt.local_derived_cross
+c51be9277c2659d18f62b7b6ee8abbb1b5794e1876b85ac6fa8df418a06c0d88  CondensedDeepExt/HomDerived.lean
++ timeout 300 leanexport CondensedDeepExt.HomDerived -- CondensedDeepExt.derivedHomDegree CondensedDeepExt.derivedHomExt CondensedDeepExt.PureExt.single CondensedDeepExt.NullExt.vanishes CondensedDeepExt.integer_derived_row CondensedDeepExt.profinite_derived_row CondensedDeepExt.rational_derived_row CondensedDeepExt.adele_derived_row CondensedDeepExt.quotient_derived_row CondensedDeepExt.local_derived_integer CondensedDeepExt.local_derived_self CondensedDeepExt.local_derived_cross
+
+real	0m23.116s
+user	0m22.095s
+sys	0m1.013s
++ wc -lc <build-dir>
+  7361000 391250969 <build-dir>
++ sha256sum <build-dir>
+07cdd0ea4d311905ea83caad94df50bf6b2f7b76ff8e7e2bf7bf5aa60f088deb  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1483
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2316
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3197
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1075
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1087
+checked 45432 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 45431 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 45431 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	20m54.955s
+user	0m9.781s
+sys	0m0.172s
++ set +x
+PASS HomDerived
+Fri Dec 25 10:06:12 PM UTC 2026
+CrtLocalColimit CondensedDeepExt.Crt.localColimitIso CondensedDeepExt.Crt.localFactorialIso CondensedDeepExt.Crt.localColimitIso_stage CondensedDeepExt.Crt.localFactorialIso_stage
+b6abebb149eb4265885dbc01a2e0f292dffc9dca0b5da7217a42bfd0e41879a8  CondensedDeepExt/CrtLocalColimit.lean
++ timeout 300 leanexport CondensedDeepExt.CrtLocalColimit -- CondensedDeepExt.Crt.localColimitIso CondensedDeepExt.Crt.localFactorialIso CondensedDeepExt.Crt.localColimitIso_stage CondensedDeepExt.Crt.localFactorialIso_stage
+
+real	0m8.729s
+user	0m8.079s
+sys	0m0.651s
++ wc -lc <build-dir>
+  4027782 214048804 <build-dir>
++ sha256sum <build-dir>
+d0643d3c2be3588b4044c2671405b1aaa7ed39d3e1982701996de5e9cd6f281d  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 3261
+[anonymous]:thmDecl CategoryTheory.GrothendieckTopology.diagramPullback._proof_1: lean4lean took 1616
+[anonymous]:thmDecl CategoryTheory.GrothendieckTopology.plusObj._proof_2: lean4lean took 1363
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 3059
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3251
+checked 28892 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 28891 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 28891 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	3m11.887s
+user	0m5.582s
+sys	0m0.093s
++ set +x
+PASS CrtLocalColimit
+Fri Dec 25 10:06:29 PM UTC 2026
+TensorTable CondensedDeepExt.Solid.global_table CondensedDeepExt.Solid.local_table CondensedDeepExt.Solid.cross_table CondensedDeepExt.Solid.adeleQuotientEnd CondensedDeepExt.Solid.rationalCompletion CondensedDeepExt.Solid.adicRational CondensedDeepExt.Solid.localDisjoint CondensedDeepExt.Solid.adeleSquare CondensedDeepExt.Solid.adeleQuotientSquare
+b8958ac6cbc0f6218a2d963b35f55f5c49051c7b48650d162fc789e031dd531d  CondensedDeepExt/TensorTable.lean
++ timeout 300 leanexport CondensedDeepExt.TensorTable -- CondensedDeepExt.Solid.global_table CondensedDeepExt.Solid.local_table CondensedDeepExt.Solid.cross_table CondensedDeepExt.Solid.adeleQuotientEnd CondensedDeepExt.Solid.rationalCompletion CondensedDeepExt.Solid.adicRational CondensedDeepExt.Solid.localDisjoint CondensedDeepExt.Solid.adeleSquare CondensedDeepExt.Solid.adeleQuotientSquare
+
+real	0m21.087s
+user	0m19.588s
+sys	0m1.500s
++ wc -lc <build-dir>
+  9194409 487892622 <build-dir>
++ sha256sum <build-dir>
+fbe3bf0ea09f277ace0a3de17c6d3c1a80ac6f529fe34b6523a760a871887375  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1555
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2476
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3453
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1167
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1164
+checked 55581 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55580 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55580 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Classical.choice, propext, Quot.sound
+
+real	40m19.457s
+user	0m12.115s
+sys	0m0.207s
+Fri Dec 25 10:07:32 PM UTC 2026
+PriceMixtures CondensedDeepExt.Mixture.six_bounds
+a1d44c98e37baee856144a478a7740f05e4bc6bcd5917220a22012e199c9d493  CondensedDeepExt/PriceMixtures.lean
++ timeout 300 leanexport CondensedDeepExt.PriceMixtures -- CondensedDeepExt.Mixture.six_bounds
+
+real	0m6.682s
+user	0m4.935s
+sys	0m0.708s
++ wc -lc <build-dir>
+ 1366724 72755057 <build-dir>
++ sha256sum <build-dir>
+d86c19df00c053692e98dd3b1bda404b8f900325bcffb0381f2d5311551eb8ae  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 16226 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 16225 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 16225 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m7.315s
+user	0m2.950s
+sys	0m0.080s
++ set +x
+PASS PriceMixtures
+Fri Dec 25 10:26:20 PM UTC 2026
+C3Barrier CondensedDeepExt.C3Mean.no_certificate CondensedDeepExt.C3Mean.signed_witness CondensedDeepExt.C3Obstruction.bound CondensedDeepExt.C3Fixed.from_budget CondensedDeepExt.C3Tail.fixed_polylog CondensedDeepExt.C3Normalize.normalized
+581ff9820e59c4329729a3c9936eed645f2a5136d3b7ae8a600d9bf434225002  CondensedDeepExt/C3Barrier.lean
++ timeout 300 leanexport CondensedDeepExt.C3Barrier -- CondensedDeepExt.C3Mean.no_certificate CondensedDeepExt.C3Mean.signed_witness CondensedDeepExt.C3Obstruction.bound CondensedDeepExt.C3Fixed.from_budget CondensedDeepExt.C3Tail.fixed_polylog CondensedDeepExt.C3Normalize.normalized
+
+real	0m17.517s
+user	0m16.221s
+sys	0m1.296s
++ wc -lc <build-dir>
+  7017593 375457860 <build-dir>
++ sha256sum <build-dir>
+17ee59920d72040b295f8dbcecf135d824d4ad4aad9e57ef3bbb7ca4446555a5  <build-dir>
++ timeout 2100 lake check --paranoid --from-export <build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 48849 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 48848 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 48848 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	5m13.633s
+user	0m9.943s
+sys	0m0.168s
++ set +x
+PASS C3Barrier
+2026-12-26T06:35:59+0800 TensorIntegral original timer no longer present
+2026-12-26T06:40:32+0800 TensorTable Extending local stopwatch only. Lake and all checkers continue unmodified.
+2026-12-26T06:47:10+0800 TensorTable lake check raw wait status 0 exit code 0
+2026-12-26T06:47:10+0800 TensorTable Resumed original stopwatch after waiting for lake.
+OrdinalLimit final clean export 1f223d07cb98fc96ee2a112f6c47aa71bfcb8648e8b57ce98d1aa9d1e66374d2 identical
+CrtDiagonal final clean export 12cec4c1acccbcab7f1db486d910a43b7038df5a32ca3457bc1c65d454c634ee identical
+PriceBound final clean export 02ecb0494124a3fb8a36edad18c87a8e6ae6b145dbc09460f5deb7490fc1a28a identical
+HomQuotient final clean export 7ddaa3349b64f6046c6830c42c0cf179dbf8091c3d4bc4bb1369f7eed3e50d6d identical
+HomTable final clean export 29608beaee8a449a45bfe7c74c23dea69450bbb58c773b989ad075aa2828d18a identical
+CrtTowers final clean export 14f21cf6797f472c10fe7b546b75a6474e3df75ad0b15ec6211ed02de9fc87ac identical
+HomLocal final clean export 01c2a5741ce5bc44bd47bb264d9835a60c36688cef60518506a18490962fd176 identical
+CrtLocalColimit final clean export d0643d3c2be3588b4044c2671405b1aaa7ed39d3e1982701996de5e9cd6f281d identical
+PriceMixtures final clean export d86c19df00c053692e98dd3b1bda404b8f900325bcffb0381f2d5311551eb8ae identical
+TensorIntegral final clean export c155516f9194bcb24fa9c3b0630b563ec89eed6505bd3ce33791e6ec1363975d identical
+HomDerived final clean export 07cdd0ea4d311905ea83caad94df50bf6b2f7b76ff8e7e2bf7bf5aa60f088deb identical
+TensorTable final clean export fbe3bf0ea09f277ace0a3de17c6d3c1a80ac6f529fe34b6523a760a871887375 identical
+C3Barrier final clean export 17ee59920d72040b295f8dbcecf135d824d4ad4aad9e57ef3bbb7ca4446555a5 identical
+PASS 13 byte-identical exports

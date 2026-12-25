@@ -40,6 +40,7 @@ Full build, `leanchecker -v` (68/68 PASS), and axiom audits are recorded in [`sc
 
 - **2026-12-26（初始轻量 Lean 占坑 / Initial lightweight Lean release）**：入库完全自包含的 `CondensedDeep`（68 文件 / 7,038 行 / 547 项声明）与 `CondensedAnalytic`（155 份传递依赖文件），68/68 `leanchecker -v` 与 4/4 旗舰 **6/6 独立内核验收通过**。
 - **2026-12-26 (Initial lightweight Lean release)**: Published fully self-contained `CondensedDeep` (68 files / 7,038 lines / 547 declarations) bundled with its 155-file `CondensedAnalytic` transitive dependency closure (68/68 `leanchecker -v`, 4/4 flagships **6/6 independent kernels ACCEPTED**).
+- **2026-12-26（原地追加 6 内核 `CondensedDeepExt` / In-place addition of 6-kernel `CondensedDeepExt`）**：入库 [`CondensedDeepExt`](lean/CondensedDeepExt.lean)（88 文件 / 8,015 行 / 509 条手写定理 / 805 项命名声明，4,652 jobs 零警告，88/88 `leanchecker -v` PASS，805/805 标准公理，**13/13 旗舰组 = 78/78 独立内核验收**，[构建日志](scripts/deep_ext_verify.log) · [6 内核日志](scripts/deep_ext_6kernel.log)）：补齐全部 25 格全局 `RHom`（$`\mathbb{Z}, \widehat{\mathbb{Z}}, \mathbb{Q}, \mathbb{A}_f, \mathbb{A}_f/\mathbb{Q}`$）与 3 格局部 $`\mathbb{Q}_p`$、环同构 $`\mathbb{Q} \simeq \mathrm{End}(\widehat{\mathbb{Z}}/\mathbb{Z}) \simeq \mathrm{End}(\mathbb{A}_f/\mathbb{Q})`$、全部 9 项导来固态张量律、`R^1\lim \ne 0` 不可数满射反例、**`C1` 严格收紧至 $`< 1.6874671`$**（`Price.ratio_upper`）、6 类线性权候选排除（$`< 1.028`$）与 **`C3` 对偶壁垒**（`C3Mean.no_certificate`）。说明：默认构建 `lake build CondensedDeep` 保持 100% 自包含；`CondensedDeepExt` 额外依赖 11 行作用域适配接口 `SolidDerivedAPI`（指向预编译固态导来张量基库），故暂列为伴随已验证源码而非 `defaultTargets`。
 
 ## 论文、引用与许可证 / Paper, citation, and license
 

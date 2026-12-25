@@ -1,0 +1,2081 @@
+Fri Dec 25 10:26:22 PM UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+name = "CondensedDeepExt"
+version = "0.1.0"
+defaultTargets = ["CondensedDeepExt"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CondensedDeepExt"
+lean build command: timeout 2400 lake --wfail build
+✔ [4091/4535] Built CondensedDeepExt.CrtLocalEquiv (1.1s)
+✔ [4456/4652] Built CondensedDeepExt.OrdinalCriterion (1.2s)
+✔ [4457/4652] Built CondensedDeepExt.CrtResidues (2.1s)
+✔ [4459/4652] Built CondensedDeepExt.HomOrthogonal (2.1s)
+✔ [4468/4652] Built CondensedDeepExt.CarryDifference (3.3s)
+✔ [4469/4652] Built CondensedDeepExt.PriceMixture (2.0s)
+✔ [4471/4652] Built CondensedDeepExt.OrdinalDiagrams (1.5s)
+✔ [4476/4652] Built CondensedDeepExt.C3Change (4.1s)
+✔ [4477/4652] Built CondensedDeepExt.C3Layer (3.9s)
+✔ [4478/4652] Built CondensedDeepExt.C3TailDyadic (3.9s)
+✔ [4479/4652] Built CondensedDeepExt.C3Flag (4.4s)
+✔ [4480/4652] Built CondensedDeepExt.C3Mobius (4.8s)
+✔ [4481/4652] Built CondensedDeepExt.PriceMixtureSignFour (1.5s)
+✔ [4487/4652] Built CondensedDeepExt.CrtFinite (1.0s)
+✔ [4490/4652] Built CondensedDeepExt.PriceMixtureSignZero (1.5s)
+✔ [4491/4652] Built CondensedDeepExt.PriceMixtureSignOne (1.5s)
+✔ [4494/4652] Built CondensedDeepExt.Carry (2.3s)
+✔ [4495/4652] Built CondensedDeepExt.PriceBalance (4.9s)
+✔ [4501/4652] Built CondensedDeepExt.PriceMixturePaley (2.3s)
+✔ [4504/4652] Built CondensedDeepExt.PriceMixtureWalshSixteen (1.0s)
+✔ [4507/4652] Built CondensedDeepExt.PriceMixtureWalshEight (1.6s)
+✔ [4518/4652] Built CondensedDeepExt.PriceMixtures (1.5s)
+✔ [4520/4652] Built CondensedDeepExt.C3TailBound (3.7s)
+✔ [4522/4652] Built CondensedDeepExt.C3Normalize (3.9s)
+✔ [4524/4652] Built CondensedDeepExt.C3FlagCost (3.5s)
+✔ [4526/4652] Built CondensedDeepExt.C3Uniform (3.6s)
+✔ [4528/4652] Built CondensedDeepExt.OrdinalCoherence (1.3s)
+✔ [4530/4652] Built CondensedDeepExt.C3RankLaw (5.2s)
+✔ [4532/4652] Built CondensedDeepExt.CrtIsomorphism (4.0s)
+✔ [4534/4652] Built CondensedDeepExt.OrdinalCocycle (1.6s)
+✔ [4536/4652] Built CondensedDeepExt.PriceStep (5.7s)
+✔ [4538/4652] Built CondensedDeepExt.CrtDiagonal (2.4s)
+✔ [4540/4652] Built CondensedDeepExt.OrdinalLimit (1.8s)
+✔ [4542/4652] Built CondensedDeepExt.C3LayerBudget (3.8s)
+✔ [4544/4652] Built CondensedDeepExt.C3Pairs (3.8s)
+✔ [4546/4652] Built CondensedDeepExt.C3Witness (3.4s)
+✔ [4548/4652] Built CondensedDeepExt.C3TailResult (5.3s)
+✔ [4550/4652] Built CondensedDeepExt.PriceRows (4.2s)
+✔ [4552/4652] Built CondensedDeepExt.C3Sample (3.5s)
+✔ [4554/4652] Built CondensedDeepExt.C3Obstruction (3.0s)
+✔ [4556/4652] Built CondensedDeepExt.C3Fixed (3.1s)
+✔ [4558/4652] Built CondensedDeepExt.C3Dual (3.6s)
+✔ [4560/4652] Built CondensedDeepExt.C3WitnessBound (3.0s)
+✔ [4562/4652] Built CondensedDeepExt.PriceBands (5.8s)
+✔ [4564/4652] Built CondensedDeepExt.C3Barrier (3.2s)
+✔ [4566/4652] Built CondensedDeepExt.PricePacking (3.7s)
+✔ [4568/4652] Built CondensedDeepExt.PriceCut (4.2s)
+✔ [4570/4652] Built CondensedDeepExt.PriceBound (3.6s)
+✔ [4572/4652] Built CondensedDeepExt.HomComparison (35s)
+✔ [4574/4652] Built CondensedDeepExt.HomQuotient (2.3s)
+✔ [4576/4652] Built CondensedDeepExt.HomDiscrete (3.4s)
+✔ [4578/4652] Built CondensedDeepExt.TensorRows (43s)
+✔ [4580/4652] Built CondensedDeepExt.TensorTest (3.9s)
+✔ [4582/4652] Built CondensedDeepExt.TensorSequence (4.2s)
+✔ [4584/4652] Built CondensedDeepExt.HomTelescope (13s)
+✔ [4586/4652] Built CondensedDeepExt.CrtAdele (2.1s)
+✔ [4588/4652] Built CondensedDeepExt.HomInteger (13s)
+✔ [4590/4652] Built CondensedDeepExt.HomCompleteTarget (2.1s)
+✔ [4592/4652] Built CondensedDeepExt.HomRationalTarget (2.7s)
+✔ [4594/4652] Built CondensedDeepExt.TensorAction (31s)
+✔ [4596/4652] Built CondensedDeepExt.CrtAdeleColimit (2.7s)
+✔ [4598/4652] Built CondensedDeepExt.CrtTowers (1.0s)
+✔ [4600/4652] Built CondensedDeepExt.CrtLocal (2.7s)
+✔ [4602/4652] Built CondensedDeepExt.CrtPrime (2.2s)
+✔ [4604/4652] Built CondensedDeepExt.CrtLocalColimit (3.1s)
+✔ [4606/4652] Built CondensedDeepExt.HomTorsion (12s)
+✔ [4608/4652] Built CondensedDeepExt.CrtAdeleExt (26s)
+✔ [4610/4652] Built CondensedDeepExt.TensorInversion (17s)
+✔ [4612/4652] Built CondensedDeepExt.TensorProjection (25s)
+✔ [4614/4652] Built CondensedDeepExt.CrtTensor (7.3s)
+✔ [4616/4652] Built CondensedDeepExt.HomAdele (29s)
+✔ [4618/4652] Built CondensedDeepExt.TensorVanish (34s)
+✔ [4620/4652] Built CondensedDeepExt.HomTable (23s)
+✔ [4622/4652] Built CondensedDeepExt.HomPrimary (15s)
+✔ [4624/4652] Built CondensedDeepExt.TensorIntegral (35s)
+✔ [4626/4652] Built CondensedDeepExt.HomPrimaryExt (22s)
+✔ [4628/4652] Built CondensedDeepExt.HomLocalScalar (8.7s)
+✔ [4630/4652] Built CondensedDeepExt.HomLocalInteger (27s)
+✔ [4632/4652] Built CondensedDeepExt.TensorRational (47s)
+✔ [4634/4652] Built CondensedDeepExt.HomLocalTarget (11s)
+✔ [4636/4652] Built CondensedDeepExt.HomLocal (6.7s)
+✔ [4638/4652] Built CondensedDeepExt.HomScale (1.6s)
+✔ [4640/4652] Built CondensedDeepExt.HomComplex (9.2s)
+✔ [4642/4652] Built CondensedDeepExt.HomConcentration (7.9s)
+✔ [4644/4652] Built CondensedDeepExt.HomDerived (1.6s)
+✔ [4646/4652] Built CondensedDeepExt.TensorLocal (36s)
+✔ [4648/4652] Built CondensedDeepExt.TensorTable (8.1s)
+✔ [4650/4652] Built CondensedDeepExt (3.2s)
+Build completed successfully (4652 jobs).
+modules 88 lines 8015 longest 206 forbidden 0
+named declarations 804 {'theorem': 161, 'def': 244, 'lemma': 348, 'abbrev': 48, 'structure': 1, 'instance': 2}
+'CondensedDeepExt.C3Mean.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.signed_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.no_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.one_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.eval_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.layer_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.from_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.Transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.weighted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.combine_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Layer.power_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Layer.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Layer.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.Budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.μ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.coeff_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.mu_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.coeff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.block_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.exponent' does not depend on any axioms
+'CondensedDeepExt.C3Mobius.exp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.exp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.b' does not depend on any axioms
+'CondensedDeepExt.C3Normalize.b_succ' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.b_add' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.low_index' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.high_index' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.Bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.Witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.degree_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.range_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.reduce_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.reduce_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.prob_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.injection_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.rank_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.lawPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.Samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.product_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.depth' does not depend on any axioms
+'CondensedDeepExt.C3Tail.depth_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.digits_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.depth_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.reserve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.identity_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.cubic_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.correction_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.log_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.fixed_polylog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.fixed_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.geometric_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rankPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rank_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rank_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rank_annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.mixture_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.z_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.saving_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.z_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.leading_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.interval_factorial' depends on axioms: [propext]
+'CondensedDeepExt.Carry.interval_fixed' depends on axioms: [propext]
+'CondensedDeepExt.Carry.factorial_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.factorial_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.adic_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.cross_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.cross_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.interval' does not depend on any axioms
+'CondensedDeepExt.Carry.update' does not depend on any axioms
+'CondensedDeepExt.Carry.iterate_gap' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Carry.finite_difference' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Carry.reduce_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.reduce_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.reduce_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.section_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.modInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.modInteger_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.modInteger_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.summand_zero_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.ratModSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.ratMod_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleUnit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_base_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.FiniteAdeles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleFromH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleFromQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleToS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleToD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_qs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_qd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleSequenceQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleSequenceH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_exact_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_exact_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scalar_iso_of_rational_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scalar_sequence_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleDivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_stage_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleStage_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.diagonal_and_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_colimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.splitRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extFromS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extToQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extFromS_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extToQ_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extAdeles_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointFromQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointToS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointFromQ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointToS_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointAdeles_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adelePointSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleExtSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.start_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.diagonal_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.diagonal_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.productDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.quotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.crt_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.crt_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.Pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeOfFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.gluedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glued_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glued_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.global_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.prime_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.componentHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeProjection_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.project_π' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.project_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.projectSections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assembleSections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assemble_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assemble_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locReduce_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localUnit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_base_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.LocalField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localFromH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localFromL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localToS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localToD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localSequenceL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localSequenceH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_exact_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_exact_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_circle_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.loc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descend_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descendHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descend_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.coveredColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.kill_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.local_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localLeg_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localLeg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localCocone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.prime_leg_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localColimitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localColimitIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.factorial_leg_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localFactorialIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localFactorialIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localFactorialIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.power_bijective' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.scaledRelation' depends on axioms: [propext]
+'CondensedDeepExt.scaled_symm' depends on axioms: [propext]
+'CondensedDeepExt.scaled_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scaled_add' depends on axioms: [propext]
+'CondensedDeepExt.scaled_unique' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.invertPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.invertPrime_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.coprime_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_coprime_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_coprime_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_scalar_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.red' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Crt.red_comp' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Crt.red_self' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Crt.place_chain' depends on axioms: [propext]
+'CondensedDeepExt.Crt.place_mono' depends on axioms: [propext]
+'CondensedDeepExt.Crt.red_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.red_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.section_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.factorial_multiple' depends on axioms: [propext]
+'CondensedDeepExt.Crt.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.global_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.global_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeBase' depends on axioms: [propext]
+'CondensedDeepExt.Crt.prime_lower' depends on axioms: [propext]
+'CondensedDeepExt.Crt.power_at' depends on axioms: [propext]
+'CondensedDeepExt.Crt.localDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localDigit_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.local_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.local_fraction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.locSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_begin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_tensor_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorialDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorial_cocone_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorialCocone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorialColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalColimitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleColimitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalColimitIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleColimitIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scalable_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.torsion_rational_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_adele_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteAdeleGraded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteQuotientGraded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_completion_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_integer_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_integer_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extTargetIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extSourceIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.restrictExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.connectExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.unitDiscrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.unitPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteSelfExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientSelfExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.solveTo' depends on axioms: [propext]
+'CondensedDeepExt.solve_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.positive_cutoff' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.finite_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.residueAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.residue_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.residue_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_completion_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_completion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.transportHom' depends on axioms: [Quot.sound]
+'CondensedDeepExt.homologyShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.exists_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.replacement_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.replacementIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.AbDerived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derivedHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derivedHomDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derivedHomExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.negative_disappears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derived_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.NullExt.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.SingleHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.PureExt.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.PureExt.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_derived_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_derived_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_derived_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discreteFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_colimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointSections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.basisArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.moduleSumHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.moduleSumHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adjointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.sumHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.sumHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_sum_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discreteArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toQuotientPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_point_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_point_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.sameCokernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_integer_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointDiscrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_hom_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_integer_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_integer_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localExtInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localPointInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ext_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_point_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ext_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_point_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localExtLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.point_scalar_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.ext_scalar_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_hom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_ext_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.hom_scale_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adicLocalInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_local_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_local_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adicLocalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_primary_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_local_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_cross_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_tensor_annihilated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.finite_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.orthogonal_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.height_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rows_tower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rows_tower_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.lift_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_completion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_completion_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.radix_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toPrimary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toPrimary_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toPrimary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primarySequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.shifted_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.shifted_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_delta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_delta_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primaryClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed_radix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toAdicPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_point_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_point_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primaryInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalRingOfAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientEndRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_stage_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_stage_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_colimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scaled_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorial_ne' depends on axioms: [propext]
+'CondensedDeepExt.rationalEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.PureExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.NullExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pure_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pure_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pure_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_adele' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.act_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.fraction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.summand_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescopeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescopeClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_hom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_ext_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.zero_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.vanish_source_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.vanish_target_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.projectExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.leftConnectExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_rational_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.torsion_tensor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_rational_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_torsion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.next_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.no_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.OneCochains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.cocycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.RoosH1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.class_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.roos_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.Stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.initial_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.uncountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.countable_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.bounded_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.select_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.selectStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.select_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.select_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.stageWF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.finite_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.disagree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.disagree_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.no_uniformization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.lift_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.splitting_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diagram_injectives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diagram_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diagram_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.integers_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.Diagrams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.Integers' does not depend on any axioms
+'CondensedDeepExt.OrdinalTower.finiteSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.surjective_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.twist_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.twist_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.constantZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.exact_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.derived_limit_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.surjective_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.price_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rate_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratios_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.deficit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.mass_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.Tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.curve_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.Offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.Tested.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.select_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.packed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.Table' does not depend on any axioms
+'CondensedDeepExt.Mixture.walsh' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.countAll' does not depend on any axioms
+'CondensedDeepExt.Mixture.total' does not depend on any axioms
+'CondensedDeepExt.Mixture.all_spec' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Mixture.total_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.weighted' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.cheap' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.embed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.paley' does not depend on any axioms
+'CondensedDeepExt.Mixture.paleyLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.paleyRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.paleyCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.paley_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.signFour' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFourLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFourRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFourCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFour_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.signOne' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOneLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOneRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOneCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOne_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.signZero' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZeroLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZeroRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZeroCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.walshEightLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshEightRight' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.walshEightCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshEight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.walshSixteenLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshSixteenRight' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.walshSixteenCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshSixteen_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.six_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scale_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rescaled_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scaled_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.buy_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.width_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.width_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.buy_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.curve_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.stock_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.next_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.D₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.reflectIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.baseIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.powerIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.powerAdjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adjust_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.degreeIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.degree_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.off_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.scalarIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.cancelUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.killThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.killSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adicSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.prodSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.solenoidSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.distinctPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.integerCofan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.integerColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.sum_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.triangular_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_isIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rational_tensor_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.local_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.invertPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rationalInvert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adicRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.disjoint_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.localDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rightDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.additive_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.additive_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.presented_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.scalar_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.scalarCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.killsTorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.absorbsH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adele_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rationalCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adeleSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.quotientAsCokernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adeleQuotientSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.ReadsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.reads_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.columns_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.packed_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.power_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.assemble_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.sequence_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.stack_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.seq_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adele_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.field_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adeleQuotientEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.asHeart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.asShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.Hp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.Kp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.RatObj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.global_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.local_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.cross_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.entries_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.carry_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.tower_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.radix_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.covanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.factorial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adic_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS #print axioms 804 allowed: propext Classical.choice Quot.sound
+$ timeout 480 leanchecker -v CondensedDeepExt
+replaying CondensedDeepExt
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Barrier
+replaying CondensedDeepExt.C3Barrier
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Change
+replaying CondensedDeepExt.C3Change
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Dual
+replaying CondensedDeepExt.C3Dual
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Fixed
+replaying CondensedDeepExt.C3Fixed
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Flag
+replaying CondensedDeepExt.C3Flag
+$ timeout 480 leanchecker -v CondensedDeepExt.C3FlagCost
+replaying CondensedDeepExt.C3FlagCost
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Layer
+replaying CondensedDeepExt.C3Layer
+$ timeout 480 leanchecker -v CondensedDeepExt.C3LayerBudget
+replaying CondensedDeepExt.C3LayerBudget
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Mobius
+replaying CondensedDeepExt.C3Mobius
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Normalize
+replaying CondensedDeepExt.C3Normalize
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Obstruction
+replaying CondensedDeepExt.C3Obstruction
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Pairs
+replaying CondensedDeepExt.C3Pairs
+$ timeout 480 leanchecker -v CondensedDeepExt.C3RankLaw
+replaying CondensedDeepExt.C3RankLaw
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Sample
+replaying CondensedDeepExt.C3Sample
+$ timeout 480 leanchecker -v CondensedDeepExt.C3TailBound
+replaying CondensedDeepExt.C3TailBound
+$ timeout 480 leanchecker -v CondensedDeepExt.C3TailDyadic
+replaying CondensedDeepExt.C3TailDyadic
+$ timeout 480 leanchecker -v CondensedDeepExt.C3TailResult
+replaying CondensedDeepExt.C3TailResult
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Uniform
+replaying CondensedDeepExt.C3Uniform
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Witness
+replaying CondensedDeepExt.C3Witness
+$ timeout 480 leanchecker -v CondensedDeepExt.C3WitnessBound
+replaying CondensedDeepExt.C3WitnessBound
+$ timeout 480 leanchecker -v CondensedDeepExt.Carry
+replaying CondensedDeepExt.Carry
+$ timeout 480 leanchecker -v CondensedDeepExt.CarryDifference
+replaying CondensedDeepExt.CarryDifference
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtAdele
+replaying CondensedDeepExt.CrtAdele
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtAdeleColimit
+replaying CondensedDeepExt.CrtAdeleColimit
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtAdeleExt
+replaying CondensedDeepExt.CrtAdeleExt
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtDiagonal
+replaying CondensedDeepExt.CrtDiagonal
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtFinite
+replaying CondensedDeepExt.CrtFinite
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtIsomorphism
+replaying CondensedDeepExt.CrtIsomorphism
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtLocal
+replaying CondensedDeepExt.CrtLocal
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtLocalColimit
+replaying CondensedDeepExt.CrtLocalColimit
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtLocalEquiv
+replaying CondensedDeepExt.CrtLocalEquiv
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtPrime
+replaying CondensedDeepExt.CrtPrime
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtResidues
+replaying CondensedDeepExt.CrtResidues
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtTensor
+replaying CondensedDeepExt.CrtTensor
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtTowers
+replaying CondensedDeepExt.CrtTowers
+$ timeout 480 leanchecker -v CondensedDeepExt.HomAdele
+replaying CondensedDeepExt.HomAdele
+$ timeout 480 leanchecker -v CondensedDeepExt.HomComparison
+replaying CondensedDeepExt.HomComparison
+$ timeout 480 leanchecker -v CondensedDeepExt.HomCompleteTarget
+replaying CondensedDeepExt.HomCompleteTarget
+$ timeout 480 leanchecker -v CondensedDeepExt.HomComplex
+replaying CondensedDeepExt.HomComplex
+$ timeout 480 leanchecker -v CondensedDeepExt.HomConcentration
+replaying CondensedDeepExt.HomConcentration
+$ timeout 480 leanchecker -v CondensedDeepExt.HomDerived
+replaying CondensedDeepExt.HomDerived
+$ timeout 480 leanchecker -v CondensedDeepExt.HomDiscrete
+replaying CondensedDeepExt.HomDiscrete
+$ timeout 480 leanchecker -v CondensedDeepExt.HomInteger
+replaying CondensedDeepExt.HomInteger
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocal
+replaying CondensedDeepExt.HomLocal
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocalInteger
+replaying CondensedDeepExt.HomLocalInteger
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocalScalar
+replaying CondensedDeepExt.HomLocalScalar
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocalTarget
+replaying CondensedDeepExt.HomLocalTarget
+$ timeout 480 leanchecker -v CondensedDeepExt.HomOrthogonal
+replaying CondensedDeepExt.HomOrthogonal
+$ timeout 480 leanchecker -v CondensedDeepExt.HomPrimary
+replaying CondensedDeepExt.HomPrimary
+$ timeout 480 leanchecker -v CondensedDeepExt.HomPrimaryExt
+replaying CondensedDeepExt.HomPrimaryExt
+$ timeout 480 leanchecker -v CondensedDeepExt.HomQuotient
+replaying CondensedDeepExt.HomQuotient
+$ timeout 480 leanchecker -v CondensedDeepExt.HomRationalTarget
+replaying CondensedDeepExt.HomRationalTarget
+$ timeout 480 leanchecker -v CondensedDeepExt.HomScale
+replaying CondensedDeepExt.HomScale
+$ timeout 480 leanchecker -v CondensedDeepExt.HomTable
+replaying CondensedDeepExt.HomTable
+$ timeout 480 leanchecker -v CondensedDeepExt.HomTelescope
+replaying CondensedDeepExt.HomTelescope
+$ timeout 480 leanchecker -v CondensedDeepExt.HomTorsion
+replaying CondensedDeepExt.HomTorsion
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalCocycle
+replaying CondensedDeepExt.OrdinalCocycle
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalCoherence
+replaying CondensedDeepExt.OrdinalCoherence
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalCriterion
+replaying CondensedDeepExt.OrdinalCriterion
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalDiagrams
+replaying CondensedDeepExt.OrdinalDiagrams
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalLimit
+replaying CondensedDeepExt.OrdinalLimit
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceBalance
+replaying CondensedDeepExt.PriceBalance
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceBands
+replaying CondensedDeepExt.PriceBands
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceBound
+replaying CondensedDeepExt.PriceBound
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceCut
+replaying CondensedDeepExt.PriceCut
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixture
+replaying CondensedDeepExt.PriceMixture
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixturePaley
+replaying CondensedDeepExt.PriceMixturePaley
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureSignFour
+replaying CondensedDeepExt.PriceMixtureSignFour
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureSignOne
+replaying CondensedDeepExt.PriceMixtureSignOne
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureSignZero
+replaying CondensedDeepExt.PriceMixtureSignZero
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureWalshEight
+replaying CondensedDeepExt.PriceMixtureWalshEight
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureWalshSixteen
+replaying CondensedDeepExt.PriceMixtureWalshSixteen
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtures
+replaying CondensedDeepExt.PriceMixtures
+$ timeout 480 leanchecker -v CondensedDeepExt.PricePacking
+replaying CondensedDeepExt.PricePacking
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceRows
+replaying CondensedDeepExt.PriceRows
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceStep
+replaying CondensedDeepExt.PriceStep
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorAction
+replaying CondensedDeepExt.TensorAction
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorIntegral
+replaying CondensedDeepExt.TensorIntegral
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorInversion
+replaying CondensedDeepExt.TensorInversion
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorLocal
+replaying CondensedDeepExt.TensorLocal
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorProjection
+replaying CondensedDeepExt.TensorProjection
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorRational
+replaying CondensedDeepExt.TensorRational
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorRows
+replaying CondensedDeepExt.TensorRows
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorSequence
+replaying CondensedDeepExt.TensorSequence
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorTable
+replaying CondensedDeepExt.TensorTable
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorTest
+replaying CondensedDeepExt.TensorTest
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorVanish
+replaying CondensedDeepExt.TensorVanish
+PASS leanchecker -v 88 of 88
+modules 88 lines 8015 longest 206 forbidden 0
+named declarations 805 {'theorem': 161, 'def': 244, 'lemma': 348, 'instance': 3, 'abbrev': 48, 'structure': 1}
+'CondensedDeepExt.C3Mean.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.signed_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.no_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.phi_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.one_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Change.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.eval_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.layer_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.from_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.Transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.weighted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.combine_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Flag.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Layer.power_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Layer.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Layer.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.Budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Fixed.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.μ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.coeff_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.mu_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.coeff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.block_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.exponent' does not depend on any axioms
+'CondensedDeepExt.C3Mobius.exp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.exp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mobius.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.b' does not depend on any axioms
+'CondensedDeepExt.C3Normalize.b_succ' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.b_add' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.low_index' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.high_index' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.C3Normalize.d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Normalize.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.Bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.Witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.degree_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Obstruction.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.homFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.range_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.reduce_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.reduce_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.prob_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.frame_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.injection_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.rank_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3RankLaw.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.lawPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.Samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.product_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.depth' does not depend on any axioms
+'CondensedDeepExt.C3Tail.depth_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.digits_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.depth_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.reserve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.identity_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.cubic_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.mask_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.correction_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.log_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.fixed_polylog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.fixed_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Tail.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Mean.avg_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.geometric_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rankPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rank_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rank_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.rank_annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.mixture_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3Witness.z_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.saving_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.z_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.leading_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.C3WitnessBound.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.interval_factorial' depends on axioms: [propext]
+'CondensedDeepExt.Carry.interval_fixed' depends on axioms: [propext]
+'CondensedDeepExt.Carry.factorial_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.factorial_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.adic_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.cross_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.cross_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.interval' does not depend on any axioms
+'CondensedDeepExt.Carry.update' does not depend on any axioms
+'CondensedDeepExt.Carry.iterate_gap' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Carry.finite_difference' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Carry.reduce_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.reduce_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.reduce_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Carry.section_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.modInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.modInteger_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.modInteger_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.summand_zero_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.ratModSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.ratMod_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleUnit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_base_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.FiniteAdeles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleFromH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleFromQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleToS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleToD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_qs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_qd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleSequenceQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleSequenceH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_exact_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_exact_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scalar_iso_of_rational_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scalar_sequence_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleDivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_stage_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleStage_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.diagonal_and_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_colimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.splitRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extFromS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extToQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extFromS_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extToQ_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extAdeles_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointFromQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointToS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointFromQ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointToS_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointAdeles_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adelePointSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleExtSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.start_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.diagonal_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.diagonal_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.productDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.quotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.crt_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.crt_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.Pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeOfFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.gluedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glued_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.glued_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.global_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.prime_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.componentHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.component_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeProjection_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.project_π' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.project_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.projectSections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assembleSections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assemble_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.assemble_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.profiniteIso_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locReduce_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.locInteger_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localUnit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_base_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.LocalField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localFromH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localFromL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localToS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localToD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localSequenceL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localSequenceH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_exact_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_exact_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_circle_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.loc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.Covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descend_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descendHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.descend_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.coveredColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.kill_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.local_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localLeg_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localLeg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localCocone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.prime_leg_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localColimitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localColimitIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.factorial_leg_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localFactorialIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localFactorialIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localFactorialIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.power_bijective' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.scaledRelation' depends on axioms: [propext]
+'CondensedDeepExt.scaled_symm' depends on axioms: [propext]
+'CondensedDeepExt.scaled_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scaled_add' depends on axioms: [propext]
+'CondensedDeepExt.scaled_unique' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.invertPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.invertPrime_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.coprime_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_coprime_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_coprime_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_scalar_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.red' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Crt.red_comp' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Crt.red_self' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Crt.place_chain' depends on axioms: [propext]
+'CondensedDeepExt.Crt.place_mono' depends on axioms: [propext]
+'CondensedDeepExt.Crt.red_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.red_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.section_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.factorial_multiple' depends on axioms: [propext]
+'CondensedDeepExt.Crt.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.global_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.global_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.primeBase' depends on axioms: [propext]
+'CondensedDeepExt.Crt.prime_lower' depends on axioms: [propext]
+'CondensedDeepExt.Crt.power_at' depends on axioms: [propext]
+'CondensedDeepExt.Crt.localDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.localDigit_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Crt.local_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.local_fraction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.locSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_begin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.loc_tensor_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorialDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorial_cocone_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorialCocone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorialColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalColimitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleColimitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalColimitIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleColimitIso_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scalable_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.torsion_rational_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adeleRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_adele_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteAdeleGraded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteQuotientGraded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_completion_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_integer_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_integer_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extTargetIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.extSourceIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.restrictExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.connectExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.unitDiscrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.unitPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profiniteSelfExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientSelfExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.solveTo' depends on axioms: [propext]
+'CondensedDeepExt.solve_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.positive_cutoff' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.finite_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.residueAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.residue_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.residue_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_completion_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_completion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.transportHom' depends on axioms: [Quot.sound]
+'CondensedDeepExt.homologyShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.exists_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.replacement_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.replacementIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.AbDerived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derivedHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derivedHomDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derivedHomExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.negative_disappears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.derived_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.NullExt.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.SingleHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.PureExt.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.PureExt.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_derived_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_derived_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_derived_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_derived_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discreteFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_colimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discrete_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointSections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.basisArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.moduleSumHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.moduleSumHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adjointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.sumHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.sumHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_sum_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.discreteArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.disc_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toQuotientPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_point_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_point_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.sameCokernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_integer_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pointDiscrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integerExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_hom_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_integer_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_integer_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localExtInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localPointInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ext_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_point_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_ext_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_point_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localExtLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.point_scalar_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.ext_scalar_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_hom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_ext_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.hom_scale_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adicLocalInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_local_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_local_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adicLocalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_primary_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_local_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.localRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_cross_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_tensor_annihilated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.finite_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.orthogonal_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.height_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rows_tower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rows_tower_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.lift_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_completion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_completion_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.radix_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toPrimary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toPrimary_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toPrimary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primarySequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.shifted_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.shifted_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_delta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_delta_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primaryClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primary_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.packed_radix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.toAdicPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_point_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adic_point_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.primaryInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalRingOfAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientEndRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_stage_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_stage_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_colimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.scaled_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.factorial_ne' depends on axioms: [propext]
+'CondensedDeepExt.rationalEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.local_scalable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.PureExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.NullExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pure_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pure_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.pure_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.integer_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_adele' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.adele_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.act_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.fraction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rationalSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.summand_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescopeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescopeClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.telescope_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_hom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.rational_ext_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.zero_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.vanish_source_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.vanish_target_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.projectExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.leftConnectExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_rational_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.torsion_tensor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.profinite_rational_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotient_torsion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.quotientRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.res_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diff_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.next_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.no_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.OneCochains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.cocycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.RoosH1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.class_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.roos_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.Stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.initial_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.uncountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.countable_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.bounded_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.select_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.selectStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.select_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.select_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.stageWF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.finite_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.disagree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.disagree_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.no_uniformization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.lift_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.splitting_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diagram_injectives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diagram_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.diagram_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.integers_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.Diagrams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.Integers' does not depend on any axioms
+'CondensedDeepExt.OrdinalTower.finiteSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.surjective_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.twist_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.twist_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.constantZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.exact_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.derived_limit_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.OrdinalTower.surjective_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.price_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rate_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratios_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.deficit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.mass_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.Tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.fees4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.check4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.curve_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.Offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.Tested.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.select_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.ratio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.packed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.Table' does not depend on any axioms
+'CondensedDeepExt.Mixture.walsh' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.countAll' does not depend on any axioms
+'CondensedDeepExt.Mixture.total' does not depend on any axioms
+'CondensedDeepExt.Mixture.all_spec' depends on axioms: [propext, Quot.sound]
+'CondensedDeepExt.Mixture.total_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.weighted' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.cheap' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.embed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.paley' does not depend on any axioms
+'CondensedDeepExt.Mixture.paleyLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.paleyRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.paleyCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.paley_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.signFour' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFourLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFourRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFourCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.signFour_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.signOne' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOneLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOneRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOneCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.signOne_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.signZero' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZeroLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZeroRight' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZeroCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.signZero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.walshEightLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshEightRight' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.walshEightCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshEight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.walshSixteenLeft' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshSixteenRight' depends on axioms: [propext]
+'CondensedDeepExt.Mixture.walshSixteenCap' does not depend on any axioms
+'CondensedDeepExt.Mixture.walshSixteen_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Mixture.six_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scale_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.rescaled_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.scaled_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.buy_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.width_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.width_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.buy_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.curve_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.stock_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Price.next_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.D₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.reflectIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.baseIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.powerIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.powerAdjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adjust_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.degreeIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.degree_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.off_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.scalarIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.cancelUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.killThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.killSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adicSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.prodSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.solenoidSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.distinctPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.integerCofan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.integerColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.sum_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.triangular_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_isIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.telescope_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rational_tensor_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.local_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.invertPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rationalInvert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adicRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.disjoint_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.localDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rightDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.additive_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.additive_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.presented_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.scalar_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.scalarCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.killsTorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.absorbsH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adele_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.rationalCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adeleSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.quotientAsCokernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adeleQuotientSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.ReadsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.reads_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.columns_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.packed_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.power_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.assemble_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.sequence_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.stack_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.seq_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adele_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.field_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adeleQuotientEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.asHeart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.asShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.Hp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.Kp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.RatObj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.global_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.local_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.cross_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.entries_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.carry_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.tower_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.radix_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.covanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.factorial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedDeepExt.Solid.adic_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS #print axioms 805 allowed: propext Classical.choice Quot.sound
+$ timeout 480 leanchecker -v CondensedDeepExt
+replaying CondensedDeepExt
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Barrier
+replaying CondensedDeepExt.C3Barrier
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Change
+replaying CondensedDeepExt.C3Change
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Dual
+replaying CondensedDeepExt.C3Dual
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Fixed
+replaying CondensedDeepExt.C3Fixed
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Flag
+replaying CondensedDeepExt.C3Flag
+$ timeout 480 leanchecker -v CondensedDeepExt.C3FlagCost
+replaying CondensedDeepExt.C3FlagCost
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Layer
+replaying CondensedDeepExt.C3Layer
+$ timeout 480 leanchecker -v CondensedDeepExt.C3LayerBudget
+replaying CondensedDeepExt.C3LayerBudget
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Mobius
+replaying CondensedDeepExt.C3Mobius
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Normalize
+replaying CondensedDeepExt.C3Normalize
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Obstruction
+replaying CondensedDeepExt.C3Obstruction
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Pairs
+replaying CondensedDeepExt.C3Pairs
+$ timeout 480 leanchecker -v CondensedDeepExt.C3RankLaw
+replaying CondensedDeepExt.C3RankLaw
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Sample
+replaying CondensedDeepExt.C3Sample
+$ timeout 480 leanchecker -v CondensedDeepExt.C3TailBound
+replaying CondensedDeepExt.C3TailBound
+$ timeout 480 leanchecker -v CondensedDeepExt.C3TailDyadic
+replaying CondensedDeepExt.C3TailDyadic
+$ timeout 480 leanchecker -v CondensedDeepExt.C3TailResult
+replaying CondensedDeepExt.C3TailResult
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Uniform
+replaying CondensedDeepExt.C3Uniform
+$ timeout 480 leanchecker -v CondensedDeepExt.C3Witness
+replaying CondensedDeepExt.C3Witness
+$ timeout 480 leanchecker -v CondensedDeepExt.C3WitnessBound
+replaying CondensedDeepExt.C3WitnessBound
+$ timeout 480 leanchecker -v CondensedDeepExt.Carry
+replaying CondensedDeepExt.Carry
+$ timeout 480 leanchecker -v CondensedDeepExt.CarryDifference
+replaying CondensedDeepExt.CarryDifference
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtAdele
+replaying CondensedDeepExt.CrtAdele
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtAdeleColimit
+replaying CondensedDeepExt.CrtAdeleColimit
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtAdeleExt
+replaying CondensedDeepExt.CrtAdeleExt
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtDiagonal
+replaying CondensedDeepExt.CrtDiagonal
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtFinite
+replaying CondensedDeepExt.CrtFinite
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtIsomorphism
+replaying CondensedDeepExt.CrtIsomorphism
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtLocal
+replaying CondensedDeepExt.CrtLocal
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtLocalColimit
+replaying CondensedDeepExt.CrtLocalColimit
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtLocalEquiv
+replaying CondensedDeepExt.CrtLocalEquiv
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtPrime
+replaying CondensedDeepExt.CrtPrime
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtResidues
+replaying CondensedDeepExt.CrtResidues
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtTensor
+replaying CondensedDeepExt.CrtTensor
+$ timeout 480 leanchecker -v CondensedDeepExt.CrtTowers
+replaying CondensedDeepExt.CrtTowers
+$ timeout 480 leanchecker -v CondensedDeepExt.HomAdele
+replaying CondensedDeepExt.HomAdele
+$ timeout 480 leanchecker -v CondensedDeepExt.HomComparison
+replaying CondensedDeepExt.HomComparison
+$ timeout 480 leanchecker -v CondensedDeepExt.HomCompleteTarget
+replaying CondensedDeepExt.HomCompleteTarget
+$ timeout 480 leanchecker -v CondensedDeepExt.HomComplex
+replaying CondensedDeepExt.HomComplex
+$ timeout 480 leanchecker -v CondensedDeepExt.HomConcentration
+replaying CondensedDeepExt.HomConcentration
+$ timeout 480 leanchecker -v CondensedDeepExt.HomDerived
+replaying CondensedDeepExt.HomDerived
+$ timeout 480 leanchecker -v CondensedDeepExt.HomDiscrete
+replaying CondensedDeepExt.HomDiscrete
+$ timeout 480 leanchecker -v CondensedDeepExt.HomInteger
+replaying CondensedDeepExt.HomInteger
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocal
+replaying CondensedDeepExt.HomLocal
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocalInteger
+replaying CondensedDeepExt.HomLocalInteger
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocalScalar
+replaying CondensedDeepExt.HomLocalScalar
+$ timeout 480 leanchecker -v CondensedDeepExt.HomLocalTarget
+replaying CondensedDeepExt.HomLocalTarget
+$ timeout 480 leanchecker -v CondensedDeepExt.HomOrthogonal
+replaying CondensedDeepExt.HomOrthogonal
+$ timeout 480 leanchecker -v CondensedDeepExt.HomPrimary
+replaying CondensedDeepExt.HomPrimary
+$ timeout 480 leanchecker -v CondensedDeepExt.HomPrimaryExt
+replaying CondensedDeepExt.HomPrimaryExt
+$ timeout 480 leanchecker -v CondensedDeepExt.HomQuotient
+replaying CondensedDeepExt.HomQuotient
+$ timeout 480 leanchecker -v CondensedDeepExt.HomRationalTarget
+replaying CondensedDeepExt.HomRationalTarget
+$ timeout 480 leanchecker -v CondensedDeepExt.HomScale
+replaying CondensedDeepExt.HomScale
+$ timeout 480 leanchecker -v CondensedDeepExt.HomTable
+replaying CondensedDeepExt.HomTable
+$ timeout 480 leanchecker -v CondensedDeepExt.HomTelescope
+replaying CondensedDeepExt.HomTelescope
+$ timeout 480 leanchecker -v CondensedDeepExt.HomTorsion
+replaying CondensedDeepExt.HomTorsion
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalCocycle
+replaying CondensedDeepExt.OrdinalCocycle
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalCoherence
+replaying CondensedDeepExt.OrdinalCoherence
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalCriterion
+replaying CondensedDeepExt.OrdinalCriterion
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalDiagrams
+replaying CondensedDeepExt.OrdinalDiagrams
+$ timeout 480 leanchecker -v CondensedDeepExt.OrdinalLimit
+replaying CondensedDeepExt.OrdinalLimit
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceBalance
+replaying CondensedDeepExt.PriceBalance
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceBands
+replaying CondensedDeepExt.PriceBands
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceBound
+replaying CondensedDeepExt.PriceBound
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceCut
+replaying CondensedDeepExt.PriceCut
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixture
+replaying CondensedDeepExt.PriceMixture
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixturePaley
+replaying CondensedDeepExt.PriceMixturePaley
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureSignFour
+replaying CondensedDeepExt.PriceMixtureSignFour
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureSignOne
+replaying CondensedDeepExt.PriceMixtureSignOne
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureSignZero
+replaying CondensedDeepExt.PriceMixtureSignZero
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureWalshEight
+replaying CondensedDeepExt.PriceMixtureWalshEight
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtureWalshSixteen
+replaying CondensedDeepExt.PriceMixtureWalshSixteen
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceMixtures
+replaying CondensedDeepExt.PriceMixtures
+$ timeout 480 leanchecker -v CondensedDeepExt.PricePacking
+replaying CondensedDeepExt.PricePacking
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceRows
+replaying CondensedDeepExt.PriceRows
+$ timeout 480 leanchecker -v CondensedDeepExt.PriceStep
+replaying CondensedDeepExt.PriceStep
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorAction
+replaying CondensedDeepExt.TensorAction
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorIntegral
+replaying CondensedDeepExt.TensorIntegral
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorInversion
+replaying CondensedDeepExt.TensorInversion
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorLocal
+replaying CondensedDeepExt.TensorLocal
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorProjection
+replaying CondensedDeepExt.TensorProjection
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorRational
+replaying CondensedDeepExt.TensorRational
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorRows
+replaying CondensedDeepExt.TensorRows
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorSequence
+replaying CondensedDeepExt.TensorSequence
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorTable
+replaying CondensedDeepExt.TensorTable
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorTest
+replaying CondensedDeepExt.TensorTest
+$ timeout 480 leanchecker -v CondensedDeepExt.TensorVanish
+replaying CondensedDeepExt.TensorVanish
+PASS leanchecker -v 88 of 88
