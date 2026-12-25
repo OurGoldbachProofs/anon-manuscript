@@ -1,6 +1,6 @@
 name = "beal_darmon_witt2_closures"
 version = "0.2.0"
-defaultTargets = ["BealWave14A", "BealWave14B", "Harvested", "GfeReciprocity", "PowerReciprocity"]
+defaultTargets = ["BealWave14A", "BealWave14B", "Harvested", "GfeReciprocity", "PowerReciprocity", "PowerReciprocityV2"]
 allowNonModules = true
 
 [[require]]
@@ -68,5 +68,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "PowerReciprocity"
 srcDir = "lean/PowerReciprocity"
 roots = ["DescentCore", "QuarticDescent", "CubicFamily", "EisensteinDescent", "EisensteinInt", "EisensteinSearch", "OddCircuit", "OddConvolution", "OddEleven", "OddElevenFinal", "OddElevenFirst", "OddElevenNext", "OddHilbert", "OddLogs", "OddTapes", "OddWild", "PowerSeed", "SpectralInputs"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PowerReciprocityV2"
+srcDir = "lean"
+globs = ["PowerReciprocityV2.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

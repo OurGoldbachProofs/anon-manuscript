@@ -1,0 +1,843 @@
+Start 2026-12-26T07:33:37+08:00 | LEAN_NUM_THREADS=8
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+bubblewrap 0.6.1
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+AlgebraicLifting.lean: OK
+AlgebraicLifting/CharTwo/AllGraphs.lean: OK
+AlgebraicLifting/CharTwo/Assembly.lean: OK
+AlgebraicLifting/CharTwo/Binary.lean: OK
+AlgebraicLifting/CharTwo/BorderedRank.lean: OK
+AlgebraicLifting/CharTwo/Budget.lean: OK
+AlgebraicLifting/CharTwo/ChartJacobian.lean: OK
+AlgebraicLifting/CharTwo/Closed.lean: OK
+AlgebraicLifting/CharTwo/Compression.lean: OK
+AlgebraicLifting/CharTwo/Costs.lean: OK
+AlgebraicLifting/CharTwo/Count.lean: OK
+AlgebraicLifting/CharTwo/Cover.lean: OK
+AlgebraicLifting/CharTwo/CramerChart.lean: OK
+AlgebraicLifting/CharTwo/Diagonal.lean: OK
+AlgebraicLifting/CharTwo/EvenQDeterminant.lean: OK
+AlgebraicLifting/CharTwo/EvenQIdentity.lean: OK
+AlgebraicLifting/CharTwo/EvenQMaximum.lean: OK
+AlgebraicLifting/CharTwo/EvenQTransfer.lean: OK
+AlgebraicLifting/CharTwo/Fibers.lean: OK
+AlgebraicLifting/CharTwo/FourierBlock.lean: OK
+AlgebraicLifting/CharTwo/FourierProof.lean: OK
+AlgebraicLifting/CharTwo/FourierTrace.lean: OK
+AlgebraicLifting/CharTwo/FrequencyChart.lean: OK
+AlgebraicLifting/CharTwo/Generic.lean: OK
+AlgebraicLifting/CharTwo/Graph.lean: OK
+AlgebraicLifting/CharTwo/GraphAlgebra.lean: OK
+AlgebraicLifting/CharTwo/GraphCopy.lean: OK
+AlgebraicLifting/CharTwo/GraphLift.lean: OK
+AlgebraicLifting/CharTwo/GraphReduce.lean: OK
+AlgebraicLifting/CharTwo/GraphSchur.lean: OK
+AlgebraicLifting/CharTwo/Isotropic.lean: OK
+AlgebraicLifting/CharTwo/Local.lean: OK
+AlgebraicLifting/CharTwo/Net.lean: OK
+AlgebraicLifting/CharTwo/Peel.lean: OK
+AlgebraicLifting/CharTwo/Phase.lean: OK
+AlgebraicLifting/CharTwo/Pivot.lean: OK
+AlgebraicLifting/CharTwo/PointCount.lean: OK
+AlgebraicLifting/CharTwo/PointCountProof.lean: OK
+AlgebraicLifting/CharTwo/Principal.lean: OK
+AlgebraicLifting/CharTwo/Rigidity.lean: OK
+AlgebraicLifting/CharTwo/RowChoice.lean: OK
+AlgebraicLifting/CharTwo/Schur.lean: OK
+AlgebraicLifting/CharTwo/Selection.lean: OK
+AlgebraicLifting/CharTwo/Shifts.lean: OK
+AlgebraicLifting/CharTwo/Sieve.lean: OK
+AlgebraicLifting/CharTwo/Support.lean: OK
+AlgebraicLifting/Core/Block.lean: OK
+AlgebraicLifting/Core/CoordinateField.lean: OK
+AlgebraicLifting/Core/CosetBounds.lean: OK
+AlgebraicLifting/Core/CosetSpectrum.lean: OK
+AlgebraicLifting/Core/EqualityBound.lean: OK
+AlgebraicLifting/Core/EqualityExistence.lean: OK
+AlgebraicLifting/Core/EqualityFamily.lean: OK
+AlgebraicLifting/Core/EqualityFrobenius.lean: OK
+AlgebraicLifting/Core/EqualityInterpolation.lean: OK
+AlgebraicLifting/Core/EqualityTower.lean: OK
+AlgebraicLifting/Core/Exact.lean: OK
+AlgebraicLifting/Core/F64Area.lean: OK
+AlgebraicLifting/Core/F64Coefficients.lean: OK
+AlgebraicLifting/Core/F64Field.lean: OK
+AlgebraicLifting/Core/F64Fourier.lean: OK
+AlgebraicLifting/Core/F64Hull.lean: OK
+AlgebraicLifting/Core/F64Polynomial.lean: OK
+AlgebraicLifting/Core/F64Quotient.lean: OK
+AlgebraicLifting/Core/F64Rigidity.lean: OK
+AlgebraicLifting/Core/F64Spectrum.lean: OK
+AlgebraicLifting/Core/F64System.lean: OK
+AlgebraicLifting/Core/F64Table.lean: OK
+AlgebraicLifting/Core/F64Torus.lean: OK
+AlgebraicLifting/Core/Frobenius.lean: OK
+AlgebraicLifting/Core/GenericSlice.lean: OK
+AlgebraicLifting/Core/GenericSystem.lean: OK
+AlgebraicLifting/Core/GridDegree.lean: OK
+AlgebraicLifting/Core/Height.lean: OK
+AlgebraicLifting/Core/HenselLift.lean: OK
+AlgebraicLifting/Core/IsolatedBound.lean: OK
+AlgebraicLifting/Core/Isolation.lean: OK
+AlgebraicLifting/Core/JetIndependence.lean: OK
+AlgebraicLifting/Core/LatticeSimplex.lean: OK
+AlgebraicLifting/Core/MonomialBound.lean: OK
+AlgebraicLifting/Core/ParameterGrowth.lean: OK
+AlgebraicLifting/Core/PencilLift.lean: OK
+AlgebraicLifting/Core/Selection.lean: OK
+AlgebraicLifting/Core/SmoothFiberBound.lean: OK
+AlgebraicLifting/Core/SpectralCover.lean: OK
+AlgebraicLifting/Core/Torus.lean: OK
+AlgebraicLifting/Core/Transfer.lean: OK
+AlgebraicLifting/Core/UnroundedWeighted.lean: OK
+AlgebraicLifting/Core/WeightedGrowth.lean: OK
+AlgebraicLifting/Intersection/BernsteinEquality.lean: OK
+AlgebraicLifting/Intersection/BinaryPencil.lean: OK
+AlgebraicLifting/Intersection/DegenerateArea.lean: OK
+AlgebraicLifting/Intersection/EdgeArea.lean: OK
+AlgebraicLifting/Intersection/EdgeBonnesen.lean: OK
+AlgebraicLifting/Intersection/EdgeChords.lean: OK
+AlgebraicLifting/Intersection/EdgeComplete.lean: OK
+AlgebraicLifting/Intersection/EdgeCriterion.lean: OK
+AlgebraicLifting/Intersection/EdgeExamples.lean: OK
+AlgebraicLifting/Intersection/EdgeFormula.lean: OK
+AlgebraicLifting/Intersection/EdgeGcd.lean: OK
+AlgebraicLifting/Intersection/EdgeGeometry.lean: OK
+AlgebraicLifting/Intersection/EdgeIntegral.lean: OK
+AlgebraicLifting/Intersection/EdgeLength.lean: OK
+AlgebraicLifting/Intersection/EdgeMinkowski.lean: OK
+AlgebraicLifting/Intersection/EdgeNormal.lean: OK
+AlgebraicLifting/Intersection/EdgeSections.lean: OK
+AlgebraicLifting/Intersection/EdgeSlopes.lean: OK
+AlgebraicLifting/Intersection/EdgeSupport.lean: OK
+AlgebraicLifting/Intersection/EdgeTransverse.lean: OK
+AlgebraicLifting/Intersection/EdgeVolume.lean: OK
+AlgebraicLifting/Intersection/EdgeWeights.lean: OK
+AlgebraicLifting/Intersection/FaceBasic.lean: OK
+AlgebraicLifting/Intersection/FaceCharacter.lean: OK
+AlgebraicLifting/Intersection/FaceDescent.lean: OK
+AlgebraicLifting/Intersection/FaceDoubleRoot.lean: OK
+AlgebraicLifting/Intersection/FaceEscape.lean: OK
+AlgebraicLifting/Intersection/FaceFinite.lean: OK
+AlgebraicLifting/Intersection/FaceInterval.lean: OK
+AlgebraicLifting/Intersection/FaceLeading.lean: OK
+AlgebraicLifting/Intersection/FaceLine.lean: OK
+AlgebraicLifting/Intersection/FaceLocal.lean: OK
+AlgebraicLifting/Intersection/FaceMin.lean: OK
+AlgebraicLifting/Intersection/FaceOrders.lean: OK
+AlgebraicLifting/Intersection/FaceParts.lean: OK
+AlgebraicLifting/Intersection/FacePivot.lean: OK
+AlgebraicLifting/Intersection/FaceResidue.lean: OK
+AlgebraicLifting/Intersection/FaceSigns.lean: OK
+AlgebraicLifting/Intersection/FaceSimple.lean: OK
+AlgebraicLifting/Intersection/FaceValuation.lean: OK
+AlgebraicLifting/Intersection/FaceValuationSigns.lean: OK
+AlgebraicLifting/Intersection/GradedAuxiliary.lean: OK
+AlgebraicLifting/Intersection/GradedBoundary.lean: OK
+AlgebraicLifting/Intersection/GradedCenter.lean: OK
+AlgebraicLifting/Intersection/GradedHigh.lean: OK
+AlgebraicLifting/Intersection/GradedPeel.lean: OK
+AlgebraicLifting/Intersection/GradedRelations.lean: OK
+AlgebraicLifting/Intersection/GradedRing.lean: OK
+AlgebraicLifting/Intersection/GradedSaturation.lean: OK
+AlgebraicLifting/Intersection/GradedSurjection.lean: OK
+AlgebraicLifting/Intersection/GradedTransport.lean: OK
+AlgebraicLifting/Intersection/LineDrop.lean: OK
+AlgebraicLifting/Intersection/LineDropCut.lean: OK
+AlgebraicLifting/Intersection/LineDropExample.lean: OK
+AlgebraicLifting/Intersection/LineDropFaces.lean: OK
+AlgebraicLifting/Intersection/LineDropLocal.lean: OK
+AlgebraicLifting/Intersection/LineDropSupport.lean: OK
+AlgebraicLifting/Intersection/LocalSlices.lean: OK
+AlgebraicLifting/Intersection/MultiplicityBKK.lean: OK
+AlgebraicLifting/Intersection/NewtonProduct.lean: OK
+AlgebraicLifting/Intersection/OddChart.lean: OK
+AlgebraicLifting/Intersection/PickArea.lean: OK
+AlgebraicLifting/Intersection/PickColumns.lean: OK
+AlgebraicLifting/Intersection/PickHull.lean: OK
+AlgebraicLifting/Intersection/PickInterior.lean: OK
+AlgebraicLifting/Intersection/PickPerimeter.lean: OK
+AlgebraicLifting/Intersection/PickSegment.lean: OK
+AlgebraicLifting/Intersection/PickSums.lean: OK
+AlgebraicLifting/Intersection/PickTheorem.lean: OK
+AlgebraicLifting/Intersection/PlanarApplications.lean: OK
+AlgebraicLifting/Intersection/PlanarDeterminant.lean: OK
+AlgebraicLifting/Intersection/QuotientStability.lean: OK
+AlgebraicLifting/Intersection/SeriesDifference.lean: OK
+AlgebraicLifting/Intersection/SeriesIndependence.lean: OK
+AlgebraicLifting/Intersection/SeriesRegular.lean: OK
+AlgebraicLifting/Intersection/SeriesRows.lean: OK
+AlgebraicLifting/Intersection/SeriesSpecialization.lean: OK
+AlgebraicLifting/Intersection/SpecializationRank.lean: OK
+AlgebraicLifting/Intersection/StrictDifference.lean: OK
+AlgebraicLifting/Intersection/StrictEvaluation.lean: OK
+AlgebraicLifting/Intersection/StrictPlanar.lean: OK
+AlgebraicLifting/Intersection/StrictRank.lean: OK
+AlgebraicLifting/Intersection/TorusSaturation.lean: OK
+AlgebraicLifting/MixedVolume/Annihilator.lean: OK
+AlgebraicLifting/MixedVolume/Basic.lean: OK
+AlgebraicLifting/MixedVolume/Bernstein.lean: OK
+AlgebraicLifting/MixedVolume/BlockBounds.lean: OK
+AlgebraicLifting/MixedVolume/BlockChain.lean: OK
+AlgebraicLifting/MixedVolume/BlockChart.lean: OK
+AlgebraicLifting/MixedVolume/BlockCoefficient.lean: OK
+AlgebraicLifting/MixedVolume/BlockDegrees.lean: OK
+AlgebraicLifting/MixedVolume/BlockExamples.lean: OK
+AlgebraicLifting/MixedVolume/BlockGeometry.lean: OK
+AlgebraicLifting/MixedVolume/BlockJacobian.lean: OK
+AlgebraicLifting/MixedVolume/BlockProjective.lean: OK
+AlgebraicLifting/MixedVolume/BlockSimplex.lean: OK
+AlgebraicLifting/MixedVolume/BlockSlice.lean: OK
+AlgebraicLifting/MixedVolume/BlockVolume.lean: OK
+AlgebraicLifting/MixedVolume/BoundaryCases.lean: OK
+AlgebraicLifting/MixedVolume/CramerCharts.lean: OK
+AlgebraicLifting/MixedVolume/GenericRow.lean: OK
+AlgebraicLifting/MixedVolume/Hilbert.lean: OK
+AlgebraicLifting/MixedVolume/Independent.lean: OK
+AlgebraicLifting/MixedVolume/Kronecker.lean: OK
+AlgebraicLifting/MixedVolume/LiftEvaluation.lean: OK
+AlgebraicLifting/MixedVolume/LocalBezout.lean: OK
+AlgebraicLifting/MixedVolume/LocalIndependence.lean: OK
+AlgebraicLifting/MixedVolume/LocalInterpolation.lean: OK
+AlgebraicLifting/MixedVolume/LocalPoint.lean: OK
+AlgebraicLifting/MixedVolume/LocalSequence.lean: OK
+AlgebraicLifting/MixedVolume/LocalSharp.lean: OK
+AlgebraicLifting/MixedVolume/Minkowski.lean: OK
+AlgebraicLifting/MixedVolume/Perturbation.lean: OK
+AlgebraicLifting/MixedVolume/RowDimension.lean: OK
+AlgebraicLifting/MixedVolume/RowMaps.lean: OK
+AlgebraicLifting/MixedVolume/Slices.lean: OK
+AlgebraicLifting/MixedVolume/Specialization.lean: OK
+AlgebraicLifting/MixedVolume/VertexModule.lean: OK
+AlgebraicLifting/MixedVolume/VolumeCutBox.lean: OK
+AlgebraicLifting/MixedVolume/VolumeDifference.lean: OK
+AlgebraicLifting/MixedVolume/VolumeFinite.lean: OK
+AlgebraicLifting/MixedVolume/VolumeInteger.lean: OK
+AlgebraicLifting/MixedVolume/VolumeLimit.lean: OK
+AlgebraicLifting/MixedVolume/VolumePlanar.lean: OK
+AlgebraicLifting/MixedVolume/VolumePolarization.lean: OK
+AlgebraicLifting/MixedVolume/VolumeTorus.lean: OK
+AlgebraicLifting/MixedVolume/VolumeTorusExample.lean: OK
+AlgebraicLifting/MixedVolume/VolumeTorusLaurent.lean: OK
+AlgebraicLifting/MixedVolume/VolumeTorusRows.lean: OK
+AlgebraicLifting/MixedVolume/VolumeTorusShift.lean: OK
+AlgebraicLifting/MixedVolume/VolumeTorusSpectrum.lean: OK
+AlgebraicLifting/OddTensor/Asymptotic.lean: OK
+AlgebraicLifting/OddTensor/BaseChange.lean: OK
+AlgebraicLifting/OddTensor/Bridge.lean: OK
+AlgebraicLifting/OddTensor/ChartFree.lean: OK
+AlgebraicLifting/OddTensor/Count.lean: OK
+AlgebraicLifting/OddTensor/CounterexampleIntransitive.lean: OK
+AlgebraicLifting/OddTensor/CounterexampleOrbit.lean: OK
+AlgebraicLifting/OddTensor/Cramer.lean: OK
+AlgebraicLifting/OddTensor/Examples.lean: OK
+AlgebraicLifting/OddTensor/Fiber.lean: OK
+AlgebraicLifting/OddTensor/GroupAlgebra.lean: OK
+AlgebraicLifting/OddTensor/GroupAlgebraAction.lean: OK
+AlgebraicLifting/OddTensor/Hamming.lean: OK
+AlgebraicLifting/OddTensor/LiftBasics.lean: OK
+AlgebraicLifting/OddTensor/LiftClassification.lean: OK
+AlgebraicLifting/OddTensor/LiftCongruence.lean: OK
+AlgebraicLifting/OddTensor/LiftDirection.lean: OK
+AlgebraicLifting/OddTensor/LiftEven.lean: OK
+AlgebraicLifting/OddTensor/LiftExterior.lean: OK
+AlgebraicLifting/OddTensor/LiftForm.lean: OK
+AlgebraicLifting/OddTensor/LiftOdd.lean: OK
+AlgebraicLifting/OddTensor/LiftRational.lean: OK
+AlgebraicLifting/OddTensor/LiftRestriction.lean: OK
+AlgebraicLifting/OddTensor/LiftShear.lean: OK
+AlgebraicLifting/OddTensor/LiftTests.lean: OK
+AlgebraicLifting/OddTensor/LiftWitnesses.lean: OK
+AlgebraicLifting/OddTensor/LinearDensity.lean: OK
+AlgebraicLifting/OddTensor/MergedCharts.lean: OK
+AlgebraicLifting/OddTensor/Multinomial.lean: OK
+AlgebraicLifting/OddTensor/Orbit.lean: OK
+AlgebraicLifting/OddTensor/RankOne.lean: OK
+AlgebraicLifting/OddTensor/RankOneSupport.lean: OK
+AlgebraicLifting/OddTensor/ReducedColumns.lean: OK
+AlgebraicLifting/OddTensor/ReducedCount.lean: OK
+AlgebraicLifting/OddTensor/SylowCancellation.lean: OK
+AlgebraicLifting/OddTensor/SylowCriterion.lean: OK
+AlgebraicLifting/OddTensor/SylowDimension.lean: OK
+AlgebraicLifting/OddTensor/SylowRigidity.lean: OK
+AlgebraicLifting/OddTensor/TensorBounds.lean: OK
+AlgebraicLifting/OddTensor/Transitive.lean: OK
+export_audit.py: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+Forbidden tokens: 0 | modules: 260 | maximum lines: 291
+Clean project build 2026-12-26T07:33:37+08:00
+Building Core (2026-12-26T07:33:37+08:00)
+✔ [18248/18335] Built AlgebraicLifting.Core.F64Table (1.1s)
+✔ [18252/18335] Built AlgebraicLifting.Core.EqualityFrobenius (3.5s)
+✔ [18254/18335] Built AlgebraicLifting.Core.CoordinateField (3.8s)
+✔ [18256/18335] Built AlgebraicLifting.Core.MonomialBound (4.4s)
+✔ [18258/18335] Built AlgebraicLifting.Core.Height (4.9s)
+✔ [18260/18335] Built AlgebraicLifting.Core.HenselLift (5.2s)
+✔ [18262/18335] Built AlgebraicLifting.Core.F64Field (5.5s)
+✔ [18264/18335] Built AlgebraicLifting.Core.GenericSlice (5.7s)
+✔ [18266/18335] Built AlgebraicLifting.Core.EqualityFamily (4.1s)
+✔ [18268/18335] Built AlgebraicLifting.Core.SmoothFiberBound (3.6s)
+✔ [18270/18335] Built AlgebraicLifting.Core.PencilLift (3.0s)
+✔ [18272/18335] Built AlgebraicLifting.Core.F64System (4.2s)
+✔ [18274/18335] Built AlgebraicLifting.Core.Isolation (5.4s)
+✔ [18276/18335] Built AlgebraicLifting.Core.EqualityTower (3.8s)
+✔ [18278/18335] Built AlgebraicLifting.Core.F64Fourier (3.3s)
+✔ [18280/18335] Built AlgebraicLifting.Core.Transfer (4.6s)
+✔ [18282/18335] Built AlgebraicLifting.Core.F64Polynomial (3.8s)
+✔ [18284/18335] Built AlgebraicLifting.Core.Exact (3.3s)
+✔ [18286/18335] Built AlgebraicLifting.Core.LatticeSimplex (3.6s)
+✔ [18288/18335] Built AlgebraicLifting.Core.ParameterGrowth (3.6s)
+✔ [18290/18335] Built AlgebraicLifting.Core.F64Rigidity (4.1s)
+✔ [18292/18335] Built AlgebraicLifting.Core.Frobenius (3.9s)
+✔ [18294/18335] Built AlgebraicLifting.Core.F64Hull (5.6s)
+✔ [18296/18335] Built AlgebraicLifting.Core.Selection (6.9s)
+✔ [18298/18335] Built AlgebraicLifting.Core.Torus (3.4s)
+✔ [18300/18335] Built AlgebraicLifting.Core.IsolatedBound (3.9s)
+✔ [18301/18335] Built AlgebraicLifting.Core.F64Coefficients (3.8s)
+✔ [18304/18335] Built AlgebraicLifting.Core.F64Area (4.1s)
+✔ [18306/18335] Built AlgebraicLifting.Core.CosetSpectrum (3.5s)
+✔ [18308/18335] Built AlgebraicLifting.Core.GenericSystem (3.6s)
+✔ [18310/18335] Built AlgebraicLifting.Core.Block (4.3s)
+✔ [18312/18335] Built AlgebraicLifting.Core.EqualityInterpolation (4.2s)
+✔ [18314/18335] Built AlgebraicLifting.Core.JetIndependence (5.5s)
+✔ [18316/18335] Built AlgebraicLifting.Core.F64Torus (5.2s)
+✔ [18318/18335] Built AlgebraicLifting.Core.UnroundedWeighted (5.8s)
+✔ [18320/18335] Built AlgebraicLifting.Core.F64Spectrum (3.2s)
+✔ [18322/18335] Built AlgebraicLifting.Core.CosetBounds (3.4s)
+✔ [18324/18335] Built AlgebraicLifting.Core.GridDegree (3.9s)
+✔ [18326/18335] Built AlgebraicLifting.Core.EqualityBound (3.7s)
+✔ [18328/18335] Built AlgebraicLifting.Core.WeightedGrowth (3.4s)
+✔ [18330/18335] Built AlgebraicLifting.Core.F64Quotient (3.0s)
+✔ [18332/18335] Built AlgebraicLifting.Core.SpectralCover (3.1s)
+✔ [18334/18335] Built AlgebraicLifting.Core.EqualityExistence (3.2s)
+Build completed successfully (18335 jobs).
+Building OddTensor (2026-12-26T07:34:16+08:00)
+✔ [18278/18357] Built AlgebraicLifting.OddTensor.GroupAlgebraAction (3.2s)
+✔ [18280/18357] Built AlgebraicLifting.OddTensor.LiftExterior (3.3s)
+✔ [18282/18357] Built AlgebraicLifting.OddTensor.Cramer (3.5s)
+✔ [18284/18357] Built AlgebraicLifting.OddTensor.Orbit (3.5s)
+✔ [18286/18357] Built AlgebraicLifting.OddTensor.LiftBasics (3.5s)
+✔ [18288/18357] Built AlgebraicLifting.OddTensor.Bridge (3.8s)
+✔ [18290/18357] Built AlgebraicLifting.OddTensor.LiftWitnesses (4.4s)
+✔ [18292/18357] Built AlgebraicLifting.OddTensor.SylowCriterion (5.9s)
+✔ [18294/18357] Built AlgebraicLifting.OddTensor.LiftDirection (6.8s)
+✔ [18296/18357] Built AlgebraicLifting.OddTensor.Examples (3.5s)
+✔ [18298/18357] Built AlgebraicLifting.OddTensor.GroupAlgebra (3.5s)
+✔ [18300/18357] Built AlgebraicLifting.OddTensor.Fiber (4.0s)
+✔ [18302/18357] Built AlgebraicLifting.OddTensor.LiftRestriction (7.9s)
+✔ [18304/18357] Built AlgebraicLifting.OddTensor.Multinomial (3.0s)
+✔ [18306/18357] Built AlgebraicLifting.OddTensor.SylowCancellation (4.2s)
+✔ [18308/18357] Built AlgebraicLifting.OddTensor.LiftShear (3.7s)
+✔ [18310/18357] Built AlgebraicLifting.OddTensor.LiftCongruence (3.8s)
+✔ [18312/18357] Built AlgebraicLifting.OddTensor.Count (4.3s)
+✔ [18314/18357] Built AlgebraicLifting.OddTensor.CounterexampleIntransitive (3.4s)
+✔ [18316/18357] Built AlgebraicLifting.OddTensor.Hamming (3.5s)
+✔ [18318/18357] Built AlgebraicLifting.OddTensor.CounterexampleOrbit (3.9s)
+✔ [18320/18357] Built AlgebraicLifting.OddTensor.Transitive (3.1s)
+✔ [18322/18357] Built AlgebraicLifting.OddTensor.LiftTests (4.6s)
+✔ [18324/18357] Built AlgebraicLifting.OddTensor.LiftOdd (3.4s)
+✔ [18326/18357] Built AlgebraicLifting.OddTensor.RankOneSupport (3.4s)
+✔ [18328/18357] Built AlgebraicLifting.OddTensor.ReducedColumns (3.5s)
+✔ [18330/18357] Built AlgebraicLifting.OddTensor.LiftEven (3.8s)
+✔ [18332/18357] Built AlgebraicLifting.OddTensor.SylowDimension (6.6s)
+✔ [18334/18357] Built AlgebraicLifting.OddTensor.ReducedCount (3.1s)
+✔ [18336/18357] Built AlgebraicLifting.OddTensor.LiftRational (3.5s)
+✔ [18338/18357] Built AlgebraicLifting.OddTensor.RankOne (3.7s)
+✔ [18340/18357] Built AlgebraicLifting.OddTensor.MergedCharts (3.8s)
+✔ [18342/18357] Built AlgebraicLifting.OddTensor.ChartFree (3.4s)
+✔ [18344/18357] Built AlgebraicLifting.OddTensor.SylowRigidity (4.1s)
+✔ [18346/18357] Built AlgebraicLifting.OddTensor.LiftForm (4.1s)
+✔ [18348/18357] Built AlgebraicLifting.OddTensor.BaseChange (3.8s)
+✔ [18350/18357] Built AlgebraicLifting.OddTensor.LiftClassification (3.8s)
+✔ [18352/18357] Built AlgebraicLifting.OddTensor.LinearDensity (2.0s)
+✔ [18354/18357] Built AlgebraicLifting.OddTensor.Asymptotic (3.2s)
+✔ [18356/18357] Built AlgebraicLifting.OddTensor.TensorBounds (3.6s)
+Build completed successfully (18357 jobs).
+Building CharTwo (2026-12-26T07:35:00+08:00)
+✔ [18262/18351] Built AlgebraicLifting.CharTwo.PointCount (3.0s)
+✔ [18264/18351] Built AlgebraicLifting.CharTwo.Diagonal (2.0s)
+✔ [18266/18351] Built AlgebraicLifting.CharTwo.EvenQDeterminant (3.5s)
+✔ [18268/18351] Built AlgebraicLifting.CharTwo.Costs (4.3s)
+✔ [18270/18351] Built AlgebraicLifting.CharTwo.RowChoice (3.5s)
+✔ [18272/18351] Built AlgebraicLifting.CharTwo.EvenQIdentity (3.2s)
+✔ [18274/18351] Built AlgebraicLifting.CharTwo.ChartJacobian (4.4s)
+✔ [18276/18351] Built AlgebraicLifting.CharTwo.BorderedRank (4.4s)
+✔ [18278/18351] Built AlgebraicLifting.CharTwo.Budget (4.4s)
+✔ [18280/18351] Built AlgebraicLifting.CharTwo.GraphAlgebra (6.1s)
+✔ [18282/18351] Built AlgebraicLifting.CharTwo.CramerChart (3.1s)
+✔ [18284/18351] Built AlgebraicLifting.CharTwo.Principal (3.4s)
+✔ [18286/18351] Built AlgebraicLifting.CharTwo.GraphSchur (3.3s)
+✔ [18288/18351] Built AlgebraicLifting.CharTwo.FourierTrace (10s)
+✔ [18290/18351] Built AlgebraicLifting.CharTwo.Graph (5.8s)
+✔ [18292/18351] Built AlgebraicLifting.CharTwo.EvenQTransfer (4.3s)
+✔ [18294/18351] Built AlgebraicLifting.CharTwo.FrequencyChart (5.4s)
+✔ [18296/18351] Built AlgebraicLifting.CharTwo.Local (5.7s)
+✔ [18298/18351] Built AlgebraicLifting.CharTwo.PointCountProof (3.4s)
+✔ [18300/18351] Built AlgebraicLifting.CharTwo.EvenQMaximum (4.3s)
+✔ [18302/18351] Built AlgebraicLifting.CharTwo.FourierBlock (6.3s)
+✔ [18304/18351] Built AlgebraicLifting.CharTwo.GraphLift (5.1s)
+✔ [18306/18351] Built AlgebraicLifting.CharTwo.Binary (5.6s)
+✔ [18308/18351] Built AlgebraicLifting.CharTwo.Compression (3.8s)
+✔ [18310/18351] Built AlgebraicLifting.CharTwo.GraphCopy (4.2s)
+✔ [18312/18351] Built AlgebraicLifting.CharTwo.Schur (5.0s)
+✔ [18314/18351] Built AlgebraicLifting.CharTwo.FourierProof (7.0s)
+✔ [18316/18351] Built AlgebraicLifting.CharTwo.GraphReduce (4.6s)
+✔ [18318/18351] Built AlgebraicLifting.CharTwo.Fibers (4.9s)
+✔ [18320/18351] Built AlgebraicLifting.CharTwo.Phase (5.3s)
+✔ [18322/18351] Built AlgebraicLifting.CharTwo.Assembly (3.1s)
+✔ [18324/18351] Built AlgebraicLifting.CharTwo.Cover (3.8s)
+✔ [18326/18351] Built AlgebraicLifting.CharTwo.Shifts (3.8s)
+✔ [18328/18351] Built AlgebraicLifting.CharTwo.Closed (3.0s)
+✔ [18330/18351] Built AlgebraicLifting.CharTwo.Rigidity (3.8s)
+✔ [18332/18351] Built AlgebraicLifting.CharTwo.Peel (3.6s)
+✔ [18334/18351] Built AlgebraicLifting.CharTwo.Selection (3.9s)
+✔ [18336/18351] Built AlgebraicLifting.CharTwo.Isotropic (4.4s)
+✔ [18338/18351] Built AlgebraicLifting.CharTwo.Count (4.4s)
+✔ [18340/18351] Built AlgebraicLifting.CharTwo.Sieve (3.7s)
+✔ [18342/18351] Built AlgebraicLifting.CharTwo.Net (3.8s)
+✔ [18344/18351] Built AlgebraicLifting.CharTwo.Support (3.3s)
+✔ [18346/18351] Built AlgebraicLifting.CharTwo.Pivot (4.1s)
+✔ [18348/18351] Built AlgebraicLifting.CharTwo.Generic (3.6s)
+✔ [18350/18351] Built AlgebraicLifting.CharTwo.AllGraphs (4.2s)
+Build completed successfully (18351 jobs).
+Building MixedVolume (2026-12-26T07:36:08+08:00)
+✔ [18248/18397] Built AlgebraicLifting.MixedVolume.Basic (1.6s)
+✔ [18250/18397] Built AlgebraicLifting.MixedVolume.VolumeFinite (1.4s)
+✔ [18252/18397] Built AlgebraicLifting.MixedVolume.VolumePolarization (1.6s)
+✔ [18308/18397] Built AlgebraicLifting.MixedVolume.BlockSlice (2.3s)
+✔ [18310/18397] Built AlgebraicLifting.MixedVolume.BlockGeometry (2.6s)
+✔ [18312/18397] Built AlgebraicLifting.MixedVolume.VolumeLimit (2.4s)
+✔ [18314/18397] Built AlgebraicLifting.MixedVolume.VolumePlanar (3.3s)
+✔ [18316/18397] Built AlgebraicLifting.MixedVolume.BlockCoefficient (3.5s)
+✔ [18318/18397] Built AlgebraicLifting.MixedVolume.VolumeTorusSpectrum (3.9s)
+✔ [18320/18397] Built AlgebraicLifting.MixedVolume.Minkowski (4.5s)
+✔ [18322/18397] Built AlgebraicLifting.MixedVolume.BlockVolume (3.7s)
+✔ [18324/18397] Built AlgebraicLifting.MixedVolume.VolumeDifference (3.9s)
+✔ [18326/18397] Built AlgebraicLifting.MixedVolume.Slices (4.3s)
+✔ [18328/18397] Built AlgebraicLifting.MixedVolume.VolumeCutBox (6.3s)
+✔ [18329/18397] Built AlgebraicLifting.MixedVolume.BlockSimplex (3.7s)
+✔ [18332/18397] Built AlgebraicLifting.MixedVolume.BlockExamples (4.1s)
+✔ [18334/18397] Built AlgebraicLifting.MixedVolume.VolumeInteger (3.4s)
+✔ [18336/18397] Built AlgebraicLifting.MixedVolume.VolumeTorusShift (3.9s)
+✔ [18338/18397] Built AlgebraicLifting.MixedVolume.RowMaps (4.1s)
+✔ [18340/18397] Built AlgebraicLifting.MixedVolume.BlockDegrees (4.6s)
+✔ [18342/18397] Built AlgebraicLifting.MixedVolume.BlockChain (3.4s)
+✔ [18344/18397] Built AlgebraicLifting.MixedVolume.LocalSequence (15s)
+✔ [18346/18397] Built AlgebraicLifting.MixedVolume.RowDimension (3.7s)
+✔ [18348/18397] Built AlgebraicLifting.MixedVolume.VolumeTorusRows (4.1s)
+✔ [18350/18397] Built AlgebraicLifting.MixedVolume.BlockChart (4.3s)
+✔ [18352/18397] Built AlgebraicLifting.MixedVolume.VertexModule (9.8s)
+✔ [18354/18397] Built AlgebraicLifting.MixedVolume.VolumeTorusLaurent (4.1s)
+✔ [18356/18397] Built AlgebraicLifting.MixedVolume.BlockJacobian (3.4s)
+✔ [18358/18397] Built AlgebraicLifting.MixedVolume.LocalPoint (6.1s)
+✔ [18360/18397] Built AlgebraicLifting.MixedVolume.GenericRow (3.1s)
+✔ [18362/18397] Built AlgebraicLifting.MixedVolume.BlockProjective (3.4s)
+✔ [18364/18397] Built AlgebraicLifting.MixedVolume.LocalIndependence (3.8s)
+✔ [18366/18397] Built AlgebraicLifting.MixedVolume.Perturbation (3.4s)
+✔ [18368/18397] Built AlgebraicLifting.MixedVolume.LocalInterpolation (6.7s)
+✔ [18370/18397] Built AlgebraicLifting.MixedVolume.Hilbert (3.8s)
+✔ [18372/18397] Built AlgebraicLifting.MixedVolume.Kronecker (4.0s)
+✔ [18374/18397] Built AlgebraicLifting.MixedVolume.LocalBezout (3.2s)
+✔ [18376/18397] Built AlgebraicLifting.MixedVolume.Annihilator (3.5s)
+✔ [18378/18397] Built AlgebraicLifting.MixedVolume.LiftEvaluation (3.9s)
+✔ [18380/18397] Built AlgebraicLifting.MixedVolume.Independent (4.6s)
+✔ [18382/18397] Built AlgebraicLifting.MixedVolume.LocalSharp (4.3s)
+✔ [18384/18397] Built AlgebraicLifting.MixedVolume.Specialization (3.0s)
+✔ [18386/18397] Built AlgebraicLifting.MixedVolume.Bernstein (4.0s)
+✔ [18388/18397] Built AlgebraicLifting.MixedVolume.BlockBounds (2.9s)
+✔ [18390/18397] Built AlgebraicLifting.MixedVolume.BoundaryCases (2.0s)
+✔ [18392/18397] Built AlgebraicLifting.MixedVolume.VolumeTorus (3.5s)
+✔ [18394/18397] Built AlgebraicLifting.MixedVolume.CramerCharts (2.0s)
+✔ [18396/18397] Built AlgebraicLifting.MixedVolume.VolumeTorusExample (3.4s)
+Build completed successfully (18397 jobs).
+Building Intersection (2026-12-26T07:36:59+08:00)
+✔ [18260/18555] Built AlgebraicLifting.Intersection.EdgeSupport (1.6s)
+✔ [18327/18555] Built AlgebraicLifting.Intersection.PickHull (1.8s)
+✔ [18362/18555] Built AlgebraicLifting.Intersection.EdgeSlopes (2.3s)
+✔ [18380/18555] Built AlgebraicLifting.Intersection.PickArea (2.6s)
+✔ [18387/18555] Built AlgebraicLifting.Intersection.FaceBasic (3.8s)
+✔ [18388/18555] Built AlgebraicLifting.Intersection.QuotientStability (4.4s)
+✔ [18390/18555] Built AlgebraicLifting.Intersection.FacePivot (4.7s)
+✔ [18393/18555] Built AlgebraicLifting.Intersection.SeriesRegular (4.7s)
+✔ [18402/18555] Built AlgebraicLifting.Intersection.FaceLocal (5.0s)
+✔ [18403/18555] Built AlgebraicLifting.Intersection.NewtonProduct (5.1s)
+✔ [18404/18555] Built AlgebraicLifting.Intersection.EdgeIntegral (2.7s)
+✔ [18405/18555] Built AlgebraicLifting.Intersection.EdgeSections (2.5s)
+✔ [18408/18555] Built AlgebraicLifting.Intersection.PickInterior (2.1s)
+✔ [18415/18555] Built AlgebraicLifting.Intersection.GradedRing (4.0s)
+✔ [18416/18555] Built AlgebraicLifting.Intersection.PickSums (2.9s)
+✔ [18417/18555] Built AlgebraicLifting.Intersection.TorusSaturation (4.3s)
+✔ [18418/18555] Built AlgebraicLifting.Intersection.EdgeArea (2.8s)
+✔ [18420/18555] Built AlgebraicLifting.Intersection.SeriesSpecialization (4.0s)
+✔ [18426/18555] Built AlgebraicLifting.Intersection.FaceSigns (4.3s)
+✔ [18427/18555] Built AlgebraicLifting.Intersection.LineDropCut (6.5s)
+✔ [18428/18555] Built AlgebraicLifting.Intersection.FaceInterval (4.7s)
+✔ [18429/18555] Built AlgebraicLifting.Intersection.StrictDifference (4.6s)
+✔ [18430/18555] Built AlgebraicLifting.Intersection.FaceDescent (6.8s)
+✔ [18436/18555] Built AlgebraicLifting.Intersection.EdgeBonnesen (2.7s)
+✔ [18437/18555] Built AlgebraicLifting.Intersection.PickColumns (2.1s)
+✔ [18439/18555] Built AlgebraicLifting.Intersection.EdgeGcd (2.2s)
+✔ [18442/18555] Built AlgebraicLifting.Intersection.GradedPeel (5.2s)
+✔ [18444/18555] Built AlgebraicLifting.Intersection.LineDropLocal (3.9s)
+✔ [18446/18555] Built AlgebraicLifting.Intersection.SeriesIndependence (4.4s)
+✔ [18448/18555] Built AlgebraicLifting.Intersection.GradedCenter (5.6s)
+✔ [18450/18555] Built AlgebraicLifting.Intersection.EdgeLength (2.8s)
+✔ [18452/18555] Built AlgebraicLifting.Intersection.FaceLine (4.2s)
+✔ [18454/18555] Built AlgebraicLifting.Intersection.FaceOrders (4.5s)
+✔ [18456/18555] Built AlgebraicLifting.Intersection.SeriesRows (5.4s)
+✔ [18458/18555] Built AlgebraicLifting.Intersection.PickPerimeter (2.1s)
+✔ [18460/18555] Built AlgebraicLifting.Intersection.EdgeNormal (2.3s)
+✔ [18462/18555] Built AlgebraicLifting.Intersection.GradedHigh (4.3s)
+✔ [18464/18555] Built AlgebraicLifting.Intersection.EdgeFormula (1.0s)
+✔ [18466/18555] Built AlgebraicLifting.Intersection.PickTheorem (2.3s)
+✔ [18468/18555] Built AlgebraicLifting.Intersection.SeriesDifference (4.2s)
+✔ [18470/18555] Built AlgebraicLifting.Intersection.LineDropFaces (5.5s)
+✔ [18471/18555] Built AlgebraicLifting.Intersection.FaceLeading (4.0s)
+✔ [18474/18555] Built AlgebraicLifting.Intersection.EdgeChords (2.5s)
+✔ [18475/18555] Built AlgebraicLifting.Intersection.PickSegment (2.9s)
+✔ [18476/18555] Built AlgebraicLifting.Intersection.GradedRelations (4.4s)
+✔ [18477/18555] Built AlgebraicLifting.Intersection.EdgeMinkowski (4.8s)
+✔ [18478/18555] Built AlgebraicLifting.Intersection.LocalSlices (4.5s)
+✔ [18484/18555] Built AlgebraicLifting.Intersection.LineDrop (3.0s)
+✔ [18486/18555] Built AlgebraicLifting.Intersection.FaceParts (4.3s)
+✔ [18487/18555] Built AlgebraicLifting.Intersection.EdgeGeometry (2.1s)
+✔ [18488/18555] Built AlgebraicLifting.Intersection.FaceMin (4.8s)
+✔ [18489/18555] Built AlgebraicLifting.Intersection.EdgeExamples (8.1s)
+✔ [18490/18555] Built AlgebraicLifting.Intersection.SpecializationRank (7.1s)
+✔ [18496/18555] Built AlgebraicLifting.Intersection.DegenerateArea (2.0s)
+✔ [18497/18555] Built AlgebraicLifting.Intersection.FaceEscape (5.3s)
+✔ [18500/18555] Built AlgebraicLifting.Intersection.FaceCharacter (4.8s)
+✔ [18502/18555] Built AlgebraicLifting.Intersection.FaceValuationSigns (5.2s)
+✔ [18504/18555] Built AlgebraicLifting.Intersection.EdgeComplete (2.5s)
+✔ [18506/18555] Built AlgebraicLifting.Intersection.GradedSurjection (3.5s)
+✔ [18508/18555] Built AlgebraicLifting.Intersection.MultiplicityBKK (4.1s)
+✔ [18510/18555] Built AlgebraicLifting.Intersection.StrictEvaluation (3.8s)
+✔ [18512/18555] Built AlgebraicLifting.Intersection.FaceFinite (3.7s)
+✔ [18514/18555] Built AlgebraicLifting.Intersection.LineDropSupport (5.0s)
+✔ [18516/18555] Built AlgebraicLifting.Intersection.FaceResidue (4.3s)
+✔ [18518/18555] Built AlgebraicLifting.Intersection.EdgeVolume (3.8s)
+✔ [18520/18555] Built AlgebraicLifting.Intersection.BinaryPencil (4.3s)
+✔ [18522/18555] Built AlgebraicLifting.Intersection.StrictRank (4.1s)
+✔ [18524/18555] Built AlgebraicLifting.Intersection.FaceSimple (4.9s)
+✔ [18526/18555] Built AlgebraicLifting.Intersection.FaceValuation (4.0s)
+✔ [18528/18555] Built AlgebraicLifting.Intersection.LineDropExample (5.5s)
+✔ [18530/18555] Built AlgebraicLifting.Intersection.EdgeWeights (3.0s)
+✔ [18532/18555] Built AlgebraicLifting.Intersection.PlanarDeterminant (4.5s)
+✔ [18534/18555] Built AlgebraicLifting.Intersection.OddChart (4.1s)
+✔ [18536/18555] Built AlgebraicLifting.Intersection.FaceDoubleRoot (4.3s)
+✔ [18538/18555] Built AlgebraicLifting.Intersection.GradedBoundary (4.0s)
+✔ [18540/18555] Built AlgebraicLifting.Intersection.EdgeCriterion (3.5s)
+✔ [18542/18555] Built AlgebraicLifting.Intersection.GradedAuxiliary (3.3s)
+✔ [18544/18555] Built AlgebraicLifting.Intersection.EdgeTransverse (2.9s)
+✔ [18546/18555] Built AlgebraicLifting.Intersection.GradedTransport (3.0s)
+✔ [18548/18555] Built AlgebraicLifting.Intersection.GradedSaturation (3.7s)
+✔ [18550/18555] Built AlgebraicLifting.Intersection.BernsteinEquality (2.9s)
+✔ [18552/18555] Built AlgebraicLifting.Intersection.PlanarApplications (3.0s)
+✔ [18554/18555] Built AlgebraicLifting.Intersection.StrictPlanar (3.1s)
+Build completed successfully (18555 jobs).
+✔ [18768/18770] Built AlgebraicLifting (2.6s)
+Build completed successfully (18770 jobs).
+Clean project build passed 2026-12-26T07:38:09+08:00
+Library 2873 public declarations, 2121 public theorems
+Intersection 800 public declarations, 648 public theorems
+Other generated declarations: 4
+Environment axiom audit: 2877 unique results, missing=0 extra=0 forbidden=0
+2594 ['Classical.choice', 'Quot.sound', 'propext']
+145 ['Quot.sound', 'propext']
+76 []
+51 ['propext']
+11 ['Quot.sound']
+Checked 648 new public theorem statements
+Per-module leanchecker -v, 260 targets 2026-12-26T07:38:24+08:00
+replaying AlgebraicLifting.Core.Block
+replaying AlgebraicLifting.Core.CoordinateField
+replaying AlgebraicLifting.Core.CosetBounds
+replaying AlgebraicLifting.Core.CosetSpectrum
+replaying AlgebraicLifting.Core.EqualityBound
+replaying AlgebraicLifting.Core.EqualityExistence
+replaying AlgebraicLifting.Core.EqualityFamily
+replaying AlgebraicLifting.Core.EqualityFrobenius
+replaying AlgebraicLifting.Core.EqualityInterpolation
+replaying AlgebraicLifting.Core.EqualityTower
+replaying AlgebraicLifting.Core.Exact
+replaying AlgebraicLifting.Core.F64Area
+replaying AlgebraicLifting.Core.F64Coefficients
+replaying AlgebraicLifting.Core.F64Field
+replaying AlgebraicLifting.Core.F64Fourier
+replaying AlgebraicLifting.Core.F64Hull
+replaying AlgebraicLifting.Core.F64Polynomial
+replaying AlgebraicLifting.Core.F64Quotient
+replaying AlgebraicLifting.Core.F64Rigidity
+replaying AlgebraicLifting.Core.F64Spectrum
+replaying AlgebraicLifting.Core.F64System
+replaying AlgebraicLifting.Core.F64Table
+replaying AlgebraicLifting.Core.F64Torus
+replaying AlgebraicLifting.Core.Frobenius
+replaying AlgebraicLifting.Core.GenericSlice
+replaying AlgebraicLifting.Core.GenericSystem
+replaying AlgebraicLifting.Core.GridDegree
+replaying AlgebraicLifting.Core.Height
+replaying AlgebraicLifting.Core.HenselLift
+replaying AlgebraicLifting.Core.IsolatedBound
+replaying AlgebraicLifting.Core.Isolation
+replaying AlgebraicLifting.Core.JetIndependence
+replaying AlgebraicLifting.Core.LatticeSimplex
+replaying AlgebraicLifting.Core.MonomialBound
+replaying AlgebraicLifting.Core.ParameterGrowth
+replaying AlgebraicLifting.Core.PencilLift
+replaying AlgebraicLifting.Core.Selection
+replaying AlgebraicLifting.Core.SmoothFiberBound
+replaying AlgebraicLifting.Core.SpectralCover
+replaying AlgebraicLifting.Core.Torus
+replaying AlgebraicLifting.Core.Transfer
+replaying AlgebraicLifting.Core.UnroundedWeighted
+replaying AlgebraicLifting.Core.WeightedGrowth
+replaying AlgebraicLifting.OddTensor.Asymptotic
+replaying AlgebraicLifting.OddTensor.BaseChange
+replaying AlgebraicLifting.OddTensor.Bridge
+replaying AlgebraicLifting.OddTensor.ChartFree
+replaying AlgebraicLifting.OddTensor.Count
+replaying AlgebraicLifting.OddTensor.CounterexampleIntransitive
+replaying AlgebraicLifting.OddTensor.CounterexampleOrbit
+replaying AlgebraicLifting.OddTensor.Cramer
+replaying AlgebraicLifting.OddTensor.Examples
+replaying AlgebraicLifting.OddTensor.Fiber
+replaying AlgebraicLifting.OddTensor.GroupAlgebra
+replaying AlgebraicLifting.OddTensor.GroupAlgebraAction
+replaying AlgebraicLifting.OddTensor.Hamming
+replaying AlgebraicLifting.OddTensor.LiftBasics
+replaying AlgebraicLifting.OddTensor.LiftClassification
+replaying AlgebraicLifting.OddTensor.LiftCongruence
+replaying AlgebraicLifting.OddTensor.LiftDirection
+replaying AlgebraicLifting.OddTensor.LiftEven
+replaying AlgebraicLifting.OddTensor.LiftExterior
+replaying AlgebraicLifting.OddTensor.LiftForm
+replaying AlgebraicLifting.OddTensor.LiftOdd
+replaying AlgebraicLifting.OddTensor.LiftRational
+replaying AlgebraicLifting.OddTensor.LiftRestriction
+replaying AlgebraicLifting.OddTensor.LiftShear
+replaying AlgebraicLifting.OddTensor.LiftTests
+replaying AlgebraicLifting.OddTensor.LiftWitnesses
+replaying AlgebraicLifting.OddTensor.LinearDensity
+replaying AlgebraicLifting.OddTensor.MergedCharts
+replaying AlgebraicLifting.OddTensor.Multinomial
+replaying AlgebraicLifting.OddTensor.Orbit
+replaying AlgebraicLifting.OddTensor.RankOne
+replaying AlgebraicLifting.OddTensor.RankOneSupport
+replaying AlgebraicLifting.OddTensor.ReducedColumns
+replaying AlgebraicLifting.OddTensor.ReducedCount
+replaying AlgebraicLifting.OddTensor.SylowCancellation
+replaying AlgebraicLifting.OddTensor.SylowCriterion
+replaying AlgebraicLifting.OddTensor.SylowDimension
+replaying AlgebraicLifting.OddTensor.SylowRigidity
+replaying AlgebraicLifting.OddTensor.TensorBounds
+replaying AlgebraicLifting.OddTensor.Transitive
+replaying AlgebraicLifting.CharTwo.AllGraphs
+replaying AlgebraicLifting.CharTwo.Assembly
+replaying AlgebraicLifting.CharTwo.Binary
+replaying AlgebraicLifting.CharTwo.BorderedRank
+replaying AlgebraicLifting.CharTwo.Budget
+replaying AlgebraicLifting.CharTwo.ChartJacobian
+replaying AlgebraicLifting.CharTwo.Closed
+replaying AlgebraicLifting.CharTwo.Compression
+replaying AlgebraicLifting.CharTwo.Costs
+replaying AlgebraicLifting.CharTwo.Count
+replaying AlgebraicLifting.CharTwo.Cover
+replaying AlgebraicLifting.CharTwo.CramerChart
+replaying AlgebraicLifting.CharTwo.Diagonal
+replaying AlgebraicLifting.CharTwo.EvenQDeterminant
+replaying AlgebraicLifting.CharTwo.EvenQIdentity
+replaying AlgebraicLifting.CharTwo.EvenQMaximum
+replaying AlgebraicLifting.CharTwo.EvenQTransfer
+replaying AlgebraicLifting.CharTwo.Fibers
+replaying AlgebraicLifting.CharTwo.FourierBlock
+replaying AlgebraicLifting.CharTwo.FourierProof
+replaying AlgebraicLifting.CharTwo.FourierTrace
+replaying AlgebraicLifting.CharTwo.FrequencyChart
+replaying AlgebraicLifting.CharTwo.Generic
+replaying AlgebraicLifting.CharTwo.Graph
+replaying AlgebraicLifting.CharTwo.GraphAlgebra
+replaying AlgebraicLifting.CharTwo.GraphCopy
+replaying AlgebraicLifting.CharTwo.GraphLift
+replaying AlgebraicLifting.CharTwo.GraphReduce
+replaying AlgebraicLifting.CharTwo.GraphSchur
+replaying AlgebraicLifting.CharTwo.Isotropic
+replaying AlgebraicLifting.CharTwo.Local
+replaying AlgebraicLifting.CharTwo.Net
+replaying AlgebraicLifting.CharTwo.Peel
+replaying AlgebraicLifting.CharTwo.Phase
+replaying AlgebraicLifting.CharTwo.Pivot
+replaying AlgebraicLifting.CharTwo.PointCount
+replaying AlgebraicLifting.CharTwo.PointCountProof
+replaying AlgebraicLifting.CharTwo.Principal
+replaying AlgebraicLifting.CharTwo.Rigidity
+replaying AlgebraicLifting.CharTwo.RowChoice
+replaying AlgebraicLifting.CharTwo.Schur
+replaying AlgebraicLifting.CharTwo.Selection
+replaying AlgebraicLifting.CharTwo.Shifts
+replaying AlgebraicLifting.CharTwo.Sieve
+replaying AlgebraicLifting.CharTwo.Support
+replaying AlgebraicLifting.MixedVolume.Annihilator
+replaying AlgebraicLifting.MixedVolume.Basic
+replaying AlgebraicLifting.MixedVolume.Bernstein
+replaying AlgebraicLifting.MixedVolume.BlockBounds
+replaying AlgebraicLifting.MixedVolume.BlockChain
+replaying AlgebraicLifting.MixedVolume.BlockChart
+replaying AlgebraicLifting.MixedVolume.BlockCoefficient
+replaying AlgebraicLifting.MixedVolume.BlockDegrees
+replaying AlgebraicLifting.MixedVolume.BlockExamples
+replaying AlgebraicLifting.MixedVolume.BlockGeometry
+replaying AlgebraicLifting.MixedVolume.BlockJacobian
+replaying AlgebraicLifting.MixedVolume.BlockProjective
+replaying AlgebraicLifting.MixedVolume.BlockSimplex
+replaying AlgebraicLifting.MixedVolume.BlockSlice
+replaying AlgebraicLifting.MixedVolume.BlockVolume
+replaying AlgebraicLifting.MixedVolume.BoundaryCases
+replaying AlgebraicLifting.MixedVolume.CramerCharts
+replaying AlgebraicLifting.MixedVolume.GenericRow
+replaying AlgebraicLifting.MixedVolume.Hilbert
+replaying AlgebraicLifting.MixedVolume.Independent
+replaying AlgebraicLifting.MixedVolume.Kronecker
+replaying AlgebraicLifting.MixedVolume.LiftEvaluation
+replaying AlgebraicLifting.MixedVolume.LocalBezout
+replaying AlgebraicLifting.MixedVolume.LocalIndependence
+replaying AlgebraicLifting.MixedVolume.LocalInterpolation
+replaying AlgebraicLifting.MixedVolume.LocalPoint
+replaying AlgebraicLifting.MixedVolume.LocalSequence
+replaying AlgebraicLifting.MixedVolume.LocalSharp
+replaying AlgebraicLifting.MixedVolume.Minkowski
+replaying AlgebraicLifting.MixedVolume.Perturbation
+replaying AlgebraicLifting.MixedVolume.RowDimension
+replaying AlgebraicLifting.MixedVolume.RowMaps
+replaying AlgebraicLifting.MixedVolume.Slices
+replaying AlgebraicLifting.MixedVolume.Specialization
+replaying AlgebraicLifting.MixedVolume.VertexModule
+replaying AlgebraicLifting.MixedVolume.VolumeCutBox
+replaying AlgebraicLifting.MixedVolume.VolumeDifference
+replaying AlgebraicLifting.MixedVolume.VolumeFinite
+replaying AlgebraicLifting.MixedVolume.VolumeInteger
+replaying AlgebraicLifting.MixedVolume.VolumeLimit
+replaying AlgebraicLifting.MixedVolume.VolumePlanar
+replaying AlgebraicLifting.MixedVolume.VolumePolarization
+replaying AlgebraicLifting.MixedVolume.VolumeTorus
+replaying AlgebraicLifting.MixedVolume.VolumeTorusExample
+replaying AlgebraicLifting.MixedVolume.VolumeTorusLaurent
+replaying AlgebraicLifting.MixedVolume.VolumeTorusRows
+replaying AlgebraicLifting.MixedVolume.VolumeTorusShift
+replaying AlgebraicLifting.MixedVolume.VolumeTorusSpectrum
+replaying AlgebraicLifting.Intersection.BernsteinEquality
+replaying AlgebraicLifting.Intersection.BinaryPencil
+replaying AlgebraicLifting.Intersection.DegenerateArea
+replaying AlgebraicLifting.Intersection.EdgeArea
+replaying AlgebraicLifting.Intersection.EdgeBonnesen
+replaying AlgebraicLifting.Intersection.EdgeChords
+replaying AlgebraicLifting.Intersection.EdgeComplete
+replaying AlgebraicLifting.Intersection.EdgeCriterion
+replaying AlgebraicLifting.Intersection.EdgeExamples
+replaying AlgebraicLifting.Intersection.EdgeFormula
+replaying AlgebraicLifting.Intersection.EdgeGcd
+replaying AlgebraicLifting.Intersection.EdgeGeometry
+replaying AlgebraicLifting.Intersection.EdgeIntegral
+replaying AlgebraicLifting.Intersection.EdgeLength
+replaying AlgebraicLifting.Intersection.EdgeMinkowski
+replaying AlgebraicLifting.Intersection.EdgeNormal
+replaying AlgebraicLifting.Intersection.EdgeSections
+replaying AlgebraicLifting.Intersection.EdgeSlopes
+replaying AlgebraicLifting.Intersection.EdgeSupport
+replaying AlgebraicLifting.Intersection.EdgeTransverse
+replaying AlgebraicLifting.Intersection.EdgeVolume
+replaying AlgebraicLifting.Intersection.EdgeWeights
+replaying AlgebraicLifting.Intersection.FaceBasic
+replaying AlgebraicLifting.Intersection.FaceCharacter
+replaying AlgebraicLifting.Intersection.FaceDescent
+replaying AlgebraicLifting.Intersection.FaceDoubleRoot
+replaying AlgebraicLifting.Intersection.FaceEscape
+replaying AlgebraicLifting.Intersection.FaceFinite
+replaying AlgebraicLifting.Intersection.FaceInterval
+replaying AlgebraicLifting.Intersection.FaceLeading
+replaying AlgebraicLifting.Intersection.FaceLine
+replaying AlgebraicLifting.Intersection.FaceLocal
+replaying AlgebraicLifting.Intersection.FaceMin
+replaying AlgebraicLifting.Intersection.FaceOrders
+replaying AlgebraicLifting.Intersection.FaceParts
+replaying AlgebraicLifting.Intersection.FacePivot
+replaying AlgebraicLifting.Intersection.FaceResidue
+replaying AlgebraicLifting.Intersection.FaceSigns
+replaying AlgebraicLifting.Intersection.FaceSimple
+replaying AlgebraicLifting.Intersection.FaceValuation
+replaying AlgebraicLifting.Intersection.FaceValuationSigns
+replaying AlgebraicLifting.Intersection.GradedAuxiliary
+replaying AlgebraicLifting.Intersection.GradedBoundary
+replaying AlgebraicLifting.Intersection.GradedCenter
+replaying AlgebraicLifting.Intersection.GradedHigh
+replaying AlgebraicLifting.Intersection.GradedPeel
+replaying AlgebraicLifting.Intersection.GradedRelations
+replaying AlgebraicLifting.Intersection.GradedRing
+replaying AlgebraicLifting.Intersection.GradedSaturation
+replaying AlgebraicLifting.Intersection.GradedSurjection
+replaying AlgebraicLifting.Intersection.GradedTransport
+replaying AlgebraicLifting.Intersection.LineDrop
+replaying AlgebraicLifting.Intersection.LineDropCut
+replaying AlgebraicLifting.Intersection.LineDropExample
+replaying AlgebraicLifting.Intersection.LineDropFaces
+replaying AlgebraicLifting.Intersection.LineDropLocal
+replaying AlgebraicLifting.Intersection.LineDropSupport
+replaying AlgebraicLifting.Intersection.LocalSlices
+replaying AlgebraicLifting.Intersection.MultiplicityBKK
+replaying AlgebraicLifting.Intersection.NewtonProduct
+replaying AlgebraicLifting.Intersection.OddChart
+replaying AlgebraicLifting.Intersection.PickArea
+replaying AlgebraicLifting.Intersection.PickColumns
+replaying AlgebraicLifting.Intersection.PickHull
+replaying AlgebraicLifting.Intersection.PickInterior
+replaying AlgebraicLifting.Intersection.PickPerimeter
+replaying AlgebraicLifting.Intersection.PickSegment
+replaying AlgebraicLifting.Intersection.PickSums
+replaying AlgebraicLifting.Intersection.PickTheorem
+replaying AlgebraicLifting.Intersection.PlanarApplications
+replaying AlgebraicLifting.Intersection.PlanarDeterminant
+replaying AlgebraicLifting.Intersection.QuotientStability
+replaying AlgebraicLifting.Intersection.SeriesDifference
+replaying AlgebraicLifting.Intersection.SeriesIndependence
+replaying AlgebraicLifting.Intersection.SeriesRegular
+replaying AlgebraicLifting.Intersection.SeriesRows
+replaying AlgebraicLifting.Intersection.SeriesSpecialization
+replaying AlgebraicLifting.Intersection.SpecializationRank
+replaying AlgebraicLifting.Intersection.StrictDifference
+replaying AlgebraicLifting.Intersection.StrictEvaluation
+replaying AlgebraicLifting.Intersection.StrictPlanar
+replaying AlgebraicLifting.Intersection.StrictRank
+replaying AlgebraicLifting.Intersection.TorusSaturation
+replaying RootOnly
+Per-module leanchecker exit=0 2026-12-26T07:42:13+08:00
+Exporting intersection: 800 declarations with transitive dependencies 2026-12-26T07:38:24+08:00
+ 11613635 623495856 <work>
+5fc2e45134d06a446682d526651369c137fa48fcac4e7f267c28a3953683071f  <work>
+Starting sandboxed lake check --paranoid --from-export <work> 2026-12-26T07:38:53+08:00
+lake check --paranoid intersection exit=0 2026-12-26T07:47:52+08:00
+Exporting all: 2877 declarations with transitive dependencies 2026-12-26T07:38:24+08:00
+ 14180316 762395973 <work>
+1e84b47be573aff247612905ad42f204b1840505057c540cc3804cb92292d3c7  <work>
+Starting sandboxed lake check --paranoid --from-export <work> 2026-12-26T07:38:59+08:00
+lake check --paranoid all exit=0 2026-12-26T07:51:33+08:00
+Checking intersection.ndjson
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9', 'version': '4.36.0'}}
+Declaration records 73738 {'axiom': 3, 'def': 15259, 'inductive': 1353, 'opaque': 2, 'quot': 4, 'thm': 57117}
+Declarations including inductive family members 76556
+Expected roots 800 missing 0
+Distinct constant and projection references 75373 unresolved 0
+Axioms ['Classical.choice', 'Quot.sound', 'propext']
+PASS
+Checking all.ndjson
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9', 'version': '4.36.0'}}
+Declaration records 83959 {'axiom': 3, 'def': 17148, 'inductive': 1414, 'opaque': 2, 'quot': 4, 'thm': 65388}
+Declarations including inductive family members 86900
+Expected roots 2877 missing 0
+Distinct constant and projection references 85316 unresolved 0
+Axioms ['Classical.choice', 'Quot.sound', 'propext']
+PASS
+PASS: clean build, all axiom audits, 260 replays, both exports accepted by 6 kernels, unchanged sources 2026-12-26T07:51:46+08:00
