@@ -1,0 +1,442 @@
+Mathlib config SHA256 before b73dd428e8f272f70654d190fe6ff7f7f0a085ef516f716baeb1fbd6a5db8717
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+private config mount ro,nosuid,nodev,relatime
+clean timeout 180 lake build
+2026-12-25T23:47:51Z
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+ℹ [18250/18372] Built Poisson.StatePacket (3.1s)
+info: Poisson/StatePacket.lean:22:0: 'Poisson.Events.rotatePacket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/StatePacket.lean:23:0: 'Poisson.Events.statePacket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/StatePacket.lean:24:0: 'Poisson.Events.undoPacket' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18252/18372] Built Poisson.Kernel (3.1s)
+ℹ [18254/18372] Built Poisson.Hankel (3.1s)
+info: Poisson/Hankel.lean:35:0: 'Poisson.Hankel.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Hankel.lean:36:0: 'Poisson.Hankel.squareRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Hankel.lean:37:0: 'Poisson.Hankel.signSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Hankel.lean:38:0: 'Poisson.Hankel.intervalRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Hankel.lean:39:0: 'Poisson.Hankel.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Hankel.lean:40:0: 'Poisson.Hankel.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Hankel.lean:44:0: 'Poisson.Hankel.reverseRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18256/18372] Built Poisson.Side (3.1s)
+info: Poisson/Side.lean:26:0: 'Poisson.Side.pairCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Side.lean:27:0: 'Poisson.Side.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Side.lean:28:0: 'Poisson.Side.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Side.lean:29:0: 'Poisson.Side.signCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18258/18372] Built Poisson.Reflection (5.5s)
+info: Poisson/Reflection.lean:108:0: 'Poisson.Reflection.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:109:0: 'Poisson.Reflection.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:110:0: 'Poisson.Reflection.sumCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:111:0: 'Poisson.Reflection.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:112:0: 'Poisson.Reflection.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:113:0: 'Poisson.Reflection.twoPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:114:0: 'Poisson.Reflection.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:115:0: 'Poisson.Reflection.qDiscount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:116:0: 'Poisson.Reflection.upperSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:117:0: 'Poisson.Reflection.localVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:118:0: 'Poisson.Reflection.concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:119:0: 'Poisson.Reflection.payCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Reflection.lean:120:0: 'Poisson.Reflection.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18260/18372] Built Poisson.Integrals (3.6s)
+info: Poisson/Integrals.lean:77:0: 'Poisson.Integrals.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Integrals.lean:78:0: 'Poisson.Integrals.twoSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Integrals.lean:79:0: 'Poisson.Integrals.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18262/18372] Built Poisson.CoupledCore (3.6s)
+info: Poisson/CoupledCore.lean:47:0: 'Poisson.Coupled.tabulated' depends on axioms: [propext]
+ℹ [18264/18372] Built Poisson.Gaussian (3.7s)
+info: Poisson/Gaussian.lean:53:0: 'Poisson.Gaussian.rowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Gaussian.lean:54:0: 'Poisson.Gaussian.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Gaussian.lean:55:0: 'Poisson.Gaussian.positiveKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Gaussian.lean:56:0: 'Poisson.Gaussian.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18266/18372] Built Poisson.EvenCore (4.2s)
+info: Poisson/EvenCore.lean:47:0: 'Poisson.Even.tabulated' depends on axioms: [propext]
+ℹ [18268/18372] Built Poisson.Logarithms (4.3s)
+info: Poisson/Logarithms.lean:53:0: 'Poisson.Logarithms.castSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Logarithms.lean:54:0: 'Poisson.Logarithms.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Logarithms.lean:55:0: 'Poisson.Logarithms.logBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18270/18372] Built Poisson.Completion (4.5s)
+info: Poisson/Completion.lean:68:0: 'Poisson.Completion.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Completion.lean:69:0: 'Poisson.Completion.completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Completion.lean:70:0: 'Poisson.Completion.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Completion.lean:71:0: 'Poisson.Completion.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18272/18372] Built Poisson.Grid (4.7s)
+info: Poisson/Grid.lean:71:0: 'Poisson.Grid.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18274/18372] Built Poisson.Limits (3.7s)
+info: Poisson/Limits.lean:52:0: 'Poisson.Limits.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Limits.lean:53:0: 'Poisson.Limits.oneSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Limits.lean:54:0: 'Poisson.Limits.bothSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Limits.lean:55:0: 'Poisson.Limits.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Limits.lean:56:0: 'Poisson.Limits.reflectionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Limits.lean:57:0: 'Poisson.Limits.constantGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Limits.lean:58:0: 'Poisson.Limits.majorize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18276/18372] Built Poisson.StateBasis (6.4s)
+info: Poisson/StateBasis.lean:67:0: 'Poisson.Events.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/StateBasis.lean:68:0: 'Poisson.Events.rawPayment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18278/18372] Built Poisson.Matrix (3.6s)
+info: Poisson/Matrix.lean:79:0: 'Poisson.Matrix.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Matrix.lean:80:0: 'Poisson.Matrix.expandRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Matrix.lean:81:0: 'Poisson.Matrix.expandLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Matrix.lean:82:0: 'Poisson.Matrix.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Matrix.lean:83:0: 'Poisson.Matrix.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Matrix.lean:84:0: 'Poisson.Matrix.correlated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18280/18372] Built Poisson.Even (7.2s)
+info: Poisson/Even.lean:66:0: 'Poisson.Even.expandTape' depends on axioms: [propext, Quot.sound]
+info: Poisson/Even.lean:67:0: 'Poisson.Even.massExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Even.lean:68:0: 'Poisson.Even.scoreExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18282/18372] Built Poisson.Products (5.3s)
+info: Poisson/Products.lean:229:0: 'Poisson.Events.noCollision' depends on axioms: [propext]
+ℹ [18284/18372] Built Poisson.WallSigns (6.0s)
+info: Poisson/WallSigns.lean:109:0: 'Poisson.WallSigns.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:110:0: 'Poisson.WallSigns.rebate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:111:0: 'Poisson.WallSigns.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:112:0: 'Poisson.WallSigns.quadraticGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:113:0: 'Poisson.WallSigns.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:114:0: 'Poisson.WallSigns.noDirectMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:115:0: 'Poisson.WallSigns.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:116:0: 'Poisson.WallSigns.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:117:0: 'Poisson.WallSigns.chargePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:118:0: 'Poisson.WallSigns.clippedBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:119:0: 'Poisson.WallSigns.alternates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:120:0: 'Poisson.WallSigns.pairedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:121:0: 'Poisson.WallSigns.twoClip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/WallSigns.lean:122:0: 'Poisson.WallSigns.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18286/18372] Built Poisson.Coupled (8.8s)
+info: Poisson/Coupled.lean:85:0: 'Poisson.Coupled.expandTape' depends on axioms: [propext, Quot.sound]
+info: Poisson/Coupled.lean:86:0: 'Poisson.Coupled.massExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Coupled.lean:87:0: 'Poisson.Coupled.scoreExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18288/18372] Built Poisson.Transfer (4.6s)
+info: Poisson/Transfer.lean:50:0: 'Poisson.Transfer.proportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Transfer.lean:51:0: 'Poisson.Transfer.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Transfer.lean:52:0: 'Poisson.Transfer.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Transfer.lean:53:0: 'Poisson.Transfer.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Transfer.lean:54:0: 'Poisson.Transfer.subtractGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18290/18372] Built Poisson.Variable (6.1s)
+info: Poisson/Variable.lean:96:0: 'Poisson.Mixed.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:97:0: 'Poisson.Mixed.ridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:98:0: 'Poisson.Mixed.traceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:99:0: 'Poisson.Mixed.tracePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:100:0: 'Poisson.Mixed.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:101:0: 'Poisson.Mixed.outerBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:102:0: 'Poisson.Mixed.traceError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Variable.lean:103:0: 'Poisson.Mixed.inverseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18292/18372] Built Poisson.Events (4.4s)
+ℹ [18293/18372] Built Poisson.WallEven (13s)
+info: Poisson/WallEven.lean:15:0: 'Poisson.Grid.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18295/18372] Built Poisson.EvenProfile (6.9s)
+info: Poisson/EvenProfile.lean:21:0: 'Poisson.Even.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/EvenProfile.lean:39:0: 'Poisson.Even.centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18297/18372] Built Poisson.MixedBound3 (5.9s)
+info: Poisson/MixedBound3.lean:36:0: 'Poisson.Mixed.Bound3.v0Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound3.lean:63:0: 'Poisson.Mixed.Bound3.v1Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound3.lean:90:0: 'Poisson.Mixed.Bound3.v2Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound3.lean:117:0: 'Poisson.Mixed.Bound3.v3Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18299/18372] Built Poisson.WallDual (15s)
+info: Poisson/WallDual.lean:15:0: 'Poisson.Grid.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18301/18372] Built Poisson.MixedBound2 (6.5s)
+info: Poisson/MixedBound2.lean:38:0: 'Poisson.Mixed.Bound2.v0Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound2.lean:67:0: 'Poisson.Mixed.Bound2.v1Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound2.lean:96:0: 'Poisson.Mixed.Bound2.v2Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound2.lean:125:0: 'Poisson.Mixed.Bound2.v3Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18302/18372] Built Poisson.CoupledProfile (9.7s)
+info: Poisson/CoupledProfile.lean:23:0: 'Poisson.Coupled.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/CoupledProfile.lean:41:0: 'Poisson.Coupled.centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/CoupledProfile.lean:59:0: 'Poisson.Coupled.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18303/18372] Built Poisson.WallMixed (18s)
+info: Poisson/WallMixed.lean:15:0: 'Poisson.Grid.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18304/18372] Built Poisson.MixedBound1 (7.4s)
+info: Poisson/MixedBound1.lean:43:0: 'Poisson.Mixed.Bound1.v0Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound1.lean:77:0: 'Poisson.Mixed.Bound1.v1Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound1.lean:111:0: 'Poisson.Mixed.Bound1.v2Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBound1.lean:145:0: 'Poisson.Mixed.Bound1.v3Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18305/18372] Built Poisson.MixedCore (5.5s)
+info: Poisson/MixedCore.lean:29:0: 'Poisson.Mixed.GExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedCore.lean:50:0: 'Poisson.Mixed.VExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedCore.lean:79:0: 'Poisson.Mixed.EExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedCore.lean:100:0: 'Poisson.Mixed.PExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedCore.lean:103:0: 'Poisson.Mixed.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18310/18372] Built Poisson.MixedBand1 (14s)
+info: Poisson/MixedBand1.lean:36:0: 'Poisson.Mixed.Band1.fExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBand1.lean:66:0: 'Poisson.Mixed.Band1.mExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBand1.lean:81:0: 'Poisson.Mixed.Band1.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18314/18372] Built Poisson.SoHalfCore (8.9s)
+info: Poisson/SoHalfCore.lean:15:0: 'Poisson.Events.soHalf.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18316/18372] Built Poisson.SoThreeCore (8.5s)
+info: Poisson/SoThreeCore.lean:15:0: 'Poisson.Events.soThree.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18318/18372] Built Poisson.UspHalfCore (9.3s)
+info: Poisson/UspHalfCore.lean:15:0: 'Poisson.Events.uspHalf.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18320/18372] Built Poisson.EvenBudget (5.7s)
+info: Poisson/EvenBudget.lean:26:0: 'Poisson.Even.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/EvenBudget.lean:27:0: 'Poisson.Even.supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18322/18372] Built Poisson.MixedBand2 (15s)
+info: Poisson/MixedBand2.lean:44:0: 'Poisson.Mixed.Band2.fExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBand2.lean:74:0: 'Poisson.Mixed.Band2.mExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBand2.lean:89:0: 'Poisson.Mixed.Band2.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18324/18372] Built Poisson.MixedBand3 (16s)
+info: Poisson/MixedBand3.lean:52:0: 'Poisson.Mixed.Band3.fExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBand3.lean:83:0: 'Poisson.Mixed.Band3.mExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedBand3.lean:98:0: 'Poisson.Mixed.Band3.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18326/18372] Built Poisson.UspThreeCore (9.1s)
+info: Poisson/UspThreeCore.lean:15:0: 'Poisson.Events.uspThree.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18328/18372] Built Poisson.SoTwoCore (9.2s)
+info: Poisson/SoTwoCore.lean:15:0: 'Poisson.Events.soTwo.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18330/18372] Built Poisson.UspTwoCore (8.9s)
+info: Poisson/UspTwoCore.lean:15:0: 'Poisson.Events.uspTwo.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18332/18372] Built Poisson.CoupledBudget (5.8s)
+info: Poisson/CoupledBudget.lean:26:0: 'Poisson.Coupled.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/CoupledBudget.lean:27:0: 'Poisson.Coupled.supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18334/18372] Built Poisson.EvenMoments (6.3s)
+info: Poisson/EvenMoments.lean:57:0: 'Poisson.Even.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/EvenMoments.lean:58:0: 'Poisson.Even.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/EvenMoments.lean:59:0: 'Poisson.Even.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18336/18372] Built Poisson.Faces (30s)
+info: Poisson/Faces.lean:36:0: 'Poisson.Faces.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18338/18372] Built Poisson.UspHalf (9.2s)
+info: Poisson/UspHalf.lean:108:0: 'Poisson.Events.uspHalf.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/UspHalf.lean:111:0: 'Poisson.Events.uspHalf.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18340/18372] Built Poisson.UspThree (8.8s)
+info: Poisson/UspThree.lean:108:0: 'Poisson.Events.uspThree.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/UspThree.lean:111:0: 'Poisson.Events.uspThree.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18342/18372] Built Poisson.CoupledMoments (5.9s)
+info: Poisson/CoupledMoments.lean:57:0: 'Poisson.Coupled.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/CoupledMoments.lean:58:0: 'Poisson.Coupled.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/CoupledMoments.lean:59:0: 'Poisson.Coupled.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18344/18372] Built Poisson.UspTwo (8.3s)
+info: Poisson/UspTwo.lean:108:0: 'Poisson.Events.uspTwo.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/UspTwo.lean:111:0: 'Poisson.Events.uspTwo.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18346/18372] Built Poisson.SoThree (14s)
+info: Poisson/SoThree.lean:202:0: 'Poisson.Events.soThree.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/SoThree.lean:205:0: 'Poisson.Events.soThree.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18348/18372] Built Poisson.SoHalf (14s)
+info: Poisson/SoHalf.lean:202:0: 'Poisson.Events.soHalf.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/SoHalf.lean:205:0: 'Poisson.Events.soHalf.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18350/18372] Built Poisson.SoTwo (15s)
+info: Poisson/SoTwo.lean:202:0: 'Poisson.Events.soTwo.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/SoTwo.lean:205:0: 'Poisson.Events.soTwo.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18352/18372] Built Poisson.MixedProfile (29s)
+info: Poisson/MixedProfile.lean:39:0: 'Poisson.Mixed.variableData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:44:0: 'Poisson.Mixed.gPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:49:0: 'Poisson.Mixed.reflectedPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:54:0: 'Poisson.Mixed.WPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:59:0: 'Poisson.Mixed.slopePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:64:0: 'Poisson.Mixed.UPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:69:0: 'Poisson.Mixed.tracePricePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:74:0: 'Poisson.Mixed.excessPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/MixedProfile.lean:79:0: 'Poisson.Mixed.roomPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18354/18372] Built Poisson.Mixed (3.0s)
+info: Poisson/Mixed.lean:37:0: 'Poisson.Mixed.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Mixed.lean:38:0: 'Poisson.Mixed.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18356/18372] Built Poisson.StateResults (3.3s)
+info: Poisson/StateResults.lean:23:0: 'Poisson.Events.proportions' does not depend on any axioms
+info: Poisson/StateResults.lean:30:0: 'Poisson.Events.digitBudget' depends on axioms: [propext]
+ℹ [18358/18372] Built Poisson.VariableMoments (6.8s)
+info: Poisson/VariableMoments.lean:120:0: 'Poisson.Mixed.Eval.sizes' depends on axioms: [propext]
+info: Poisson/VariableMoments.lean:121:0: 'Poisson.Mixed.Eval.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/VariableMoments.lean:122:0: 'Poisson.Mixed.Eval.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18360/18372] Built Poisson.EvenGuard (19s)
+info: Poisson/EvenGuard.lean:77:0: 'Poisson.Even.priceBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18362/18372] Built Poisson.CoupledGuard (16s)
+info: Poisson/CoupledGuard.lean:77:0: 'Poisson.Coupled.priceBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18364/18372] Built Poisson.VariableVertex (5.5s)
+info: Poisson/VariableVertex.lean:33:0: 'Poisson.Mixed.Eval.squareCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/VariableVertex.lean:34:0: 'Poisson.Mixed.Eval.massCheck' depends on axioms: [propext]
+info: Poisson/VariableVertex.lean:35:0: 'Poisson.Mixed.Eval.centerCheck' depends on axioms: [propext]
+ℹ [18366/18372] Built Poisson.VariableSlice (7.3s)
+info: Poisson/VariableSlice.lean:56:0: 'Poisson.Mixed.Eval.completeSet' depends on axioms: [propext]
+ℹ [18368/18372] Built Poisson.VariableEdge (5.7s)
+info: Poisson/VariableEdge.lean:46:0: 'Poisson.Mixed.Eval.secondEdgeExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/VariableEdge.lean:50:0: 'Poisson.Mixed.Eval.sameIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18370/18372] Built Poisson.Main (3.1s)
+info: Poisson/Main.lean:41:0: 'Poisson.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Main.lean:42:0: 'Poisson.gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Poisson/Main.lean:43:0: 'Poisson.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18372 jobs).
+2026-12-25T23:49:15Z
+leanchecker -v Poisson.Completion PASS
+replaying Poisson.Completion
+leanchecker -v Poisson.CoupledBudget PASS
+replaying Poisson.CoupledBudget
+leanchecker -v Poisson.CoupledCore PASS
+replaying Poisson.CoupledCore
+leanchecker -v Poisson.CoupledGuard PASS
+replaying Poisson.CoupledGuard
+leanchecker -v Poisson.Coupled PASS
+replaying Poisson.Coupled
+leanchecker -v Poisson.CoupledMoments PASS
+replaying Poisson.CoupledMoments
+leanchecker -v Poisson.CoupledProfile PASS
+replaying Poisson.CoupledProfile
+leanchecker -v Poisson.EvenBudget PASS
+replaying Poisson.EvenBudget
+leanchecker -v Poisson.EvenCore PASS
+replaying Poisson.EvenCore
+leanchecker -v Poisson.EvenGuard PASS
+replaying Poisson.EvenGuard
+leanchecker -v Poisson.Even PASS
+replaying Poisson.Even
+leanchecker -v Poisson.EvenMoments PASS
+replaying Poisson.EvenMoments
+leanchecker -v Poisson.EvenProfile PASS
+replaying Poisson.EvenProfile
+leanchecker -v Poisson.Events PASS
+replaying Poisson.Events
+leanchecker -v Poisson.Faces PASS
+replaying Poisson.Faces
+leanchecker -v Poisson.Gaussian PASS
+replaying Poisson.Gaussian
+leanchecker -v Poisson.Grid PASS
+replaying Poisson.Grid
+leanchecker -v Poisson.Hankel PASS
+replaying Poisson.Hankel
+leanchecker -v Poisson.Integrals PASS
+replaying Poisson.Integrals
+leanchecker -v Poisson.Kernel PASS
+replaying Poisson.Kernel
+leanchecker -v Poisson.Limits PASS
+replaying Poisson.Limits
+leanchecker -v Poisson.Logarithms PASS
+replaying Poisson.Logarithms
+leanchecker -v Poisson.Main PASS
+replaying Poisson.Main
+leanchecker -v Poisson.Matrix PASS
+replaying Poisson.Matrix
+leanchecker -v Poisson.MixedBand1 PASS
+replaying Poisson.MixedBand1
+leanchecker -v Poisson.MixedBand2 PASS
+replaying Poisson.MixedBand2
+leanchecker -v Poisson.MixedBand3 PASS
+replaying Poisson.MixedBand3
+leanchecker -v Poisson.MixedBound1 PASS
+replaying Poisson.MixedBound1
+leanchecker -v Poisson.MixedBound2 PASS
+replaying Poisson.MixedBound2
+leanchecker -v Poisson.MixedBound3 PASS
+replaying Poisson.MixedBound3
+leanchecker -v Poisson.MixedCore PASS
+replaying Poisson.MixedCore
+leanchecker -v Poisson.Mixed PASS
+replaying Poisson.Mixed
+leanchecker -v Poisson.MixedProfile PASS
+replaying Poisson.MixedProfile
+leanchecker -v Poisson.Products PASS
+replaying Poisson.Products
+leanchecker -v Poisson.Reflection PASS
+replaying Poisson.Reflection
+leanchecker -v Poisson.Side PASS
+replaying Poisson.Side
+leanchecker -v Poisson.SoHalfCore PASS
+replaying Poisson.SoHalfCore
+leanchecker -v Poisson.SoHalf PASS
+replaying Poisson.SoHalf
+leanchecker -v Poisson.SoThreeCore PASS
+replaying Poisson.SoThreeCore
+leanchecker -v Poisson.SoThree PASS
+replaying Poisson.SoThree
+leanchecker -v Poisson.SoTwoCore PASS
+replaying Poisson.SoTwoCore
+leanchecker -v Poisson.SoTwo PASS
+replaying Poisson.SoTwo
+leanchecker -v Poisson.StateBasis PASS
+replaying Poisson.StateBasis
+leanchecker -v Poisson.StatePacket PASS
+replaying Poisson.StatePacket
+leanchecker -v Poisson.StateResults PASS
+replaying Poisson.StateResults
+leanchecker -v Poisson.Transfer PASS
+replaying Poisson.Transfer
+leanchecker -v Poisson.UspHalfCore PASS
+replaying Poisson.UspHalfCore
+leanchecker -v Poisson.UspHalf PASS
+replaying Poisson.UspHalf
+leanchecker -v Poisson.UspThreeCore PASS
+replaying Poisson.UspThreeCore
+leanchecker -v Poisson.UspThree PASS
+replaying Poisson.UspThree
+leanchecker -v Poisson.UspTwoCore PASS
+replaying Poisson.UspTwoCore
+leanchecker -v Poisson.UspTwo PASS
+replaying Poisson.UspTwo
+leanchecker -v Poisson.VariableEdge PASS
+replaying Poisson.VariableEdge
+leanchecker -v Poisson.Variable PASS
+replaying Poisson.Variable
+leanchecker -v Poisson.VariableMoments PASS
+replaying Poisson.VariableMoments
+leanchecker -v Poisson.VariableSlice PASS
+replaying Poisson.VariableSlice
+leanchecker -v Poisson.VariableVertex PASS
+replaying Poisson.VariableVertex
+leanchecker -v Poisson.WallDual PASS
+replaying Poisson.WallDual
+leanchecker -v Poisson.WallEven PASS
+replaying Poisson.WallEven
+leanchecker -v Poisson.WallMixed PASS
+replaying Poisson.WallMixed
+leanchecker -v Poisson.WallSigns PASS
+replaying Poisson.WallSigns
+shared config unchanged
+2026-12-25T23:50:59Z
+422413c03a38e5c81ad3c07d1dba192647a2f05df90c55f021277fc07367b670  lake-manifest.json
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+667b3d8761b177e28df00c1ac58a49e27b9fe5c93574f48b78ba2008e06234d5  lakefile.toml
+e702ac96b49e5b10ff86076ff22653baf35f6742fea478ecdc15c9a1f8d11fa9  Poisson/Completion.lean
+36f30239816b7552dea7373a854e45bbbb07311505d9f5efaa92dd90a453d127  Poisson/CoupledBudget.lean
+dd491199019771bb966b53f1c92a8280438cf742a33eb2c4b0926a73b5da3148  Poisson/CoupledCore.lean
+99bab88508bd8233b38642c6a778cd3e4170e5bae22af9de1f2ae63d6b7e3d69  Poisson/CoupledGuard.lean
+61bc2c36f62d84941f5649b1587597062e239c41e3b1fc172e6bf488e87636f6  Poisson/Coupled.lean
+46392a5b78238ed26bcd4ae2fe2045ec0e652af721b63f8770e40f4ec53cbc7e  Poisson/CoupledMoments.lean
+df8e33f0995e84012ba030377602a2560c493cd6773c446d84dc48115cf17f5d  Poisson/CoupledProfile.lean
+fced9aa9f77441334b6bbf02360ef3216ca4e0a1113433843b9416ca135e28d2  Poisson/EvenBudget.lean
+6fdee774928e4ad0bc0f17c86354b12bf64529c9ade4bc8ead850bff52d41358  Poisson/EvenCore.lean
+ca12e459b93f0e9d2e8ee5a466a899469076e913c213a551472ee981e6862408  Poisson/EvenGuard.lean
+7d12fad2bf992ffb51a2a941c0f396158ebba2b652aefa081c4528beee68a94b  Poisson/Even.lean
+e09ce99312c425f7ea45dd6570a9aa7515af6980a91a7bb5392fb455bb93c968  Poisson/EvenMoments.lean
+dfddedd6f5f6b4f0ac01da7dd109cf5e8c51611f842b8558e53afbcdc39d1f40  Poisson/EvenProfile.lean
+f3c4042fae6a6cfbe1f6f4ce95e0b538e3999a36bb11297c580ceddb07b2030c  Poisson/Events.lean
+19561501a0019d9840097b1f04a43a4993a763e6bee2d9051adecec70158544a  Poisson/Faces.lean
+7c92d23685a84f95d0b75ab8a1151cb5f70e0c1490f340f02c06dc3f0935424e  Poisson/Gaussian.lean
+0d866a361de2f6609de5ed397c457453e326101ae596448da55bce7cc3ba9ada  Poisson/Grid.lean
+8b653926e934d6cb8d5c494692feb6d4445492759c7dbdc746d6fc679190e1aa  Poisson/Hankel.lean
+b6a0c128b4f8faefdd772db4d2b8d4f5edf3d18a6e2994f07ba93b0ec604e32a  Poisson/Integrals.lean
+8bf83b0d0bb499fd19330fcabb8a5aac7c07a30bb7eb7af2f0fc0a4fe7a7d310  Poisson/Kernel.lean
+6e3abf94a006db4e5e55515724bd9bd2f4188391fa83c6f1beef83165d8da016  Poisson/Limits.lean
+a82a1b1e9a7da3a3d6c28e3b1c8c9a0212432d817eee05b0929baba7a4c1e1aa  Poisson/Logarithms.lean
+a5149253d55a3cc67de0e4e05a424bfb86f029a6c5a54ebe4887f24d44c132b6  Poisson/Main.lean
+49827f942eb32e1d2c6205ecb43ec37f60fc23dd2288f4a5859a229b825b3611  Poisson/Matrix.lean
+0f95334ff62f28bb57a80819382593fb058c6f33ddf839a7ed95bf7e33fadbd7  Poisson/MixedBand1.lean
+ebd88eb33b7177cc7f45425fc6fe625e68d7fd88baf37805a04c6510a9f0c403  Poisson/MixedBand2.lean
+43ab682e3f457a6fc3299c18dd77f0b6c03be4461cb2994fffc241d4fa2b7a36  Poisson/MixedBand3.lean
+7a726975db33f08f29009d89771100b28bbdb11a3cab2779b9d154adcd22748f  Poisson/MixedBound1.lean
+38f9052d96c8a21d1c9ccf5b88626ad39703beb38cc1ba3003890c9e0d689036  Poisson/MixedBound2.lean
+cb74fe515ad722b767511ec219d7d0e9e7c6da316e6629a4a1af864edd9b9722  Poisson/MixedBound3.lean
+841dc0b1d9b0f3367c826d7bedbd95431cecab46e8692d48833c9d801e6b1f13  Poisson/MixedCore.lean
+f53ff93acc5dce521f2a9565784555b84fa0c1428297c7f906f562d50f6e4a9b  Poisson/Mixed.lean
+efaa76e46b9bd1920741d66bc35db59a9b95d515e6cc4bc0e8089ccaefc0ac34  Poisson/MixedProfile.lean
+f9555c5275e722ba3181bcbd0f35e6d16b260459ad9f164b10d6901ca21673da  Poisson/Products.lean
+81fe8aa06b437ecc694b01e2efbac43fdcb1bb10062e9fb56f8e233a8da18095  Poisson/Reflection.lean
+1853248d1bf9087c9016c8f4784d490a024c8431e2bf5eb03800557aa2a0aed5  Poisson/Side.lean
+0ca5585cba65cd024dac3b7d48cf67f8d9fd5ff5b13e918a3db993a0e5925b36  Poisson/SoHalfCore.lean
+4387906cb4601468e95bf1669b5c0431ede681597254e0d4dc1f3917a463a15b  Poisson/SoHalf.lean
+7906f8a29c53569144e07403ce8468a15a1b37a6fe523a4d52cb4f6944ab2f69  Poisson/SoThreeCore.lean
+7d522620cf9d21a1e6f44f3261ccc6a085ff8113a138595c876fd021a0c688ff  Poisson/SoThree.lean
+c7988e39d357fd8551acae86a392c757c8a03b0d86273e37da9be6a4f76f9a78  Poisson/SoTwoCore.lean
+a83951a7105c728f6e15aa2be5d3e05603e15e6e7ac57f2e2c5e0d11fcf2b4bb  Poisson/SoTwo.lean
+4fd4af44249d3626b933e1996512d4381c4ac11595d6825fa2951a0c3b06e022  Poisson/StateBasis.lean
+4339bf36ea5a8f7aecd32755b27f17d6d4123f7f169a69abd3a94b61cb79233a  Poisson/StatePacket.lean
+449a8f7bfeb8d2de4777893d3356e94bd3c0f2e96b79ad74f5770bbf28e11e3f  Poisson/StateResults.lean
+0c1074995e616f35733cd2b6d051858fd2000715516636f359cc087a4a9baaa7  Poisson/Transfer.lean
+f1cc6d44cc6dd350f1706fd6bb957fcf28d7d8a020b3d99d88fec56b6e85072a  Poisson/UspHalfCore.lean
+4c68303c3c2462b159591649de445dbaa5f3e02ff4e418ae501ef5b0e977b34c  Poisson/UspHalf.lean
+4bd772f7bcafe7b9296b5175d0b5ece98d2b0c9bd1cd19639d2dd428da0f5db8  Poisson/UspThreeCore.lean
+4377702e527e6b3b5baf3cc5ca1b06a5f8de440def999148427b53a0dffc78c9  Poisson/UspThree.lean
+8ae506257db27793d325f73a152d845c566d63416783bcfb00df7de08263b654  Poisson/UspTwoCore.lean
+20f9f2cace3334ba6bcaa0b0ccb6f2d1b0c8ee9fed384f965cfb24a10b45a237  Poisson/UspTwo.lean
+131fa14481790630f2c6f8b8c79936fe5d20f6dbf71f3c79844dffcf62ae377e  Poisson/VariableEdge.lean
+47721a801be3e21311f50b50c3fe42618a18cf2da2dd26f9debdc7642a34ff27  Poisson/Variable.lean
+d700ca2d16598974519424b57cce2dac5c94c907cd7122e1cf4e8b28510a7c3e  Poisson/VariableMoments.lean
+46cd6f8decac4feb6d3e92cda8fdab7084d78eccf6b35cdbcb0c5c7087b68ae5  Poisson/VariableSlice.lean
+a07ee9bc6b0220f921953c77b0432e95a2bcb5f97082f9c5769f4ada41d5bc6a  Poisson/VariableVertex.lean
+059003dfd0ad27da01d64d39b24faab99956caeff4d25f51bc8e1c7085f14cbd  Poisson/WallDual.lean
+ec8852ee5ba7bebf402b449667d3bb387a204c2be4056067d8b12ae165f50d3c  Poisson/WallEven.lean
+89484a2fd03c3ccfaf5a65e5749a2df1ff8e3cc13e07990f15535100e1b1892d  Poisson/WallMixed.lean
+d88d7958bba95136743da86972723eb357d616b8b60cdbcca51939924ce3a685  Poisson/WallSigns.lean
+Mathlib config SHA256 after b73dd428e8f272f70654d190fe6ff7f7f0a085ef516f716baeb1fbd6a5db8717
