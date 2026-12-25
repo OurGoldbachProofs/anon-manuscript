@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity"]
 allowNonModules = true
 
 [[require]]
@@ -32,5 +32,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "Poisson"
 srcDir = "lean"
 globs = ["Poisson", "Poisson.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ShortArcZeroDensity"
+srcDir = "lean"
+globs = ["ShortArcZeroDensity", "ShortArcZeroDensity.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
