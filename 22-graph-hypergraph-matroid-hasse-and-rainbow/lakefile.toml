@@ -1,0 +1,24 @@
+name = "graph-hypergraph-matroid-hasse-and-rainbow"
+version = "0.1.0"
+defaultTargets = ["GraphMatroid"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 1200000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "GraphMatroid"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "GraphMatroidCore"
+srcDir = "lean"
