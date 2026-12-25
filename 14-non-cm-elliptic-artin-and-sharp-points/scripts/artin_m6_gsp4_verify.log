@@ -1,0 +1,128 @@
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Bernstein.lean 134 lines 12 theorems. Static scan PASS
+Casteljau.lean 150 lines 9 theorems. Static scan PASS
+CertData.lean 328 lines 15 theorems. Static scan PASS
+GSpOrbits.lean 120 lines 9 theorems. Static scan PASS
+LaguerreCert.lean 141 lines 12 theorems. Static scan PASS
+Machin.lean 40 lines 2 theorems. Static scan PASS
+ProductGoursat.lean 111 lines 6 theorems. Static scan PASS
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Bernstein.lean: OK
+Casteljau.lean: OK
+CertData.lean: OK
+GSpOrbits.lean: OK
+LaguerreCert.lean: OK
+Machin.lean: OK
+ProductGoursat.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/Casteljau.olean Casteljau.lean
+'Casteljau.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.restrict_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.tree_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 9
+timeout 180 lake env leanchecker -v Casteljau
+replaying Casteljau
+kernel replay Casteljau PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/CertData.olean CertData.lean
+'CertData.massPos' does not depend on any axioms
+'CertData.gapOK' does not depend on any axioms
+'CertData.pOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.qOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.leftOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.rightOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.chartA0' does not depend on any axioms
+'CertData.chartA1' does not depend on any axioms
+'CertData.chartA2' does not depend on any axioms
+'CertData.chartA3' does not depend on any axioms
+'CertData.chartB0' does not depend on any axioms
+'CertData.chartB1' does not depend on any axioms
+'CertData.numOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.denOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.denGreen' does not depend on any axioms
+Axiom whitelist PASS 15
+timeout 180 lake env leanchecker -v CertData
+replaying CertData
+kernel replay CertData PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/Bernstein.olean Bernstein.lean
+'Bernstein.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.green_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.chart_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.chart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.compactified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 12
+timeout 180 lake env leanchecker -v Bernstein
+replaying Bernstein
+kernel replay Bernstein PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/Machin.olean Machin.lean
+'Machin.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Machin.pi_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 2
+timeout 180 lake env leanchecker -v Machin
+replaying Machin
+kernel replay Machin PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/LaguerreCert.olean LaguerreCert.lean
+'LaguerreCert.aPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.bPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.mass_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.m6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 12
+timeout 180 lake env leanchecker -v LaguerreCert
+replaying LaguerreCert
+kernel replay LaguerreCert PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/GSpOrbits.olean GSpOrbits.lean
+'GSpOrbits.edge' depends on axioms: [propext]
+'GSpOrbits.vanish' depends on axioms: [propext, Quot.sound]
+'GSpOrbits.step' depends on axioms: [propext, Quot.sound]
+'GSpOrbits.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpOrbits.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpOrbits.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpOrbits.witt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpOrbits.aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpOrbits.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 9
+timeout 180 lake env leanchecker -v GSpOrbits
+replaying GSpOrbits
+kernel replay GSpOrbits PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/ProductGoursat.olean ProductGoursat.lean
+'ProductGoursat.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.filtration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.orderExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.chainExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 6
+timeout 180 lake env leanchecker -v ProductGoursat
+replaying ProductGoursat
+kernel replay ProductGoursat PASS
+VERIFIED
