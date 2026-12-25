@@ -1,7 +1,7 @@
 import Walk
 import PathEnergy
-import TopDigits
-import PrimeMoments
+import StationarySystem
+import ConvolutionTest
 
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
@@ -16,13 +16,13 @@ theorem balanced (a r s h t : Nat) (hm : h ≤ r+s) (hl : t ≤ h) :
   omega
 
 theorem balanced_window (r j h : Nat) (hr : 50*r ≤ 61*h)
-    (hj : 10*j ≤ 3*h) (hh : 0 < h) : h + r + 2*j < 4*h := by
+    (hj : 33*j ≤ 10*h) (hh : 0 < h) : h + r + 2*j < 4*h := by
   omega
 
 variable {R : Type} [CommRing R] [LE R] [LT R] [LawfulOrderLT R]
   [IsLinearOrder R] [OrderedRing R]
 
-theorem large_masks (x b c : R) (hx : 20*x+1000000*c ≤ 3) (hc : 0 < c)
+theorem large_masks (x b c : R) (hx : 33*x+10000000*c ≤ 5) (hc : 0 < c)
     (hb : 3 ≤ 4*b) : 2+2*x-4*b ≤ -2*c ∧ 2*x-1 ≤ -2*c ∧ 4*x+3 ≤ 4 := by
   grind
 
@@ -32,7 +32,7 @@ def Coarse (x b z r L l k u : R) : Prop :=
 theorem early_exit (x b z r L t l g p k c u : R)
     (data : Regular x b z r L t l g p k c)
     (exit : ((2*x ≤ k ∨ 2*x ≤ r) ∧ Coarse x b z r L l k u) ∨
-      (5 ≤ 12*L ∧ 1 ≤ 8*(L-2*t) ∧ Coarse x b z r L l k u) ∨
+      (21 ≤ 50*L ∧ 7 ≤ 50*(L-2*t) ∧ Coarse x b z r L l k u) ∨
       Coarse x b z r L l (2*x) u) :
     u ≤ -c := by
   unfold Regular Cap at data
@@ -48,18 +48,18 @@ def Original (x b z r L l p k S d e u : R) : Prop :=
 /-- This is the full exponent elimination, with the analytic estimates
     as hypotheses. The actual sums and asymptotic factors are external. -/
 theorem lp (x b z r L t l g p a k S T d e X Y u c H D : R)
-    (hx : 20*x+1000000*c ≤ 3) (hx0 : 1 ≤ 8*x) (hc : 0 < c)
+    (hx : 33*x+10000000*c ≤ 5) (hx0 : 1 ≤ 7*x) (hc : 0 < c)
     (hz : 0 ≤ z) (hr : z ≤ r) (hL : r+2*t ≤ L)
     (ht : 0 ≤ t) (hp : 0 ≤ p) (hg : 0 ≤ g) (hl : 0 ≤ l)
     (ha : a=2*b-z) (mask : g+l+p ≤ b ∧ z ≤ 2*b ∧ z ≤ 2*(g+l+p))
-    (cap : Cap L t k)
+    (cap : Cap x L t k)
     (branch :
       (2*u ≤ 2*x-2*b+z-l-k ∧ 2*x+z+2*c ≤ 2*b+l+k) ∨
       (2*b+l+k ≤ 2*x+z+2*c ∧
         (((2*x ≤ k ∨ 2*x ≤ r) ∧ Coarse x b z r L l k u) ∨
-         (5 ≤ 12*L ∧ 1 ≤ 8*(L-2*t) ∧ Coarse x b z r L l k u) ∨
+         (21 ≤ 50*L ∧ 7 ≤ 50*(L-2*t) ∧ Coarse x b z r L l k u) ∨
          Coarse x b z r L l (2*x) u ∨
-          (6*e ≤ 6*(-3+3*x+b+L-2*t-g)-r+z ∧ Original x b z r L l p k S d e u ∧
+          (9*e ≤ 9*(-3+3*x+b+L-2*t-g)-2*r+2*z ∧ Joint x b p l g S u ∧ Original x b z r L l p k S d e u ∧
            Edges x b p a l k S T d e X Y u ∧ Walk x b a l r z p T d X Y H D)))) :
     u ≤ -c := by
   rcases branch with drop | ⟨keep,rest⟩
@@ -67,30 +67,54 @@ theorem lp (x b z r L t l g p a k S T d e X Y u c H D : R)
   have data : Regular x b z r L t l g p k c :=
     ⟨hx0,hx,hc,hz,hr,hL,ht,hg,hp,hl,mask.1,mask.2.1,mask.2.2,keep,cap⟩
   have easy := early_exit x b z r L t l g p k c u data
-  rcases rest with h | h | h | ⟨sz,orig,edges,path⟩
+  rcases rest with h | h | h | ⟨sz,joint,orig,edges,path⟩
   · exact easy (.inl h)
   · exact easy (.inr (.inl h))
   · exact easy (.inr (.inr h))
   rcases orig with short | ⟨i,j,ed,long⟩
-  · exact walk_bound x b z r L t l g p a k S T d e X Y u c H D data edges ha sz short path
-  · exact first_long x b z r L t l g p 0 k S S d e i j u c data ed sz (by grind)
+  · exact walk_bound x b z r L t l g p a k S T d e X Y u c H D data edges ha sz short joint path
+  · exact first_long x b z r L t l g p 0 k S S d e i j u c data ed sz joint (by grind)
 
-theorem exponent (x ξ c : R) (hx : x ≤ ξ) (endpt : 20*ξ < 3)
-    (margin : 1000000*c = 3-20*ξ) (low : 1 ≤ 8*x) :
-    0 < c ∧ 20*x+1000000*c ≤ 3 ∧ 8000*c < 1 ∧
-      20*(2+2*x)+2000000*c ≤ 46 := by
+theorem exponent (x ξ c : R) (hx : x ≤ ξ) (endpt : 33*ξ < 5)
+    (margin : 10000000*c = 5-33*ξ) (low : 1 ≤ 7*x) :
+    0 < c ∧ 33*x+10000000*c ≤ 5 ∧ 7000000*c < 1 ∧
+      33*(2+2*x)+20000000*c ≤ 76 := by
   grind
 
-/-- A closed-end witness for the relaxed inequalities, not an edge set. -/
-theorem boundary : ∃ x b S T e d n N X m : Rat,
-    20*x=3 ∧ b=x ∧ S+2*x+2*b=0 ∧ e= -3+3*x+b ∧ d=2*(b+S)+e ∧
-    S=n+d ∧ T=N+d ∧ 2*b+2*n+d+e=0 ∧ N=n+2*b ∧
-    2*X+m=N ∧ m=2*x+2*b ∧ 2*T= -4*b+4*x+4*b-X ∧
-    2*S= -4*b+4*x-X := by
-  exact ⟨3/20,3/20,-3/5,-3/10,-12/5,-33/10,27/10,3,6/5,3/5, by decide +kernel⟩
+/-- The former equality configuration violates the joint mask estimate. -/
+theorem removed (x b S : R) (hx : 20*x=3) (hb : b=x) (hS : 5*S= -3) :
+    ¬ Joint x b 0 0 0 S 0 := by
+  unfold Joint
+  grind
+
+/-- A feasible point of the new short-short relaxation at zero margin. -/
+theorem boundary : ∃ x L S e d X : Rat,
+    33*x=5 ∧ 11*L=2 ∧ L+5*x ≤ 1 ∧ S+2*x-L=0 ∧
+    e= -3+3*x+L ∧ d=2*S+e ∧ S-d ≤ 2*X+2*x ∧
+    15*x-1-7*L=0 ∧ 5*S=2*(2*(1+x)+d) ∧
+    0 ≤ 2*(1+x)+d-3*S ∧ S-d-X+(2*(1+x)+d-3*S)<2 := by
+  exact ⟨5/33,2/11,-4/33,-26/11,-86/33,4/3, by decide +kernel⟩
 
 end TernarySignedDeletion
 
+#print axioms PrimeMoments.vaughan
+#print axioms PrimeMoments.squared_vaughan
+#print axioms PrimeMoments.short_cut
+#print axioms PrimeMoments.two_long_slots
+#print axioms PrimeMoments.wrap_budget
+#print axioms PrimeMoments.alias_exponent
+#print axioms PrimeMoments.alias_factor
+#print axioms PrimeMoments.multiplicity_tail
+#print axioms PrimeMoments.cutoff_empty
+#print axioms TernarySignedDeletion.parametrization
+#print axioms TernarySignedDeletion.second_sheet
+#print axioms TernarySignedDeletion.opposite_poles
+#print axioms TernarySignedDeletion.joint_kernel
+#print axioms TernarySignedDeletion.zero_extension
+#print axioms TernarySignedDeletion.active_extension
+#print axioms TernarySignedDeletion.exceptional_twists
+#print axioms TernarySignedDeletion.assemble_joint
+#print axioms TernarySignedDeletion.joint_fourth
 #print axioms TernarySignedDeletion.overlap
 #print axioms TernarySignedDeletion.common_mask
 #print axioms TernarySignedDeletion.common_difference
@@ -109,6 +133,83 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.stationary_pair
 #print axioms TernarySignedDeletion.singular_pair
 #print axioms TernarySignedDeletion.residue_test
+#print axioms TernarySignedDeletion.eliminate_midpoint
+#print axioms TernarySignedDeletion.exceptional_fiber
+#print axioms TernarySignedDeletion.quotient_remainder
+#print axioms PathEnergy.scalar
+#print axioms PathEnergy.flat
+#print axioms PathEnergy.square_product
+#print axioms PathEnergy.expansion
+#print axioms PathEnergy.nonneg
+#print axioms PathEnergy.collision
+#print axioms PathEnergy.path_sum
+#print axioms PathEnergy.stop
+#print axioms PrimeMoments.pair_sum
+#print axioms PrimeMoments.diagonal_identity
+#print axioms PrimeMoments.phase_pair_count
+#print axioms PrimeMoments.change_identity
+#print axioms PrimeMoments.redistribution
+#print axioms PrimeMoments.row_sum
+#print axioms PrimeMoments.bilinear_sum
+#print axioms PrimeMoments.square_sum
+#print axioms PrimeMoments.square_nonnegative
+#print axioms PrimeMoments.positive_kernel
+#print axioms PrimeMoments.shift_kernel
+#print axioms PrimeMoments.shift_all
+#print axioms PrimeMoments.fourth_cap
+#print axioms PrimeMoments.window
+#print axioms PrimeMoments.stability
+#print axioms PrimeMoments.necessary_cost
+#print axioms PrimeMoments.interpolation
+#print axioms SpectralWindow.linear
+#print axioms SpectralWindow.flip
+#print axioms SpectralWindow.through
+#print axioms SpectralWindow.interchange
+#print axioms SpectralWindow.right
+#print axioms SpectralWindow.left
+#print axioms SpectralWindow.polarization
+#print axioms SpectralWindow.rearrange
+#print axioms SpectralWindow.identity
+#print axioms SpectralWindow.mono
+#print axioms SpectralWindow.norm_nonneg
+#print axioms SpectralWindow.phase_le_one
+#print axioms SpectralWindow.fejer
+#print axioms TernarySignedDeletion.normalized_phase
+#print axioms TernarySignedDeletion.tangent_phase
+#print axioms TernarySignedDeletion.sheet
+#print axioms TernarySignedDeletion.cubic_part
+#print axioms TernarySignedDeletion.determinant_factor
+#print axioms TernarySignedDeletion.nonzero_slope
+#print axioms TernarySignedDeletion.square_fiber
+#print axioms TernarySignedDeletion.fiber_cost
+#print axioms TernarySignedDeletion.normal_indices
+#print axioms TernarySignedDeletion.free_prefix
+#print axioms TernarySignedDeletion.lost_rows
+#print axioms TernarySignedDeletion.joint_cost
+#print axioms TernarySignedDeletion.long_prefix
+#print axioms TernarySignedDeletion.stationary_count
+#print axioms TernarySignedDeletion.high_mixed
+#print axioms TernarySignedDeletion.high_pure
+#print axioms TernarySignedDeletion.top_union
+#print axioms TernarySignedDeletion.balanced
+#print axioms TernarySignedDeletion.balanced_window
+#print axioms TernarySignedDeletion.large_masks
+#print axioms TernarySignedDeletion.early_exit
+#print axioms TernarySignedDeletion.lp
+#print axioms TernarySignedDeletion.exponent
+#print axioms TernarySignedDeletion.removed
+#print axioms TernarySignedDeletion.boundary
+#print axioms TernarySignedDeletion.high_indices
+#print axioms TernarySignedDeletion.high_length
+#print axioms TernarySignedDeletion.prefix_count
+#print axioms TernarySignedDeletion.split_phase
+#print axioms TernarySignedDeletion.high_linear
+#print axioms TernarySignedDeletion.gradient_change
+#print axioms TernarySignedDeletion.first_difference
+#print axioms TernarySignedDeletion.triangular_pair
+#print axioms TernarySignedDeletion.top_mixed
+#print axioms TernarySignedDeletion.top_range
+#print axioms TernarySignedDeletion.pure_top
 #print axioms TernarySignedDeletion.projection_place
 #print axioms TernarySignedDeletion.lost_divisor
 #print axioms TernarySignedDeletion.common_place
@@ -122,6 +223,7 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.simple_or_square
 #print axioms TernarySignedDeletion.derivative_shift
 #print axioms TernarySignedDeletion.derivative_gain
+#print axioms TernarySignedDeletion.derivative_budget
 #print axioms TernarySignedDeletion.paired_refund
 #print axioms TernarySignedDeletion.completion
 #print axioms TernarySignedDeletion.projection_kernel
@@ -140,62 +242,3 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.unique_lift
 #print axioms TernarySignedDeletion.multiple_lifts
 #print axioms TernarySignedDeletion.walk_bound
-#print axioms TernarySignedDeletion.high_indices
-#print axioms TernarySignedDeletion.high_length
-#print axioms TernarySignedDeletion.prefix_count
-#print axioms TernarySignedDeletion.split_phase
-#print axioms TernarySignedDeletion.high_linear
-#print axioms TernarySignedDeletion.gradient_change
-#print axioms TernarySignedDeletion.first_difference
-#print axioms TernarySignedDeletion.triangular_pair
-#print axioms TernarySignedDeletion.top_mixed
-#print axioms TernarySignedDeletion.top_range
-#print axioms TernarySignedDeletion.pure_top
-#print axioms PrimeMoments.pair_sum
-#print axioms PrimeMoments.diagonal_identity
-#print axioms PrimeMoments.phase_pair_count
-#print axioms PrimeMoments.change_identity
-#print axioms PrimeMoments.redistribution
-#print axioms PrimeMoments.row_sum
-#print axioms PrimeMoments.bilinear_sum
-#print axioms PrimeMoments.square_sum
-#print axioms PrimeMoments.square_nonnegative
-#print axioms PrimeMoments.positive_kernel
-#print axioms PrimeMoments.shift_kernel
-#print axioms PrimeMoments.shift_all
-#print axioms PrimeMoments.fourth_cap
-#print axioms PrimeMoments.window
-#print axioms PrimeMoments.stability
-#print axioms PrimeMoments.necessary_cost
-#print axioms PrimeMoments.interpolation
-#print axioms TernarySignedDeletion.balanced
-#print axioms TernarySignedDeletion.balanced_window
-#print axioms TernarySignedDeletion.large_masks
-#print axioms TernarySignedDeletion.early_exit
-#print axioms TernarySignedDeletion.lp
-#print axioms TernarySignedDeletion.exponent
-#print axioms TernarySignedDeletion.boundary
-#print axioms TernarySignedDeletion.eliminate_midpoint
-#print axioms TernarySignedDeletion.exceptional_fiber
-#print axioms TernarySignedDeletion.quotient_remainder
-#print axioms SpectralWindow.linear
-#print axioms SpectralWindow.flip
-#print axioms SpectralWindow.through
-#print axioms SpectralWindow.interchange
-#print axioms SpectralWindow.right
-#print axioms SpectralWindow.left
-#print axioms SpectralWindow.polarization
-#print axioms SpectralWindow.rearrange
-#print axioms SpectralWindow.identity
-#print axioms SpectralWindow.mono
-#print axioms SpectralWindow.norm_nonneg
-#print axioms SpectralWindow.phase_le_one
-#print axioms SpectralWindow.fejer
-#print axioms PathEnergy.scalar
-#print axioms PathEnergy.flat
-#print axioms PathEnergy.square_product
-#print axioms PathEnergy.expansion
-#print axioms PathEnergy.nonneg
-#print axioms PathEnergy.collision
-#print axioms PathEnergy.path_sum
-#print axioms PathEnergy.stop

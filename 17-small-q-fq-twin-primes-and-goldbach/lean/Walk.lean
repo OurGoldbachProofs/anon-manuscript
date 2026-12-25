@@ -1,4 +1,4 @@
-import TraceBounds
+import JointMasks
 
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
@@ -17,26 +17,28 @@ def Edges (x b p a l k S T d e X Y u : R) : Prop :=
   X ≤ Y ∧ T-d-X-Y ≤ 2*x+2*l+a
 
 def Regular (x b z r L t l g p k c : R) : Prop :=
-  1 ≤ 8*x ∧ 20*x+1000000*c ≤ 3 ∧ 0 < c ∧
+  1 ≤ 7*x ∧ 33*x+10000000*c ≤ 5 ∧ 0 < c ∧
   0 ≤ z ∧ z ≤ r ∧ r+2*t ≤ L ∧ 0 ≤ t ∧
   0 ≤ g ∧ 0 ≤ p ∧ 0 ≤ l ∧ g+l+p ≤ b ∧ z ≤ 2*b ∧ z ≤ 2*(g+l+p) ∧
-  2*b+l+k ≤ 2*x+z+2*c ∧ Cap L t k
+  2*b+l+k ≤ 2*x+z+2*c ∧ Cap x L t k
 
 /-- The column exponent is the larger of the two vertex exponents. -/
 theorem first_long (x b z r L t l g p a k S T d e X Y u c : R)
     (data : Regular x b z r L t l g p k c)
     (edges : Edges x b p a l k S T d e X Y u)
-    (sz : 6*e ≤ 6*(-3+3*x+b+L-2*t-g)-r+z)
+    (sz : 9*e ≤ 9*(-3+3*x+b+L-2*t-g)-2*r+2*z)
+    (mask : Joint x b p l g S u)
     (long : 2*T ≤ -4*b-2*l+4*x+2*a-Y) : u ≤ -c := by
   unfold Regular Cap at data
   unfold Edges at edges
+  unfold Joint at mask
   grind
 
 /-- If a short bucket is potentially large, H is its allowable loss
     compared with the unrestricted size estimate. D is log column degree. -/
 def Budget (x b z r L t l g p a k S T d e X Y u c H D : R) : Prop :=
   Regular x b z r L t l g p k c ∧ Edges x b p a l k S T d e X Y u ∧
-  a=2*b-z ∧ 6*e ≤ 6*(-3+3*x+b+L-2*t-g)-r+z ∧
+  a=2*b-z ∧ 9*e ≤ 9*(-3+3*x+b+L-2*t-g)-2*r+2*z ∧
   H=2*(1+x+a)+d-4*b-2*l-3*T ∧ 0 ≤ H ∧ D=T-d-Y ∧ -c ≤ u
 
 theorem ranges (x b z r L t l g p a k S T d e X Y u c H D : R)
@@ -91,11 +93,12 @@ def Walk (x b a l r z p T d X Y H D : R) : Prop :=
 theorem walk_bound (x b z r L t l g p a k S T d e X Y u c H D : R)
     (data : Regular x b z r L t l g p k c)
     (edges : Edges x b p a l k S T d e X Y u)
-    (ha : a=2*b-z) (sz : 6*e ≤ 6*(-3+3*x+b+L-2*t-g)-r+z)
+    (ha : a=2*b-z) (sz : 9*e ≤ 9*(-3+3*x+b+L-2*t-g)-2*r+2*z)
     (orig : 12*u ≤ 15*x-1-2*b-z+2*r-6*k-L-2*l)
+    (mask : Joint x b p l g S u)
     (path : Walk x b a l r z p T d X Y H D) : u ≤ -c := by
   rcases path with long | ⟨hh,h0,hd,next⟩
-  · exact first_long x b z r L t l g p a k S T d e X Y u c data edges sz long
+  · exact first_long x b z r L t l g p a k S T d e X Y u c data edges sz mask long
   by_cases hu : -c ≤ u
   · have h : Budget x b z r L t l g p a k S T d e X Y u c H D :=
       ⟨data,edges,ha,sz,hh,h0,hd,hu⟩
