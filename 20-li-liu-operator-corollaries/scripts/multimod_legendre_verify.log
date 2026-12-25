@@ -1,0 +1,205 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+HigherOrderDet.lean: OK
+LegendreSqueeze.lean: OK
+LiLiuMultiMod.lean: OK
+Pointwise.lean: OK
+PriceLedger.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o LiLiuMultiMod.olean LiLiuMultiMod.lean
+'LiLiuMultiMod.multiplierAtThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.powerPair' depends on axioms: [propext, Quot.sound]
+'LiLiuMultiMod.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.lowerFromForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.weightedSchur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.outerScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.stripThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.guaranteedWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.widthObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuMultiMod.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v LiLiuMultiMod
+replaying LiLiuMultiMod
+LiLiuMultiMod module replay exit 0
+timeout 180 leanexport LiLiuMultiMod -- (all named theorems above)
+7e4aa4c2b3e9451ae79463a5f13e020aaa869e79239f3320129ea14c963309aa  LiLiuMultiMod.ndjson
+58023384 LiLiuMultiMod.ndjson
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o LegendreSqueeze.olean LegendreSqueeze.lean
+'LegendreSqueeze.supplementNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.oneLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.twoLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.vertexMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.roundedCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.smallCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.primeSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.splitGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.singleAssignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.dualRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.voronoi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.dualCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v LegendreSqueeze
+replaying LegendreSqueeze
+LegendreSqueeze module replay exit 0
+timeout 180 leanexport LegendreSqueeze -- (all named theorems above)
+f15faf4c6f7ffeba8759a3fac0251e4594f53bdfb228f7717644a0f7af2c6c16  LegendreSqueeze.ndjson
+31748298 LegendreSqueeze.ndjson
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o HigherOrderDet.olean HigherOrderDet.lean
+'HigherOrderDet.rayPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.majorPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.rootDetector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.nextStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.clampedCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.tailCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.slopeBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HigherOrderDet.jointExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v HigherOrderDet
+replaying HigherOrderDet
+HigherOrderDet module replay exit 0
+timeout 180 leanexport HigherOrderDet -- (all named theorems above)
+a792b3679237b8c294a9fe370c18e30cdeea35314247977fc9030d32c79b359e  HigherOrderDet.ndjson
+34664595 HigherOrderDet.ndjson
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o PriceLedger.olean PriceLedger.lean
+'LegendreSqueeze.beforeShaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.afterShaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.macroscopic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.largerCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.hyperbolaBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.sieveDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.applyPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v PriceLedger
+replaying PriceLedger
+PriceLedger module replay exit 0
+timeout 180 leanexport PriceLedger -- (all named theorems above)
+bfa96783e9dd4b1742e5f5e408befaca883fd7b1c0b56c999d169e1b1c64cff4  PriceLedger.ndjson
+30081195 PriceLedger.ndjson
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o Pointwise.olean Pointwise.lean
+'LegendreSqueeze.feeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.primeLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.upperFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.simplexCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSqueeze.sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v Pointwise
+replaying Pointwise
+Pointwise module replay exit 0
+timeout 180 leanexport Pointwise -- (all named theorems above)
+b1d74117509d24d6cec6ee3bff3308de90836c47bcbe1ac0ddce33671c66837f  Pointwise.ndjson
+32570044 Pointwise.ndjson
+Complete declaration coverage and axiom whitelist PASS 52
+timeout 180 lake check --paranoid --from-export LiLiuMultiMod.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 13132 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 13131 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 13131 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+LiLiuMultiMod six kernels exit 0
+timeout 180 lake check --paranoid --from-export LegendreSqueeze.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7336 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7335 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7335 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+LegendreSqueeze six kernels exit 0
+timeout 180 lake check --paranoid --from-export HigherOrderDet.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7985 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7984 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7984 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+HigherOrderDet six kernels exit 0
+timeout 180 lake check --paranoid --from-export PriceLedger.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7020 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7019 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7019 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+PriceLedger six kernels exit 0
+timeout 180 lake check --paranoid --from-export Pointwise.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7397 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7396 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7396 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+Pointwise six kernels exit 0
+HigherOrderDet.lean: OK
+LegendreSqueeze.lean: OK
+LiLiuMultiMod.lean: OK
+Pointwise.lean: OK
+PriceLedger.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+All modules, all checks PASS
