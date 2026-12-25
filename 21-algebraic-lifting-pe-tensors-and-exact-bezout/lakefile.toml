@@ -1,6 +1,6 @@
 name = "algebraic-lifting-pe-tensors-and-exact-bezout"
 version = "0.1.0"
-defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout"]
+defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion"]
 allowNonModules = true
 
 [[require]]
@@ -26,5 +26,12 @@ leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = f
 name = "ExactBezout"
 srcDir = "lean"
 globs = ["ExactBezout", "ExactBezout.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "NumberFieldTwoTorsion"
+srcDir = "lean"
+globs = ["NumberFieldTwoTorsion", "NumberFieldTwoTorsion.+"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
