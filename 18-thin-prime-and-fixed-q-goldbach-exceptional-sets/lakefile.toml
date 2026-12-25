@@ -1,6 +1,6 @@
 name = "thin_prime_fixed_q_goldbach"
 version = "0.1.0"
-defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds"]
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer"]
 allowNonModules = true
 
 [[require]]
@@ -57,5 +57,26 @@ leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit
 name = "ThinDigitBounds"
 srcDir = "lean"
 globs = ["ThinDigitBounds", "ThinDigitBounds.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ThinQuadratic"
+srcDir = "lean"
+roots = ["ThinQuadratic"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MissingDigit"
+srcDir = "lean"
+roots = ["MissingDigit"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "BinaryLayer"
+srcDir = "lean"
+roots = ["BinaryLayer"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
