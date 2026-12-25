@@ -1,0 +1,48 @@
+# 凝聚与固态上同调及液态算子理想常数 / Light Condensed & Solid Cohomology and Liquid Banach Operator-Ideal Constants
+
+**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · 完全自包含 Lean 4.36.0 形式化（`CondensedDeep` 68 文件 / 7,038 行 / 547 个命名声明 + `CondensedAnalytic` 155 份依赖闭包）：68/68 `leanchecker -v`，4/4 旗舰出口 6/6 独立内核验收 / Self-contained Lean 4.36.0 formalization (`CondensedDeep` 68 files / 7,038 lines / 547 named declarations + 155-file `CondensedAnalytic` dependency closure): 68/68 `leanchecker -v`, 4/4 flagships accepted by 6/6 independent kernels**
+
+[Lean 4.36.0 入口 / Lean entry](lean/CondensedDeep.lean) · [核心模块 / Core modules](lean/CondensedDeep/) · [自包含依赖闭包 / Dependency closure](lean/CondensedAnalytic/) · [构建与公理日志 / Build log](scripts/lean_verify.log) · [六内核审计 / 6-kernel log](scripts/lake_check_paranoid.log) · [工程配置 / Lakefile](lakefile.toml)
+
+本轻量化 Lean 4.36.0 工具包以**完全自包含**方式（零外部非 Mathlib 缓存依赖，包含全部 155 份 `CondensedAnalytic` 与 11 份 `DerivedCondensed` 传递依赖闭包，共 234 份源码，18,718 个构建任务零警告零错误通过，见 [`scripts/self_contained_build.log`](scripts/self_contained_build.log)）形式化了轻凝聚 / 固态射影与阿代尔上同调以及液态 Banach 算子理想常数 `C1` 与 `C3` 的双侧严格突破。`CondensedDeep`（68 文件 / 7,038 行 / 547 个命名声明）全部 547 项声明仅依赖标准公理 `[propext, Classical.choice, Quot.sound]`，**68/68 `leanchecker -v` 通过**，且四大旗舰出口（`Cohomology`、`DiscreteExt`、`Composition`、`Identity`）全部通过 **6/6 独立内核验收**（`Lean default`、`Lean paranoid`、`lean4lean`、`nanoda`、`con-leche --verified`、`con-ron --verified`）。
+
+This lightweight, **fully self-contained** Lean 4.36.0 package (zero external non-Mathlib cache dependencies; bundles the complete 155-file `CondensedAnalytic` and 11-file `DerivedCondensed` transitive dependency closure, 234 files total, 18,718 jobs built with zero errors/warnings in [`scripts/self_contained_build.log`](scripts/self_contained_build.log)) formalizes light-condensed/solid profinite and adelic cohomology together with strict improvements on the liquid Banach operator-ideal constants `C1` and `C3`. All 547 named declarations of `CondensedDeep` (68 files / 7,038 lines) depend solely on `[propext, Classical.choice, Quot.sound]`, pass **68/68 `leanchecker -v`**, and all four flagship exports (`Cohomology`, `DiscreteExt`, `Composition`, `Identity`) are accepted by **6/6 independent kernels** (`Lean default`, `Lean paranoid`, `lean4lean`, `nanoda`, `con-leche --verified`, `con-ron --verified`).
+
+## 主要结果 / Main results
+
+| 领域 / Area | 核心 Lean 4.36.0 结果 / Core Verified Results | 内核验证 / Kernel Audit |
+| --- | --- | --- |
+| 轻射影固态上同调（B4） / Light profinite solid cohomology | `disc_solid`, `ext_prodZ_discrete_zero`, `hom_prodZ_discrete_equiv`（$`\mathrm{Hom}(\prod_{\mathbb{N}}\mathbb{Z}, dA) \simeq_+ A^{(\mathbb{N})}`$ 且对所有离散 $`A`$ 有 $`\mathrm{Ext}^{m\ge 1}=0`$）、任意轻射影测度因子 `measure_factor`、`dirac_ext_bijective`、`hom_measure_discrete`（$`C(T, A)`$） | `Cohomology` **6/6 kernels** (44,337 decls) |
+| 混合进制进位分解与局部/阿代尔 `Ext` / Adelic & local `Ext` | `completionSections`, `diagonal_sequence`, `presented_ext_high`, `ext_adic_discrete`, `ext_profinite_discrete`, `ext_adelic_quotient_discrete`：$`\mathrm{Ext}^1(\mathbb{Z}_p,\mathbb{Z}) \simeq \mathbb{Q}_p/\mathbb{Z}_p`$、$`\mathrm{Ext}^1(\widehat{\mathbb{Z}},\mathbb{Z}) \simeq \mathbb{Q}/\mathbb{Z}`$、$`\mathrm{Ext}^1(\widehat{\mathbb{Z}}/\mathbb{Z},\mathbb{Z}) \simeq \mathbb{Q}`$、$`\mathrm{Ext}^1(\mathbb{A}_f/\mathbb{Q},\mathbb{Z}) \simeq \mathbb{Q}`$ 及 `adic_self_ext`/`adic_end`/`adic_cross`/`cross_prime` | `DiscreteExt` **6/6 kernels** (43,414 decls) |
+| 算子理想常数 `C1` 双侧严格收紧 / Strict `C1` bracket | $`1.03071981531118598 < K \le \frac{27}{16}(1 - 4\cdot 10^{-6})^3 = \frac{421869937520249973}{250000000000000000} < 1.68748`$ | `Composition` **6/6 kernels** (31,893 decls) |
+| 算子理想常数 `C3` 砸破 $`29/18`$ / `C3` strictly below $`29/18`$ | $`3/2 \le \beta \le \rho < 1.610045631011 < 1148/713 < 29/18`$，其中 $`\rho`$ 为 $`10\rho^3 - 30\rho^2 + 23\rho - 1 = 0`$ 在 $`[8/5, 29/18]`$ 内的唯一根 | `Identity` **6/6 kernels** (48,614 decls) |
+
+## 研究背景与证明方法 / Context and proof method
+
+`CondensedDeep` 通过显式混合进制进位射影分解与对角截面引理绕开复杂的连续上同调极限，在轻凝聚范畴中直接算出 $`\mathbb{Z}_p`$、$`\widehat{\mathbb{Z}}`$、$`\widehat{\mathbb{Z}}/\mathbb{Z}`$ 与 $`\mathbb{A}_f/\mathbb{Q}`$ 对所有离散群的 `Hom` 与 `Ext`；并在算子理想侧通过精确有理覆盖证书与三次多项式根区间包络同时收紧 `C1` 与 `C3`。
+
+`CondensedDeep` computes `Hom` and `Ext` of $`\mathbb{Z}_p`$, $`\widehat{\mathbb{Z}}`$, $`\widehat{\mathbb{Z}}/\mathbb{Z}`$, and $`\mathbb{A}_f/\mathbb{Q}`$ against all discrete abelian groups via explicit mixed-radix carry resolutions and diagonal section lemmas, and sharpens both `C1` and `C3` using exact rational covering certificates and cubic-root interval enclosures.
+
+## 构建与核验 / Build and verification
+
+依赖固定于 `lean-toolchain`（`leanprover/lean4:v4.36.0`）与 `lake-manifest.json`（Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`），全局开启 `autoImplicit = false`、`relaxedAutoImplicit = false`、`Elab.async = false` 与 `warningAsError = true`。
+
+```bash
+cd 23-condensed-solid-cohomology-and-liquid-operator-ideals
+lake build CondensedDeep --no-ansi
+```
+
+完整构建与公理审计记录见 [`scripts/lean_verify.log`](scripts/lean_verify.log)，四项旗舰出口的六内核验收记录见 [`scripts/lake_check_paranoid.log`](scripts/lake_check_paranoid.log)。
+
+Full build, `leanchecker -v` (68/68 PASS), and axiom audits are recorded in [`scripts/lean_verify.log`](scripts/lean_verify.log); 6-kernel acceptance across all 4 flagships is recorded in [`scripts/lake_check_paranoid.log`](scripts/lake_check_paranoid.log).
+
+## 提交与贡献 / Contributions and milestones
+
+- **2026-12-26（初始轻量 Lean 占坑 / Initial lightweight Lean release）**：入库完全自包含的 `CondensedDeep`（68 文件 / 7,038 行 / 547 项声明）与 `CondensedAnalytic`（155 份传递依赖文件），68/68 `leanchecker -v` 与 4/4 旗舰 **6/6 独立内核验收通过**。
+- **2026-12-26 (Initial lightweight Lean release)**: Published fully self-contained `CondensedDeep` (68 files / 7,038 lines / 547 declarations) bundled with its 155-file `CondensedAnalytic` transitive dependency closure (68/68 `leanchecker -v`, 4/4 flagships **6/6 independent kernels ACCEPTED**).
+
+## 论文、引用与许可证 / Paper, citation, and license
+
+本目录当前为轻量化 Lean 4.36.0 工具包（`L` 级），自然语言论文（`paper/`）将在后续原地补充。许可证见仓库根目录 [`LICENSE`](../LICENSE)（Apache-2.0）。
+
+This folder is currently published as a lightweight Lean 4.36.0 tool (`L`); the full manuscript (`paper/`) will be added in place in a subsequent update. Licensed under Apache-2.0; see [`LICENSE`](../LICENSE).

@@ -1,0 +1,31 @@
+name = "condensed-solid-cohomology-and-liquid-operator-ideals"
+version = "0.1.0"
+defaultTargets = ["CondensedDeep"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "DerivedCondensed"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedAnalytic"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedDeep"
+srcDir = "lean"
+allowNonModules = true

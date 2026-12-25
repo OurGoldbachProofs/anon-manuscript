@@ -1,0 +1,229 @@
+=== CondensedDeep.Cohomology | flagship | exit 0 ===
++ ulimit -s unlimited
++ timeout 240 lake --wfail build CondensedDeep.Cohomology
+✔ [3632/3665] Built CondensedDeep.Approximation (1.0s)
+✔ [3634/3665] Built CondensedDeep.Tower (2.6s)
+✔ [3636/3665] Built CondensedDeep.Factorization (2.1s)
+✔ [3638/3665] Built CondensedDeep.Profinite (3.3s)
+✔ [3640/3665] Built CondensedDeep.Boundary (14s)
+✔ [3642/3665] Built CondensedDeep.Relations (9.2s)
+✔ [3644/3665] Built CondensedDeep.Fractions (12s)
+✔ [3646/3665] Built CondensedDeep.Residues (2.4s)
+✔ [3648/3665] Built CondensedDeep.InverseLimit (2.4s)
+✔ [3650/3665] Built CondensedDeep.Diagonal (2.3s)
+✔ [3652/3665] Built CondensedDeep.Arithmetic (15s)
+✔ [3654/3665] Built CondensedDeep.Integral (1.3s)
+✔ [3656/3665] Built CondensedDeep.LocalCoefficients (6.1s)
+✔ [3658/3665] Built CondensedDeep.Compatible (1.9s)
+✔ [3660/3665] Built CondensedDeep.AdicTarget (1.7s)
+✔ [3662/3665] Built CondensedDeep.Endomorphisms (1.7s)
+✔ [3664/3665] Built CondensedDeep.Cohomology (1.3s)
+Build completed successfully (3665 jobs).
+
+real	1m9.385s
+user	1m15.555s
+sys	0m7.802s
++ timeout 240 lake env leanexport CondensedDeep.Cohomology -- CondensedDeep.ext_prodZ_discrete_zero CondensedDeep.hom_prodZ_discrete_equiv CondensedDeep.ext_profinite_integers CondensedDeep.ext_adelic_quotient CondensedDeep.ext_adic CondensedDeep.diagonal_sequence CondensedDeep.completionSections CondensedDeep.dirac_ext_bijective CondensedDeep.ext_measure_zero CondensedDeep.ext_light_free_zero CondensedDeep.hom_measure_discrete CondensedDeep.adic_self_ext CondensedDeep.adic_end CondensedDeep.adic_cross CondensedDeep.cross_prime CondensedDeep.ext_prime_power CondensedDeep.hom_prime_power CondensedDeep.primary_iff
+
+real	0m13.871s
+user	0m12.983s
+sys	0m0.903s
++ wc -lc cohomology.ndjson
+  7180080 381590564 cohomology.ndjson
++ sha256sum cohomology.ndjson
+7ee8a62a4b4169bfc2d9d2240a60e0ffe080517f37170d98f954800816f68f6b  cohomology.ndjson
++ timeout 900 lake check --paranoid --from-export cohomology.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1421
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2205
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3021
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1052
+checked 44338 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 44337 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 44337 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Classical.choice, propext, Quot.sound
+
+real	9m22.805s
+user	0m9.440s
+sys	0m0.153s
+=== CondensedDeep.DiscreteExt | flagship | exit 0 ===
++ timeout 240 lake env leanexport CondensedDeep.DiscreteExt -- CondensedDeep.ext_circle_discrete CondensedDeep.ext_completion_discrete CondensedDeep.ext_adic_discrete CondensedDeep.ext_profinite_discrete CondensedDeep.ext_adelic_quotient_discrete
+
+real	0m13.495s
+user	0m12.560s
+sys	0m0.953s
++ wc -lc .lake/checks/extension.ndjson
+  6980020 370902092 .lake/checks/extension.ndjson
++ sha256sum .lake/checks/extension.ndjson
+3101876c8301dac111a5a60084c76ca659417247febe7b202b61e3851d198ca0  .lake/checks/extension.ndjson
++ timeout 900 lake check --paranoid --from-export release/.lake/checks/extension.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1431
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2211
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 2994
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1176
+checked 43415 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 43414 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 43414 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Classical.choice, propext, Quot.sound
+
+real	9m57.282s
+user	0m9.282s
+sys	0m0.170s
+=== CondensedDeep.Composition | flagship | exit 0 ===
++ ulimit -s unlimited
++ timeout 240 lake --wfail build CondensedDeep.Composition
+✔ [2/29] Built CondensedDeep.UpperVote (3.2s)
+✔ [4/29] Built CondensedDeep.UpperSecant (3.6s)
+✔ [6/29] Built CondensedDeep.LowerConflict (3.6s)
+✔ [8/29] Built CondensedDeep.UpperMass (3.6s)
+✔ [10/29] Built CondensedDeep.UpperBarrier (5.2s)
+✔ [12/29] Built CondensedDeep.UpperSuffix (3.4s)
+✔ [14/29] Built CondensedDeep.UpperBudget (3.8s)
+✔ [16/29] Built CondensedDeep.UpperRows (3.6s)
+✔ [18/29] Built CondensedDeep.UpperBands (3.9s)
+✔ [20/29] Built CondensedDeep.UpperPack (3.4s)
+✔ [22/29] Built CondensedDeep.UpperCuts (3.2s)
+✔ [24/29] Built CondensedDeep.UpperMatrix (2.7s)
+✔ [26/29] Built CondensedDeep.UpperOperator (2.9s)
+✔ [28/29] Built CondensedDeep.Composition (2.3s)
+Build completed successfully (29 jobs).
+
+real	0m36.941s
+user	0m37.874s
+sys	0m11.095s
++ timeout 240 lake env leanexport CondensedDeep.Composition -- CondensedDeep.lower_composition CondensedDeep.composition_upper CondensedDeep.composition_ratio CondensedDeep.strict_price
+
+real	0m9.108s
+user	0m8.033s
+sys	0m1.093s
++ wc -lc composition.ndjson
+  3786598 202404805 composition.ndjson
++ sha256sum composition.ndjson
+c4297cdae3be482cd418453499dea505f4241fe900f7766d11ec39c486603681  composition.ndjson
++ timeout 900 lake check --paranoid --from-export composition.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 31894 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 31893 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 31893 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m48.969s
+user	0m5.090s
+sys	0m0.073s
+=== CondensedDeep.Identity | flagship | exit 0 ===
++ ulimit -s unlimited
++ timeout 240 lake --wfail build CondensedDeep.Identity
+Build completed successfully (6679 jobs).
+
+real	0m1.248s
+user	0m1.306s
+sys	0m0.554s
++ timeout 240 lake env leanexport CondensedDeep.Identity -- CondensedDeep.Feedback.range CondensedDeep.Feedback.decimal_upper CondensedDeep.Feedback.finite CondensedDeep.Feedback.cubic_upper CondensedDeep.Identity.new_range CondensedDeep.Envelope.exact_peak
+
+real	0m21.614s
+user	0m16.511s
+sys	0m1.516s
++ wc -lc cubic.ndjson
+  6900874 369229155 cubic.ndjson
++ sha256sum cubic.ndjson
+9cd0c32e7dc2eae7995884145ce2ecad9a074b93762032d40952a9ec2f753ddb  cubic.ndjson
++ timeout 900 lake check --paranoid --from-export cubic.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 48615 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 48614 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 48614 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	4m25.835s
+user	0m9.661s
+sys	0m0.144s
+=== CondensedDeep | all 547 named declarations | timeout 900, total 15m0.007s ===
++ mapfile -t names
++ test 547 -gt 0
++ timeout 240 lake env leanexport CondensedDeep -- CondensedDeep.Recurs CondensedDeep.finite_solution CondensedDeep.nil_solution CondensedDeep.unique_nil CondensedDeep.unique_unit CondensedDeep.recurs_reduce CondensedDeep.level_annihilated CondensedDeep.adic_self_ext CondensedDeep.bijective_coprime CondensedDeep.adic_cross CondensedDeep.Approximation.Labels CondensedDeep.Approximation.labels_infinite CondensedDeep.Approximation.address CondensedDeep.Approximation.label CondensedDeep.Approximation.label_cont CondensedDeep.Approximation.escapes CondensedDeep.Approximation.encode CondensedDeep.Approximation.encode_surjective CondensedDeep.Approximation.same_level CondensedDeep.Approximation.later CondensedDeep.Approximation.pair_rel CondensedDeep.Approximation.increment CondensedDeep.Approximation.increment_descend CondensedDeep.Approximation.second CondensedDeep.Approximation.path CondensedDeep.Approximation.path_diff CondensedDeep.factorialBase CondensedDeep.factorial_lower CondensedDeep.place_factorial CondensedDeep.fraction_onto CondensedDeep.character_onto CondensedDeep.rangeFull CondensedDeep.ProfiniteIntegers CondensedDeep.AdelicQuotient CondensedDeep.ext_profinite_integers CondensedDeep.ext_adelic_quotient CondensedDeep.Adic CondensedDeep.Primary CondensedDeep.place_power CondensedDeep.primary_iff CondensedDeep.ext_adic CondensedDeep.ext_adic_ge_two CondensedDeep.respects CondensedDeep.universal CondensedDeep.shift_kernel CondensedDeep.tower_universal CondensedDeep.reduced_universal CondensedDeep.lift_respecting CondensedDeep.forward_coeff CondensedDeep.reverse_coeff CondensedDeep.presentation CondensedDeep.presentation_exact CondensedDeep.presented_solid CondensedDeep.completion_solid CondensedDeep.circle_solid CondensedDeep.presented_ext_high CondensedDeep.connecting CondensedDeep.connecting_onto CondensedDeep.connecting_ker CondensedDeep.classes CondensedDeep.classes_onto CondensedDeep.classes_ker CondensedDeep.hom_circle_zero CondensedDeep.hom_completion_zero CondensedDeep.traceLC CondensedDeep.traceLC_inf CondensedDeep.traceLC_finite CondensedDeep.coeff CondensedDeep.coeff_apply CondensedDeep.coeff_injective CondensedDeep.extendTrace CondensedDeep.coeff_surjective CondensedDeep.hom_prodZ_discrete_equiv CondensedDeep.transpose_right CondensedDeep.Level CondensedDeep.Rows CondensedDeep.coherent CondensedDeep.rows CondensedDeep.rows_coherent CondensedDeep.reduction_ext CondensedDeep.rows_ext CondensedDeep.rows_surjective CondensedDeep.rows_radix CondensedDeep.lift_rows CondensedDeep.start CondensedDeep.drop CondensedDeep.start_proj CondensedDeep.drop_proj CondensedDeep.split_head CondensedDeep.start_fixed CondensedDeep.diagonal CondensedDeep.modDiagonal CondensedDeep.project CondensedDeep.diagonal_zero CondensedDeep.diagonal_mono CondensedDeep.project_first CondensedDeep.diagonal_sequence CondensedDeep.disc CondensedDeep.readLC CondensedDeep.readLC_pull CondensedDeep.zeroTail CondensedDeep.readFamily CondensedDeep.readFamily_infty CondensedDeep.family_ext CondensedDeep.read_diff CondensedDeep.family_solve CondensedDeep.disc_solid CondensedDeep.ext_prodZ_discrete_zero CondensedDeep.tensor_bijective CondensedDeep.change_coefficients CondensedDeep.transport_universal CondensedDeep.ext_circle_discrete CondensedDeep.ext_completion_discrete CondensedDeep.ext_adic_discrete CondensedDeep.ext_profinite_discrete CondensedDeep.ext_adelic_quotient_discrete CondensedDeep.fixedBase CondensedDeep.testOne CondensedDeep.testOne_eval CondensedDeep.testOne_inj CondensedDeep.geometric_terms CondensedDeep.testOne_onto CondensedDeep.adic_end CondensedDeep.increment_factor CondensedDeep.compact_factor CondensedDeep.measure CondensedDeep.diracMap CondensedDeep.measure_solid CondensedDeep.dirac_universal CondensedDeep.measure_factor CondensedDeep.place CondensedDeep.place_pos CondensedDeep.fraction CondensedDeep.fraction_single CondensedDeep.fraction_move CondensedDeep.fraction_annihilates CondensedDeep.classes_move CondensedDeep.circle_kernel CondensedDeep.RatModInt CondensedDeep.character CondensedDeep.completion_kernel CondensedDeep.quotientRange CondensedDeep.ext_circle CondensedDeep.ext_completion CondensedDeep.fraction_range CondensedDeep.character_range CondensedDeep.Approx.average CondensedDeep.Approx.multiplier CondensedDeep.Approx.multiplier_nn CondensedDeep.Approx.compare CondensedDeep.Approx.one_space CondensedDeep.Approx.all_spaces CondensedDeep.Approx.approximate CondensedDeep.Blocks.width CondensedDeep.Blocks.radix CondensedDeep.Blocks.batch CondensedDeep.Blocks.price CondensedDeep.Blocks.price_nn CondensedDeep.Blocks.width_bound CondensedDeep.Blocks.block CondensedDeep.Blocks.cost CondensedDeep.Bootstrap.width CondensedDeep.Bootstrap.dim CondensedDeep.Bootstrap.dimension_margin CondensedDeep.Bootstrap.expn_le CondensedDeep.Bootstrap.update_closed CondensedDeep.Grass.cut CondensedDeep.Grass.Encodes CondensedDeep.Grass.encode_exists CondensedDeep.Grass.encode_matches CondensedDeep.Feedback.first_width CondensedDeep.Feedback.finite_seed CondensedDeep.Feedback.fixed CondensedDeep.Feedback.finite CondensedDeep.Feedback.improve CondensedDeep.Feedback.seed_strict CondensedDeep.Feedback.self_bound CondensedDeep.Feedback.decimal_upper CondensedDeep.Feedback.cubic_upper CondensedDeep.Feedback.range CondensedDeep.Degree.cut CondensedDeep.Degree.expon CondensedDeep.Degree.cut_le CondensedDeep.Degree.cut_eq CondensedDeep.Degree.degree CondensedDeep.Degree.mesh_sum CondensedDeep.Degree.size_exact CondensedDeep.Degree.local_dim CondensedDeep.Degree.local_saving CondensedDeep.Degree.layer_fee CondensedDeep.Descent.total CondensedDeep.Descent.factor CondensedDeep.Descent.total_nn CondensedDeep.Descent.factor_nn CondensedDeep.Descent.factor_mono CondensedDeep.Descent.append_cost CondensedDeep.Descent.range_cost CondensedDeep.Descent.mean CondensedDeep.Descent.mean_eliminate CondensedDeep.Descent.step CondensedDeep.Descent.descend CondensedDeep.Descent.collision CondensedDeep.Newton.roots CondensedDeep.Newton.profile CondensedDeep.Newton.flag CondensedDeep.Newton.charge CondensedDeep.Newton.roots_mem CondensedDeep.Newton.profile_zero CondensedDeep.Newton.profile_split CondensedDeep.Newton.profile_bound CondensedDeep.Newton.base_one CondensedDeep.Newton.flag_formula CondensedDeep.Newton.multiply CondensedDeep.Newton.product_expansion CondensedDeep.Newton.eliminate CondensedDeep.Envelope.denom CondensedDeep.Envelope.numer CondensedDeep.Envelope.peak CondensedDeep.Envelope.budget CondensedDeep.Envelope.threshold CondensedDeep.Envelope.update CondensedDeep.Envelope.cubic CondensedDeep.Envelope.denom_pos CondensedDeep.Envelope.peak_bounds CondensedDeep.Envelope.left_region CondensedDeep.Envelope.square_identity CondensedDeep.Envelope.bound CondensedDeep.Envelope.threshold_mem CondensedDeep.Envelope.rounded_bound CondensedDeep.Envelope.exact_peak CondensedDeep.Envelope.update_eq CondensedDeep.Envelope.update_cubic CondensedDeep.Envelope.cubic_increasing CondensedDeep.Envelope.unique_root CondensedDeep.Envelope.decimal_cut CondensedDeep.Grass.correct_error CondensedDeep.Grass.evaluation_average CondensedDeep.Grass.linear_draw CondensedDeep.Grass.family CondensedDeep.Feedback.select CondensedDeep.Feedback.supply CondensedDeep.Feedback.price CondensedDeep.Feedback.select_le CondensedDeep.Feedback.ratio CondensedDeep.Feedback.feedback_degree CondensedDeep.Feedback.price_nn CondensedDeep.Feedback.acquired CondensedDeep.Feedback.feedback_fee CondensedDeep.Grass.flag_chain CondensedDeep.Grass.flag_transfer CondensedDeep.Grass.test_le CondensedDeep.Grass.Spaces CondensedDeep.Grass.framePrice CondensedDeep.Grass.framePrice_pos CondensedDeep.Grass.framePrice_flag CondensedDeep.Grass.test CondensedDeep.Grass.framePrice_card CondensedDeep.Grass.lowerSpaces CondensedDeep.Grass.lower_frames CondensedDeep.Grass.lower_card CondensedDeep.Grass.spaces_card CondensedDeep.Grass.spaces_pos CondensedDeep.Grass.lower_sum CondensedDeep.Grass.move CondensedDeep.Grass.upper_constant CondensedDeep.Grass.upper_sum CondensedDeep.Grass.entryMap CondensedDeep.Grass.ker_inter CondensedDeep.Grass.dim_sup CondensedDeep.Grass.relation CondensedDeep.Grass.incidence_equation CondensedDeep.Feedback.lead CondensedDeep.Feedback.lead_nn CondensedDeep.Feedback.local_degree CondensedDeep.Feedback.average_fee CondensedDeep.Feedback.local_fee CondensedDeep.Feedback.leading CondensedDeep.Layers.size CondensedDeep.Layers.saving CondensedDeep.Layers.colors CondensedDeep.Layers.fee CondensedDeep.Layers.saving_card CondensedDeep.Layers.size_pos CondensedDeep.Layers.tail CondensedDeep.Layers.stratum CondensedDeep.Layers.full_profile CondensedDeep.Limit.width CondensedDeep.Limit.dim CondensedDeep.Limit.size_ratio CondensedDeep.Limit.prime_bound CondensedDeep.Limit.exponent_le CondensedDeep.Grass.Stable CondensedDeep.Grass.stable_sub CondensedDeep.Grass.tupleAction CondensedDeep.Grass.configurationCount CondensedDeep.Grass.invariantSpaces CondensedDeep.Grass.invariantSpaces_sub CondensedDeep.Grass.good_shifts CondensedDeep.Grass.fixed_count CondensedDeep.Grass.end_to_gl CondensedDeep.Grass.subspace_moment CondensedDeep.Newton.node CondensedDeep.Newton.base CondensedDeep.Newton.weight CondensedDeep.Newton.bound CondensedDeep.Newton.node_pos CondensedDeep.Newton.node_mono CondensedDeep.Newton.node_last CondensedDeep.Newton.node_le CondensedDeep.Newton.separated CondensedDeep.Newton.weight_pos CondensedDeep.Newton.weight_le CondensedDeep.Newton.base_zero CondensedDeep.Newton.base_succ CondensedDeep.Newton.base_upper CondensedDeep.Newton.base_lower CondensedDeep.Newton.weight_lower CondensedDeep.Newton.weight_step CondensedDeep.Newton.bound_one CondensedDeep.Newton.bound_mono CondensedDeep.Newton.pivot CondensedDeep.Newton.interpolate CondensedDeep.Grass.orbit_of_matches CondensedDeep.Grass.triple_orbit_bound CondensedDeep.Grass.third_moment CondensedDeep.Pullback.term CondensedDeep.Pullback.term_nonneg CondensedDeep.Pullback.term_sum CondensedDeep.Pullback.root_sum CondensedDeep.Pullback.translate CondensedDeep.Grass.subspace_count CondensedDeep.Grass.contains_frame_space CondensedDeep.Grass.hom_finite CondensedDeep.Grass.nullity_via_quotients CondensedDeep.Grass.rank_deficiency_count CondensedDeep.Grass.rank_injective_count CondensedDeep.Grass.flag_positive CondensedDeep.Grass.flag_ratio_bound CondensedDeep.Grass.spaces_lower CondensedDeep.Grass.stable_count CondensedDeep.Grass.count_diag CondensedDeep.Grass.count_upper CondensedDeep.Grass.test_full CondensedDeep.Grass.mean_collision CondensedDeep.Identity.mainCost CondensedDeep.Identity.constant CondensedDeep.Identity.finite CondensedDeep.Identity.exponent_upper CondensedDeep.Identity.new_range CondensedDeep.Grass.shape CondensedDeep.Grass.Rest CondensedDeep.Grass.Available CondensedDeep.Grass.Splits CondensedDeep.Grass.split_of_available CondensedDeep.Grass.Splits.lift CondensedDeep.Grass.Splits.mem CondensedDeep.Grass.Splits.glue CondensedDeep.Grass.Splits.rest_dim CondensedDeep.Grass.available_of_peels CondensedDeep.Sparse.color CondensedDeep.Sparse.ordinal CondensedDeep.Sparse.ordinal_inj CondensedDeep.Sparse.chunks CondensedDeep.Sparse.part_norm CondensedDeep.Sparse.weighted_norm CondensedDeep.Sparse.lift_cost CondensedDeep.Sparse.sparse_cost CondensedDeep.Sparse.sparse_nine CondensedDeep.Varying.multiplier CondensedDeep.Varying.dim CondensedDeep.Varying.spill CondensedDeep.Varying.spill_nn CondensedDeep.Varying.tail_exponent CondensedDeep.Varying.tail_cost CondensedDeep.Tensor.Orders CondensedDeep.Tensor.expn CondensedDeep.Tensor.inhabited_orders CondensedDeep.Tensor.dominates CondensedDeep.Tensor.bounded CondensedDeep.Tensor.lower CondensedDeep.Tensor.product CondensedDeep.Tensor.repeat_cost CondensedDeep.Tensor.tensor CondensedDeep.Grass.Peels CondensedDeep.Grass.peel_at CondensedDeep.Grass.no_peel_pair CondensedDeep.Grass.Matches CondensedDeep.Grass.via_charts CondensedDeep.Grass.chart CondensedDeep.Grass.chart_mem CondensedDeep.Grass.chart_dim CondensedDeep.Grass.core_matches CondensedDeep.prefix_injective CondensedDeep.right_head CondensedDeep.right_tail CondensedDeep.carry CondensedDeep.reductions_separate CondensedDeep.transition CondensedDeep.Family CondensedDeep.Compatible CondensedDeep.residues CondensedDeep.residues_compatible CondensedDeep.representatives CondensedDeep.rep_cast CondensedDeep.rep_dvd CondensedDeep.residues_surjective CondensedDeep.completionSections CondensedDeep.residues_natural CondensedDeep.residues_add CondensedDeep.initial CondensedDeep.geometric CondensedDeep.initial_injective CondensedDeep.initial_range CondensedDeep.hom_killed CondensedDeep.hom_prime_power CondensedDeep.hom_prime_to CondensedDeep.ext_vanish_of_generators CondensedDeep.ext_killed CondensedDeep.ext_divisible CondensedDeep.ext_prime_power CondensedDeep.cross_prime CondensedDeep.Exceeds CondensedDeep.bounded_inf CondensedDeep.conflict_criterion CondensedDeep.lower_price CondensedDeep.lower_composition CondensedDeep.split_ext CondensedDeep.ext_measure_zero CondensedDeep.ext_light_free_zero CondensedDeep.dirac_ext_bijective CondensedDeep.hom_measure_sections CondensedDeep.hom_measure_discrete CondensedDeep.Terms CondensedDeep.act CondensedDeep.act_coeff CondensedDeep.act_comp CondensedDeep.classes_exact CondensedDeep.act_right CondensedDeep.act_right_onto CondensedDeep.act_right_ker CondensedDeep.act_tower_single CondensedDeep.reduced CondensedDeep.reduced_onto CondensedDeep.reduced_exact CondensedDeep.move_right CondensedDeep.normal CondensedDeep.prefixSum CondensedDeep.prefix_eval CondensedDeep.prefix_add CondensedDeep.prefix_pull CondensedDeep.truncateTo CondensedDeep.truncate_eval CondensedDeep.truncate_pull CondensedDeep.digitMap CondensedDeep.digitMap_eval CondensedDeep.tower_coeff CondensedDeep.tower_prefix CondensedDeep.radix_killed CondensedDeep.reduction CondensedDeep.reduction_eval CondensedDeep.tower CondensedDeep.tower_proj CondensedDeep.radix CondensedDeep.Completion CondensedDeep.Circle CondensedDeep.integer_descent CondensedDeep.tower_mono CondensedDeep.radix_mono CondensedDeep.dirac CondensedDeep.dirac_proj CondensedDeep.tower_zero CondensedDeep.tower_succ CondensedDeep.coeff_dirac CondensedDeep.transpose_zero CondensedDeep.transpose_succ CondensedDeep.transpose_radix CondensedDeep.Band CondensedDeep.lowBand CondensedDeep.highBand CondensedDeep.pick_band CondensedDeep.count_choices CondensedDeep.Profile.purchase CondensedDeep.quartic_pair CondensedDeep.splitFee CondensedDeep.splitBudget CondensedDeep.splitFee_mono CondensedDeep.split_secant CondensedDeep.two_cut_dual CondensedDeep.rescaled_slice CondensedDeep.local_price CondensedDeep.balanced_small CondensedDeep.target_numeric CondensedDeep.cap_credit CondensedDeep.cost_fits CondensedDeep.cut_contradiction CondensedDeep.joint_cut CondensedDeep.discount CondensedDeep.target CondensedDeep.rateAt CondensedDeep.target_pos CondensedDeep.target_cube CondensedDeep.rate_positive CondensedDeep.rate_cube CondensedDeep.Profile CondensedDeep.make_profile CondensedDeep.Profile.atom CondensedDeep.premium CondensedDeep.premium_step CondensedDeep.force_profile CondensedDeep.cut_or_bad CondensedDeep.matrix_bound CondensedDeep.MatrixPrice CondensedDeep.finite_comp CondensedDeep.lift_to_countable CondensedDeep.composition_upper CondensedDeep.composition_ratio CondensedDeep.strict_price CondensedDeep.pack_vote CondensedDeep.vote_cost CondensedDeep.charge_tangent CondensedDeep.pack_many CondensedDeep.pack_uniform CondensedDeep.Profile.prefix CondensedDeep.Profile.top CondensedDeep.midpoint_remainder CondensedDeep.supported_remainder CondensedDeep.budget_step CondensedDeep.OverBudget CondensedDeep.price_dual CondensedDeep.bad_sharp CondensedDeep.bad_defect CondensedDeep.residual_bad CondensedDeep.suffix_dual CondensedDeep.Profile.large CondensedDeep.gainRate CondensedDeep.spin CondensedDeep.vote CondensedDeep.spin_abs CondensedDeep.vote_abs CondensedDeep.vote_mean CondensedDeep.spin_flip CondensedDeep.voted_vertex CondensedDeep.Voted CondensedDeep.blend_abs CondensedDeep.Voted.mix CondensedDeep.vote_box CondensedDeep.joint_vote
+
+real	0m28.579s
+user	0m26.760s
+sys	0m1.786s
++ wc -lc release/.lake/checks/export.ndjson
+ 12909926 692821675 release/.lake/checks/export.ndjson
++ sha256sum release/.lake/checks/export.ndjson
+421102f9d4b88e605ac3e17b512495302a9be727c30defe8d2f397e1ace9415b  release/.lake/checks/export.ndjson
++ timeout 900 lake check --paranoid --from-export release/.lake/checks/export.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1438
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2348
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3137
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1043
+checked 73562 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 73561 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 73561 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+
+real	15m0.007s
+user	0m0.050s
+sys	0m0.038s
