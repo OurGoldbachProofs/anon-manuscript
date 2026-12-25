@@ -1,5 +1,2 @@
-import Poisson.Trials
-import Poisson.Proportions
-import Poisson.Wall
-import Poisson.Schur
-import Poisson.Affine
+import Poisson.Main
+import Poisson.Fast

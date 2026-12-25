@@ -2,15 +2,13 @@
 
 Each open [www.goldbach.tech](https://www.goldbach.tech) task uses a **480-point base** and a standalone `import Mathlib`-only Lean 4.36.0 template (Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`).
 
-## Open Tasks (1 Remaining)
+## Open Tasks (0 Remaining)
 
-| Task | Target theorem | Base | Library interface | Summary |
-|---|---|---:|---|---|
-| [01](Task01_CentralZeroDensityGridTask.lean) | `CentralZeroDensity.Inputs.proved_GridTask` | 480 | [CentralZeroDensity/Inputs.lean](../lean/CentralZeroDensity/Inputs.lean) | Deduce the mean-square sharp-interval prime-progression grid bound with derivative (`Grid X (C * log(3X)^8)`) from `PrimitiveGRH`. |
+All **10** standalone community task interfaces for this monograph have been proved in Lean 4.36.0 (`0 sorry`, `#print axioms ⊆ [propext, Classical.choice, Quot.sound]`, 6/6 independent kernels verified on `GridTask`) and integrated directly into `lean/`.
 
-## Discharged and Integrated Interfaces (9 Completed)
+## Discharged and Integrated Interfaces (10 Completed)
 
-The following nine interfaces have been completely proved in Lean 4.36.0 (`0 sorry`, `#print axioms ⊆ [propext, Classical.choice, Quot.sound]`, kernel-replayed via `leanchecker`) and integrated directly into `lean/`:
+The following ten interfaces have been completely proved in Lean 4.36.0 (`0 sorry`, `#print axioms ⊆ [propext, Classical.choice, Quot.sound]`, kernel-replayed via `leanchecker`) and integrated directly into `lean/`:
 
 | # | Discharged declaration | Library module | Scope |
 |---:|---|---|---|
@@ -21,8 +19,9 @@ The following nine interfaces have been completely proved in Lean 4.36.0 (`0 sor
 | 5 | `proved_ShortDivisorAnalyticInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part V (§22) GRH progression endpoint differencing and convergent Möbius tail limit |
 | 6 | `proved_ZeroSumTruncationInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part V (§23) three-range truncation combination and extremal Rayleigh Lipschitz comparison |
 | 7 | `CentralZeroDensity.Inputs.sampling_sixteen` & `sampling_exists` | [Sampling.lean](../lean/CentralZeroDensity/Sampling.lean) | Dual Fourier large sieve (`Sampling 16`) on arbitrary translated frequency blocks |
-| 8 | `UniversalTwoTorsion.Frequency.uniformFourier_proved` | [FourierProof.lean](../lean/UniversalTwoTorsion/FourierProof.lean) | Characteristic-2 block orthogonality expansion (`UniformFourier`) for arbitrary `k` |
-| 9 | `UniversalTwoTorsion.Frequency.uniformPointCount_proved` | [PointCountProof.lean](../lean/UniversalTwoTorsion/PointCountProof.lean) | Uniform finite-field frequency count (`UniformPointCount`, $C(s) = 2^s(2s+4)^s$), closing `universalBinary_unconditional` and `universalBinary_closed` with zero unproved inputs |
+| 8 | `CentralZeroDensity.Inputs.proved_GridTask` (`GridTask` from `PrimitiveGRH`) | [GridTask.lean](../lean/CentralZeroDensity/GridTask.lean) | Stronger `grid_six` (`C * log(3X)^6` vs `log^8(3X)`) deduced from `PrimitiveGRH` alone with zero extra hypotheses (6/6 independent kernels accepted; adapted lemmas carry Apache 2.0 attribution in `lean/CentralZeroDensity/LICENSE-GridTask`) |
+| 9 | `UniversalTwoTorsion.Frequency.uniformFourier_proved` | [FourierProof.lean](../lean/UniversalTwoTorsion/FourierProof.lean) | Characteristic-2 block orthogonality expansion (`UniformFourier`) for arbitrary `k` |
+| 10 | `UniversalTwoTorsion.Frequency.uniformPointCount_proved` | [PointCountProof.lean](../lean/UniversalTwoTorsion/PointCountProof.lean) | Uniform finite-field frequency count (`UniformPointCount`, $C(s) = 2^s(2s+4)^s$), closing `universalBinary_unconditional` and `universalBinary_closed` with zero unproved inputs |
 
 ## Integration Protocol for Open Tasks
 
