@@ -1,0 +1,218 @@
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+AverageSieve.lean 75 lines 7 theorems. Static scan PASS
+Bernstein.lean 134 lines 12 theorems. Static scan PASS
+Casteljau.lean 150 lines 9 theorems. Static scan PASS
+CertData.lean 336 lines 20 theorems. Static scan PASS
+EpsteinSix.lean 53 lines 6 theorems. Static scan PASS
+GSpSurface.lean 106 lines 11 theorems. Static scan PASS
+LaguerreCert.lean 149 lines 12 theorems. Static scan PASS
+Machin.lean 40 lines 2 theorems. Static scan PASS
+ProductGoursat.lean 37 lines 3 theorems. Static scan PASS
+RankSixBounds.lean 112 lines 14 theorems. Static scan PASS
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+AverageSieve.lean: OK
+Bernstein.lean: OK
+Casteljau.lean: OK
+CertData.lean: OK
+EpsteinSix.lean: OK
+GSpSurface.lean: OK
+LaguerreCert.lean: OK
+Machin.lean: OK
+ProductGoursat.lean: OK
+RankSixBounds.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/Casteljau.olean Casteljau.lean
+'Casteljau.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.restrict_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.tree_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Casteljau.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 9
+timeout 180 lake env leanchecker -v Casteljau
+replaying Casteljau
+kernel replay Casteljau PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/CertData.olean CertData.lean
+'CertData.massPos' does not depend on any axioms
+'CertData.gapOK' does not depend on any axioms
+'CertData.pOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.qOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.leftOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.rightOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.chartA0' does not depend on any axioms
+'CertData.chartA1' does not depend on any axioms
+'CertData.chartA2' does not depend on any axioms
+'CertData.chartA3' does not depend on any axioms
+'CertData.chartA4' does not depend on any axioms
+'CertData.chartA5' does not depend on any axioms
+'CertData.chartB0' does not depend on any axioms
+'CertData.chartB1' does not depend on any axioms
+'CertData.chartB2' does not depend on any axioms
+'CertData.chartB3' does not depend on any axioms
+'CertData.chartB4' does not depend on any axioms
+'CertData.numOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.denOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertData.denGreen' does not depend on any axioms
+Axiom whitelist PASS 20
+timeout 180 lake env leanchecker -v CertData
+replaying CertData
+kernel replay CertData PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/Bernstein.olean Bernstein.lean
+'Bernstein.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.green_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.chart_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.chart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.compactified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bernstein.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 12
+timeout 180 lake env leanchecker -v Bernstein
+replaying Bernstein
+kernel replay Bernstein PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/Machin.olean Machin.lean
+'Machin.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Machin.pi_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 2
+timeout 180 lake env leanchecker -v Machin
+replaying Machin
+kernel replay Machin PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/LaguerreCert.olean LaguerreCert.lean
+'LaguerreCert.aPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.bPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.mass_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.m6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreCert.torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 12
+timeout 180 lake env leanchecker -v LaguerreCert
+replaying LaguerreCert
+kernel replay LaguerreCert PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/EpsteinSix.olean EpsteinSix.lean
+'EpsteinSix.invariantQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EpsteinSix.fourthMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EpsteinSix.constrained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EpsteinSix.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EpsteinSix.eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EpsteinSix.ranks' does not depend on any axioms
+Axiom whitelist PASS 6
+timeout 180 lake env leanchecker -v EpsteinSix
+replaying EpsteinSix
+kernel replay EpsteinSix PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/AverageSieve.olean AverageSieve.lean
+'AverageSieve.accounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AverageSieve.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AverageSieve.overflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AverageSieve.rowKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AverageSieve.injectiveTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AverageSieve.twoColumns' depends on axioms: [propext, Quot.sound]
+'AverageSieve.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 7
+timeout 180 lake env leanchecker -v AverageSieve
+replaying AverageSieve
+kernel replay AverageSieve PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/GSpSurface.olean GSpSurface.lean
+'GSpSurface.fiberBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.scaleRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.klingen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.branch' depends on axioms: [propext, Quot.sound]
+'GSpSurface.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GSpSurface.singlePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 11
+timeout 180 lake env leanchecker -v GSpSurface
+replaying GSpSurface
+kernel replay GSpSurface PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/ProductGoursat.olean ProductGoursat.lean
+'ProductGoursat.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.smallBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductGoursat.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 3
+timeout 180 lake env leanchecker -v ProductGoursat
+replaying ProductGoursat
+kernel replay ProductGoursat PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/RankSixBounds.olean RankSixBounds.lean
+'RankSixBounds.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.localValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.filterGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.filterLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.splitCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.pairWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.pairVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixBounds.pairBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 14
+timeout 180 lake env leanchecker -v RankSixBounds
+replaying RankSixBounds
+kernel replay RankSixBounds PASS
+All individual modules verified. Checking joint declaration closure.
+Exporting 96 project theorems
+c8185749a9840b959d596ed0c1d256385824a6d06a2d9685db6df27f0763b98f  all.ndjson
+  5822306 317083373 all.ndjson
+Joint export coverage PASS 96 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export <build-dir> 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 74
+Running lean4lean kernel on solution
+[anonymous]:thmDecl CertData.qOK._proof_1: lean4lean took 2007
+[anonymous]:thmDecl CertData.chartB0._proof_1: lean4lean took 2238
+[anonymous]:thmDecl CertData.chartB2._proof_1: lean4lean took 2295
+[anonymous]:thmDecl CertData.chartB3._proof_1: lean4lean took 2295
+[anonymous]:thmDecl CertData.chartB4._proof_1: lean4lean took 2417
+[anonymous]:thmDecl CertData.chartB1._proof_1: lean4lean took 2247
+[anonymous]:thmDecl CertData.rightOK._proof_1: lean4lean took 3189
+[anonymous]:thmDecl CertData.pOK._proof_1: lean4lean took 2024
+checked 47700 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 77
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 10
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 47699 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 34
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 47699 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 26
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 75
+Uses axioms: propext, Quot.sound, Classical.choice
+Joint verification 6/6 PASS

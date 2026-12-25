@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface"]
 allowNonModules = true
 
 [[require]]
@@ -65,5 +65,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "ProductGoursat"
 srcDir = "lean"
 roots = ["ProductGoursat"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ArtinCeSurface"
+srcDir = "lean"
+roots = ["AverageSieve", "EpsteinSix", "GSpSurface", "ProductGoursatSkew", "RankSixBounds"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

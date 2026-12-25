@@ -12,11 +12,19 @@ namespace LaguerreCert
 open CertData Bernstein Real
 
 theorem aPos (x : ℝ) (h : 0 ≤ x) : 0 < ev x posA :=
-  compactified (Cover.split 0 1 chartA0 (Cover.split 1 3 chartA1
-    (Cover.split 3 7 chartA2 (Cover.last 7 chartA3)))) x (by simpa)
+  compactified (Cover.split 0 1 chartA0
+    (Cover.split 1 3 chartA1
+    (Cover.split 3 7 chartA2
+    (Cover.split 7 15 chartA3
+    (Cover.split 15 31 chartA4
+    (Cover.last 31 chartA5)))))) x (by simpa)
 
 theorem bPos (x : ℝ) (h : 0 ≤ x) : 0 < ev x posB :=
-  compactified (Cover.split 0 1 chartB0 (Cover.last 1 chartB1)) x (by simpa)
+  compactified (Cover.split 0 1 chartB0
+    (Cover.split 1 3 chartB1
+    (Cover.split 3 7 chartB2
+    (Cover.split 7 15 chartB3
+    (Cover.last 15 chartB4))))) x (by simpa)
 
 theorem residual (p : Pol) (x : ℝ) (h : 0 < ev x p) :
     0 ≤ ev x (mulP (mulP root root) p) := by
@@ -29,7 +37,7 @@ noncomputable def P (x : ℝ) : ℝ := ev x (series 1 0 weights) / mass
 noncomputable def Q (x : ℝ) : ℝ := ev x (series (-1) 0 weights) / mass
 noncomputable def A (x : ℝ) : ℝ := (x^3+3*x^2+6*x+6)/x^4
 noncomputable def CF (x : ℝ) : ℝ :=
-  ev x (fractionSeq [0] [1] 16) / ev x (fractionSeq [1] [2,1] 16)
+  ev x (fractionSeq [0] [1] 32) / ev x (fractionSeq [1] [2,1] 32)
 
 theorem primal (x : ℝ) (hx : 0 < x) : P x ≤ A x := by
   have h := residual posA x (aPos x hx.le)
@@ -47,16 +55,16 @@ theorem dual (x : ℝ) (hx : 0 < x) : 0 ≤ CF x + Q x := by
   have hd := green_pos x hx.le den denGreen
   have hm := mass_real
   rw [Q, CF, (show series (-1) 0 weights = rawQ from eq_of_beq qOK),
-      (show fractionSeq [0] [1] 16 = num from eq_of_beq numOK),
-      (show fractionSeq [1] [2,1] 16 = den from eq_of_beq denOK)]
+      (show fractionSeq [0] [1] 32 = num from eq_of_beq numOK),
+      (show fractionSeq [1] [2,1] 32 = den from eq_of_beq denOK)]
   field_simp
   linarith only [h]
 
 theorem origin (u : Pol) : ev 0 u = (u.headD 0 : ℤ) := by
   cases u <;> simp [ev]
 
-theorem gain : (9252179647675611 : ℝ)/10000000000000000 < 3/4 + Q 0 - P 0 := by
-  have hi : 9252179647675611 * (4 * (mass : ℝ)) < 10000000000000000 * (gap : ℝ) := by
+theorem gain : (9252181822753727 : ℝ)/10000000000000000 < 3/4 + Q 0 - P 0 := by
+  have hi : 9252181822753727 * (4 * (mass : ℝ)) < 10000000000000000 * (gap : ℝ) := by
     exact_mod_cast gapOK
   rw [gap] at hi
   push_cast at hi
@@ -68,11 +76,11 @@ theorem gain : (9252179647675611 : ℝ)/10000000000000000 < 3/4 + Q 0 - P 0 := b
 
 theorem certificate :
     (∀ x : ℝ, 0 < x → P x ≤ A x ∧ 0 ≤ CF x + Q x) ∧
-    (1502077349 : ℝ)/100000000 < π^4 * (3/4 + Q 0 - P 0)/6 := by
+    (15020777023 : ℝ)/1000000000 < π^4 * (3/4 + Q 0 - P 0)/6 := by
   refine ⟨fun x hx => ⟨primal x hx, dual x hx⟩, ?_⟩
   have hp := Machin.pi_bounds.1
   calc
-    _ < ((314159265358 : ℝ)/100000000000)^4 * (9252179647675611/10000000000000000)/6 := by norm_num
+    _ < ((314159265358 : ℝ)/100000000000)^4 * (9252181822753727/10000000000000000)/6 := by norm_num
     _ ≤ _ := by
       have hg := gain.le
       have : 0 ≤ 3/4 + Q 0 - P 0 := by linarith only [hg]
@@ -107,7 +115,7 @@ theorem m6 (S : Set ℝ) (hne : S.Nonempty)
       HasSum (fun i => exp (-x i)*P (x i)) p ∧
       HasSum (fun i => exp (-y i)*Q (y i)) q ∧
       E = π^4*(3/4+a+b)/6 ∧ P 0 + p = Q 0 + q) :
-    (1502077349 : ℝ)/100000000 < sInf S := by
+    (15020777023 : ℝ)/1000000000 < sInf S := by
   apply lt_of_lt_of_le certificate.2
   apply le_csInf hne
   intro E hE
@@ -117,12 +125,12 @@ theorem m6 (S : Set ℝ) (hne : S.Nonempty)
 -- Tenth powers of the two thresholds, including the common positive factor K.
 theorem torsion (K m t : ℝ) (hK : 0 < K) (ht : 2 ≤ t)
     (hm : 0 < m) (hu : m ≤ 15293571/1000000) :
-    K / (t^2 * (1502077349/100000000)^6) < K / m^6 := by
+    K / (t^2 * (15020777023/1000000000)^6) < K / m^6 := by
   have ht' : 0 < t := by linarith
   apply div_lt_div_of_pos_left hK (by positivity)
   calc
     m^6 ≤ (15293571/1000000 : ℝ)^6 := by gcongr
-    _ < (2 : ℝ)^2 * (1502077349/100000000)^6 := by norm_num
+    _ < (2 : ℝ)^2 * (15020777023/1000000000)^6 := by norm_num
     _ ≤ _ := by gcongr
 
 end LaguerreCert
