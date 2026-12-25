@@ -1,6 +1,6 @@
 name = "thin_prime_fixed_q_goldbach"
 version = "0.1.0"
-defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll"]
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds"]
 allowNonModules = true
 
 [[require]]
@@ -52,3 +52,10 @@ srcDir = "lean"
 roots = ["VerifyAll"]
 allowNonModules = true
 leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "ThinDigitBounds"
+srcDir = "lean"
+globs = ["ThinDigitBounds", "ThinDigitBounds.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
