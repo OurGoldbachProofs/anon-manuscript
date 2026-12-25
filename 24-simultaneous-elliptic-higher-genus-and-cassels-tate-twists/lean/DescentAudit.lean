@@ -1,3 +1,10 @@
+import SelmerDescent.Realization
+import SelmerDescent.Elimination
+import SelmerDescent.Flags
+import SelmerDescent.Intervals
+import SelmerDescent.Joint
+import SelmerDescent.OrbitSign
+import SelmerDescent.Specialization
 import SelmerDescent.Border
 import SelmerDescent.Cocycle
 import SelmerDescent.Dyadic

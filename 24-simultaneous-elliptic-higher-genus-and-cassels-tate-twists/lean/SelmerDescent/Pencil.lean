@@ -5,6 +5,8 @@ set_option Elab.async false
 set_option warningAsError true
 namespace SelmerDescent
 open Module Matrix LinearMap
+-- Prefer the direct flatness instance of a field over itself.
+attribute [local instance 2000] Module.Flat.self
 variable {K : Type} [Field K] {n : ℕ}
 abbrev Mat (K : Type) (n : ℕ) := Matrix (Fin n) (Fin n) K
 abbrev Col (K : Type) (n : ℕ) := Fin n → K
