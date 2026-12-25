@@ -1,0 +1,63 @@
+import Init
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+namespace OddHilbert
+
+abbrev VectorQ := List Nat
+
+def atCoeff (v : VectorQ) (i : Nat) : Nat := v[i]?.getD 0
+
+def table (p : Nat) (f : Nat → Nat) : VectorQ := (List.range p).map f
+
+/-- Coefficients in ascending order, wrapped modulo T^p - 1. -/
+def convolution (p q : Nat) (x y : VectorQ) : VectorQ :=
+  table p fun i => ((table p fun j => atCoeff x j * atCoeff y ((i+p-j)%p)).sum) % q
+
+def monomial (p k : Nat) : VectorQ := table p fun j => if j = k then 1 else 0
+
+def factor (p q t i : Nat) : VectorQ :=
+  table p fun j => (if j = 0 then 1 else 0) + (if j = i then q - t%q else 0)
+
+def squarePower (p q : Nat) (x : VectorQ) : Nat → Nat → VectorQ
+  | 0, _ => monomial p 0
+  | fuel + 1, n =>
+    if n = 0 then monomial p 0 else
+    let y := squarePower p q x fuel (n / 2)
+    let z := convolution p q y y
+    if n % 2 = 0 then z else convolution p q x z
+
+def indices (p : Nat) := table (p-1) (· + 1)
+
+def inverseIndex (p i : Nat) := i^(p-2) % p
+
+def base (p q t : Nat) : VectorQ :=
+  (indices p).foldr (fun i v =>
+    convolution p q (squarePower p q (factor p q t i) 400 (inverseIndex p i)) v)
+      (monomial p 0)
+
+structure Entry where
+  q : Nat
+  t : Nat
+  f : Nat
+  E : Nat
+  c : Nat
+deriving DecidableEq
+
+def exponent (p : Nat) (a : Entry) := (a.q ^ a.f - 1) / p
+
+/-- The coefficient difference from T^(fE mod p) is c Φ_p(T). -/
+def residues (p : Nat) (a : Entry) : Prop :=
+  squarePower p a.q (base p a.q a.t) 400 (exponent p a) =
+    table p (fun j => (a.c + if j = (a.f * a.E) % p then 1 else 0) % a.q)
+
+instance (p : Nat) (a : Entry) : Decidable (residues p a) := by
+  unfold residues
+  infer_instance
+
+theorem cubicAtTwo : residues 3 ⟨2,1,2,2,1⟩ := by decide +kernel
+
+#print axioms cubicAtTwo
+end OddHilbert

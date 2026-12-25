@@ -1,0 +1,343 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+<build-dir>
+Checking OddCircuit
+'OddHilbert.cubicAtTwo' depends on axioms: [propext]
+OddCircuit 63 lines 1 declarations PASS
+replaying OddCircuit
+leanchecker -v OddCircuit PASS
+Checking OddTapes
+'OddHilbert.table3' depends on axioms: [propext]
+'OddHilbert.table5' depends on axioms: [propext]
+'OddHilbert.table7' depends on axioms: [propext]
+OddTapes 99 lines 3 declarations PASS
+replaying OddTapes
+leanchecker -v OddTapes PASS
+Checking OddElevenFirst
+'OddHilbert.good5' depends on axioms: [propext]
+'OddHilbert.good16' depends on axioms: [propext]
+'OddHilbert.good27' depends on axioms: [propext]
+'OddHilbert.good38' depends on axioms: [propext]
+OddElevenFirst 36 lines 4 declarations PASS
+replaying OddElevenFirst
+leanchecker -v OddElevenFirst PASS
+Checking OddElevenNext
+'OddHilbert.good49' depends on axioms: [propext]
+'OddHilbert.good60' depends on axioms: [propext]
+'OddHilbert.good71' depends on axioms: [propext]
+'OddHilbert.good82' depends on axioms: [propext]
+OddElevenNext 34 lines 4 declarations PASS
+replaying OddElevenNext
+leanchecker -v OddElevenNext PASS
+Checking OddElevenFinal
+'OddHilbert.good93' depends on axioms: [propext]
+'OddHilbert.good104' depends on axioms: [propext]
+'OddHilbert.good115' depends on axioms: [propext]
+'OddHilbert.table11' depends on axioms: [propext, Quot.sound]
+OddElevenFinal 48 lines 4 declarations PASS
+replaying OddElevenFinal
+leanchecker -v OddElevenFinal PASS
+Checking OddConvolution
+'OddHilbert.table_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.table_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.monomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.reduceCoeff' depends on axioms: [propext, Quot.sound]
+'OddHilbert.factor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.reduceIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.convolution_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.squarePower_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.indexBound' depends on axioms: [propext, Quot.sound]
+'OddHilbert.residue_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.weighted_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.exponent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddConvolution 180 lines 13 declarations PASS
+replaying OddConvolution
+leanchecker -v OddConvolution PASS
+Checking OddLogs
+'OddHilbert.indexPositive' depends on axioms: [propext, Quot.sound]
+'OddHilbert.indexCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.factorNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.orderDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.existsRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.existsLogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.logarithm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.fieldLog_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.fieldWeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddLogs 134 lines 9 declarations PASS
+replaying OddLogs
+leanchecker -v OddLogs PASS
+Checking OddWild
+'OddHilbert.guard3' depends on axioms: [propext]
+'OddHilbert.guard5' depends on axioms: [propext]
+'OddHilbert.guard7' depends on axioms: [propext]
+'OddHilbert.guard11' depends on axioms: [propext]
+'OddHilbert.modular_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.scale' depends on axioms: [propext, Quot.sound]
+'OddHilbert.chartUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.integral_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddWild 95 lines 9 declarations PASS
+replaying OddWild
+leanchecker -v OddWild PASS
+Checking OddHilbert
+'OddHilbert.integral_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.wildRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.cubicObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.quinticObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.septicObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.homogeneousCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.monomialRoot' depends on axioms: [propext]
+'OddHilbert.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.primes3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.primes5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.primes7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.fieldPowerInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.leftRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.exclusion_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.septic' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddHilbert 237 lines 18 declarations PASS
+replaying OddHilbert
+leanchecker -v OddHilbert PASS
+Checking OddEleven
+'OddHilbert.eleventhObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.primes11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.eleventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddEleven 25 lines 3 declarations PASS
+replaying OddEleven
+leanchecker -v OddEleven PASS
+Checking DescentCore
+'PowerReciprocity.squareDiv' depends on axioms: [propext]
+'PowerReciprocity.noCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.avoidsZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.reciprocityPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.excludesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.extractSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.primeCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.integerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+DescentCore 197 lines 8 declarations PASS
+replaying DescentCore
+leanchecker -v DescentCore PASS
+Checking QuarticDescent
+'PowerReciprocity.numeratorPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.integralPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.rationalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.allMultipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.quarticDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.quarticCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.quarticSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.weightedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.monomialRoot' depends on axioms: [propext]
+'PowerReciprocity.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticDescent 168 lines 11 declarations PASS
+replaying QuarticDescent
+leanchecker -v QuarticDescent PASS
+Checking PowerSeed
+'PowerReciprocity.thirtySecondCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.lowerLevel' depends on axioms: [propext]
+'PowerReciprocity.thirtySecondSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.oddResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerReciprocity.oddSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PowerSeed 72 lines 5 declarations PASS
+replaying PowerSeed
+leanchecker -v PowerSeed PASS
+Checking EisensteinInt
+'Eisenstein.norm_formula' depends on axioms: [propext, Quot.sound]
+'Eisenstein.coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.norm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.norm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.norm_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.norm_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.balanced_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.quotient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.remainder_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.norm_of_associated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.primitive_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.power_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+EisensteinInt 215 lines 15 declarations PASS
+replaying EisensteinInt
+leanchecker -v EisensteinInt PASS
+Checking EisensteinDescent
+'Eisenstein.norm_linear' depends on axioms: [propext, Quot.sound]
+'Eisenstein.trace_linear' depends on axioms: [propext, Quot.sound]
+'Eisenstein.linear_ne_zero' depends on axioms: [propext]
+'Eisenstein.ramification' depends on axioms: [propext, Quot.sound]
+'Eisenstein.three_dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.rho_dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.quad_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.remove_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.coprime_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.split_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.split_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.extract_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+EisensteinDescent 232 lines 14 declarations PASS
+replaying EisensteinDescent
+leanchecker -v EisensteinDescent PASS
+Checking EisensteinSearch
+'Eisenstein.inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.prime_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.split_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.split_examples' depends on axioms: [propext, Quot.sound]
+'Eisenstein.norm_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.exact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.matches_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eisenstein.search_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+EisensteinSearch 224 lines 9 declarations PASS
+replaying EisensteinSearch
+leanchecker -v EisensteinSearch PASS
+Checking PlaneWeights
+'WeightedGeneration.take_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.weight_pack' depends on axioms: [propext]
+'WeightedGeneration.pack_pos' depends on axioms: [propext]
+'WeightedGeneration.residues_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.total_packs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.pack_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.grouped_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.ungroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedGeneration.monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PlaneWeights 199 lines 12 declarations PASS
+replaying PlaneWeights
+leanchecker -v PlaneWeights PASS
+Checking PlanePencil
+'PlanePencil.Sync.later' depends on axioms: [propext]
+'PlanePencil.Sync.trans' depends on axioms: [propext]
+'PlanePencil.Sync.symm' does not depend on any axioms
+'PlanePencil.sync_equivalence' depends on axioms: [propext]
+'PlanePencil.sync_iff_later' depends on axioms: [propext]
+'PlanePencil.sync_shift_iff' depends on axioms: [propext]
+'PlanePencil.periodic_sync_iff' depends on axioms: [propext, Quot.sound]
+'PlanePencil.unique_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.preperiodic_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.iterate_mem' depends on axioms: [propext, Quot.sound]
+'PlanePencil.intersection_preperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.pderiv_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.numerator_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.degree_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.wedge_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.card_le_product_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanePencil.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+PlanePencil 241 lines 17 declarations PASS
+replaying PlanePencil
+leanchecker -v PlanePencil PASS
+Checking SpectralInputs
+'SpectralInputs.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralInputs.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralInputs.infinityBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralInputs.infinityRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralInputs.fourthPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+SpectralInputs 94 lines 5 declarations PASS
+replaying SpectralInputs
+leanchecker -v SpectralInputs PASS
+Checking HenonLocal
+'Henon.radius_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.leading_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.finite_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.arch_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.arch_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.arch_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.scaled_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.both_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.escape_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.escape_arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+HenonLocal 223 lines 12 declarations PASS
+replaying HenonLocal
+leanchecker -v HenonLocal PASS
+Checking HenonFilter
+'Henon.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.binomialDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+HenonFilter 71 lines 3 declarations PASS
+replaying HenonFilter
+leanchecker -v HenonFilter PASS
+Checking HenonEscape
+'Henon.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.weightGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.limitExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.rayHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.inverseRadii' depends on axioms: [propext, Classical.choice, Quot.sound]
+HenonEscape 178 lines 10 declarations PASS
+replaying HenonEscape
+leanchecker -v HenonEscape PASS
+Checking HenonOrbit
+'Henon.normalized_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.orbit_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.startRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.shiftLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.boundedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.directedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.bilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.log_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.log_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.log_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Henon.orbit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+HenonOrbit 274 lines 12 declarations PASS
+replaying HenonOrbit
+leanchecker -v HenonOrbit PASS
+Checking CubicFamily
+'OddHilbert.guard34' depends on axioms: [propext]
+'OddHilbert.primes34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.table34' depends on axioms: [propext]
+'OddHilbert.cubic34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHilbert.cubic34Obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubicFamily 30 lines 5 declarations PASS
+replaying CubicFamily
+leanchecker -v CubicFamily PASS
+OddCircuit.lean: OK
+OddTapes.lean: OK
+OddElevenFirst.lean: OK
+OddElevenNext.lean: OK
+OddElevenFinal.lean: OK
+OddConvolution.lean: OK
+OddLogs.lean: OK
+OddWild.lean: OK
+OddHilbert.lean: OK
+OddEleven.lean: OK
+DescentCore.lean: OK
+QuarticDescent.lean: OK
+PowerSeed.lean: OK
+EisensteinInt.lean: OK
+EisensteinDescent.lean: OK
+EisensteinSearch.lean: OK
+PlaneWeights.lean: OK
+PlanePencil.lean: OK
+SpectralInputs.lean: OK
+HenonLocal.lean: OK
+HenonFilter.lean: OK
+HenonEscape.lean: OK
+HenonOrbit.lean: OK
+CubicFamily.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+CheckRemote.sh: OK
+Verify.sh: OK
+PASS

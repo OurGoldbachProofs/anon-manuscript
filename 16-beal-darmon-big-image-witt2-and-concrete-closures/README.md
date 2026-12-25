@@ -157,6 +157,7 @@ shasum -a 256 scripts/verify_wave14a.log scripts/lean_verify_wave14a.log
 - `scripts/lean_verify_wave14a.log` SHA-256（Lean 4.36.0 全量编译与 37 项 `#print axioms` 审计日志）：
   `c5a1eaf025117d38b9222546848d8a8c6bd3fc515c60573ea4437fd53cee00fe`
 - **追加 `GfeReciprocity`（Lean 4.36.0，12 文件 / 2,018 行 / 104 条定理与引理）**：[`lean/GfeReciprocity.lean`](lean/GfeReciprocity.lean) 与 [`scripts/gfe_reciprocity_verify.log`](scripts/gfe_reciprocity_verify.log)（`DescentCore`, `QuarticDescent`, `HigherReciprocity`, `SplittingExtension`, `PowerSumCert`, `PowerCaps`, `PowerRates`, `PowerLift`, `QuarticGaussian`, `GaussianSearch`, `QuarticFractions`；6,168 个构建任务零警告，全部公理严格标准，覆盖无条件 $`2n`$ 次幂互反 Hasse 违例与单素幂 GFE 分类证书）。
+- **追加 `PowerReciprocity`（Lean 4.36.0，18 模块）**：[`lean/PowerReciprocity/`](lean/PowerReciprocity/) 与 [`scripts/power_reciprocity_verify.log`](scripts/power_reciprocity_verify.log)（奇幂 $`X^{11}-2Y^{11}=459Z^{11}`$ Hasse 违例、密度 $`1/9`$ 三次素数族 $`X^3-3Y^3=2qZ^3`$、$`769x^{32r}-y^{32s}=3z^{16k}`$ 及 7 项条件素幂 GFE 分类证书；18/18 `leanchecker -v` PASS，全部公理严格标准）。
 - 诚实边界说明 / Honest scope: Escape E5 构造短核基（优于 Hadamard $`O(m 2^m)`$）与 CM 雅可比 4 维同型类群分量的低代价上界均明确标为 Type B 开放问题；单靠纯幂接触整除 $`n_i \mid e_p`$ 作为第二算术腿由特征 $`\lambda`$ Frobenius 反例（`A5`）Type-A 排除。
 
 ---
