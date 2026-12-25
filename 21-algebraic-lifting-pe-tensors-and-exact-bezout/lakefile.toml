@@ -1,6 +1,6 @@
 name = "algebraic-lifting-pe-tensors-and-exact-bezout"
 version = "0.1.0"
-defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic"]
+defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting"]
 allowNonModules = true
 
 [[require]]
@@ -40,5 +40,12 @@ leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = f
 name = "Char2Symplectic"
 srcDir = "lean"
 globs = ["Char2Symplectic.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "AlgebraicLifting"
+srcDir = "lean"
+globs = ["AlgebraicLifting", "AlgebraicLifting.+"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
