@@ -1,0 +1,220 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+BalancedLevels.lean: OK
+FactorWindows.lean: OK
+SignedWindows.lean: OK
+SpectralWindows.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK
+source audit passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o SignedWindows.olean SignedWindows.lean
+'SignedWindows.restrictedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.signedCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.scaleExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.coarsening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.twoObstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.fixedShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.splitProduct' depends on axioms: [propext]
+'SignedWindows.shiftProduct' depends on axioms: [propext]
+'SignedWindows.boxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.worstEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.centralObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWindows.columnEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v SignedWindows
+replaying SignedWindows
+SignedWindows checker passed
+timeout 180 leanexport SignedWindows -- SignedWindows.restrictedCount
+SignedWindows.signedCost
+SignedWindows.scaleExponents
+SignedWindows.coarsening
+SignedWindows.twoObstructions
+SignedWindows.fixedShift
+SignedWindows.splitProduct
+SignedWindows.shiftProduct
+SignedWindows.boxBound
+SignedWindows.worstEndpoint
+SignedWindows.centralObstruction
+SignedWindows.columnEquivalence
+0cbf878338e38967f89d060323d99cc1c29d42670dbd9db13dd6f4a94a6d8b1b  SignedWindows.ndjson
+SignedWindows 12 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export SignedWindows.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 11104 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 11103 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 11103 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+SignedWindows all checks passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o BalancedLevels.olean BalancedLevels.lean
+'BalancedLevels.dualScales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.labelledLevel' depends on axioms: [propext, Quot.sound]
+'BalancedLevels.twoLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.offDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.closePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.exponentPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.uniformThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedLevels.ordinarySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v BalancedLevels
+replaying BalancedLevels
+BalancedLevels checker passed
+timeout 180 leanexport BalancedLevels -- BalancedLevels.dualScales
+BalancedLevels.labelledLevel
+BalancedLevels.twoLabels
+BalancedLevels.offDiagonal
+BalancedLevels.diagonal
+BalancedLevels.closePairs
+BalancedLevels.exponentPair
+BalancedLevels.uniformThreshold
+BalancedLevels.levels
+BalancedLevels.reciprocal
+BalancedLevels.ordinarySplit
+a6cc19a194d5376533df13b7582d91e5b04c083609dfb2087095aa89ec8c1426  BalancedLevels.ndjson
+BalancedLevels 11 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export BalancedLevels.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8016 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8015 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8015 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+BalancedLevels all checks passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o SpectralWindows.olean SpectralWindows.lean
+'SpectralWindows.localMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.translateExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.fullAverages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.exceptionalTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.spectralBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.powerScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.sharpOscillation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.translatedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.logWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.weightedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.reversedDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindows.weightedMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v SpectralWindows
+replaying SpectralWindows
+SpectralWindows checker passed
+timeout 180 leanexport SpectralWindows -- SpectralWindows.localMass
+SpectralWindows.translateExponent
+SpectralWindows.fullAverages
+SpectralWindows.movement
+SpectralWindows.saturation
+SpectralWindows.oneSided
+SpectralWindows.exceptionalTail
+SpectralWindows.spectralBudget
+SpectralWindows.powerScale
+SpectralWindows.firstTwo
+SpectralWindows.sharpOscillation
+SpectralWindows.translatedMass
+SpectralWindows.logWindow
+SpectralWindows.weightedTail
+SpectralWindows.reversedDiagonal
+SpectralWindows.weightedMesh
+011f552f1bebe8abea9c51db2cc03b8154749b14e561e697066e6afa23881b7f  SpectralWindows.ndjson
+SpectralWindows 16 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export SpectralWindows.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 13060 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 13059 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 13059 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+SpectralWindows all checks passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o FactorWindows.olean FactorWindows.lean
+'FactorWindows.recycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.tail' depends on axioms: [propext]
+'FactorWindows.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.starSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.starPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.pairCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.meanSquareGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.reciprocalGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.markedFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWindows.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 timeout 180 leanchecker -v FactorWindows
+replaying FactorWindows
+FactorWindows checker passed
+timeout 180 leanexport FactorWindows -- FactorWindows.recycle
+FactorWindows.six
+FactorWindows.seven
+FactorWindows.eight
+FactorWindows.tail
+FactorWindows.five
+FactorWindows.starSize
+FactorWindows.starPrice
+FactorWindows.pairCharge
+FactorWindows.meanSquareGain
+FactorWindows.reciprocalGain
+FactorWindows.markedFactor
+FactorWindows.comparison
+FactorWindows.gap
+4a1c799a338e882883ac4527aa36d873e08f1f45b78433da50950316e3aa92b2  FactorWindows.ndjson
+FactorWindows 14 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export FactorWindows.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 11029 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 11028 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 11028 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+FactorWindows all checks passed
