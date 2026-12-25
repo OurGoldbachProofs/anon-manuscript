@@ -1,0 +1,16 @@
+name = "li_liu_operator_corollaries"
+version = "0.1.0"
+defaultTargets = ["LiLiuOperatorCorollaries"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "LiLiuOperatorCorollaries"
+srcDir = "lean"
+globs = ["LiLiuOperatorCorollaries", "LiLiuOperatorCorollaries.+"]
+allowNonModules = true
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
