@@ -1,6 +1,6 @@
 name = "morton_silverman_1d"
 version = "0.1.0"
-defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints"]
+defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics"]
 allowNonModules = true
 
 [[require]]
@@ -19,5 +19,12 @@ leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit
 name = "HigherDimSmallPoints"
 srcDir = "lean"
 globs = ["HigherDimSmallPoints", "HigherDimSmallPoints.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "HigherDimDynamics"
+srcDir = "lean"
+globs = ["HigherDimDynamics", "HigherDimDynamics.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

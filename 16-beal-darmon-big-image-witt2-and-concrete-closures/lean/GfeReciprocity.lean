@@ -1,0 +1,11 @@
+import GfeReciprocity.DescentCore
+import GfeReciprocity.QuarticDescent
+import GfeReciprocity.HigherReciprocity
+import GfeReciprocity.SplittingExtension
+import GfeReciprocity.PowerSumCert
+import GfeReciprocity.PowerCaps
+import GfeReciprocity.PowerRates
+import GfeReciprocity.PowerLift
+import GfeReciprocity.QuarticGaussian
+import GfeReciprocity.GaussianSearch
+import GfeReciprocity.QuarticFractions
