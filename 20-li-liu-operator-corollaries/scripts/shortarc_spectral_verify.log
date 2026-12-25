@@ -1,0 +1,184 @@
+ShortArcSpectral validation. LEAN_NUM_THREADS=16
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+501eafb7ebff36206265263f5ef70166d6d7f9c7
+249d6caee2cfaf1ca683d553d0ae00c306ff855042293aa1172a2f9064031a6b  Arcs.lean
+99fb3fbc1fabad3371a2a87ddf08a27489831632e2f244364ee1937395c27c02  Atoms.lean
+8437702c790dcffc26fb7be8619902ebe137ede62921d8c46be31ed04b0576eb  Cluster.lean
+8db756c88a4e94da02012f9ebe4ed901f4e27fb48b6a5d6b98133fc0f241d5b9  Coupling.lean
+38894d584da30e66f0ecdead55e9c89f0c3bd7b2f04e20e705abf7b3085a6319  Layers.lean
+8e4bfc7a21257fad45454c57f7ab5019ae448ce78d0004541326ba7a8cf4cd24  Local.lean
+8c01aa04fd1070749d02d91a3639414824532802d1a33732f1cea2570c325d81  Optimization.lean
+46cd87d39da6e5587841760a0833be8581d5ec70f253a31ddf9e04514390bbd5  Progressions.lean
+642f12edf940c40019f885faa7f6f7a21f538211d78badcabfa24ae7569f994b  Rows.lean
+4165af7e643cec06f2d2a554d23be09f67c0954a9bcadecb42974e956fb93058  Schur.lean
+e4e0a795692e461bbabf73f02f4e480067cc9c85dbbbbcbe942988ea926a0f84  Twists.lean
+6b3f03ad810a896a018bbdc06555031ae7061f42ac3cf96fc9a21555fa7dd090  lakefile.toml
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+  119 Arcs.lean
+   72 Atoms.lean
+   79 Cluster.lean
+   61 Coupling.lean
+  123 Layers.lean
+   87 Local.lean
+  111 Optimization.lean
+   55 Progressions.lean
+   78 Rows.lean
+   57 Schur.lean
+  204 Twists.lean
+ 1046 total
+source scan PASS
+ℹ [2036/2058] Replayed Atoms
+info: Atoms.lean:71:0: 'ShortArcSpectral.grouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2038/2058] Replayed Rows
+info: Rows.lean:70:0: 'ShortArcSpectral.optimal_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:71:0: 'ShortArcSpectral.optimal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:72:0: 'ShortArcSpectral.energy_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:73:0: 'ShortArcSpectral.transfer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:74:0: 'ShortArcSpectral.square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:75:0: 'ShortArcSpectral.layer_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:76:0: 'ShortArcSpectral.five_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rows.lean:77:0: 'ShortArcSpectral.three_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2040/2058] Replayed Schur
+info: Schur.lean:53:0: 'ShortArcSpectral.right_distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schur.lean:54:0: 'ShortArcSpectral.schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schur.lean:55:0: 'ShortArcSpectral.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schur.lean:56:0: 'ShortArcSpectral.rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2042/2058] Replayed Layers
+info: Layers.lean:114:0: 'ShortArcSpectral.window_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:115:0: 'ShortArcSpectral.kernel_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:116:0: 'ShortArcSpectral.rank_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:117:0: 'ShortArcSpectral.restricted_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:118:0: 'ShortArcSpectral.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:119:0: 'ShortArcSpectral.general_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:120:0: 'ShortArcSpectral.exact_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:121:0: 'ShortArcSpectral.middle_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Layers.lean:122:0: 'ShortArcSpectral.hereditary_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2044/2058] Replayed Arcs
+info: Arcs.lean:109:0: 'ShortArcSpectral.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:110:0: 'ShortArcSpectral.arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:111:0: 'ShortArcSpectral.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:112:0: 'ShortArcSpectral.five_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:113:0: 'ShortArcSpectral.three_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:114:0: 'ShortArcSpectral.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:115:0: 'ShortArcSpectral.short_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:116:0: 'ShortArcSpectral.twin_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:117:0: 'ShortArcSpectral.twin_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arcs.lean:118:0: 'ShortArcSpectral.focal_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2046/2058] Replayed Local
+info: Local.lean:80:0: 'ShortArcSpectral.choose_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Local.lean:81:0: 'ShortArcSpectral.spectral_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Local.lean:82:0: 'ShortArcSpectral.clipped_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Local.lean:83:0: 'ShortArcSpectral.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Local.lean:84:0: 'ShortArcSpectral.signed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Local.lean:85:0: 'ShortArcSpectral.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Local.lean:86:0: 'ShortArcSpectral.sparse_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2048/2058] Replayed Twists
+info: Twists.lean:190:0: 'ShortArcSpectral.three_constraint' depends on axioms: [propext]
+info: Twists.lean:191:0: 'ShortArcSpectral.three_cycle' does not depend on any axioms
+info: Twists.lean:193:0: 'ShortArcSpectral.reduced_bad' depends on axioms: [propext]
+info: Twists.lean:194:0: 'ShortArcSpectral.reduced_good' depends on axioms: [propext]
+info: Twists.lean:195:0: 'ShortArcSpectral.parity_pivot' does not depend on any axioms
+info: Twists.lean:196:0: 'ShortArcSpectral.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Twists.lean:197:0: 'ShortArcSpectral.eliminate' does not depend on any axioms
+info: Twists.lean:198:0: 'ShortArcSpectral.shared_criterion' depends on axioms: [Classical.choice]
+info: Twists.lean:199:0: 'ShortArcSpectral.rank_sha' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Twists.lean:200:0: 'ShortArcSpectral.pigeonhole_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Twists.lean:201:0: 'ShortArcSpectral.parity_fiber' does not depend on any axioms
+info: Twists.lean:202:0: 'ShortArcSpectral.clash_four' depends on axioms: [propext]
+info: Twists.lean:203:0: 'ShortArcSpectral.clash_zero' depends on axioms: [propext]
+ℹ [2050/2058] Replayed Optimization
+info: Optimization.lean:103:0: 'ShortArcSpectral.envelope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimization.lean:104:0: 'ShortArcSpectral.upper_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimization.lean:105:0: 'ShortArcSpectral.envelope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimization.lean:106:0: 'ShortArcSpectral.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimization.lean:107:0: 'ShortArcSpectral.arbitrary_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimization.lean:108:0: 'ShortArcSpectral.opposite_pivots' does not depend on any axioms
+info: Optimization.lean:109:0: 'ShortArcSpectral.fixed_seventy' depends on axioms: [propext]
+info: Optimization.lean:110:0: 'ShortArcSpectral.negative_three' depends on axioms: [propext]
+ℹ [2052/2058] Replayed Progressions
+info: Progressions.lean:48:0: 'ShortArcSpectral.paired_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Progressions.lean:49:0: 'ShortArcSpectral.step_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Progressions.lean:50:0: 'ShortArcSpectral.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Progressions.lean:51:0: 'ShortArcSpectral.power_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Progressions.lean:52:0: 'ShortArcSpectral.exceptional_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Progressions.lean:53:0: 'ShortArcSpectral.refine_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Progressions.lean:54:0: 'ShortArcSpectral.odd_injection' depends on axioms: [propext]
+ℹ [2054/2058] Replayed Cluster
+info: Cluster.lean:69:0: 'ShortArcSpectral.cluster_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:70:0: 'ShortArcSpectral.cluster_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:71:0: 'ShortArcSpectral.coarse_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:72:0: 'ShortArcSpectral.rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:73:0: 'ShortArcSpectral.lifted_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:74:0: 'ShortArcSpectral.path_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:75:0: 'ShortArcSpectral.graph_pruning' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:76:0: 'ShortArcSpectral.row_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cluster.lean:77:0: 'ShortArcSpectral.rotated_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2056/2058] Built Coupling (5.6s)
+info: Coupling.lean:56:0: 'ShortArcSpectral.forced_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Coupling.lean:57:0: 'ShortArcSpectral.row_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Coupling.lean:58:0: 'ShortArcSpectral.two_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Coupling.lean:59:0: 'ShortArcSpectral.original_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Coupling.lean:60:0: 'ShortArcSpectral.original_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2058 jobs).
+81 theorems. Axiom whitelist PASS
+lake env leanchecker -v Atoms
+replaying Atoms
+lake env leanchecker -v Schur
+replaying Schur
+lake env leanchecker -v Rows
+replaying Rows
+lake env leanchecker -v Layers
+replaying Layers
+lake env leanchecker -v Arcs
+replaying Arcs
+lake env leanchecker -v Local
+replaying Local
+lake env leanchecker -v Twists
+replaying Twists
+lake env leanchecker -v Optimization
+replaying Optimization
+lake env leanchecker -v Progressions
+replaying Progressions
+lake env leanchecker -v Cluster
+replaying Cluster
+lake env leanchecker -v Coupling
+replaying Coupling
+Arcs.lean: OK
+Atoms.lean: OK
+Cluster.lean: OK
+Coupling.lean: OK
+Layers.lean: OK
+Local.lean: OK
+Optimization.lean: OK
+Progressions.lean: OK
+Rows.lean: OK
+Schur.lean: OK
+Twists.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+module verification PASS
+lake env leanexport <modules> -- <all printed theorems>
+81 exported theorem records PASS
+2945b2a967af16b61ac3623974ae942dac744db2cabf8494a2731a7d926014f7  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 9115 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 9114 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 9114 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
