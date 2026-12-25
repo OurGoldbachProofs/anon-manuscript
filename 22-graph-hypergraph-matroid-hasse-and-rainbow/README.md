@@ -1,8 +1,8 @@
 # 图、超图、拟阵的截断 Hasse 变换、边界奇偶性与拉丁方整除律 / Truncated Hasse Transforms, Boundary Parity, and Latin Divisibility for Graphs, Hypergraphs, and Matroids
 
-**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 形式化：17 文件 / 1,767 行 / 98 条定理 / 六大独立内核全部通过 / Lean 4.36.0 formalization: 17 files, 1,767 lines, 98 theorems, 6/6 independent kernels ACCEPTED**
+**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 双库形式化（`GraphMatroid` + `GraphMatroidExt`）：42 文件 / 4,270 行 / 235 条定理 / 六大独立内核全部通过 / Dual-library Lean 4.36.0 formalization (`GraphMatroid` + `GraphMatroidExt`): 42 files, 4,270 lines, 235 theorems, 6/6 independent kernels ACCEPTED**
 
-[Lean 4.36.0 入口 / Lean entry](lean/GraphMatroid.lean) · [核心模块 / Core modules](lean/GraphMatroidCore/) · [构建与公理日志 / Build log](scripts/lean_verify.log) · [六内核审计 / 6-kernel log](scripts/lake_check_paranoid.log) · [工程配置 / Lakefile](lakefile.toml)
+[GraphMatroid 入口](lean/GraphMatroid.lean) · [GraphMatroidExt 入口](lean/GraphMatroidExt.lean) · [核心日志](scripts/lean_verify.log) · [扩展日志](scripts/ext_verify.log) · [扩展六内核日志](scripts/ext_6kernel.log) · [工程配置 / Lakefile](lakefile.toml)
 
 本轻量化 Lean 4.36.0 工具包（`GraphMatroid` + `GraphMatroidCore`，共 **17 文件 / 1,767 行 / 98 条定理**）以零外部公理（严格限于 `[propext, Classical.choice, Quot.sound]`）、**17/17 `leanchecker -v`** 与 **6/6 独立内核验收**（`Lean default`、`Lean paranoid`、`lean4lean`、`nanoda`、`con-leche --verified`、`con-ron --verified`）形式化了四项组合代数与有限域主定理：（1）超越组合零点定理（$`\deg > q - 1`$）的截断 Hasse 变换精确系数判据 `blockCertificate`；（2）任意二元线性边界 $`Lx = b`$ 上环匹配覆盖奇偶性的充要判据 `boundaryCriterion`；（3）对每个合数 $`n \neq 4`$ 成立的 $`\mathbb{Z}/n\mathbb{Z}`$ 规定/禁用斜率映射计数 $`n^2`$ 整除律 `compositeSquare`；以及（4）$`C_{p^a}`$-不变二元区间负载选择的轨道收缩同余 `quotaCount`。
 
@@ -44,6 +44,7 @@ Full build, per-module `leanchecker -v` (17/17 PASS), and axiom audits are recor
 
 - **2026-12-26（初始轻量 Lean 占坑 / Initial lightweight Lean release）**：入库 `GraphMatroid` 与 `GraphMatroidCore`（17 文件 / 1,767 行 / 98 条定理，4,136 个构建任务零警告，17/17 `leanchecker -v` 通过，6/6 独立内核验收通过）。
 - **2026-12-26 (Initial lightweight Lean release)**: Published `GraphMatroid` and `GraphMatroidCore` (17 files / 1,767 lines / 98 theorems, 4,136 jobs built with zero warnings, 17/17 `leanchecker -v` PASS, 6/6 independent kernels ACCEPTED).
+- **2026-12-26（原地追加 6 内核 `GraphMatroidExt` / In-place addition of 6-kernel `GraphMatroidExt`）**：新增 `GraphMatroidExt` 与 `GraphMatroidExtCore`（25 文件 / 2,503 行 / 137 条定理，4,216 jobs 零警告，25/25 `leanchecker -v` PASS，274/274 标准公理，**6/6 独立内核验收 21,080–21,081 decls**，[扩展日志](scripts/ext_verify.log) · [六内核日志](scripts/ext_6kernel.log)）：全部合数有限群 $`G \not\simeq C_p^2 \implies \lvert G\rvert^2 \mid T(G)`$（`DoubleCosets`）、阿贝尔群整数斜率 $`\lvert G\rvert^2 \mid N(G,S,F)`$、子群格 Möbius 配额压缩、奇偶边界 NP-完全性（`ParityComplexity.satLinear`）、异质 Hasse 截断充要判据、$`n=4`$ 二元 Rota 穷举（51 轨道 = 705,600 对，`RotaFour`）与精确 $`D_8^{\mathrm{red}} = 6{,}210{,}846{,}720`$（`ReducedLatin`）；`#22` 现为 **42 文件 / 4,270 行 / 235 条定理**。
 
 ## 论文、引用与许可证 / Paper, citation, and license
 

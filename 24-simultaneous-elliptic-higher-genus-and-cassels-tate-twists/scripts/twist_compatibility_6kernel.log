@@ -1,0 +1,1057 @@
+EXPORT_GROUP elliptic 527
+EXPORT_GROUP arithmetic 202
+EXPORT_GROUP hyperelliptic 231
+EXPORT_GROUP geometry 139
+Full workspace check and dependency-closed project exports
+leanchecker-paranoid lean4lean nanoda_bin con-leche con-ron leanchecker
+bubblewrap 0.6.1
+
+[2026-12-26T05:33:06,350273322+08:00] timeout 900 lake check --paranoid 
+Resolving dependencies
+Building and exporting
+Running Lean paranoid kernel on solution
+Command exited with non-zero status 124
+real=900.01s user=1.68s sys=11.70s maxrss=111108KiB
+exit=124 at 2026-12-26T05:48:06,385935923+08:00
+Group: elliptic, complete dependency closure of the named theorems
+leanexport TwistCompatibility -- 527 names from .gate/elliptic.names
+export real=67.18s maxrss=7296500KiB
+leanexport exit=0
+ 12506488 673992716 .gate/elliptic.ndjson
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+3f7d1b4c453e08aca16eb2756a8408f0076bfa123e91e1151eb5e7541b8647f5  .gate/elliptic.ndjson
+
+[2026-12-26T05:34:16,897930837+08:00] timeout 900 lake check --paranoid --from-export=<build-dir> 
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl retractionKerCotangentToTensorEquivSection._proof_20: lean4lean took 4930
+[anonymous]:defnDecl retractionKerCotangentToTensorEquivSection: lean4lean took 6188
+[anonymous]:thmDecl Algebra.FormallySmooth.comp_surjective: lean4lean took 3407
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 4425
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1707
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.profile_test._proof_1: lean4lean took 30781
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3294
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 54828
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.incidenceOrthogonal._proof_1: lean4lean took 8065
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.even_part._proof_1: lean4lean took 18263
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.odd_part._proof_1: lean4lean took 18964
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.dyadic_test._proof_1: lean4lean took 6112
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.plane_count._proof_1: lean4lean took 16939
+checked 79503 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+Command exited with non-zero status 124
+real=900.01s user=0.05s sys=0.02s maxrss=110440KiB
+exit=124 at 2026-12-26T05:49:16,940637753+08:00
+Group: hyperelliptic, complete dependency closure of the named theorems
+leanexport TwistCompatibility -- 231 names from .gate/hyperelliptic.names
+export real=56.35s maxrss=7218660KiB
+leanexport exit=0
+ 10284662 553463454 .gate/hyperelliptic.ndjson
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+5030c01f991d71bfd2592f5a5eb0475508acf4a9be686360317d8f58886d0554  .gate/hyperelliptic.ndjson
+
+[2026-12-26T05:34:05,530358769+08:00] timeout 900 lake check --paranoid --from-export=<build-dir> 
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.exceptional._proof_1: lean4lean took 1236
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 4576
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.verified._proof_1: lean4lean took 2168
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.all_rows._proof_1: lean4lean took 1653
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.charts_valid._proof_1: lean4lean took 1269
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.charts_valid._proof_1: lean4lean took 1425
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.all_rows._proof_1: lean4lean took 1893
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.charts_valid._proof_1: lean4lean took 1603
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.verified._proof_1: lean4lean took 3119
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.ramified._proof_1: lean4lean took 2417
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.checked._proof_7: lean4lean took 2943
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.SquareClass.all_readable._proof_1: lean4lean took 1908
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.verified._proof_1: lean4lean took 2637
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.Hilbert.chart_coordinates._proof_1: lean4lean took 2130
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.all_rows._proof_1: lean4lean took 1757
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.charts_valid._proof_1: lean4lean took 1193
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.all_rows._proof_1: lean4lean took 1614
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.verified._proof_1: lean4lean took 2137
+checked 72457 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 72456 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 72456 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+real=808.96s user=14.26s sys=0.22s maxrss=950064KiB
+exit=0 at 2026-12-26T05:47:34,497551341+08:00
+Group: geometry, complete dependency closure of the named theorems
+leanexport TwistCompatibility -- 139 names from .gate/geometry.names
+export real=26.92s maxrss=6995960KiB
+leanexport exit=0
+  4952680 261715948 .gate/geometry.ndjson
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+898b572ea48360accabae96cc467166e0e972d809dfabecb30f88d544307829e  .gate/geometry.ndjson
+
+[2026-12-26T05:33:35,230258634+08:00] timeout 900 lake check --paranoid --from-export=<build-dir> 
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1930
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1619
+[anonymous]:thmDecl _private.Mathlib.RingTheory.AdicCompletion.AsTensorProduct.0.AdicCompletion.piEquivOfFintype_comp_ofTensorProduct_eq: lean4lean took 1001
+checked 32784 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 32783 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 32783 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+real=418.85s user=10.27s sys=0.14s maxrss=516716KiB
+exit=0 at 2026-12-26T05:40:34,104080747+08:00
+Group: arithmetic, complete dependency closure of the named theorems
+leanexport TwistCompatibility -- 202 names from .gate/arithmetic.names
+export real=65.27s maxrss=7267532KiB
+leanexport exit=0
+ 11948037 643159965 .gate/arithmetic.ndjson
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+369154adfdd4f238b173d2b5f52e04c0ea50446cbee31c01d4f4047c76f18140  .gate/arithmetic.ndjson
+
+[2026-12-26T05:34:14,546519981+08:00] timeout 900 lake check --paranoid --from-export=<build-dir> 
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+Command exited with non-zero status 124
+real=900.00s user=0.04s sys=0.03s maxrss=111160KiB
+exit=124 at 2026-12-26T05:49:14,554705184+08:00
+workspace_status=124 project_groups_status=124
+Supplementary direct imports
+direct check of elliptic exited 124
+
+[2026-12-26T05:49:16,944373522+08:00] timeout 180 lake env leanchecker-paranoid --silent --from-export <build-dir> 
+Command exited with non-zero status 124
+real=180.03s user=0.24s sys=0.26s maxrss=805520KiB
+exit=124 at 2026-12-26T05:52:16,985339445+08:00
+
+[2026-12-26T05:52:16,986055745+08:00] timeout 180 lake env lean4lean --import <build-dir> 
+Command exited with non-zero status 124
+real=180.03s user=0.33s sys=0.19s maxrss=823996KiB
+exit=124 at 2026-12-26T05:55:17,027475297+08:00
+
+[2026-12-26T05:55:17,029704717+08:00] timeout 180 con-leche <build-dir> 
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+Command exited with non-zero status 124
+real=180.53s user=485.27s sys=18.73s maxrss=10422536KiB
+exit=124 at 2026-12-26T05:58:17,582273567+08:00
+
+[2026-12-26T05:58:17,610104534+08:00] timeout 180 con-ron <build-dir> 
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 79502 declarations (--verified)
+real=171.10s user=364.37s sys=5.82s maxrss=12008116KiB
+exit=0 at 2026-12-26T06:01:08,746272270+08:00
+
+[2026-12-26T06:01:08,774228657+08:00] timeout 180 leanchecker --silent --from-export <build-dir> 
+Command exited with non-zero status 124
+real=180.02s user=178.71s sys=0.52s maxrss=2567816KiB
+exit=124 at 2026-12-26T06:04:08,811702525+08:00
+
+[2026-12-26T05:49:16,944367972+08:00] timeout 180 lake env leanchecker-paranoid --silent --from-export <build-dir> 
+real=175.02s user=167.30s sys=1.02s maxrss=1021988KiB
+exit=0 at 2026-12-26T05:52:11,973596654+08:00
+
+[2026-12-26T05:52:11,978807052+08:00] timeout 180 lake env lean4lean --import <build-dir> 
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3576
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.verified._proof_1: lean4lean took 2645
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.all_rows._proof_1: lean4lean took 1966
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.charts_valid._proof_1: lean4lean took 1509
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.charts_valid._proof_1: lean4lean took 1435
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.all_rows._proof_1: lean4lean took 1909
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.charts_valid._proof_1: lean4lean took 1618
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.verified._proof_1: lean4lean took 3200
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.ramified._proof_1: lean4lean took 2484
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.checked._proof_7: lean4lean took 3119
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.SquareClass.all_readable._proof_1: lean4lean took 1817
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.verified._proof_1: lean4lean took 2535
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.Hilbert.chart_coordinates._proof_1: lean4lean took 2060
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.all_rows._proof_1: lean4lean took 1864
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.charts_valid._proof_1: lean4lean took 1460
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.all_rows._proof_1: lean4lean took 1957
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.verified._proof_1: lean4lean took 2562
+checked 72457 declarations
+real=175.69s user=174.96s sys=0.62s maxrss=865444KiB
+exit=0 at 2026-12-26T05:55:07,680586524+08:00
+
+[2026-12-26T05:49:16,944399912+08:00] timeout 180 lake env leanchecker-paranoid --silent --from-export <build-dir> 
+real=79.25s user=78.05s sys=0.54s maxrss=800536KiB
+exit=0 at 2026-12-26T05:50:36,202094618+08:00
+
+[2026-12-26T05:50:36,208306557+08:00] timeout 180 lake env lean4lean --import <build-dir> 
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1776
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1349
+checked 32784 declarations
+real=87.80s user=82.61s sys=0.47s maxrss=852356KiB
+exit=0 at 2026-12-26T05:52:04,011026546+08:00
+direct check of arithmetic exited 124
+
+[2026-12-26T05:49:16,944490702+08:00] timeout 180 lake env leanchecker-paranoid --silent --from-export <build-dir> 
+Command exited with non-zero status 124
+real=180.03s user=0.24s sys=0.27s maxrss=802256KiB
+exit=124 at 2026-12-26T05:52:16,984737845+08:00
+
+[2026-12-26T05:52:16,985530585+08:00] timeout 180 lake env lean4lean --import <build-dir> 
+Command exited with non-zero status 124
+real=180.03s user=0.30s sys=0.17s maxrss=834496KiB
+exit=124 at 2026-12-26T05:55:17,030738157+08:00
+
+[2026-12-26T05:55:17,033026686+08:00] timeout 180 nanoda_bin <build-dir> 
+real=107.25s user=242.22s sys=5.74s maxrss=3560776KiB
+exit=0 at 2026-12-26T05:57:04,302253649+08:00
+
+[2026-12-26T05:57:04,334133626+08:00] timeout 180 con-leche <build-dir> 
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 78169 declarations (--verified)
+real=114.20s user=436.55s sys=11.29s maxrss=9797884KiB
+exit=0 at 2026-12-26T05:58:58,550743172+08:00
+
+[2026-12-26T05:58:58,552967994+08:00] timeout 180 con-ron <build-dir> 
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 78169 declarations (--verified)
+real=135.70s user=390.89s sys=6.81s maxrss=12645056KiB
+exit=0 at 2026-12-26T06:01:14,261303387+08:00
+
+[2026-12-26T06:01:14,263060109+08:00] timeout 180 leanchecker --silent --from-export <build-dir> 
+Command exited with non-zero status 124
+real=180.01s user=178.82s sys=0.69s maxrss=2549552KiB
+exit=124 at 2026-12-26T06:04:14,276890098+08:00
+
+===== END verify.sh paranoid output (exit 1) =====
+The following sections are separate checks, with their own commands, timings and statuses.
+
+===== fulldiag.txt =====
+Full export diagnostic while sandboxed Lean paranoid kernel running
+2026-12-26T05:46:31,987243566+08:00
+.gate/tmp.XXWEdVCj bytes=6405288285 last_written=2026-12-26 05:42:49.299851511 +0800
+    PID ELAPSED     TIME PSR %CPU   RSS COMMAND
+3952476     223 00:02:49  42 75.8 8940496 leanchecker-par
+timeout(3875274)---lake(3875283)-+-bwrap(3952474)---bwrap(3952475)---leanchecker-par(3952476)-+-{leanchecker-par}(3952477)
+                                 |                                                            |-{leanchecker-par}(3952478)
+                                 |                                                            `-{leanchecker-par}(3952479)
+                                 |-{lake}(3875288)
+                                 |-{lake}(3875289)
+                                 `-{lake}(3875308)
+
+
+===== coverage.txt =====
+elliptic exported theorems 62761
+named targets 527 found 527 missing []
+arithmetic exported theorems 61755
+named targets 202 found 202 missing []
+hyperelliptic exported theorems 57016
+named targets 231 found 231 missing []
+geometry exported theorems 24217
+named targets 139 found 139 missing []
+Total unique named theorems: 1099 covered by exports: 1099
+
+===== pure-coverage.txt =====
+finite exported theorems 172
+named targets 11 found 11 missing []
+exact-elliptic exported theorems 859
+named targets 22 found 22 missing []
+exact-curves exported theorems 1053
+named targets 49 found 49 missing []
+Pure Init named theorems: 82 covered by exports: 82
+
+===== finite.log =====
+Supplemental verification of the incidence columns and dyadic mask certificates
+2026-12-26T05:29:39,794349047+08:00
++ /usr/bin/time -f 'export real=%es maxrss=%MKiB' timeout 180 leanexport TwistCompatibility.Elliptic.Boundary.Assembly -- TwistCompatibility.Elliptic.Boundary.sorted_all TwistCompatibility.Elliptic.Boundary.coords_all TwistCompatibility.Elliptic.Boundary.enough TwistCompatibility.Elliptic.Boundary.incidenceOrthogonal TwistCompatibility.Elliptic.Boundary.selected_ok TwistCompatibility.Elliptic.Boundary.dyadic_test TwistCompatibility.Elliptic.Boundary.profile_test TwistCompatibility.Elliptic.Boundary.plane_count TwistCompatibility.Elliptic.Boundary.check_all
+export real=2.54s maxrss=6734908KiB
++ set +x
+  29677 1743616 .gate/finite.ndjson
+47f16ac4523bf852701f461b3b61099e0bc201fb30f71ca6726a98e325dc10a8  .gate/finite.ndjson
+timeout 900 lake check --paranoid --from-export finite.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.odd_part._proof_1: lean4lean took 16378
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.plane_count._proof_1: lean4lean took 14325
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.profile_test._proof_1: lean4lean took 11564
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.dyadic_test._proof_1: lean4lean took 4819
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.even_part._proof_1: lean4lean took 15448
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.incidenceOrthogonal._proof_1: lean4lean took 7269
+checked 691 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 691 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 691 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext
+real=433.42s maxrss=116840KiB
+exit=0
+2026-12-26T05:36:55,789877925+08:00
+
+===== exact-elliptic.log =====
+Additional pure Init certificates, group exact-elliptic
+2026-12-26T05:39:29,837869556+08:00
+timeout 180 leanexport TwistCompatibility -- TwistCompatibility.Elliptic.Descent.starLeft TwistCompatibility.Elliptic.Descent.starRight TwistCompatibility.Elliptic.Descent.pairLeft TwistCompatibility.Elliptic.Descent.pairRight TwistCompatibility.Elliptic.Descent.basis_count TwistCompatibility.Elliptic.Descent.check_images TwistCompatibility.Elliptic.Descent.model_check TwistCompatibility.Elliptic.Descent.corrected_certificate TwistCompatibility.Elliptic.Descent.trial_check TwistCompatibility.Elliptic.Descent.trial_small TwistCompatibility.Elliptic.Descent.row_certificate TwistCompatibility.Elliptic.Descent.constants TwistCompatibility.Elliptic.Descent.odd_symbols TwistCompatibility.Elliptic.Descent.old_dimensions TwistCompatibility.Elliptic.Descent.old_rows TwistCompatibility.Elliptic.Descent.old_scores TwistCompatibility.Elliptic.Descent.factorization TwistCompatibility.Elliptic.Descent.localDimensions TwistCompatibility.Elliptic.Descent.exactMinima TwistCompatibility.Elliptic.Descent.masks TwistCompatibility.Elliptic.Descent.four_fail TwistCompatibility.Elliptic.Descent.any_three
+export real=4.38s maxrss=6792744KiB
+ 104540 5389522 .gate/exact-elliptic.ndjson
+fdf8d637b9898430954a30944fdb49dfb96a91233134097cd625444b70536410  .gate/exact-elliptic.ndjson
+timeout 900 lake check --paranoid --from-export=<build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.check_images._proof_1: lean4lean took 11668
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.starLeft._proof_1: lean4lean took 1756
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.old_rows._proof_1: lean4lean took 2782
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.corrected_certificate._proof_1: lean4lean took 14669
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.exactMinima._proof_1: lean4lean took 1683
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.pairLeft._proof_1: lean4lean took 2155
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.model_check._proof_1: lean4lean took 3750
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.starRight._proof_1: lean4lean took 6601
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.pairRight._proof_1: lean4lean took 5361
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.masks._proof_1: lean4lean took 1600
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.row_certificate._proof_1: lean4lean took 15628
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.old_scores._proof_1: lean4lean took 3425
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.localDimensions._proof_1: lean4lean took 1193
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.old_dimensions._proof_1: lean4lean took 8535
+checked 1863 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1862 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1862 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Classical.choice, Quot.sound
+real=406.86s maxrss=123012KiB
+exit=0
+2026-12-26T05:46:21,160250943+08:00
+
+===== exact-curves.log =====
+Additional pure Init certificates, group exact-curves
+2026-12-26T05:39:29,853631935+08:00
+timeout 180 leanexport TwistCompatibility -- TwistCompatibility.Genus2.Curves.index_key TwistCompatibility.Genus2.Curves.key_index TwistCompatibility.Genus2.Curves.CurveD.charts_valid TwistCompatibility.Genus2.Curves.CurveD.all_rows TwistCompatibility.Genus2.Curves.CurveD.distribution TwistCompatibility.Genus2.Curves.CurveD.exceptional TwistCompatibility.Genus2.Curves.CurveF.charts_valid TwistCompatibility.Genus2.Curves.CurveF.all_rows TwistCompatibility.Genus2.Curves.CurveF.distribution TwistCompatibility.Genus2.Curves.CurveF.exceptional TwistCompatibility.Genus2.Curves.CurveF.endpoints_7 TwistCompatibility.Genus2.Curves.CurveF.endpoints_31 TwistCompatibility.Genus2.Curves.CurveF.omega_full TwistCompatibility.Genus2.Curves.CurveG.charts_valid TwistCompatibility.Genus2.Curves.CurveG.all_rows TwistCompatibility.Genus2.Curves.CurveG.distribution TwistCompatibility.Genus2.Curves.CurveG.exceptional TwistCompatibility.Genus2.Curves.CurveG.endpoints_47 TwistCompatibility.Genus2.Curves.CurveG.omega_full TwistCompatibility.Genus2.Curves.CurveH.charts_valid TwistCompatibility.Genus2.Curves.CurveH.all_rows TwistCompatibility.Genus2.Curves.CurveH.distribution TwistCompatibility.Genus2.Curves.CurveH.exceptional TwistCompatibility.Genus2.Curves.CurveH.unit_twists TwistCompatibility.Genus2.Curves.CurveH.all_stable TwistCompatibility.Genus2.Curves.CurveH.unit_surpluses TwistCompatibility.Genus2.Curves.CurveH.inactive TwistCompatibility.Genus2.Curves.CurveH.torsion_projection TwistCompatibility.Genus2.Curves.CurveH.factorization TwistCompatibility.Genus2.Curves.CurveH.checked TwistCompatibility.Genus2.Curves.CurveH.ramified TwistCompatibility.Genus2.Curves.CurveD.verified TwistCompatibility.Genus2.Curves.CurveF.verified TwistCompatibility.Genus2.Curves.CurveG.verified TwistCompatibility.Genus2.Curves.CurveH.verified TwistCompatibility.Genus2.Curves.CurveF.witness_bound TwistCompatibility.Genus2.Curves.CurveG.witness_bound TwistCompatibility.Genus2.Curves.Hilbert.chart_coordinates TwistCompatibility.Genus2.Curves.Pullback.inputs TwistCompatibility.Genus2.Curves.Pencil.encoding TwistCompatibility.Genus2.Curves.Pencil.endpoints_checked TwistCompatibility.Genus2.Curves.SquareClass.all_readable TwistCompatibility.Genus2.Curves.SquareClass.two_units TwistCompatibility.Genus2.Curves.SquareClass.combine_four TwistCompatibility.Genus2.Curves.SquareClass.combine_two TwistCompatibility.Genus2.Curves.CurveH.weights TwistCompatibility.Genus2.Curves.CurveH.unit_signs TwistCompatibility.Genus2.Curves.CurveH.factored TwistCompatibility.Genus2.Curves.CurveH.fresh_encoding
+export real=4.55s maxrss=6794000KiB
+ 138721 7093558 .gate/exact-curves.ndjson
+a0398d08d7a240321f570200631349cf99ed36307ab0c8a4cbf963c740a82b7b  .gate/exact-curves.ndjson
+timeout 900 lake check --paranoid --from-export=<build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.charts_valid._proof_1: lean4lean took 1030
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.verified._proof_1: lean4lean took 1948
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.all_rows._proof_1: lean4lean took 1368
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.SquareClass.all_readable._proof_1: lean4lean took 1360
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.verified._proof_1: lean4lean took 1884
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.Hilbert.chart_coordinates._proof_1: lean4lean took 1550
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.verified._proof_1: lean4lean took 2294
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.all_rows._proof_1: lean4lean took 1384
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.charts_valid._proof_1: lean4lean took 1161
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.checked._proof_7: lean4lean took 2252
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.all_rows._proof_1: lean4lean took 1316
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.all_rows._proof_1: lean4lean took 1416
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveG.verified._proof_1: lean4lean took 1954
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveH.ramified._proof_1: lean4lean took 1726
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveD.charts_valid._proof_1: lean4lean took 1081
+[anonymous]:thmDecl TwistCompatibility.Genus2.Curves.CurveF.charts_valid._proof_1: lean4lean took 1102
+checked 2163 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2162 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2162 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+real=125.87s maxrss=129196KiB
+exit=0
+2026-12-26T05:41:40,390090240+08:00
+
+===== arithmetic.json =====
+{"use_stdin":false,"export_file_path":"<build-dir>","permitted_axioms":["propext","Classical.choice","Quot.sound"],"unpermitted_axiom_hard_error":false,"num_threads":4,"nat_extension":true,"string_extension":true}
+
+===== elliptic.resume.json =====
+{"use_stdin":false,"export_file_path":"<build-dir>","permitted_axioms":["propext","Classical.choice","Quot.sound"],"unpermitted_axiom_hard_error":false,"num_threads":4,"nat_extension":true,"string_extension":true}
+
+===== elliptic.nanoda_bin.resume =====
+Supplementary check after timeout, group elliptic
+2026-12-26T05:50:36,290411557+08:00
+pid 4015625's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 nanoda_bin <build-dir>
+real=75.56s user=206.94s sys=3.78s maxrss=3186980KiB
+exit=0
+2026-12-26T05:51:51,853221525+08:00
+
+===== arithmetic.lake.resume =====
+Separate arithmetic closure (first attempt reached the 900-second limit in lean4lean)
+2026-12-26T05:49:35,384143785+08:00
+pid 4010022's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+369154adfdd4f238b173d2b5f52e04c0ea50446cbee31c01d4f4047c76f18140  <build-dir>
+timeout 900 lake check --paranoid --from-export=<build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+Command exited with non-zero status 124
+real=900.02s user=0.04s sys=0.02s maxrss=110792KiB
+exit=124
+2026-12-26T06:04:37,707354078+08:00
+
+===== elliptic-core.resume =====
+Additional check of elliptic without the seven prime-realization entry points
+2026-12-26T05:53:04,555740916+08:00
+pid 4034424's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+Input selection: remove the following named targets from the initial group, retaining the full transitive dependency closure of every remaining target.
+TwistCompatibility.Elliptic.Normalized.Curve.redei
+TwistCompatibility.Elliptic.Normalized.Curve.simultaneous
+timeout 180 leanexport TwistCompatibility -- 525 named targets
+export real=24.06s maxrss=6761828KiB
+leanexport exit=0
+  7172797 380928347 .gate/elliptic-core.ndjson
+69f398cb2c1f7861835cb4f8839ad9c40558cf1fc76cab6c1619a10f0455873b  .gate/elliptic-core.ndjson
+elliptic-core exported theorems 35636
+named targets 525 found 525 missing []
+2026-12-26T05:53:32,885391353+08:00
+timeout 900 lake check --paranoid --from-export=<build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1785
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1772
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.profile_test._proof_1: lean4lean took 25297
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 70402
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.incidenceOrthogonal._proof_1: lean4lean took 9488
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.even_part._proof_1: lean4lean took 21033
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.odd_part._proof_1: lean4lean took 22256
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.dyadic_test._proof_1: lean4lean took 7076
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.plane_count._proof_1: lean4lean took 16048
+checked 47062 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 47061 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+Command exited with non-zero status 124
+real=900.00s user=0.05s sys=0.03s maxrss=110348KiB
+exit=124
+2026-12-26T06:08:32,893739799+08:00
+
+===== arithmetic-core.resume =====
+Additional check of arithmetic without the seven prime-realization entry points
+2026-12-26T05:53:04,555740926+08:00
+pid 4034423's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+Input selection: remove the following named targets from the initial group, retaining the full transitive dependency closure of every remaining target.
+TwistCompatibility.Elliptic.Redei.criterion
+TwistCompatibility.Elliptic.Redei.joint_iff
+TwistCompatibility.Elliptic.Redei.disjoint_primes
+TwistCompatibility.Elliptic.Redei.labels_iff
+TwistCompatibility.Elliptic.Redei.realize
+timeout 180 leanexport TwistCompatibility -- 197 named targets
+export real=22.66s maxrss=6726768KiB
+leanexport exit=0
+  6659157 353683087 .gate/arithmetic-core.ndjson
+102e6f3e9ba738957eff9bcfd4f15316612fa74c43e499ca04f04769e082abd5  .gate/arithmetic-core.ndjson
+arithmetic-core exported theorems 34769
+named targets 197 found 197 missing []
+2026-12-26T05:53:31,216116086+08:00
+timeout 900 lake check --paranoid --from-export=<build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 2421
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1716
+[anonymous]:thmDecl _private.Mathlib.RingTheory.AdicCompletion.AsTensorProduct.0.AdicCompletion.piEquivOfFintype_comp_ofTensorProduct_eq: lean4lean took 1163
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.localDimensions._proof_1: lean4lean took 2664
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.old_dimensions._proof_1: lean4lean took 9497
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.profile_test._proof_1: lean4lean took 12794
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.model_check._proof_1: lean4lean took 4261
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.check_images._proof_1: lean4lean took 10408
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Boundary.dyadic_test._proof_1: lean4lean took 5507
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.four_fail._proof_1: lean4lean took 1028
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 50171
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.starLeft._proof_1: lean4lean took 2461
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.old_rows._proof_1: lean4lean took 3741
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.old_scores._proof_1: lean4lean took 3564
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.corrected_certificate._proof_1: lean4lean took 16517
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.exactMinima._proof_1: lean4lean took 1931
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.pairLeft._proof_1: lean4lean took 2522
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.any_three._proof_1: lean4lean took 1010
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.starRight._proof_1: lean4lean took 6579
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.pairRight._proof_1: lean4lean took 6096
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.masks._proof_1: lean4lean took 1936
+[anonymous]:thmDecl TwistCompatibility.Elliptic.Descent.row_certificate._proof_1: lean4lean took 13450
+checked 45913 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 45912 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 45912 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Command exited with non-zero status 124
+real=900.00s user=0.04s sys=0.04s maxrss=110780KiB
+exit=124
+2026-12-26T06:08:31,224973066+08:00
+
+===== prime-realization.resume =====
+Additional check of the five prime-realization entry points from arithmetic
+2026-12-26T06:05:14,439750692+08:00
+pid 4122016's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+Input selection: only the five prime-realization theorems from arithmetic and their full transitive dependency closure.
+TwistCompatibility.Elliptic.Redei.criterion
+TwistCompatibility.Elliptic.Redei.joint_iff
+TwistCompatibility.Elliptic.Redei.disjoint_primes
+TwistCompatibility.Elliptic.Redei.labels_iff
+TwistCompatibility.Elliptic.Redei.realize
+timeout 180 leanexport TwistCompatibility -- 5 named targets
+export real=54.70s maxrss=7227188KiB
+leanexport exit=0
+ 10548999 565899591 .gate/prime-realization.ndjson
+31b852ae467d01fbb426b4b16d484039aea3859bee2b5f9d7ba51e366da51715  .gate/prime-realization.ndjson
+prime-realization exported theorems 58433
+named targets 5 found 5 missing []
+2026-12-26T06:06:23,684810531+08:00
+timeout 900 lake check --paranoid --from-export=<build-dir>
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 2304
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 50076
+checked 73965 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 73964 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 73964 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+real=624.48s user=21.24s sys=0.36s maxrss=969000KiB
+exit=0
+2026-12-26T06:16:48,170245554+08:00
+
+===== elliptic.con-leche.resume =====
+Fresh verified check of elliptic, hardware thread pool explicitly limited to 8
+2026-12-26T06:08:32,946820320+08:00
+pid 4140396's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+3f7d1b4c453e08aca16eb2756a8408f0076bfa123e91e1151eb5e7541b8647f5  <build-dir>
+timeout 180 con-leche --verified --jobs=8 --progress=20000 <build-dir>
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: parse done: 79532 fold records — 79524 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=2.6s (parse 2.6s)
+con-leche: install 0/79532 basis block ConLeche.BasisKind.eqK t=2.6s
+con-leche: install 20000/79532 theorem isOpen_prod_iff t=9.2s
+con-leche: install 40000/79532 theorem instIsIntegralQuotientIdeal t=12.1s
+con-leche: install 60000/79532 theorem Nat.zero_union_range_succ t=15.0s
+con-leche: install done: 79532/79532 declarations installed, 78205 checks pending t=17.6s (install 14.9s)
+con-leche: check 20000/78205 theorem dvd_mul_left._simp_1 t=20.9s
+con-leche: check 40000/78205 definition instAddCommGroupKaehlerDifferential t=29.7s
+con-leche: check 60000/78205 theorem circleMap_ne_center t=48.1s
+con-leche: check done: 78205/78205 t=84.2s (check 66.6s)
+con-leche: done: parse 2.6s, install 14.9s, check 66.6s, 8 workers t=84.2s
+con-leche: accepted 79502 declarations (--verified)
+real=84.51s user=340.29s sys=2.07s maxrss=7506028KiB
+exit=0
+2026-12-26T06:09:58,991705071+08:00
+
+===== elliptic-core.con-ron.resume =====
+Fresh verified check of elliptic-core, hardware thread pool explicitly limited to 4
+2026-12-26T06:13:22,269860272+08:00
+pid 4165273's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+69f398cb2c1f7861835cb4f8839ad9c40558cf1fc76cab6c1619a10f0455873b  <build-dir>
+timeout 180 con-ron --verified --jobs=4 --progress=20000 <build-dir>
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 47091 fold records — 47083 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=1.286s (parse 1.286s)
+con-ron: install 0/47091 basis t=1.286s
+con-ron: install 20000/47091 thm isOpen_prod_iff t=8.099s
+con-ron: install 40000/47091 thm instIsIntegralQuotientIdeal t=14.251s
+con-ron: install done: 47091/47091 declarations installed, 46191 checks pending t=16.784s (install 15.498s)
+con-ron: check 20000/46191 definition Rat.addLeftCancelSemigroup t=20.881s
+con-ron: check 40000/46191 theorem instAddCommGroupKaehlerDifferential._proof_20 t=61.037s
+con-ron: check done: 46191/46191 t=104.855s (check 88.071s)
+con-ron: done: parse 1.286s, install 15.498s, check 88.071s, 4 workers t=104.855s
+con-ron: accepted 47061 declarations (--verified)
+real=106.03s user=238.41s sys=5.43s maxrss=9971776KiB
+exit=0
+2026-12-26T06:15:14,037397849+08:00
+
+===== elliptic-core.leanchecker.resume =====
+Supplementary check after timeout, group elliptic-core
+2026-12-26T06:10:21,033361792+08:00
+pid 4153603's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanchecker --silent --from-export <build-dir>
+real=164.52s user=163.50s sys=1.01s maxrss=2535748KiB
+exit=0
+2026-12-26T06:13:05,557550948+08:00
+
+===== arithmetic-core.leanchecker.resume =====
+Supplementary check after timeout, group arithmetic-core
+2026-12-26T06:10:21,033319782+08:00
+pid 4153604's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanchecker --silent --from-export <build-dir>
+Command exited with non-zero status 124
+real=180.63s user=169.50s sys=1.15s maxrss=2365208KiB
+exit=124
+2026-12-26T06:13:21,749934110+08:00
+
+===== masks.leanchecker.resume =====
+Supplementary default kernel verification on group masks
+2026-12-26T06:14:35,630068577+08:00
+pid 4169215's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanexport TwistCompatibility -- TwistCompatibility.Elliptic.Boundary.all_eligible TwistCompatibility.Elliptic.Boundary.nonzero_code TwistCompatibility.Elliptic.Boundary.on_codes TwistCompatibility.Elliptic.Boundary.outE_code TwistCompatibility.Elliptic.Boundary.outF_code TwistCompatibility.Elliptic.Descent.achievable_iff TwistCompatibility.Elliptic.Descent.all_models TwistCompatibility.Elliptic.Descent.allowed_iff TwistCompatibility.Elliptic.Descent.annihilator TwistCompatibility.Elliptic.Descent.aug_mem TwistCompatibility.Elliptic.Descent.boundary_iff TwistCompatibility.Elliptic.Descent.cost TwistCompatibility.Elliptic.Descent.decomposition TwistCompatibility.Elliptic.Descent.digit_bits TwistCompatibility.Elliptic.Descent.exact_masks TwistCompatibility.Elliptic.Descent.fold_mask TwistCompatibility.Elliptic.Descent.fold_min_le TwistCompatibility.Elliptic.Descent.hit_iff TwistCompatibility.Elliptic.Descent.image_proof TwistCompatibility.Elliptic.Descent.kernel_parts TwistCompatibility.Elliptic.Descent.lagrangian_image TwistCompatibility.Elliptic.Descent.linear_tests TwistCompatibility.Elliptic.Descent.local_iso TwistCompatibility.Elliptic.Descent.mask_iff TwistCompatibility.Elliptic.Descent.matched_space TwistCompatibility.Elliptic.Descent.matching TwistCompatibility.Elliptic.Descent.minimum_le TwistCompatibility.Elliptic.Descent.model_index TwistCompatibility.Elliptic.Descent.model_valid TwistCompatibility.Elliptic.Descent.odd_dim TwistCompatibility.Elliptic.Descent.odd_image_eq TwistCompatibility.Elliptic.Descent.oldBound TwistCompatibility.Elliptic.Descent.old_score_eq TwistCompatibility.Elliptic.Descent.proj_apply TwistCompatibility.Elliptic.Descent.proj_coeff TwistCompatibility.Elliptic.Descent.projected_bit TwistCompatibility.Elliptic.Descent.response_mask TwistCompatibility.Elliptic.Descent.response_score TwistCompatibility.Elliptic.Descent.rowSpace_eq TwistCompatibility.Elliptic.Descent.score_eq TwistCompatibility.Elliptic.Descent.shared_star TwistCompatibility.Elliptic.Descent.sharp_four TwistCompatibility.Elliptic.Descent.solutions_iff TwistCompatibility.Elliptic.Descent.trial_exact TwistCompatibility.Elliptic.Descent.trial_labels TwistCompatibility.Elliptic.Descent.trial_primes TwistCompatibility.Elliptic.Descent.trial_words TwistCompatibility.Elliptic.Descent.triples_realized TwistCompatibility.Elliptic.Descent.two_prime_bound TwistCompatibility.Elliptic.Descent.zeroCount_congr
+export real=17.48s maxrss=6987056KiB
+leanexport exit=0
+  4962152 265454050 .gate/masks.ndjson
+87382132991e289d63e81b31b63263e83d5c58d5652090c2f559665f4391cb37  .gate/masks.ndjson
+Supplementary check after timeout, group masks
+2026-12-26T06:14:54,170661732+08:00
+pid 4171915's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanchecker --silent --from-export <build-dir>
+real=129.94s user=128.47s sys=1.46s maxrss=2303800KiB
+exit=0
+2026-12-26T06:17:04,124203985+08:00
+
+===== products.leanchecker.resume =====
+Supplementary default kernel verification on group products
+2026-12-26T06:14:35,630412047+08:00
+pid 4169215's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanexport TwistCompatibility -- TwistCompatibility.Elliptic.Descent.actual_bit TwistCompatibility.Elliptic.Descent.corrected_eq TwistCompatibility.Elliptic.Descent.corrected_word TwistCompatibility.Elliptic.Descent.count_prefix TwistCompatibility.Elliptic.Descent.digit_exchange TwistCompatibility.Elliptic.Descent.digit_lt TwistCompatibility.Elliptic.Descent.digit_mul TwistCompatibility.Elliptic.Descent.double_bits TwistCompatibility.Elliptic.Descent.double_spread TwistCompatibility.Elliptic.Descent.double_xor TwistCompatibility.Elliptic.Descent.exceptional_eq TwistCompatibility.Elliptic.Descent.exceptional_scores TwistCompatibility.Elliptic.Descent.extra_bound TwistCompatibility.Elliptic.Descent.forced_units TwistCompatibility.Elliptic.Descent.joint_kernel_eq TwistCompatibility.Elliptic.Descent.label_mem TwistCompatibility.Elliptic.Descent.newKernel_eq TwistCompatibility.Elliptic.Descent.new_star_units TwistCompatibility.Elliptic.Descent.new_units TwistCompatibility.Elliptic.Descent.no_common_integer TwistCompatibility.Elliptic.Descent.no_four_new TwistCompatibility.Elliptic.Descent.odd_abs TwistCompatibility.Elliptic.Descent.old_all TwistCompatibility.Elliptic.Descent.old_word_eq TwistCompatibility.Elliptic.Descent.pair_places TwistCompatibility.Elliptic.Descent.radix_xor TwistCompatibility.Elliptic.Descent.reciprocity_signed TwistCompatibility.Elliptic.Descent.reverse_odd TwistCompatibility.Elliptic.Descent.rows_automatic TwistCompatibility.Elliptic.Descent.rows_zero TwistCompatibility.Elliptic.Descent.shared_bound TwistCompatibility.Elliptic.Descent.signed_abs TwistCompatibility.Elliptic.Descent.signed_reciprocity TwistCompatibility.Elliptic.Descent.signed_residue TwistCompatibility.Elliptic.Descent.source_bit TwistCompatibility.Elliptic.Descent.source_mul TwistCompatibility.Elliptic.Descent.source_odd TwistCompatibility.Elliptic.Descent.spread_bits TwistCompatibility.Elliptic.Descent.spread_xor TwistCompatibility.Elliptic.Descent.star_all_primes TwistCompatibility.Elliptic.Descent.star_new TwistCompatibility.Elliptic.Descent.star_primes TwistCompatibility.Elliptic.Descent.two_new_primes TwistCompatibility.Elliptic.Descent.unitAt_apply TwistCompatibility.Elliptic.Descent.unitAt_product TwistCompatibility.Elliptic.Descent.unit_column TwistCompatibility.Elliptic.Descent.unit_slot TwistCompatibility.Elliptic.Descent.unsigned_correct TwistCompatibility.Elliptic.Descent.word_append TwistCompatibility.Elliptic.Descent.word_bit TwistCompatibility.Elliptic.Descent.word_lt TwistCompatibility.Elliptic.Descent.word_mem TwistCompatibility.Elliptic.Descent.word_prefix TwistCompatibility.Elliptic.Descent.word_zeroes TwistCompatibility.Elliptic.jacobi_values TwistCompatibility.Elliptic.prime_factors TwistCompatibility.Elliptic.reciprocity TwistCompatibility.Elliptic.signed_pair
+export real=13.93s maxrss=6867176KiB
+leanexport exit=0
+  4903618 261854009 .gate/products.ndjson
+e7a6aa6a6511cadf2fd70bec6dddbed43c21309ba8e5bd97c1437e6d066015e7  .gate/products.ndjson
+Supplementary check after timeout, group products
+2026-12-26T06:14:50,217007163+08:00
+pid 4171851's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanchecker --silent --from-export <build-dir>
+real=114.18s user=113.23s sys=0.93s maxrss=2300908KiB
+exit=0
+2026-12-26T06:16:44,400089897+08:00
+
+===== linear.leanchecker.resume =====
+Supplementary default kernel verification on group linear
+2026-12-26T06:14:35,630183677+08:00
+pid 4169215's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanexport TwistCompatibility -- TwistCompatibility.Elliptic.Redei.abs_signed TwistCompatibility.Elliptic.Redei.abs_star TwistCompatibility.Elliptic.Redei.actual_iff TwistCompatibility.Elliptic.Redei.atNew_eq TwistCompatibility.Elliptic.Redei.at_two_star TwistCompatibility.Elliptic.Redei.binary_det TwistCompatibility.Elliptic.Redei.change_column TwistCompatibility.Elliptic.Redei.change_old TwistCompatibility.Elliptic.Redei.change_q TwistCompatibility.Elliptic.Redei.choose_even TwistCompatibility.Elliptic.Redei.choose_odd TwistCompatibility.Elliptic.Redei.column_product TwistCompatibility.Elliptic.Redei.column_reciprocity TwistCompatibility.Elliptic.Redei.common TwistCompatibility.Elliptic.Redei.complete_eq TwistCompatibility.Elliptic.Redei.coprime_congr TwistCompatibility.Elliptic.Redei.delta_signed TwistCompatibility.Elliptic.Redei.diagonal_success TwistCompatibility.Elliptic.Redei.disjoint_common TwistCompatibility.Elliptic.Redei.empty_dyadic TwistCompatibility.Elliptic.Redei.even_column_discriminants TwistCompatibility.Elliptic.Redei.even_matrix TwistCompatibility.Elliptic.Redei.factorization TwistCompatibility.Elliptic.Redei.five_labels TwistCompatibility.Elliptic.Redei.full_iff TwistCompatibility.Elliptic.Redei.guaranteed_possible TwistCompatibility.Elliptic.Redei.label_count TwistCompatibility.Elliptic.Redei.labels_two TwistCompatibility.Elliptic.Redei.many TwistCompatibility.Elliptic.Redei.matrix_zero TwistCompatibility.Elliptic.Redei.mem_possible TwistCompatibility.Elliptic.Redei.no_two TwistCompatibility.Elliptic.Redei.not_four TwistCompatibility.Elliptic.Redei.oddPlaces_signed TwistCompatibility.Elliptic.Redei.odd_column_discriminants TwistCompatibility.Elliptic.Redei.odd_info TwistCompatibility.Elliptic.Redei.odd_matrix TwistCompatibility.Elliptic.Redei.odd_product TwistCompatibility.Elliptic.Redei.old_success TwistCompatibility.Elliptic.Redei.rankHall_iff TwistCompatibility.Elliptic.Redei.rank_complete TwistCompatibility.Elliptic.Redei.residue_choice TwistCompatibility.Elliptic.Redei.residue_signed TwistCompatibility.Elliptic.Redei.row_reciprocity TwistCompatibility.Elliptic.Redei.row_sum TwistCompatibility.Elliptic.Redei.sharp_even TwistCompatibility.Elliptic.Redei.six_odd TwistCompatibility.Elliptic.Redei.squarefree_signed TwistCompatibility.Elliptic.Redei.symbol_neg_two TwistCompatibility.Elliptic.Redei.test_iff TwistCompatibility.Elliptic.Redei.total_success TwistCompatibility.Elliptic.Redei.triangular TwistCompatibility.Elliptic.Redei.with_two TwistCompatibility.Elliptic.canDrop TwistCompatibility.Elliptic.compatible_disjoint TwistCompatibility.Elliptic.compatible_iff TwistCompatibility.Elliptic.inPool TwistCompatibility.Elliptic.linearSDR TwistCompatibility.Elliptic.pool_le
+export real=21.43s maxrss=7041868KiB
+leanexport exit=0
+  6295687 334651709 .gate/linear.ndjson
+e1297d9971b2e1f48e7243fd8a71d1e04dba953dc963f6fa07299841e9f10bc6  .gate/linear.ndjson
+Supplementary check after timeout, group linear
+2026-12-26T06:14:58,415260285+08:00
+pid 4172095's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanchecker --silent --from-export <build-dir>
+real=108.56s user=108.26s sys=0.29s maxrss=1056080KiB
+exit=0
+2026-12-26T06:16:46,982853011+08:00
+
+===== simultaneous.leanchecker.resume =====
+Supplementary default kernel verification on group simultaneous
+2026-12-26T06:14:35,630694207+08:00
+pid 4169215's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanexport TwistCompatibility -- TwistCompatibility.Elliptic.Normalized.Curve.redei TwistCompatibility.Elliptic.Normalized.Curve.simultaneous
+export real=38.39s maxrss=7201048KiB
+leanexport exit=0
+ 12328883 664406241 .gate/simultaneous.ndjson
+f1cb320bb241289cab5cc519baf2e18f9590a02f579c2f97bdd4a7b0a3f1e966  .gate/simultaneous.ndjson
+Supplementary check after timeout, group simultaneous
+2026-12-26T06:15:16,699720675+08:00
+pid 4173165's current affinity list: 40-47
+LEAN_NUM_THREADS=4
+timeout 180 leanchecker --silent --from-export <build-dir>
+Command exited with non-zero status 124
+real=180.01s user=179.44s sys=0.55s maxrss=2565472KiB
+exit=124
+2026-12-26T06:18:16,717550525+08:00
+
+===== Summary computed by matching checker logs, export hashes, source inventories and theorem records =====
+
+===== coverage-final.txt =====
+Cross-check on named targets actually present as theorem declarations in the NDJSON files.
+Each row counts the assigned targets and the full set of project theorem names from the source inventory found in that export.
+elliptic hash OK assigned 527 present 575 Lake accepts: ['lean4lean', 'leanchecker-paranoid'] direct exit 0: ['con-leche', 'con-ron', 'nanoda_bin']
+arithmetic hash OK assigned 202 present 256 Lake accepts: ['leanchecker-paranoid'] direct exit 0: ['con-leche', 'con-ron', 'nanoda_bin']
+geometry hash OK assigned 139 present 144 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: ['lean4lean', 'leanchecker-paranoid']
+hyperelliptic hash OK assigned 231 present 233 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: ['lean4lean', 'leanchecker-paranoid']
+finite hash OK assigned 11 present 11 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: []
+exact-elliptic hash OK assigned 22 present 22 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: []
+exact-curves hash OK assigned 49 present 49 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: []
+elliptic-core hash OK assigned 525 present 535 Lake accepts: ['con-leche', 'lean4lean', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: ['con-ron', 'leanchecker']
+arithmetic-core hash OK assigned 197 present 251 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: []
+prime-realization hash OK assigned 5 present 55 Lake accepts: ['con-leche', 'con-ron', 'lean4lean', 'leanchecker', 'leanchecker-paranoid', 'nanoda_bin'] direct exit 0: []
+linear hash OK assigned 59 present 66 Lake accepts: [] direct exit 0: ['leanchecker']
+products hash OK assigned 58 present 89 Lake accepts: [] direct exit 0: ['leanchecker']
+masks hash OK assigned 50 present 131 Lake accepts: [] direct exit 0: ['leanchecker']
+simultaneous hash OK assigned 2 present 485 Lake accepts: [] direct exit 0: []
+Named-theorem coverage by checker, counting a name once across all exports:
+leanchecker-paranoid 1099 of 1099 on NDJSON
+lean4lean 1099 of 1099 on NDJSON
+nanoda_bin 1099 of 1099 on NDJSON
+con-leche 1099 of 1099 on NDJSON
+con-ron 1099 of 1099 on NDJSON
+leanchecker 1097 of 1099 on NDJSON
+Missing: ['TwistCompatibility.Elliptic.Normalized.Curve.redei', 'TwistCompatibility.Elliptic.Normalized.Curve.simultaneous']
+Covered by completed six-checker Lake runs: 463
+Covered by six completed checks on the same export (including direct invocations): 973
+Covered by all six on NDJSON, allowing different dependency-closed groups: 1097
+Separately, default Lean .olean replay passed on all 185 modules containing all 1099 named theorems.
+Using default .olean replay and the other five on NDJSON, covered names: 1099
+
+===== Supporting scripts for the supplementary checks (remote workspace only) =====
+
+===== cores.sh =====
+set -euo pipefail
+export TMPDIR="$PWD/.gate"
+export LEAN_PATH="$(timeout 180 lake env printenv LEAN_PATH)"
+function run_core () {
+  local name=$1 tag=$1-core rc=0
+  local -a keys
+  echo "Additional check of $name without the seven prime-realization entry points"
+  date -Ins
+  echo "LEAN_NUM_THREADS=$LEAN_NUM_THREADS"
+  echo 'Input selection: remove the following named targets from the initial group, retaining the full transitive dependency closure of every remaining target.'
+  local skip='\.(Redei\.(realize|joint_iff|disjoint_primes|labels_iff|criterion)|Normalized\.Curve\.(redei|simultaneous))$'
+  grep -E "$skip" .gate/$name.names
+  grep -Ev "$skip" .gate/$name.names >.gate/$tag.names
+  mapfile -t keys <.gate/$tag.names
+  echo "timeout 180 leanexport TwistCompatibility -- ${#keys[@]} named targets"
+  /usr/bin/time -f 'export real=%es maxrss=%MKiB' timeout 180 leanexport TwistCompatibility -- "${keys[@]}" >.gate/$tag.ndjson || rc=$?
+  echo "leanexport exit=$rc"
+  ((rc == 0)) || return "$rc"
+  wc -lc .gate/$tag.ndjson
+  sha256sum .gate/$tag.ndjson
+  python3 - "$tag" <<'PY'
+from pathlib import Path
+import json,sys
+all_wanted=set()
+all_found=set()
+for group in sys.argv[1:]:
+    base=Path('.gate',group)
+    names = {0: ''}
+    thms=set()
+    with base.with_suffix('.ndjson').open('rb') as src:
+        for row in src:
+            if row.startswith(b'{"in":'):
+                z=json.loads(row)
+                rec=z.get('str',z.get('num'))
+                pre=names[rec['pre']]
+                names[z['in']]=(pre+'.' if pre else '')+str(rec.get('str',rec.get('i')))
+            elif row.startswith(b'{"thm":'):
+                thms.add(names[json.loads(row)['thm']['name']])
+    print(group, "exported theorems", len(thms))
+    project=set(thm for thm in thms if thm.startswith('TwistCompatibility.'))
+
+    targets=set(base.with_suffix('.names').read_text().splitlines())
+    print("named targets",len(targets),"found",len(targets&project),"missing",sorted(targets-project)[:5])
+    assert targets <= project
+PY
+  date -Ins
+  echo "timeout 900 lake check --paranoid --from-export=$PWD/.gate/$tag.ndjson"
+  /usr/bin/time -f 'real=%es user=%Us sys=%Ss maxrss=%MKiB' timeout 900 lake check --paranoid --from-export="$PWD/.gate/$tag.ndjson" || rc=$?
+  echo "exit=$rc"
+  date -Ins
+}
+run_core "$1"
+
+===== prime-group.sh =====
+set -euo pipefail
+export TMPDIR="$PWD/.gate"
+export LEAN_PATH="$(timeout 180 lake env printenv LEAN_PATH)"
+function run_core () {
+  local name=$1 tag=prime-realization rc=0
+  local -a keys
+  echo "Additional check of the five prime-realization entry points from arithmetic"
+  date -Ins
+  echo "LEAN_NUM_THREADS=$LEAN_NUM_THREADS"
+  echo 'Input selection: only the five prime-realization theorems from arithmetic and their full transitive dependency closure.'
+  local skip='\.(Redei\.(realize|joint_iff|disjoint_primes|labels_iff|criterion)|Normalized\.Curve\.(redei|simultaneous))$'
+  grep -E "$skip" .gate/$name.names
+  grep -E "$skip" .gate/$name.names >.gate/$tag.names
+  mapfile -t keys <.gate/$tag.names
+  echo "timeout 180 leanexport TwistCompatibility -- ${#keys[@]} named targets"
+  /usr/bin/time -f 'export real=%es maxrss=%MKiB' timeout 180 leanexport TwistCompatibility -- "${keys[@]}" >.gate/$tag.ndjson || rc=$?
+  echo "leanexport exit=$rc"
+  ((rc == 0)) || return "$rc"
+  wc -lc .gate/$tag.ndjson
+  sha256sum .gate/$tag.ndjson
+  python3 - "$tag" <<'PY'
+from pathlib import Path
+import json,sys
+all_wanted=set()
+all_found=set()
+for group in sys.argv[1:]:
+    base=Path('.gate',group)
+    names = {0: ''}
+    thms=set()
+    with base.with_suffix('.ndjson').open('rb') as src:
+        for row in src:
+            if row.startswith(b'{"in":'):
+                z=json.loads(row)
+                rec=z.get('str',z.get('num'))
+                pre=names[rec['pre']]
+                names[z['in']]=(pre+'.' if pre else '')+str(rec.get('str',rec.get('i')))
+            elif row.startswith(b'{"thm":'):
+                thms.add(names[json.loads(row)['thm']['name']])
+    print(group, "exported theorems", len(thms))
+    project=set(thm for thm in thms if thm.startswith('TwistCompatibility.'))
+
+    targets=set(base.with_suffix('.names').read_text().splitlines())
+    print("named targets",len(targets),"found",len(targets&project),"missing",sorted(targets-project)[:5])
+    assert targets <= project
+PY
+  date -Ins
+  echo "timeout 900 lake check --paranoid --from-export=$PWD/.gate/$tag.ndjson"
+  /usr/bin/time -f 'real=%es user=%Us sys=%Ss maxrss=%MKiB' timeout 900 lake check --paranoid --from-export="$PWD/.gate/$tag.ndjson" || rc=$?
+  echo "exit=$rc"
+  date -Ins
+}
+run_core "$1"
+
+===== resume.sh =====
+set -euo pipefail
+export TMPDIR="$PWD/.gate"
+resume() {
+ local tag=$1 name=$2 rc=0
+ local f="$PWD/.gate/$tag.ndjson"
+ local options=()
+ case "$name" in
+   leanchecker|leanchecker-paranoid) options=(--silent --from-export "$f");;
+   lean4lean) options=(--import "$f");;
+   nanoda_bin)
+      printf '{"use_stdin":false,"export_file_path":"%s","permitted_axioms":["propext","Classical.choice","Quot.sound"],"unpermitted_axiom_hard_error":false,"num_threads":4,"nat_extension":true,"string_extension":true}\n' "$f" >.gate/$tag.resume.json
+      options=("$PWD/.gate/$tag.resume.json");;
+   con-ron|con-leche) options=("$f");;
+   *) exit 1;;
+ esac
+ echo "Supplementary check after timeout, group $tag"
+ date -Ins
+ echo "LEAN_NUM_THREADS=$LEAN_NUM_THREADS"
+ echo "timeout 180 $name ${options[*]}"
+ /usr/bin/time -f 'real=%es user=%Us sys=%Ss maxrss=%MKiB' timeout 180 "$name" "${options[@]}" || rc=$?
+ echo "exit=$rc"
+ date -Ins
+}
+resume "$1" "$2"
+
+===== more-default.sh =====
+set -eu
+export TMPDIR="$PWD/.gate"
+export LEAN_PATH="$(timeout 180 lake env printenv LEAN_PATH)"
+python3 - <<'PY'
+from pathlib import Path
+from collections import defaultdict
+d=Path('.gate')
+modules={x.split()[2]:x.split()[1] for x in (d/'inventory').read_text().splitlines() if x.startswith('AUDIT ')}
+assign=defaultdict(list)
+for nm in (d/'default-missing.names').read_text().splitlines():
+    group=modules[nm].split('.')[2]
+    if nm in (d/'prime-realization.names').read_text().splitlines(): continue
+    if group=='Application': cat='simultaneous'
+    elif group in ['Redei','Representatives','Compatibility']: cat='linear'
+    elif modules[nm].split('.')[-1] in ['UnitColumns','Reciprocal','Exchange','Symbols','NewPlace','Old','Integer','Arithmetic']: cat='products'
+    else: cat='masks'
+    assign[cat].append(nm)
+for tag,keys in assign.items():
+    (d/(tag+'.names')).write_text('\n'.join(keys)+'\n')
+    print(tag,len(keys))
+PY
+check_default() {
+ local tag=$1 rc=0
+ local -a keys
+ mapfile -t keys <.gate/$tag.names
+ echo "Supplementary default kernel verification on group $tag"
+ date -Ins
+ echo "LEAN_NUM_THREADS=$LEAN_NUM_THREADS"
+ echo "timeout 180 leanexport TwistCompatibility -- ${keys[*]}"
+ /usr/bin/time -f 'export real=%es maxrss=%MKiB' timeout 180 leanexport TwistCompatibility -- "${keys[@]}" >.gate/$tag.ndjson || rc=$?
+ echo "leanexport exit=$rc"
+ ((rc==0)) || return "$rc"
+ wc -lc .gate/$tag.ndjson
+ sha256sum .gate/$tag.ndjson
+ bash .gate/resume.sh "$tag" leanchecker
+}
+for tag in masks products linear simultaneous;do
+ check_default "$tag" >.gate/$tag.leanchecker.resume 2>&1 &
+done
+wait
+tail -n 4 .gate/{masks,products,linear,simultaneous}.leanchecker.resume
+
+===== verified.sh =====
+set -eu
+export TMPDIR="$PWD/.gate"
+tag=$1
+kernel=$2
+file="$PWD/.gate/$tag.ndjson"
+case "$kernel" in con-ron|con-leche) ;; *) exit 1;; esac
+echo "Fresh verified check of $tag, hardware thread pool explicitly limited to 8"
+date -Ins
+echo "LEAN_NUM_THREADS=$LEAN_NUM_THREADS"
+sha256sum "$file"
+echo "timeout 180 $kernel --verified --jobs=8 --progress=20000 $file"
+rc=0
+/usr/bin/time -f "real=%es user=%Us sys=%Ss maxrss=%MKiB" timeout 180 "$kernel" --verified --jobs=8 --progress=20000 "$file" || rc=$?
+echo "exit=$rc"
+date -Ins
+
+===== verified4.sh =====
+set -eu
+export TMPDIR="$PWD/.gate"
+tag=$1
+kernel=$2
+file="$PWD/.gate/$tag.ndjson"
+case "$kernel" in con-ron|con-leche) ;; *) exit 1;; esac
+echo "Fresh verified check of $tag, hardware thread pool explicitly limited to 4"
+date -Ins
+echo "LEAN_NUM_THREADS=$LEAN_NUM_THREADS"
+sha256sum "$file"
+echo "timeout 180 $kernel --verified --jobs=4 --progress=20000 $file"
+rc=0
+/usr/bin/time -f "real=%es user=%Us sys=%Ss maxrss=%MKiB" timeout 180 "$kernel" --verified --jobs=4 --progress=20000 "$file" || rc=$?
+echo "exit=$rc"
+date -Ins
+
+===== coverage-final.py =====
+from pathlib import Path
+from hashlib import sha256
+from collections import defaultdict
+import json, re
+d=Path(".gate")
+keys=set((d/"keys").read_text().splitlines())
+assert len(keys)==1099
+groups=['elliptic','arithmetic','geometry','hyperelliptic','finite','exact-elliptic','exact-curves','elliptic-core','arithmetic-core','prime-realization','linear','products','masks','simultaneous']
+checkers={'Lean paranoid':'leanchecker-paranoid','lean4lean':'lean4lean','nanoda':'nanoda_bin','con-leche':'con-leche','con-ron':'con-ron','Lean default':'leanchecker'}
+accepted=defaultdict(set)
+all_lake=set()
+full6=set()
+print('Cross-check on named targets actually present as theorem declarations in the NDJSON files.')
+print('Each row counts the assigned targets and the full set of project theorem names from the source inventory found in that export.')
+for group in groups:
+    script = (d/(group+('.log' if group in groups[:7] else '.resume' if group in groups[:10] else '.leanchecker.resume'))).read_text()
+    targets=set((d/(group+('.targets' if group in groups[4:7] else '.names'))).read_text().splitlines())
+    names={0:''}
+    thm=set()
+    sha=sha256()
+    with (d/(group+'.ndjson')).open('rb') as file:
+        for s in file:
+            sha.update(s)
+            if s.startswith(b'{"in":'):
+                a=json.loads(s)
+                v=a.get('str',a.get('num'))
+                base=names[v['pre']]
+                names[a['in']]=(base+'.' if base else '')+str(v.get('str',v.get('i')))
+            elif s.startswith(b'{"thm":'):
+                thm.add(names[json.loads(s)['thm']['name']])
+    assert sha.hexdigest() in script, group
+    actual=thm & keys
+    assert targets<=actual,(group,targets-actual)
+    extra=''
+    if group=='arithmetic':
+        extra=(d/'arithmetic.lake.resume').read_text()
+        assert sha.hexdigest() in extra
+    lake_ok=set([proc for nm,proc in checkers.items() if nm+' kernel accepts the solution' in script+extra])
+    direct_ok=set()
+    if group in groups[:4]:
+        for line in (d/(group+'.direct')).read_text().splitlines():
+            if line.startswith('[') and ' timeout 180 ' in line:
+                current=line.split(' timeout 180 ',1)[1].removeprefix('lake env ').split()[0]
+                assert current in checkers.values()
+            if line.startswith('exit=0 '):
+                direct_ok.add(current)
+    for proc in checkers.values():
+        log=d/(group+'.'+proc+'.resume')
+        if log.exists() and re.search(r'^exit=0$',log.read_text(),re.M):
+            assert group+'.ndjson' in log.read_text() or (proc=='nanoda_bin' and group+'.ndjson' in (d/(group+'.resume.json')).read_text())
+            direct_ok.add(proc)
+    print(group,'hash OK','assigned',len(targets),'present',len(actual),'Lake accepts:',sorted(lake_ok),'direct exit 0:',sorted(direct_ok))
+    if len(lake_ok)==6 and re.search(r'^exit=0\b',script,re.M):
+        all_lake |= actual
+    if len(lake_ok|direct_ok)==6:
+        full6 |= actual
+    for proc in lake_ok|direct_ok: accepted[proc]|=actual
+print('Named-theorem coverage by checker, counting a name once across all exports:')
+for proc in checkers.values():
+    print(proc, len(accepted[proc]),'of',len(keys),'on NDJSON')
+    if 0 < len(keys-accepted[proc])<=175: print('Missing:',sorted(keys-accepted[proc]))
+print('Covered by completed six-checker Lake runs:',len(all_lake))
+print('Covered by six completed checks on the same export (including direct invocations):',len(full6))
+print('Covered by all six on NDJSON, allowing different dependency-closed groups:',len(set.intersection(*[accepted[p] for p in checkers.values()])))
+mods=(d/'modules').read_text().splitlines()
+assert len(set(mods))==len(mods)==185
+for m in mods:
+    target='RootOnly' if m=='TwistCompatibility' else m
+    log=(d/'replays'/m).read_text().splitlines()
+    assert 'replaying '+target in log and 'RESULT '+target+' 0' in log
+    assert set(l for l in log if l.startswith('replaying '))=={'replaying '+target}
+project={z.split()[2] for z in (d/'inventory').read_text().splitlines() if z.startswith('AUDIT ') and z.split()[1] in mods}
+assert keys<=project
+print('Separately, default Lean .olean replay passed on all',len(mods),'modules containing all',len(keys),'named theorems.')
+print('Using default .olean replay and the other five on NDJSON, covered names:',len(set.intersection(*[accepted[p] for p in checkers.values() if p!='leanchecker'])))
+

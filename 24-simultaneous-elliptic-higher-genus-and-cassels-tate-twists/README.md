@@ -1,8 +1,8 @@
 # 联立椭圆曲线、高亏格超椭圆曲线与 Cassels–Tate 短素数扭 / Simultaneous Elliptic, Higher-Genus Hyperelliptic, and Cassels–Tate Short Prime Twists
 
-**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 形式化（`CasselsTateHyperelliptic`）：6 文件 / 751 行 / 46 条定理与引理 / 5/5 `leanchecker -v` 通过 / Lean 4.36.0 formalization (`CasselsTateHyperelliptic`): 6 files, 751 lines, 46 theorems and lemmas, 5/5 `leanchecker -v` PASS**
+**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 双库形式化（`CasselsTateHyperelliptic` + `TwistCompatibility`）：191 文件 / 19,489 行 / 1,145 条命名定理与引理 / Dual-library Lean 4.36.0 formalization (`CasselsTateHyperelliptic` + `TwistCompatibility`): 191 files, 19,489 lines, 1,145 named theorems and lemmas**
 
-[Lean 4.36.0 入口 / Lean entry](lean/CasselsTateHyperelliptic.lean) · [核心模块 / Core modules](lean/CasselsTateHyperelliptic/) · [构建与公理日志 / Build log](scripts/lean_verify.log) · [工程配置 / Lakefile](lakefile.toml)
+[CasselsTateHyperelliptic 入口](lean/CasselsTateHyperelliptic.lean) · [TwistCompatibility 入口](lean/TwistCompatibility.lean) · [CasselsTate 日志](scripts/lean_verify.log) · [TwistCompatibility 构建日志](scripts/twist_compatibility_verify.log) · [TwistCompatibility 内核日志](scripts/twist_compatibility_6kernel.log) · [工程配置 / Lakefile](lakefile.toml)
 
 本轻量化 Lean 4.36.0 工具包收拢**全二扭 Cassels–Tate 配对二分**、**同余数 32-下降壁垒**、**任意算术级数（$`8 \nmid Q`$）普适短素数扭**以及**全体亏格 $`g \ge 2`$ 超椭圆曲线全二扭分类**（`CasselsTateHyperelliptic`：`Weil`、`Surplus`、`Pencil`、`Generic`、`Border`，6 文件 / 751 行 / 46 条定理与引理，`warningAsError = true`，5/5 `leanchecker -v` 通过，46/46 公理严格限于 `[propext, Classical.choice, Quot.sound]`）。后续联立椭圆曲线扭与高亏格 `TwistCompatibility` 进展将原地追加至本目录。
 
@@ -17,6 +17,7 @@ This lightweight Lean 4.36.0 tool package collects results on **universal full-2
 | [`Pencil`](lean/CasselsTateHyperelliptic/Pencil.lean) | 特征 2 线性束与二元下降选择界 / Characteristic-2 pencil & binary descent selection bounds |
 | [`Generic`](lean/CasselsTateHyperelliptic/Generic.lean) | 通用满秩与带边子式判据 / Generic full-rank & bordered-minor criteria |
 | [`Border`](lean/CasselsTateHyperelliptic/Border.lean) | 奇亏格 / 高亏格边界不可能性与同步秩 3 障碍 / Odd/higher-genus boundary obstructions & rank-3 descent failures |
+| [`TwistCompatibility`](lean/TwistCompatibility.lean)（185 文件 / 18,738 行 / 1,099 条命名定理） | **旗舰联立椭圆与亏格 2 相容性库**：`Upstream/`（26）、`Transfer/`（3）、`Elliptic/`（85）、`Genus2/`（60）。椭圆部分覆盖 `Ports.{twoOutput,line}`、$`\mathbb{F}_2^8`$ 全部 2,295 个 4 维各向同性子空间双射 `Boundary.complete` + 2,187 项检验、`Normalized.Curve.{five,two,three,redei,simultaneous}`、`linearSDR`、`Sharp`、`two_new_primes` 与 `star_all_primes`；亏格 2 部分覆盖 `reduction`、`Dyadic.decomposition`、`Greedy`、`Minors.{exact_minimum,principalCoefficient,Branch.{zero_iff,one_iff}}`（含 $`\forall j, A_{jj}=0`$ 精确修正与反例 `Refinement.{rank_one,rank_two}`）、`SquareClass.all_tables`、`CurveH.{all_coprime,signed_prime,every_prime}` 与 `G`/`F` $`\mathbb{F}_4`$ 满秩见证。**验证边界**：185/185 `.olean` `leanchecker -v` 通过、1,099/1,099 公理严格限于标准公理；外部 5 内核（`leanchecker-paranoid`、`lean4lean`、`nanoda_bin`、`con-leche`、`con-ron`）对 NDJSON **1,099/1,099** 通过，NDJSON 版 `leanchecker` 通过 1,097/1,099（`Curve.redei` 与 `Curve.simultaneous` 在 180s NDJSON 超时，但均在 `.olean` `leanchecker -v` 通过） / **Flagship simultaneous elliptic & genus-2 compatibility library** (`185` files / `18,738` lines / `1,099` named thms, `185/185` `.olean` `leanchecker -v`, `1,099/1,099` standard axioms, `5/5` external kernels `1,099/1,099` on NDJSON, NDJSON `leanchecker` `1,097/1,099` with `Curve.redei`/`Curve.simultaneous` passing `.olean` replay) |
 
 ## 研究背景与证明方法 / Context and proof method
 
@@ -41,6 +42,7 @@ Full build, per-module `leanchecker -v` (5/5 PASS), and axiom audit logs are rec
 
 - **2026-12-26（初始轻量 Lean 占坑 / Initial lightweight Lean release）**：入库 `CasselsTateHyperelliptic`（6 文件 / 751 行 / 46 条定理与引理，`warningAsError = true`，5/5 `leanchecker -v` PASS，46/46 标准公理）。
 - **2026-12-26 (Initial lightweight Lean release)**: Published `CasselsTateHyperelliptic` (6 files / 751 lines / 46 theorems and lemmas, `warningAsError = true`, 5/5 `leanchecker -v` PASS, 46/46 standard axioms).
+- **2026-12-26（原地追加旗舰 185 文件 `TwistCompatibility` / In-place addition of flagship 185-file `TwistCompatibility`）**：合入 `TwistCompatibility`（185 文件 / 18,738 行 / 1,099 条命名定理，`warningAsError = true`，185/185 `leanchecker -v` PASS，1,099/1,099 标准公理，5/5 外部内核对 NDJSON 1,099/1,099 通过，[构建日志](scripts/twist_compatibility_verify.log) · [内核日志](scripts/twist_compatibility_6kernel.log)）；`#24` 现为 **191 文件 / 19,489 行 / 1,145 条命名定理与引理**。
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
