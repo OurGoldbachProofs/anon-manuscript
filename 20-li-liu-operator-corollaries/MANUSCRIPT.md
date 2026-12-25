@@ -10,7 +10,7 @@ OurGoldbachProofs · 2026 年 12 月 · [论文](paper/main.pdf) · [TeX](paper/
 
 取两个符号的平方自由整数，$`(d,2N)=1`$，$`X<|d|<2X`$。记 $`Q:=NX^2`$，$`L:=\log Q`$，$`F_d(s):=L(E^{(d)},s+1/2)`$。在 $`X\ge N^{83791/200000}`$ 时，正比例的参数满足
 ```math
-r_d=\operatorname{ord}_{1/2}F_d\in\{0,1\},\qquad F_d^{(r_d)}(1/2)=L^{r_d-1/2+o(1)}.
+r_d=\mathrm{ord}_{1/2}F_d\in\{0,1\},\qquad F_d^{(r_d)}(1/2)=L^{r_d-1/2+o(1)}.
 ```
 指数 $`0.418955<3/7<7/16`$。以下是两秩合计比例的下界，适用于等权和固定光滑窗。
 
@@ -44,7 +44,7 @@ r_d=\operatorname{ord}_{1/2}F_d\in\{0,1\},\qquad F_d^{(r_d)}(1/2)=L^{r_d-1/2+o(1
 
 # 第一部　Prime twists · 同时选择局部平面
 
-局部 Kummer 条件的难点是所有坏处须同时消去核。用二元矩阵 $`W+W^t=ee^t+\operatorname{diag}(e)`$ 表示互反律，边界输出为 $`\sum e_i v_i`$。先在 $`e_i=0`$ 的主块中取最大可逆主子阵，Schur 补余块若有非零对角就还可增一维，若仅有非零非对角则可增两维。因此余块为零。
+局部 Kummer 条件的难点是所有坏处须同时消去核。用二元矩阵 $`W+W^t=ee^t+\mathrm{diag}(e)`$ 表示互反律，边界输出为 $`\sum e_i v_i`$。先在 $`e_i=0`$ 的主块中取最大可逆主子阵，Schur 补余块若有非零对角就还可增一维，若仅有非零非对角则可增两维。因此余块为零。
 
 若泛型核非零，在非零支撑上取两份独立变量，令两个输出相同，特征二使其和消失。在大小 $`P`$ 的扩域，避开分母与指定坐标的零集，再乘共同非零标量。不同图只交于原点，向量可恢复参数，故 $`b`$ 个位置给出 $`\gg P^{b+1}`$ 个向量。
 
@@ -314,7 +314,7 @@ $`(\log B)'=D-1/\epsilon+1/(1/2-\epsilon)`$ 严格递增，唯一极小点
 **原左边界与不同高度。** 以下用 $`\alpha=1/L,\beta=1/8,W=(1+s)^{-1}`$。对每个边界把加权对数导数向量拆为 $`U_\chi+V_\chi`$，短部取 $`n<N/2`$ 的有限和，长部为原向量减短部。短短 Gram 正好等于短对角。按 (4) 或单位对数区间有
 ```math
  \|\mathbb E U\otimes U\|\ll L,\qquad
- \operatorname{tr}\mathbb E U\otimes U\ll L^2,
+ \mathrm{tr}\mathbb E U\otimes U\ll L^2,
  \qquad\|\mathcal D\|\ll L.
 ```
 最后一式取 $`\sup_{j\ge0}(1+j)e^{-2j/L}`$ 即得。由原文平均能量，长部迹也 $`\ll L^2`$，两混合项各自算子范数和 HS 范数都 $`\ll L^{3/2}`$（分析算子的算子范数乘另一个的 HS 范数）。长长 Gram 只得 $`O(L^2)`$。尤其原算子到 $`O(L^{3/2})`$ 的 HS 误差内只剩正的长长 Gram，模型估计见 §4。这说明原上界的主要障碍。
@@ -347,7 +347,7 @@ $`(\log B)'=D-1/\epsilon+1/(1/2-\epsilon)`$ 严格递增，唯一极小点
                   =-2(1-2^{-w})\mathscr K_N(s,z),\\
  \mathscr E^{(2)}&=\mathscr P^{(2)}-\mathscr K^{(2)}
                   =2(\mathscr E_{2N}-\mathscr E_N),\\
- T_N^{\mathrm{2cond}}&=-\tfrac12\operatorname{Op}_W(\mathscr E^{(2)})
+ T_N^{\mathrm{2cond}}&=-\tfrac12\mathrm{Op}_W(\mathscr E^{(2)})
                   =T_N-T_{2N}^{[N]},\qquad
  \langle T_N^{\mathrm{2cond}}v_N,v_N\rangle=cS-\mathcal G(N).           \tag{13}
 \end{aligned}
@@ -474,7 +474,7 @@ $`C T^{-1/2+1/3}Y^{-1/2}\log(2Y)`$。在 $`v`$ 上展正交 Fourier 级数，以
 
 移带时直接处理整个 $`\zeta(1-w)`$。取半径 $`c_0/\log(2T)`$ 的小圆，常数足够小使圆不碰 $`w=0`$。有界高度由紧致性控制。其余高度用函数方程与 Euler 求和，圆周上增加的幂至多 $`T^{c_0/\log(2T)}`$，一致有界。Cauchy 估计每求一次导数只多一个对数。长边的 Gamma 商另给 $`T^{-a}`$，故短边 Fourier 求和后每个矩形的迹成本至多 $`O_m(T^{-a}\log^3(2T))`$，先对短边尺度再对长边尺度求和收敛。乘回级数至多贡献 $`\sum b_dd^{-2a}\ll S`$。因此移带两模型迹范数均为 $`O_m(S)`$。以下原带精确量级证完后，单射论证也适用于移带，只需把 $`A(s)`$ 换为 $`W(s)(\pi/N)^sX(s)`$。内部线与任一边界的实部之和严格小于一，足以作分布反演。
 
-再证正则余项的算子范数 $`\ll S`$。把两边高度分为单位区间 $`I,J`$，在稍大正方形上只展开带光滑截口的 $`R(x+y+i(t-v))`$。由 (16) 对两变量各分部积分两次，Fourier 系数绝对和 $`\ll (2+\operatorname{dist}(I,J))^{1/3}`$。每一项的两种指数可并入输入与输出。剩下 $`\sum b_d e^{-(x+y)\log d} e^{-i(t-v)\log d}`$ 在两单位区间间的范数 $`\ll S`$。确实对支在单位区间的 $`f`$，平移到原点后，由于 Fourier 模长不变，有
+再证正则余项的算子范数 $`\ll S`$。把两边高度分为单位区间 $`I,J`$，在稍大正方形上只展开带光滑截口的 $`R(x+y+i(t-v))`$。由 (16) 对两变量各分部积分两次，Fourier 系数绝对和 $`\ll (2+\mathrm{dist}(I,J))^{1/3}`$。每一项的两种指数可并入输入与输出。剩下 $`\sum b_d e^{-(x+y)\log d} e^{-i(t-v)\log d}`$ 在两单位区间间的范数 $`\ll S`$。确实对支在单位区间的 $`f`$，平移到原点后，由于 Fourier 模长不变，有
 $`\sum b_d|\widehat f(\log d)|^2\ll S\|f\|_2^2`$，由 (17)、单位区间 Sobolev 和 Plancherel 即得。两侧用 Cauchy。再乘 $`A`$ 后，各小块的范数矩阵受
 ```math
  C S\,(1+|I_0|)^{-2/3}(1+|J_0|)^{-2/3}
@@ -493,11 +493,11 @@ $`\sum b_d|\widehat f(\log d)|^2\ll S\|f\|_2^2`$，由 (17)、单位区间 Sobol
 
 在左左块 $`w=2/L+i(t-v)`$ 的 $`|w|\le c_0/l`$ 内，模型核心 $`SP_N(w)\zeta(1-w)`$ 的模 $`\asymp |w|^{-2}`$，乘 $`1-2^{-w}`$ 后 $`\asymp |w|^{-1}`$。在 $`|t|,|v|\le1,\ |t-v|<1/L`$ 其余因子模均上下有界，故两种 HS 范数下界为 $`L^{3/2},\sqrt L`$。同样得对角算子的 HS 下界。HS 上界对前两行由迹范数乘算子范数再开方。对差的近段，积分 $`|w|^{-2}`$ 给平方界 $`O(L)`$。远段和其余边界用 (18) 的全域界、$`\zeta(1+w)\ll |w|^{-1}+\log(2+|\Im w|)+1`$ 及 (16)，带两权的平方积分至多固定次 $`l`$，为 $`o(L)`$。由 $`\|A\|_2^2\le\|A\|\|A\|_1`$ 得前两行的其余下界。差模型的迹范数下界需另证。在紧区间上作分段常数正交压缩，再穷尽边界，由迹类和核连续性（详见 §4.2 末）得
 ```math
- \operatorname{Tr}K^\Delta
+ \mathrm{Tr}K^\Delta
  =\sum_{x=\alpha,\beta}(1-2^{-2x})SP_N(2x)\zeta(1-2x)
        \int_{\mathbb R}|A(x+it)|^2dt .
 ```
-两项为负，因为 $`0<1-2x<1`$ 时交错 zeta 级数为正而 $`1-2^{2x}<0`$。左端一项由 (18) 及 $`|t|\le1`$ 的积分下界，绝对值 $`\gg L`$。故 $`\|K^\Delta\|_1\ge|\operatorname{Tr}K^\Delta|\gg L`$。
+两项为负，因为 $`0<1-2x<1`$ 时交错 zeta 级数为正而 $`1-2^{2x}<0`$。左端一项由 (18) 及 $`|t|\le1`$ 的积分下界，绝对值 $`\gg L`$。故 $`\|K^\Delta\|_1\ge|\mathrm{Tr}K^\Delta|\gg L`$。
 
 特别原模型正部只有 $`O(S)`$，故 $`\asymp L`$ 的大特征值来自负侧。
 
@@ -623,7 +623,7 @@ $`\sup_{Z>Y}|\sum_{Y<d\le Z,(d,Ny)=1}\mu(d)/\varphi(d)|\ll Y^{-1/2}N^{o(1)}`$，
  \sum_{\mu_j>0}\mu_j|\langle v,e_j\rangle|^2
  < cS-P_{\rm pow}+\sum_{\mu_j<0}|\mu_j|\,|\langle v,e_j\rangle|^2 .
 ```
-这是对这个观察量必要且充分的最宽门槛，代回即得原问题的窗内版。依次丢掉右端负谱补偿、将左端换成 $`\mathcal Q\lambda_{\max}^+`$、再换成 $`\mathcal Q\|T\|`$ 都是加强，绝无反向推论。这里 $`\lambda_{\max}^+=\max(0,\sup\sigma(T))`$。例如 $`v=e_1,\ cS-P_{\rm pow}=1`$，对角矩阵 $`\operatorname{diag}(-2,3)`$ 通过前两项测试但不通过顶正谱测试，$`\operatorname{diag}(0,-3)`$ 通过顶正谱测试但不通过范数测试。$`v=(e_1+e_2)/\sqrt2,\ T=\operatorname{diag}(4,-4)`$ 只因负谱补偿而通过。
+这是对这个观察量必要且充分的最宽门槛，代回即得原问题的窗内版。依次丢掉右端负谱补偿、将左端换成 $`\mathcal Q\lambda_{\max}^+`$、再换成 $`\mathcal Q\|T\|`$ 都是加强，绝无反向推论。这里 $`\lambda_{\max}^+=\max(0,\sup\sigma(T))`$。例如 $`v=e_1,\ cS-P_{\rm pow}=1`$，对角矩阵 $`\mathrm{diag}(-2,3)`$ 通过前两项测试但不通过顶正谱测试，$`\mathrm{diag}(0,-3)`$ 通过顶正谱测试但不通过范数测试。$`v=(e_1+e_2)/\sqrt2,\ T=\mathrm{diag}(4,-4)`$ 只因负谱补偿而通过。
 
 **一个有截断误差、只读指定零点对的充分条件。** 取 $`I_0\Subset(1/3,1/2)`$ 及其反射窗。选定固定个数 $`m_0\ge1`$ 的实光滑正交归一测试 $`f_i\in C_c^\infty(I_0)`$。设 $`g_j(v)=f_j(1-v)`$，
 ```math
@@ -705,9 +705,9 @@ $`D=0`$ 直接读第一式。由 $`B=P_{\rm pp}-P_{\rm out}+E+O`$ 和 $`D^2-4E\g
 
 **秩一配对。** 令 $`A_v=v\otimes v,\ Q=\|v\|^2`$。对任意非零 $`v`$，
 ```math
- \operatorname{Tr}(A_vT)=\langle Tv,v\rangle,\quad
+ \mathrm{Tr}(A_vT)=\langle Tv,v\rangle,\quad
  \|A_v\|_{p'}=Q,\quad
- |\operatorname{Tr}(A_vT)|\le Q\|T\|\le Q\|T\|_p
+ |\mathrm{Tr}(A_vT)|\le Q\|T\|\le Q\|T\|_p
                    \quad(1\le p\le\infty,\ 1/p+1/p'=1).              \tag{30}
 ```
 即使 $`0<p<1`$，最后的单调性仍在。每个 $`p`$ 上取 $`T=\pm A_v/Q`$ 即饱和。两边再取任意张量幂仍饱和。原条带上 (2) 三项皆迹类，故
@@ -719,7 +719,7 @@ $`\|T\|_1\ll L^2`$。双导子差同阶上界。移带时 §2 已给算术部分
 
 **定向估计。** 因为 $`Cv=v`$，故
 ```math
- |\operatorname{Tr}(A_v T)|=|\operatorname{Tr}(A_v CTC)|
+ |\mathrm{Tr}(A_v T)|=|\mathrm{Tr}(A_v CTC)|
        \le Q\|CTC\|\ll_\phi S .
 ```
 这里相对全空间的节省来自 (20) 的实际支撑与筛法。原条带还有
@@ -738,14 +738,14 @@ $`\|T\|_1\ll L^2`$。双导子差同阶上界。移带时 §2 已给算术部分
  \frac{|\langle Tv,v\rangle|}{Q}\le
   \int|\lambda|d\omega_v\le
   \left(\int\lambda^{2k}d\omega_v\right)^{1/(2k)}
-  \nearrow \sup_{\operatorname{supp}\omega_v}|\lambda|.
+  \nearrow \sup_{\mathrm{supp}\omega_v}|\lambda|.
 ```
-用 $`T_+`$ 类似。精确偶矩全体至多决定绝对值的分布，反号例证明不足。即使无权迹的所有奇偶矩一并给出，$`T=\operatorname{diag}(1,-1)`$ 和 $`-T`$ 对 $`v=e_1`$ 仍异号，且定向偶矩都相同。只知道 $`k`$ 阶以下的指定矩时，任何满足 $`p(\lambda)\ge\lambda`$ 的多项式给
+用 $`T_+`$ 类似。精确偶矩全体至多决定绝对值的分布，反号例证明不足。即使无权迹的所有奇偶矩一并给出，$`T=\mathrm{diag}(1,-1)`$ 和 $`-T`$ 对 $`v=e_1`$ 仍异号，且定向偶矩都相同。只知道 $`k`$ 阶以下的指定矩时，任何满足 $`p(\lambda)\ge\lambda`$ 的多项式给
 $`r\le Q\int p\,d\omega_v`$。有限给定支撑时，最优上界由对非负谱质量作线性规划的对偶取得。若只有偶矩，放全部质量在正侧给出最坏情形，不能制造方向。
 
 预解式在 $`|z|\|T\|<1`$ 满足
 ```math
- Q^{-1}\operatorname{Tr}(A_v(1-zT)^{-1})
+ Q^{-1}\mathrm{Tr}(A_v(1-zT)^{-1})
    =\int(1-z\lambda)^{-1}d\omega_v
    =1+z\,r/Q+\cdots.
 ```
@@ -971,7 +971,7 @@ $`\epsilon_Q(n,m)=\mathbf1_{(nm,Q)=1}([n\equiv m\bmod Q]-[n\equiv-m\bmod Q])`$�
 \end{aligned}                                                               \tag{13}
 ```
 
-最后一式先取 $`\Re s>1/2`$，再按左端延拓，或用 GRH 下非主字符加权和逐个作部分求和。所有 $`p\mid N`$ 的求和指标均为素数。证明是删去这些素数后，允许的导子恰好是 $`Q_p`$ 或 $`Q_{pr}`$ 的全部因子。第一式也有有限闭式。对每对 $`p,r`$ 且 $`Q=Q_{pr}>2`$，令 $`j_0=\operatorname{ord}_Q p,\ k_0=\operatorname{ord}_Q r`$。只求 $`1\le j\le j_0,\ 1\le k\le k_0`$ 的矩形，再除以
+最后一式先取 $`\Re s>1/2`$，再按左端延拓，或用 GRH 下非主字符加权和逐个作部分求和。所有 $`p\mid N`$ 的求和指标均为素数。证明是删去这些素数后，允许的导子恰好是 $`Q_p`$ 或 $`Q_{pr}`$ 的全部因子。第一式也有有限闭式。对每对 $`p,r`$ 且 $`Q=Q_{pr}>2`$，令 $`j_0=\mathrm{ord}_Q p,\ k_0=\mathrm{ord}_Q r`$。只求 $`1\le j\le j_0,\ 1\le k\le k_0`$ 的矩形，再除以
 $`(1-p^{-j_0(1/2+s)})(1-r^{-k_0(1/2+v)})`$，因为选择子分别周期。$`Q\le2`$ 的整项为零。$`U_0`$ 取无限和中相同整数的项。两种本原混合项为 $`C-U`$ 和 $`C(v,s)-U`$。再由 $`\langle\mathscr D_{d_\chi}\rangle_-=\mathscr D_N+U_0`$ 得恒等式
 
 ```math
@@ -1140,7 +1140,7 @@ GWX 的定性紧支撑逼近自身只写到相对误差，(25) 用了上述额�
 
 ```math
 \sup_{\substack{Q(F),Q(G)\le1\\
-      \operatorname{supp}F,\operatorname{supp}G\subset(0,Y]}}
+      \mathrm{supp}F,\mathrm{supp}G\subset(0,Y]}}
       |\mathcal B(F,G)|=o(S),\qquad Y=N L^c.                                \tag{26}
 ```
 
@@ -2361,12 +2361,12 @@ c_m=P_{dm}=\sum_{B\in\mathcal M_m,\ (B,h)=1}
     &=\lambda^{d-2}(\lambda^2-X\lambda-Y),\\
  \lambda_\pm&=(X\pm\sqrt{X^2+4Y})/2,\qquad
  \|\Pi_d T\Pi_d\|=(|X|+\sqrt{X^2+4Y})/2,\\
- (\operatorname{Tr}T_d,\operatorname{Tr}T_d^2,\operatorname{Tr}T_d^4,\mathrm{RQ})
+ (\mathrm{Tr}T_d,\mathrm{Tr}T_d^2,\mathrm{Tr}T_d^4,\mathrm{RQ})
     &=(X,\ X^2+2Y,\ X^4+4X^2Y+2Y^2,\ X).
  \end{split}\tag{10}
 ```
 
-这里 $`T_d`$ 仅指该压缩。由正交补或分块行列式立即得到，$`Y=0`$ 也成立。特别 $`\operatorname{Tr}T_d^2=\|T_d\|_{\rm HS}^2`$。一个标量渐近只控制 $`X`$，还需要 $`Y=o(\mathfrak S_q(H)^2)`$。
+这里 $`T_d`$ 仅指该压缩。由正交补或分块行列式立即得到，$`Y=0`$ 也成立。特别 $`\mathrm{Tr}T_d^2=\|T_d\|_{\rm HS}^2`$。一个标量渐近只控制 $`X`$，还需要 $`Y=o(\mathfrak S_q(H)^2)`$。
 
 **假设 S 的量词。** 依 Li–Liu 原文，若把谱变量记为 $`z`$，因 $`\sum\mu_j^2<\infty`$，谱积 $`\prod_j(1-4\mu_j^2z(1-z)/\delta^2)`$ 在紧集正常收敛，非因子零点处不消失。每个二次式求根，$`0<\eta<1/2`$ 时，$`\Re z>1-\eta`$ 无零等价于 $`\|T\|\le\delta/(2\sqrt{\eta(1-\eta)})`$。四元数可逐复切片判定。取 $`\delta^2=\mathfrak S_q(H)d^3/q^d`$、$`\eta=g(d)^2d^3/(q^d\mathfrak S_q(H))`$，界即 $`\mathfrak S_q(H)/(2g(d)\sqrt{1-\eta})`$。预先指定 $`g\to\infty`$ 要求相应速率。本文的小 $`o`$ 版本准许某个一致慢增 $`g`$，定理 1 例如可取 $`g=d`$。
 
@@ -2609,7 +2609,7 @@ q^{(n-m)/2}\mathfrak S_{q,\le R}^{\rm Ram}(D),\qquad
  \tag{20}
 ```
 
-事实上平方自由 $`B`$ 的内和在 $`P\mid D`$ 为 $`Q_P-1`$，否则为 $`-1`$，相乘即得正确 Euler 因子。把 $`B=B_1B_2,\ B_1\mid\operatorname{rad}D,\ (B_2,D)=1`$，绝对值为 $`1/(\Phi(B_1)\Phi(B_2)^2)`$。用 $`|B|/\Phi(B)\ll_q\log(\deg B+2)`$（同定理 2b 的分度证明），求 $`\deg B_2>\max(-1,R-\deg B_1)`$ 的几何尾，再对 $`q^{o(m)}`$ 个 $`B_1`$ 相加即得。这里按**乘积总次数**截 Ramanujan 级数，和 §2.3 按单个素位截断有区别。
+事实上平方自由 $`B`$ 的内和在 $`P\mid D`$ 为 $`Q_P-1`$，否则为 $`-1`$，相乘即得正确 Euler 因子。把 $`B=B_1B_2,\ B_1\mid\mathrm{rad}D,\ (B_2,D)=1`$，绝对值为 $`1/(\Phi(B_1)\Phi(B_2)^2)`$。用 $`|B|/\Phi(B)\ll_q\log(\deg B+2)`$（同定理 2b 的分度证明），求 $`\deg B_2>\max(-1,R-\deg B_1)`$ 的几何尾，再对 $`q^{o(m)}`$ 个 $`B_1`$ 相加即得。这里按**乘积总次数**截 Ramanujan 级数，和 §2.3 按单个素位截断有区别。
 
 **定理 3（逐靶的加性频率投影）。** 对每个 $`H`$，先从 (5) 去掉准确的等号对角。在每个非零倍数的 (18) 中投影到 $`\mathcal A_{\lfloor n/5\rfloor}`$，再按原符号合并，减去**完整**的 (4)。所得归一化残差的 $`1,\ldots,M`$ 块满足
 
@@ -2701,7 +2701,7 @@ V:=[(e_a)_{a\in S}\mid(e_{-a})_{a\in S}],\qquad
 
 取第五部算子 $`T`$ 的边界核 $`K`$。
 
-**命题 1.1**　设 $`\mu_j`$ 为非零特征值，计重数，$`p_m:=\operatorname{Tr}T^{2m}`$，$`e_m:=\operatorname{Tr}(\bigwedge^m(T^2))`$。对 $`m\ge1`$，
+**命题 1.1**　设 $`\mu_j`$ 为非零特征值，计重数，$`p_m:=\mathrm{Tr}T^{2m}`$，$`e_m:=\mathrm{Tr}(\bigwedge^m(T^2))`$。对 $`m\ge1`$，
 
 ```math
 \begin{aligned}
@@ -2725,7 +2725,7 @@ m e_m=\sum_{j=1}^m(-1)^{j-1}p_j e_{m-j},\qquad
 
 **真正的有位置构造。** 在定义 0.1 的 $`V`$ 上用 ATG 附录 B，Scored exterior powers 的位置与谱价格，自然对数单位。对每列 $`v_i`$ 取颜色子集 $`A_i\subset[1,n]`$，形成列 $`v_i\otimes e_j`$，$`j\in A_i`$。总列数为 $`n|D|`$ 时取带符号行列式。固定各 $`|A_i|`$ 得一个扇区，$`M_n`$ 为非零扇区的最大位置价格，两端距离为一。这里用的价格在两点上是矩阵秩的自然对数。
 
-**定理 1.2**　$`M_n=g\log\binom n{\lfloor n/2\rfloor}`$，$`\displaystyle\lim_{n\to\infty}M_n/n=g\log2`$，且 $`\operatorname{rank}U_0=2s_0-g`$，均适用于任意系数域。
+**定理 1.2**　$`M_n=g\log\binom n{\lfloor n/2\rfloor}`$，$`\displaystyle\lim_{n\to\infty}M_n/n=g\log2`$，且 $`\mathrm{rank}U_0=2s_0-g`$，均适用于任意系数域。
 
 **证明。** 每个物理行只有一列或两列。单列须取全部颜色。双列必须取互补颜色集，若左端取 $`k`$ 种，右端取 $`n-k`$ 种，展平后为 $`\binom nk`$ 阶带符号置换矩阵。全局排序产生的符号不改变每个合法左选择只有一个非零右选择的事实。恰有 $`g`$ 个双列行，故乘秩取最大给出公式。最大二项式介于 $`2^n/(n+1)`$ 与 $`2^n`$ 之间。按行重排 $`U_0`$ 得若干阶为一或二的全一块，各块在任何特征中秩一。证毕。
 
@@ -2737,7 +2737,7 @@ m e_m=\sum_{j=1}^m(-1)^{j-1}p_j e_{m-j},\qquad
 T(X):=\begin{pmatrix}0_r&C\\C^*&X\end{pmatrix},\qquad D_C:=C^*C.
 ```
 
-此处 $`X`$ 可以包含目标窗的误差，$`C`$ 也保留低窗与补空间之间的配对。记 $`e_j(X):=\operatorname{Tr}\bigwedge^j(T(X)^2)`$。则 $`\operatorname{rank}T(X)\le 2k`$，且
+此处 $`X`$ 可以包含目标窗的误差，$`C`$ 也保留低窗与补空间之间的配对。记 $`e_j(X):=\mathrm{Tr}\bigwedge^j(T(X)^2)`$。则 $`\mathrm{rank}T(X)\le 2k`$，且
 
 ```math
 e_{2k}(X)=(\det D_C)^2,\qquad e_j(X)=e_j(-X).
@@ -2747,11 +2747,11 @@ e_{2k}(X)=(\det D_C)^2,\qquad e_j(X)=e_j(-X).
 
 ```math
 \frac{e_{2k-1}(X)}{e_{2k}(X)}
- =2\operatorname{tr}D_C^{-1}+
+ =2\mathrm{tr}D_C^{-1}+
    \|D_C^{-1/2}X D_C^{-1/2}\|_{\rm HS}^2 .
 ```
 
-**证明。** 像空间包含于 $`\operatorname{im} C\oplus\mathbb C^k`$，$`C`$ 不满列秩时两边最高阶项皆零。满秩时在 $`\operatorname{im} C`$ 用极分解给出的等距基，将 $`C`$ 化为 $`D_C^{1/2}`$。交换两块列得到块三角矩阵，计入交换符号后原行列式为 $`(-1)^k\det D_C`$。在这 $`2k`$ 维上逆矩阵两对角块为 $`-D_C^{-1/2}X D_C^{-1/2}`$ 和零，非对角块为 $`D_C^{-1/2}`$。所求比值是逆矩阵的 Hilbert–Schmidt 范数平方。最后 $`T(-X)=-J_0T(X)J_0`$，$`J_0=\operatorname{diag}(-I_r,I_k)`$，给出所有阶的对称性。证毕。
+**证明。** 像空间包含于 $`\mathrm{im} C\oplus\mathbb C^k`$，$`C`$ 不满列秩时两边最高阶项皆零。满秩时在 $`\mathrm{im} C`$ 用极分解给出的等距基，将 $`C`$ 化为 $`D_C^{1/2}`$。交换两块列得到块三角矩阵，计入交换符号后原行列式为 $`(-1)^k\det D_C`$。在这 $`2k`$ 维上逆矩阵两对角块为 $`-D_C^{-1/2}X D_C^{-1/2}`$ 和零，非对角块为 $`D_C^{-1/2}`$。所求比值是逆矩阵的 Hilbert–Schmidt 范数平方。最后 $`T(-X)=-J_0T(X)J_0`$，$`J_0=\mathrm{diag}(-I_r,I_k)`$，给出所有阶的对称性。证毕。
 
 因此最高可能非零外幂完全看不见补块的变化，下一阶才看见一个加权平方。此处的变号是块矩阵恒等式，未假定两个符号都由真实素数生成。此现象也适用于 第八部的完整密度次数压缩。
 
@@ -2818,7 +2818,7 @@ Frobenius 同余在 $`pR_v`$ 中进行，不要求剩余环约化。单位根满
 在定义 0.1 中，$`V`$ 满射到支撑 $`D`$，其转置在该坐标空间上单射，故在任意特征中
 
 ```math
-\rho(U_x):=\frac{\operatorname{rank} U_x}{2s_0}
+\rho(U_x):=\frac{\mathrm{rank} U_x}{2s_0}
   =\frac{|D\cap(x+D)|}{2s_0},\qquad
  1-\rho(U_0)=\frac{g}{2s_0}. \tag{12}
 ```
@@ -2856,12 +2856,12 @@ J_z\ge\tfrac12\prod_{|P|\le y}(1-\alpha(P))^{-1}
 
 ### 3.2　通信下界的具体含义
 
-所用外部输入是 [386 的 Tate 推论 2.14](https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex#L1079-L1106)，可用于任意有限阿贝尔商群。取其单行版本，符号群和商群均为 $`G`$。取固定特征 $`p`$ 的代数闭域，$`s`$ 是素数幂，$`a:=s+1`$ 个寄存器。输入 $`x_1,\ldots,x_a`$，总和 $`x`$。每格读取一次一个字母 $`u_j(x_i)\in\operatorname{End}(\mathcal M)`$，$`u_0=I`$。允许任意有限正维工作空间 $`\mathcal W`$。测试须为
+所用外部输入是 [386 的 Tate 推论 2.14](https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex#L1079-L1106)，可用于任意有限阿贝尔商群。取其单行版本，符号群和商群均为 $`G`$。取固定特征 $`p`$ 的代数闭域，$`s`$ 是素数幂，$`a:=s+1`$ 个寄存器。输入 $`x_1,\ldots,x_a`$，总和 $`x`$。每格读取一次一个字母 $`u_j(x_i)\in\mathrm{End}(\mathcal M)`$，$`u_0=I`$。允许任意有限正维工作空间 $`\mathcal W`$。测试须为
 
 ```math
 \mathcal A(\mathbf x)=
  \sum_\nu\left(\bigotimes_{i=1}^a u_{\alpha(\nu,i)}(x_i)\right)\otimes B_\nu,
- \qquad B_\nu\in\operatorname{End}(\mathcal W), \tag{14}
+ \qquad B_\nu\in\mathrm{End}(\mathcal W), \tag{14}
 ```
 
 索引与 $`B_\nu`$ 不依赖输入。对每个符号，整组字母须落在如下元组的 Zariski 闭包内。由同一长度 $`L_0`$ 的模板表取重复直和，模板最大维数 $`D_0`$，整组共用一次相似变换，再给各字母加误差，误差公共核余维占比至多 $`\eta`$。对固定 $`B_0`$，若 $`\dim\mathcal M\le M^{B_0}`$，存在 $`c>0`$ 使得在 $`s^2\log M`$ 足够大时，三项条件中至少有一项失败。
@@ -3016,7 +3016,7 @@ L(E,1)=\frac{|\mathrm{Ш}(E)|\,\Omega_E\prod_p c_p(E)}
 其中 $`\Omega_E`$ 是 Néron 微分在全部实分支的绝对周期。另取 LLZ §4 的 Frey 曲线 $`E:y^2=x(x-a)(x+b)`$，$`a,b>0`$，$`(a,b)=1`$，$`c=a+b`$。对固定 $`\delta,\epsilon>0`$ 和充分大的 $`X\ge N^{1+\delta}`$，有 $`\gg_{\delta,\epsilon}X(NX)^{-\epsilon}`$ 个不同的有符号平方自由 $`d`$，$`(d,2N)=1`$，$`|d|\asymp X`$，满足
 
 ```math
-\operatorname{rank}E^{(d)}(\mathbb Q)=0,\qquad
+\mathrm{rank}E^{(d)}(\mathbb Q)=0,\qquad
  (NX)^{-\epsilon}\sqrt{cX}\ll_{\delta,\epsilon}
  |\mathrm{Ш}(E^{(d)})|\ll_{\delta,\epsilon}(NX)^\epsilon\sqrt{cX}. \tag{22}
 ```
@@ -3034,7 +3034,7 @@ L(E,1)=\frac{|\mathrm{Ш}(E)|\,\Omega_E\prod_p c_p(E)}
 为核对导子指数，下面直接从有效 abc 推出所需的 [修正 Szpiro 高度界](https://arxiv.org/abs/1908.04938)。对全局极小方程设 $`H_E:=\max(|c_4|^3,c_6^2)`$，有 $`c_4^3-c_6^2=1728\Delta`$。先设两不变量非零，令 $`g_*:=\gcd(|c_4|^3,c_6^2)`$，$`S=\{p:p\mid6N\}`$，$`A_p=v_p(c_4),B_p=v_p(c_6)`$。除去 $`g_*`$ 并调整符号后是互素正数的加法三元组，最大项至少 $`H_E/g_*`$。其根基 $`R`$ 满足
 
 ```math
-R\le\operatorname{rad}(6N)\frac{|c_4c_6|}{\prod_{p\in S}p^{A_p+B_p}},\qquad
+R\le\mathrm{rad}(6N)\frac{|c_4c_6|}{\prod_{p\in S}p^{A_p+B_p}},\qquad
  g_*R\ll N H_E^{5/6}. \tag{23}
 ```
 
@@ -3067,7 +3067,7 @@ M(X):=\tfrac12\sum_{d,m}^* P_{d,m}(1/2)h_0(|d|m^2/X)\ell_d.
 
 ```math
 M(X)=\kappa_E X+O_\nu(N^{1/2+\nu}\sqrt X),\qquad
- \kappa_E=\prod_{p\in S}(1-p^{-1})L^S(1,\operatorname{Sym}^2\pi_E)\gg_\nu N^{-\nu}.
+ \kappa_E=\prod_{p\in S}(1-p^{-1})L^S(1,\mathrm{Sym}^2\pi_E)\gg_\nu N^{-\nu}.
 ```
 
 固定 $`B`$ 使 $`\sum_{m>B}\tau(m)^5/m^2<1/4`$。因 $`m=1`$ 的修正系数为一，$`m>B`$ 尾项至多
@@ -3081,7 +3081,7 @@ M(X)=\kappa_E X+O_\nu(N^{1/2+\nu}\sqrt X),\qquad
 
 对这些 $`d`$，弱 BSD 给秩零。LLZ 定理 4.1 证明中的周期及 Tamagawa 界给
 $`\Omega_d\prod_p c_p(E^{(d)})\ll_\nu (|d|c)^{-1/2+\nu}`$。
-反向所需 $`\Omega_d\gg(|d|c)^{-1/2}`$ 由所写 Frey 扭方程不变量高度 $`\ll (|d|c)^6`$ 和上述实积分得到，极小化只会降低该高度。由 $`N\asymp\operatorname{rad}(abc)`$ 与 abc 有 $`c\ll N^2`$。将中心值上下界代入 (21)，下界至少常数倍 $`\sqrt{cX}(NX)^{-6\nu}`$，上界至多常数倍 $`\sqrt{cX}(NX)^{2\nu}`$。进一步取 $`6\nu<\epsilon`$ 得 (22)。证毕。
+反向所需 $`\Omega_d\gg(|d|c)^{-1/2}`$ 由所写 Frey 扭方程不变量高度 $`\ll (|d|c)^6`$ 和上述实积分得到，极小化只会降低该高度。由 $`N\asymp\mathrm{rad}(abc)`$ 与 abc 有 $`c\ll N^2`$。将中心值上下界代入 (21)，下界至少常数倍 $`\sqrt{cX}(NX)^{-6\nu}`$，上界至多常数倍 $`\sqrt{cX}(NX)^{2\nu}`$。进一步取 $`6\nu<\epsilon`$ 得 (22)。证毕。
 
 ### 5.2　把 $`2^n\pm1`$ 的首矩与真因数投影配对
 
@@ -3107,15 +3107,15 @@ D_n-\sigma Z_n=1+o(1),\qquad
         =n\log2-o(n). \tag{26}
 ```
 
-每个计入的 $`p`$ 都满足 $`2^{p-1}\not\equiv1\bmod p^2`$，其乘法阶 $`\operatorname{ord}_p2`$ 在两列中分别为 $`n`$ 和 $`2n`$。特别地，对充分大的合数候选，真因数的投影质量趋于一。对素数候选它恰为零。
+每个计入的 $`p`$ 都满足 $`2^{p-1}\not\equiv1\bmod p^2`$，其乘法阶 $`\mathrm{ord}_p2`$ 在两列中分别为 $`n`$ 和 $`2n`$。特别地，对充分大的合数候选，真因数的投影质量趋于一。对素数候选它恰为零。
 
-**证明。** 奇素数指数时 $`2`$ 的阶整除 $`n`$ 且不为一，故为 $`n`$，又 $`p`$ 奇，故 $`2n\mid p-1`$。二幂指数时阶整除 $`2n`$ 而不整除 $`n`$，故为 $`2n`$。于是任一非平凡真因数至多 $`A_n/(2n+1)`$。由 LL-P (3.14)，(25) 正好计入所有指数一的真素因子。对 $`p\parallel A_n`$，在阶为 $`2n`$ 的情形还用 $`(2^n-1,2^n+1)=1`$，可知 $`v_p(2^{\operatorname{ord}_p2}-1)=1`$。把指数乘上 $`(p-1)/\operatorname{ord}_p2`$ 时几何级数商模 $`p`$ 为该非零乘数，故仍为一重。
+**证明。** 奇素数指数时 $`2`$ 的阶整除 $`n`$ 且不为一，故为 $`n`$，又 $`p`$ 奇，故 $`2n\mid p-1`$。二幂指数时阶整除 $`2n`$ 而不整除 $`n`$，故为 $`2n`$。于是任一非平凡真因数至多 $`A_n/(2n+1)`$。由 LL-P (3.14)，(25) 正好计入所有指数一的真素因子。对 $`p\parallel A_n`$，在阶为 $`2n`$ 的情形还用 $`(2^n-1,2^n+1)=1`$，可知 $`v_p(2^{\mathrm{ord}_p2}-1)=1`$。把指数乘上 $`(p-1)/\mathrm{ord}_p2`$ 时几何级数商模 $`p`$ 为该非零乘数，故仍为一重。
 
-应用 383 的有效 abc 定理于相差一的 $`2^n,A_n`$。若 $`2^n>\operatorname{tow}_6(10^{15}(1+\lceil1/\eta\rceil))`$，则 $`\log\operatorname{rad} A_n\ge n\log2/(1+\eta)-\log2`$。每个指数 $`e\ge2`$ 满足 $`e\le2(e-1)`$，故
+应用 383 的有效 abc 定理于相差一的 $`2^n,A_n`$。若 $`2^n>\mathrm{tow}_6(10^{15}(1+\lceil1/\eta\rceil))`$，则 $`\log\mathrm{rad} A_n\ge n\log2/(1+\eta)-\log2`$。每个指数 $`e\ge2`$ 满足 $`e\le2(e-1)`$，故
 
 ```math
 0\le \log A_n-\sum_{p\parallel A_n}\log p
- \le 2\log(A_n/\operatorname{rad} A_n)
+ \le 2\log(A_n/\mathrm{rad} A_n)
  \le \frac{2\eta}{1+\eta}n\log2+2\log2+O(2^{-n}).
 ```
 

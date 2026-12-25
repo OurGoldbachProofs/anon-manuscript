@@ -22,9 +22,9 @@ This 76-page, 9-part, 36-section monograph (*Short Twists and Prime Correlations
 设 $`E/\mathbb{Q}`$ 为导子 $`N`$ 的椭圆曲线且具有完全有理 2-扭 $`E(\mathbb{Q})[2] \cong (\mathbb{Z}/2\mathbb{Z})^2`$，允许**任意**个数 $`k \ge 0`$ 的奇 $`I^*_{4j+2}`$ 加性坏位；记 $`m`$ 为整除 $`N`$ 的奇素数个数。存在单个有限局部类（指定模 8 奇余类及 $`N`$ 的每个奇素因子处的单位平方类）与两个相反符号 $`\sigma_0, \sigma_1 \in \{\pm 1\}`$，使得该类中每个满足 $`q \nmid 2N`$ 的**素数扭** $`d = \sigma_r q`$ 均满足
 
 ```math
-\dim_{\mathbb{F}_2}\operatorname{Sel}_2(E^{(d)}) = 2 + r,
+\dim_{\mathbb{F}_2}\mathrm{Sel}_2(E^{(d)}) = 2 + r,
 \qquad
-r_d = \operatorname{ord}_{s=1}L(E^{(d)}, s) = r,
+r_d = \mathrm{ord}_{s=1}L(E^{(d)}, s) = r,
 \qquad
 \mathrm{Ш}(E^{(d)})[2] = 0.
 ```
@@ -39,7 +39,7 @@ X \ge C\,4^m\log^4(2NX)
 
 两种符号在 $`(X, 2X]`$ 中各自给出 $`\gg X/(2^m\log X)`$ 个上述素数扭。证明结合二进 135 个完整拉格朗日子空间分类、特征 2 边界 Schur 补归约与无限制 $`k`$ 的二元下降，配已证 Dirichlet GRH、Dedekind ERH 与精确低余秩 BSD。核心二元图下降定理已由 Lean 4.36.0 库 [`UniversalTwoTorsion`](lean/UniversalTwoTorsion.lean) 完整闭合（30 文件 / 3,799 行 / 189 条源码定理；`UniformFourier` 与 `UniformPointCount` 均已完全消解，零输入无条件导出 `universalBinary_unconditional` 与 `universalBinary_closed`）。
 
-For **every** elliptic curve $`E/\mathbb{Q}`$ of conductor $`N`$ ($`m`$ odd prime divisors) with full rational 2-torsion $`E(\mathbb{Q})[2] \cong (\mathbb{Z}/2\mathbb{Z})^2`$ and **arbitrary** number $`k \ge 0`$ of odd $`I^*_{4j+2}`$ places, one finite local class and two opposite signs $`\sigma_0, \sigma_1`$ ensure that every **prime twist** $`d = \sigma_r q`$ ($`q \nmid 2N`$) in the class satisfies $`\dim_{\mathbb{F}_2}\operatorname{Sel}_2(E^{(d)}) = 2 + r`$, $`r_d = r \in \{0, 1\}`$, and $`\mathrm{Ш}(E^{(d)})[2] = 0`$, yielding $`\gg X/(2^m\log X)`$ primes in $`(X, 2X]`$ for each sign whenever $`X \ge C\,4^m\log^4(2NX)`$ (in particular for $`X \ge N^\eta`$ for every fixed $`\eta > 0`$). The entire characteristic-2 Lagrangian catalogue, Schur reduction, Fourier expansion (`uniformFourier_proved`), and uniform point count (`uniformPointCount_proved`) are formalized in [`UniversalTwoTorsion`](lean/UniversalTwoTorsion.lean) (30 files / 189 source theorems), closing `universalBinary_unconditional` and `universalBinary_closed` with zero unproved inputs.
+For **every** elliptic curve $`E/\mathbb{Q}`$ of conductor $`N`$ ($`m`$ odd prime divisors) with full rational 2-torsion $`E(\mathbb{Q})[2] \cong (\mathbb{Z}/2\mathbb{Z})^2`$ and **arbitrary** number $`k \ge 0`$ of odd $`I^*_{4j+2}`$ places, one finite local class and two opposite signs $`\sigma_0, \sigma_1`$ ensure that every **prime twist** $`d = \sigma_r q`$ ($`q \nmid 2N`$) in the class satisfies $`\dim_{\mathbb{F}_2}\mathrm{Sel}_2(E^{(d)}) = 2 + r`$, $`r_d = r \in \{0, 1\}`$, and $`\mathrm{Ш}(E^{(d)})[2] = 0`$, yielding $`\gg X/(2^m\log X)`$ primes in $`(X, 2X]`$ for each sign whenever $`X \ge C\,4^m\log^4(2NX)`$ (in particular for $`X \ge N^\eta`$ for every fixed $`\eta > 0`$). The entire characteristic-2 Lagrangian catalogue, Schur reduction, Fourier expansion (`uniformFourier_proved`), and uniform point count (`uniformPointCount_proved`) are formalized in [`UniversalTwoTorsion`](lean/UniversalTwoTorsion.lean) (30 files / 189 source theorems), closing `universalBinary_unconditional` and `universalBinary_closed` with zero unproved inputs.
 
 ### 旗舰定理 B（Part II, §§4–9, Theorems 6.1, 7.2, 8.1, 9.1）：全体椭圆曲线亚 $`\sqrt{N}`$ 短无平方因子扭与单二扭素数扭判据 / Flagship Theorem B: Sub-$`\sqrt{N}`$ Short Squarefree Twists for All $`E/\mathbb{Q}`$ & Single-2-Torsion Prime-Twist Criterion
 
@@ -53,7 +53,7 @@ X \ge N^{83791/200000} = N^{0.418955}
 \Bigl(\frac{83791}{200000} < \frac{3}{7} < \frac{7}{16} < \frac{1}{2}\Bigr)
 ```
 
-一致地保证正比例无平方因子扭满足 $`r_d = \operatorname{ord}_{1/2} F_d \in \{0, 1\}`$ 与 $`F_d^{(r_d)}(1/2) = L^{r_d - 1/2 + o(1)}`$，并在经典窗口给出显式比例下界：$`X \ge N^{3/4}`$ 处 $`0.166691`$、$`X \ge N^{2/3}`$ 处 $`0.125603`$、$`X \ge N^{1/2}`$ 处 $`0.01408`$（$`44/3125`$）。同时确立：
+一致地保证正比例无平方因子扭满足 $`r_d = \mathrm{ord}_{1/2} F_d \in \{0, 1\}`$ 与 $`F_d^{(r_d)}(1/2) = L^{r_d - 1/2 + o(1)}`$，并在经典窗口给出显式比例下界：$`X \ge N^{3/4}`$ 处 $`0.166691`$、$`X \ge N^{2/3}`$ 处 $`0.125603`$、$`X \ge N^{1/2}`$ 处 $`0.01408`$（$`44/3125`$）。同时确立：
    - **精确全次数无符号壁垒 $`1/\sqrt{6}`$**（配 1–3 次多项式空间 Loewner 区间包络与连续一度 Fredholm 谱下界）；
    - **导子双边锐界（Theorem 7.2）**：除去相对测度 $`o(1)`$ 的例外集后，记 $`S_d = \lvert\mathrm{Ш}(E^{(d)})\rvert`$ 与调节子 $`R_d`$（秩零时 $`R_d = 1`$），在正比例子集上满足
 
