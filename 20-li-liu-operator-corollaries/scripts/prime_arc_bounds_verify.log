@@ -1,0 +1,146 @@
+PrimeArcBounds verification. LEAN_NUM_THREADS=16
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+501eafb7ebff36206265263f5ef70166d6d7f9c7
+name = "primeArcBounds"
+version = "0.1.0"
+defaultTargets = ["PrimeArcBounds"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "PrimeArcBounds"
+globs = ["Determinants", "Factors", "RowCounts", "Packing", "Boundary", "Windows"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+02783fff041e2313c2b79aeee6b1f07606094ae597525a259a94827cac01eb4c  Boundary.lean
+d1cf56c3526c1f28fe082ddd55f455564dfa85d1e762d3a5d01e65777c759ea4  Determinants.lean
+32e6f88cb00c3d66f8204b65f582b4aa867da45b329f7c1e781b2988d6ef10d7  Factors.lean
+5ec18dc879d9bb957a1b7d78e6ecae15e0cefe21f7fb8e1e2221f09941d7d70e  Packing.lean
+f55df7d10b71f57fde5b7391353999ffddd47d3981e8567ad02c989e44e61f94  RowCounts.lean
+cc903b1df45ffe0674f08e86a705ce5009fb0d993e76ba2a6c30f116d791c7ea  Windows.lean
+02863e59e0de6a7ed2f054e68394dea571ebdac476e0830de4b3fcbdc3d2c6ee  lakefile.toml
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+  158 Boundary.lean
+  114 Determinants.lean
+   95 Factors.lean
+  160 Packing.lean
+   92 RowCounts.lean
+   87 Windows.lean
+  706 total
+Source scan PASS
+lake build
+ℹ [2088/2100] Built Determinants (2.4s)
+info: Determinants.lean:106:0: 'PrimeArcBounds.line_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Determinants.lean:107:0: 'PrimeArcBounds.unique_line' depends on axioms: [propext, Quot.sound]
+info: Determinants.lean:108:0: 'PrimeArcBounds.edge_line' depends on axioms: [propext, Quot.sound]
+info: Determinants.lean:109:0: 'PrimeArcBounds.product_divisor' depends on axioms: [propext]
+info: Determinants.lean:110:0: 'PrimeArcBounds.path_determinant' depends on axioms: [propext, Quot.sound]
+info: Determinants.lean:111:0: 'PrimeArcBounds.fixed_label_divisor' depends on axioms: [propext, Quot.sound]
+info: Determinants.lean:112:0: 'PrimeArcBounds.shear_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Determinants.lean:113:0: 'PrimeArcBounds.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2100] Built Factors (3.8s)
+info: Factors.lean:93:0: 'PrimeArcBounds.absorb_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Factors.lean:94:0: 'PrimeArcBounds.five_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2100] Built RowCounts (8.4s)
+info: RowCounts.lean:85:0: 'PrimeArcBounds.row_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RowCounts.lean:86:0: 'PrimeArcBounds.row_equalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RowCounts.lean:87:0: 'PrimeArcBounds.rotated_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RowCounts.lean:88:0: 'PrimeArcBounds.forced_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RowCounts.lean:89:0: 'PrimeArcBounds.projected_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RowCounts.lean:90:0: 'PrimeArcBounds.spectral_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RowCounts.lean:91:0: 'PrimeArcBounds.critical_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2094/2100] Built Boundary (18s)
+info: Boundary.lean:146:0: 'PrimeArcBounds.initial_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:147:0: 'PrimeArcBounds.delete_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:148:0: 'PrimeArcBounds.five_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:149:0: 'PrimeArcBounds.analytic_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:150:0: 'PrimeArcBounds.basic_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:151:0: 'PrimeArcBounds.uniform_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:152:0: 'PrimeArcBounds.remove_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:153:0: 'PrimeArcBounds.diagonal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:154:0: 'PrimeArcBounds.projected_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:155:0: 'PrimeArcBounds.joint_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:156:0: 'PrimeArcBounds.strip_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boundary.lean:157:0: 'PrimeArcBounds.strip_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2100] Built Windows (4.9s)
+info: Windows.lean:77:0: 'PrimeArcBounds.exceptional_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:78:0: 'PrimeArcBounds.transfer_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:79:0: 'PrimeArcBounds.total_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:80:0: 'PrimeArcBounds.mellin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:81:0: 'PrimeArcBounds.arc_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:82:0: 'PrimeArcBounds.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:83:0: 'PrimeArcBounds.count_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:84:0: 'PrimeArcBounds.direct_row_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:85:0: 'PrimeArcBounds.new_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:86:0: 'PrimeArcBounds.parseval_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2098/2100] Built Packing (27s)
+info: Packing.lean:148:0: 'PrimeArcBounds.rank_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:149:0: 'PrimeArcBounds.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:150:0: 'PrimeArcBounds.packing_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:151:0: 'PrimeArcBounds.sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:152:0: 'PrimeArcBounds.graph_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:153:0: 'PrimeArcBounds.small_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:154:0: 'PrimeArcBounds.central_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:155:0: 'PrimeArcBounds.central_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:156:0: 'PrimeArcBounds.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:157:0: 'PrimeArcBounds.plane_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:158:0: 'PrimeArcBounds.plane_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Packing.lean:159:0: 'PrimeArcBounds.plane_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2100 jobs).
+51 theorems. Axiom whitelist PASS
+lake env leanchecker -v Determinants
+replaying Determinants
+lake env leanchecker -v Factors
+replaying Factors
+lake env leanchecker -v RowCounts
+replaying RowCounts
+lake env leanchecker -v Packing
+replaying Packing
+lake env leanchecker -v Boundary
+replaying Boundary
+lake env leanchecker -v Windows
+replaying Windows
+Boundary.lean: OK
+Determinants.lean: OK
+Factors.lean: OK
+Packing.lean: OK
+RowCounts.lean: OK
+Windows.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+module verification PASS
+lake env leanexport <modules> -- <all printed theorems>
+51 exported theorem records PASS
+84b4d3ea21426d2e1fc5ed95163ecbd2c56135645aaa2769783ff1611a7597af  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8960 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8959 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8959 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+Boundary.lean: OK
+Determinants.lean: OK
+Factors.lean: OK
+Packing.lean: OK
+RowCounts.lean: OK
+Windows.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
