@@ -1,6 +1,10 @@
 import FixedResidueHughes.Exponents
 import FixedResidueHughes.Kloosterman
 import FixedResidueHughes.LargeShift
+import FixedResidueHughes.Factored
+import FixedResidueHughes.QuotientMoments
+import FixedResidueHughes.SquarePowers
+import FixedResidueHughes.Pareto
 
 namespace FixedResidueHughes
 
