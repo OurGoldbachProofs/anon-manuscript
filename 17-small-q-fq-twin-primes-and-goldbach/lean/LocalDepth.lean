@@ -114,4 +114,23 @@ theorem residue_test (domain : ∀ x y : R, x*y=0 → x=0 ∨ y=0)
     (h₁ : r * (u-2*H*c) = 0) (h₂ : (r+2*H*c)*u = 0) :
     r+u = 0 := by
   rcases domain _ _ h₁ with h | h <;> rcases domain _ _ h₂ with k | k <;> grind
+/-- Eliminate the first midpoint in the depth-two stationary equations. -/
+theorem eliminate_midpoint (H x y a c r t : R)
+    (h₁ : x*(y^2-c^2)=H*y-r) (h₂ : y*(x^2-a^2)=H*x-t) :
+    y*(H*y-r)^2-a^2*y*(y^2-c^2)^2-H*(H*y-r)*(y^2-c^2)+t*(y^2-c^2)^2=0 := by
+  rw [← h₁]
+  have h := congrArg (fun z => z*(y^2-c^2)^2) h₂
+  grind
+
+theorem exceptional_fiber (H y c r : R) :
+    y*(H*y-r)^2-H*(H*y-r)*(y^2-c^2)=(H*y-r)*(H*c^2-r*y) := by
+  grind
+
+/-- Exact remainder for a quadratic numerator and monic quadratic
+    denominator after clearing b^2 times the shifted denominator. -/
+theorem quotient_remainder (G G' A b b' z : R) :
+    (G+z*G'+z^2*A)*b^2-(b+z*b'+z^2)*(G*b+z*(G'*b-G*b')) =
+    z^2*(A*b^2-G*b-(b'+z)*(G'*b-G*b')) := by
+  grind
+
 end TernarySignedDeletion

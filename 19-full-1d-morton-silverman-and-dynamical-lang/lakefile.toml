@@ -1,6 +1,6 @@
 name = "morton_silverman_1d"
 version = "0.1.0"
-defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics"]
+defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics", "HenonPlane"]
 allowNonModules = true
 
 [[require]]
@@ -26,5 +26,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "HigherDimDynamics"
 srcDir = "lean"
 globs = ["HigherDimDynamics", "HigherDimDynamics.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "HenonPlane"
+srcDir = "lean"
+roots = ["HenonLocal", "HenonFilter", "HenonEscape", "HenonOrbit", "PlaneWeights", "PlanePencil"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
