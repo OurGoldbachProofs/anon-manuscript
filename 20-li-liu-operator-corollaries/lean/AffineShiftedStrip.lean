@@ -1,3 +1,11 @@
+import AffineShiftedStrip.BinaryGap
+import AffineShiftedStrip.BlockFraction
+import AffineShiftedStrip.ComparisonRecords
+import AffineShiftedStrip.EulerTopology
+import AffineShiftedStrip.LineWeights
+import AffineShiftedStrip.ProjectedCorner
+import AffineShiftedStrip.MaskPolytope
+import AffineShiftedStrip.QuarterProduct
 import AffineShiftedStrip.BinaryResonance
 import AffineShiftedStrip.CharacterAverage
 import AffineShiftedStrip.ConductorLayer
@@ -38,5 +46,39 @@ theorem affineSummary (a u : ℝ) (lo : 1/4 < a) (hi : a < 1/2) (hu : 3 ≤ u) :
       exact ⟨m,hm,gap,φ,hφ,ht⟩,
     BinaryDensity.squarefree_limit,
     BinaryDensity.repeated_limit, Kloosterman.Truncated.sharpPolynomial⟩
+
+
+open Record Finset in
+/-- The full scalar corner splits into the same-record difference and
+an explicitly small projected remainder. The matrix functional may use
+an arbitrary record-dependent coefficient of modulus at most one. -/
+theorem full_corner {H S ι : Type*} [Fintype H] [Fintype S] [Fintype ι]
+    [DecidableEq S] (s : H → S) (x : ι → ℝ) (f : ι → H → ℝ) (c : ι → S → ℝ)
+    (hc : ∀ i t, |c i t| ≤ 1) {d a ε : ℝ} (hd : 1 ≤ d)
+    (lo : 1/4 < a) (hi : a < 1/2) (count : (Fintype.card ι:ℝ) ≤ d ^ (ε/2))
+    (first : ∀ i, avg (fun h => |proj s (f i) h|) ≤ d ^ (-1+ε/2))
+    (cap : ∀ i h, |f i h| ≤ d ^ (cutoff (x i)+ε/2)) :
+    let D := fun h => ∑ i, c i (s h) * (d ^ ((1/2-a)*x i) * f i h)
+    avg (fun h => (D h)^2) ≤ 1/2*paired s (fun h k => (D h-D k)^2) +
+      (d ^ (3/4-3*a+ε))^2 := by
+  intro D
+  have h0 := projected_corner (α := 0) (s := s) x f hd lo hi count
+    (by simpa only [mul_zero,add_zero] using first) cap
+  rw [add_zero,Real.sqrt_le_left (by positivity)] at h0
+  rw [second_moment s D]
+  refine add_le_add_right ((avg_mono ?_).trans h0) _
+  intro h
+  have e : proj s D h = ∑ i, c i (s h) * shifted s d a (x i) (f i) h := by
+    unfold proj mean D
+    rw [sum_comm, Finset.sum_div]
+    refine sum_congr rfl fun i _ => ?_
+    simp only [shifted,proj,mean,← mul_div_assoc, mul_sum]
+    refine congrArg (· / _) (sum_congr rfl fun j hj => ?_)
+    rw [(mem_filter.mp hj).2]
+  rw [e,← sq_abs]
+  apply pow_le_pow_left₀ (abs_nonneg _)
+  refine (abs_sum_le_sum_abs _ _).trans (sum_le_sum fun i _ => ?_)
+  rw [abs_mul]
+  exact mul_le_of_le_one_left (abs_nonneg _) (hc i _)
 
 end AffineShiftedStrip

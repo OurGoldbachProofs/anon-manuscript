@@ -1,3 +1,4 @@
+import AffineShiftedStrip.LayerScale
 import AffineShiftedStrip.VaughanAndExponents
 
 namespace AffineShiftedStrip
@@ -44,6 +45,17 @@ theorem conductorLog (q d j n : ℝ) (hq : 1 < q) (hd : 1 < d)
       _ = q^(Real.logb q d * (a/Real.logb q d)) := by rw [mul_div_cancel₀ _ hp.ne']
       _ = _ := by rw [Real.rpow_mul hq'.le,e]
   exact conductorLayer q d j n _ (j/Real.logb q d) hq hd.le hn (div_nonneg hj hp.le) (he _) (he _)
+
+/-- Actual primitive layers. The second branch is unconditional. Only the
+pointwise estimate enters here as a hypothesis. -/
+theorem conductorPrimitive {K : Type*} [Field K] [Fintype K] (k n j : ℕ)
+    (hd : 1 < k+j) (hn : n ≤ 3*(k+j))
+    (weil : ∀ g : Singular.Monics K k, ∀ χ : MulChar (AdjoinRoot g.val) ℂ,
+      Sieve.Primitive χ → ‖PrimeLayers.S n χ‖ ^ 2 ≤ ((k:ℝ)+j)^2 * (Fintype.card K:ℝ)^n) :
+    Sieve.scaled K k n j ≤ 6*((k:ℝ)+j)^(2*beta (((n:ℝ)-2*(k+j))/Real.logb (Fintype.card K) (k+j))) :=
+  (Sieve.two_branches k n j weil).trans
+    (conductorLog _ _ _ _ (by exact_mod_cast (Fintype.one_lt_card (α := K)))
+      (by exact_mod_cast hd) (by exact_mod_cast hn) (by positivity))
 
 end
 end AffineShiftedStrip
