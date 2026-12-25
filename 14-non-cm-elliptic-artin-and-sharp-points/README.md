@@ -88,6 +88,7 @@ python3 -B scripts/verify.py > scripts/verify.log
 | 英文 AMS 预印本成稿与零警告编译 / Preprint drafting & clean compilation | OurGoldbachProofs · [TeX](paper/main.tex) · [PDF](paper/main.pdf) | 2026-12-13 / 2026-12-16 UTC+8 · 25 页，0 错误 / 0 溢出框 |
 | 中文独立纸笔推理手稿与双语总览 / Chinese notebook & bilingual README | OurGoldbachProofs · [中文手稿](MANUSCRIPT.md) · [README](README.md) | 2026-12-13 / 2026-12-16 UTC+8 · 全量 GFM 数学渲染门通过 |
 | 4 项纯 Mathlib Lean `v4.36.0` 核心引理回流与自包含胶水包初始化 / 4 standalone pure-Mathlib Lean `v4.36.0` core lemmas integrated | Community + OurGoldbachProofs · [`lakefile.toml`](lakefile.toml) · [`HarvestedBundle.lean`](lean/EllipticArtin/Community/HarvestedBundle.lean) · [`VerifyAll.lean`](lean/VerifyAll.lean) | 2026-12-17 UTC+8 · 4/4 原样回流（3,537 行，PRs `#11850`, `#11854`, `#11855`, `#11860`），SHA-256、静态 TCB 与零冲突核验通过（待本地 `lake build` 重跑） |
+| 追加 Lean 4.36.0 `ArtinCore` 库（$`\mathrm{GSp}_{2g}`$ 双 Klingen 恒等式与秩 6 扭点增益 $`t^{-1/5}`$） / Added `ArtinCore` (`ArtinCore` + `Window`) | OurGoldbachProofs · [`ArtinCore.lean`](lean/ArtinCore.lean) · [`scripts/artincore_verify.log`](scripts/artincore_verify.log) | 2026-12-26 UTC+8 · 3 文件 / 272 行 / 17 条定理，`warningAsError = true`，2/2 `leanchecker -v` PASS，17/17 标准公理 |
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
