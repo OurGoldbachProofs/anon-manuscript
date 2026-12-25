@@ -1,0 +1,2 @@
+import HigherDimSmallPoints.Cartesian
+import HigherDimSmallPoints.SmallPoints

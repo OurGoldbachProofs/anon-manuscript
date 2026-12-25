@@ -140,6 +140,7 @@ shasum -a 256 scripts/verify.log
 | Lean 4.36.0 8 模块核心库与 6 项社区任务 / Lean 4.36.0 core & 6 community tasks | OurGoldbachProofs · [`lean/`](lean/) · [`community_tasks/`](community_tasks/) · [`scripts/lean_verify.log`](scripts/lean_verify.log) | 2026-12-13 UTC+8 · 1,600 行 / 61 定理 / 38/38 公理审计通过 / 6/6 社区任务编译通过 |
 | 中文纸笔手稿与双语 README / Chinese notebook & bilingual README | OurGoldbachProofs · [`MANUSCRIPT.md`](MANUSCRIPT.md) · [`README.md`](README.md) | 2026-12-13 UTC+8 · GFM 数学渲染全量通过 |
 | 6/6 社区已证任务回流与胶水装配 / 6/6 community proofs harvested & glue integration | Community + OurGoldbachProofs · [`HarvestedBundle.lean`](lean/MortonSilverman1D/Community/HarvestedBundle.lean) · [`MANIFEST.md`](community_tasks/MANIFEST.md) | 2026-12-16 UTC+8 · 6/6 原样回流，静态 TCB 零违禁、签名 6/6 精确匹配（待联合 `lake build` 重跑） |
+| 高维 $`\mathbb{P}^N`$ 小点核心模块 `HigherDimSmallPoints` / Higher-dim $`\mathbb{P}^N`$ small-points core | OurGoldbachProofs · [`HigherDimSmallPoints.lean`](lean/HigherDimSmallPoints.lean) · [`scripts/higherdim_verify.log`](scripts/higherdim_verify.log) | 2026-12-26 UTC+8 · 新增 3 文件 / 234 行 / 11 条定理（`replaceSlots`, `productDefect`, `heightDefect`, `lineObstruction`, `universalWindow`, `heightIterate`, `invariantGap`, `denseEscape`, `commonRepeat`, `factorHeight`, `noPoles`），`warningAsError = true`，11/11 标准公理 |
 
 ## 论文、引用与许可证 / Paper, citation, and license
 
