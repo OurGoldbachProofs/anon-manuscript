@@ -1,0 +1,662 @@
+pid 151889's current affinity list: 16-35
+pid 151889's new affinity list: 16-35
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Closed.lean: OK
+Universal/Assembly.lean: OK
+Universal/BorderedRank.lean: OK
+Universal/Budget.lean: OK
+Universal/ChartJacobian.lean: OK
+Universal/CramerChart.lean: OK
+Universal/Diagonal.lean: OK
+Universal/FourierBlock.lean: OK
+Universal/FourierProof.lean: OK
+Universal/FourierTrace.lean: OK
+Universal/FrequencyChart.lean: OK
+Universal/Graph.lean: OK
+Universal/GraphAlgebra.lean: OK
+Universal/GraphCopy.lean: OK
+Universal/GraphLift.lean: OK
+Universal/GraphReduce.lean: OK
+Universal/GraphSchur.lean: OK
+Universal/HenselLift.lean: OK
+Universal/MonomialBound.lean: OK
+Universal/PointCount.lean: OK
+Universal/PointCountProof.lean: OK
+Universal/RowChoice.lean: OK
+Universal/SmoothFiberBound.lean: OK
+Transfer/AllGraphs.lean: OK
+Transfer/Count.lean: OK
+Transfer/Generic.lean: OK
+Transfer/Isotropic.lean: OK
+Transfer/Net.lean: OK
+Transfer/Peel.lean: OK
+Transfer/Phase.lean: OK
+Transfer/Pivot.lean: OK
+Transfer/Principal.lean: OK
+Transfer/Schur.lean: OK
+Transfer/Shifts.lean: OK
+Transfer/Sieve.lean: OK
+Transfer/Support.lean: OK
+NumberFieldTwoTorsion/ClassGroup.lean: OK
+NumberFieldTwoTorsion/Dyadic.lean: OK
+NumberFieldTwoTorsion/Minors.lean: OK
+NumberFieldTwoTorsion/Reciprocity.lean: OK
+NumberFieldTwoTorsionV2/Menus.lean: OK
+NumberFieldTwoTorsionV2/Narrow.lean: OK
+NumberFieldTwoTorsionV2/Projection.lean: OK
+NumberFieldTwoTorsionV2/Simultaneous.lean: OK
+NumberFieldTwoTorsionV2/Single.lean: OK
+NumberFieldTwoTorsionV2/Vertical.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+    22 Closed.lean
+    61 Universal/Assembly.lean
+   145 Universal/BorderedRank.lean
+    62 Universal/Budget.lean
+   115 Universal/ChartJacobian.lean
+    46 Universal/CramerChart.lean
+    55 Universal/Diagonal.lean
+   222 Universal/FourierBlock.lean
+   260 Universal/FourierProof.lean
+   291 Universal/FourierTrace.lean
+   132 Universal/FrequencyChart.lean
+   179 Universal/Graph.lean
+   154 Universal/GraphAlgebra.lean
+   199 Universal/GraphCopy.lean
+   137 Universal/GraphLift.lean
+   264 Universal/GraphReduce.lean
+    56 Universal/GraphSchur.lean
+   146 Universal/HenselLift.lean
+   108 Universal/MonomialBound.lean
+   133 Universal/PointCount.lean
+    88 Universal/PointCountProof.lean
+   143 Universal/RowChoice.lean
+    65 Universal/SmoothFiberBound.lean
+   136 Transfer/AllGraphs.lean
+   135 Transfer/Count.lean
+    81 Transfer/Generic.lean
+   149 Transfer/Isotropic.lean
+   117 Transfer/Net.lean
+   103 Transfer/Peel.lean
+   116 Transfer/Phase.lean
+   130 Transfer/Pivot.lean
+    92 Transfer/Principal.lean
+   112 Transfer/Schur.lean
+    96 Transfer/Shifts.lean
+    96 Transfer/Sieve.lean
+   125 Transfer/Support.lean
+   101 NumberFieldTwoTorsion/ClassGroup.lean
+   134 NumberFieldTwoTorsion/Dyadic.lean
+    78 NumberFieldTwoTorsion/Minors.lean
+   127 NumberFieldTwoTorsion/Reciprocity.lean
+   147 NumberFieldTwoTorsionV2/Menus.lean
+    99 NumberFieldTwoTorsionV2/Narrow.lean
+    70 NumberFieldTwoTorsionV2/Projection.lean
+   130 NumberFieldTwoTorsionV2/Simultaneous.lean
+    72 NumberFieldTwoTorsionV2/Single.lean
+   112 NumberFieldTwoTorsionV2/Vertical.lean
+  5641 total
+Forbidden tokens 0
+✔ [18250/18342] Built Universal.PointCount (4.4s)
+ℹ [18252/18342] Built Universal.Diagonal (4.7s)
+info: Universal/Diagonal.lean:50:0: 'Universal.Frequency.phaseDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Diagonal.lean:51:0: 'Universal.Frequency.diagonalCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Diagonal.lean:52:0: 'Universal.Frequency.inclusionExponent' depends on axioms: [propext, Quot.sound]
+info: Universal/Diagonal.lean:53:0: 'Universal.Frequency.phaseSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18254/18342] Built Universal.MonomialBound (6.7s)
+ℹ [18256/18342] Built Universal.HenselLift (7.2s)
+info: Universal/HenselLift.lean:145:0: 'Universal.Frequency.henselLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18258/18342] Built Universal.RowChoice (4.9s)
+info: Universal/RowChoice.lean:137:0: 'Universal.Frequency.Pencil.selectRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/RowChoice.lean:138:0: 'Universal.Frequency.Pencil.Selected.extend_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/RowChoice.lean:139:0: 'Universal.Frequency.Pencil.D_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/RowChoice.lean:140:0: 'Universal.Frequency.Pencil.selected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18260/18342] Built Universal.ChartJacobian (5.5s)
+ℹ [18262/18342] Built Universal.Budget (6.2s)
+info: Universal/Budget.lean:60:0: 'Universal.Frequency.budgetBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Budget.lean:61:0: 'Universal.Frequency.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18264/18342] Built Universal.BorderedRank (6.1s)
+ℹ [18266/18342] Built Universal.SmoothFiberBound (5.1s)
+info: Universal/SmoothFiberBound.lean:64:0: 'Universal.Frequency.smoothFiberBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18268/18342] Built Universal.GraphAlgebra (8.7s)
+info: Universal/GraphAlgebra.lean:138:0: 'Universal.Graph.graphIsotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:139:0: 'Universal.Graph.graphQuadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:140:0: 'Universal.Graph.graphDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:141:0: 'Universal.Graph.graphDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:142:0: 'Universal.Graph.graphProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:143:0: 'Universal.Graph.schurReciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:144:0: 'Universal.Graph.graphInterpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:145:0: 'Universal.Graph.pair_smul_left' depends on axioms: [propext]
+info: Universal/GraphAlgebra.lean:146:0: 'Universal.Graph.pair_smul_right' depends on axioms: [propext]
+info: Universal/GraphAlgebra.lean:147:0: 'Universal.Graph.graphQuadricRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:148:0: 'Universal.Graph.mix_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:149:0: 'Universal.Graph.mix_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:150:0: 'Universal.Graph.samePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:151:0: 'Universal.Graph.endpointPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphAlgebra.lean:152:0: 'Universal.Graph.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18270/18342] Built Universal.CramerChart (4.7s)
+✔ [18272/18342] Built Transfer.Principal (4.0s)
+✔ [18274/18342] Built Universal.FourierTrace (12s)
+ℹ [18276/18342] Built Universal.GraphSchur (5.0s)
+info: Universal/GraphSchur.lean:53:0: 'Universal.Graph.bordered_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphSchur.lean:54:0: 'Universal.Graph.schurZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18278/18342] Built Universal.Graph (5.5s)
+info: Universal/Graph.lean:167:0: 'Universal.Graph.Data.totalPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:168:0: 'Universal.Graph.Data.localPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:169:0: 'Universal.Graph.Data.selectEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:170:0: 'Universal.Graph.binaryDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:172:0: 'Universal.Graph.row_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:173:0: 'Universal.Graph.pair_row_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:174:0: 'Universal.Graph.pair_row_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:175:0: 'Universal.Graph.Data.aligned_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:176:0: 'Universal.Graph.Data.satisfies_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Graph.lean:177:0: 'Universal.Graph.Data.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18280/18342] Built Universal.FrequencyChart (7.4s)
+✔ [18282/18342] Built Universal.FourierBlock (7.6s)
+ℹ [18284/18342] Built Universal.GraphLift (7.1s)
+info: Universal/GraphLift.lean:125:0: 'Universal.Graph.Data.restrictGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:126:0: 'Universal.Graph.binaryBaseDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:129:0: 'Universal.Graph.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:130:0: 'Universal.Graph.prolong_vecMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:131:0: 'Universal.Graph.prolong_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:132:0: 'Universal.Graph.extend_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:133:0: 'Universal.Graph.extend_symp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:134:0: 'Universal.Graph.vecMap_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphLift.lean:135:0: 'Universal.Graph.vecMap_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18286/18342] Built Universal.PointCountProof (4.9s)
+info: Universal/PointCountProof.lean:85:0: 'Universal.Frequency.Pencil.stratum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/PointCountProof.lean:86:0: 'Universal.Frequency.uniformPointCount_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18288/18342] Built Universal.GraphCopy (5.3s)
+info: Universal/GraphCopy.lean:187:0: 'Universal.Graph.Data.copyInjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:188:0: 'Universal.Graph.Data.copyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:190:0: 'Universal.Graph.Data.row_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:191:0: 'Universal.Graph.Data.satisfies_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:192:0: 'Universal.Graph.Data.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:193:0: 'Universal.Graph.Data.zeroType' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:194:0: 'Universal.Graph.Data.oneType' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:195:0: 'Universal.Graph.Data.support_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:196:0: 'Universal.Graph.Data.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphCopy.lean:197:0: 'Universal.Graph.Data.recover_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18290/18342] Built Transfer.Schur (5.5s)
+ℹ [18292/18342] Built Universal.FourierProof (9.7s)
+info: Universal/FourierProof.lean:259:0: 'Universal.Frequency.uniformFourier_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18294/18342] Built Universal.GraphReduce (6.3s)
+info: Universal/GraphReduce.lean:244:0: 'Universal.Graph.Data.normalized_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:245:0: 'Universal.Graph.Data.pivot_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:246:0: 'Universal.Graph.Data.reduced_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:247:0: 'Universal.Graph.Data.lift_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:248:0: 'Universal.Graph.Data.find_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:249:0: 'Universal.Graph.Data.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:252:0: 'Universal.Graph.Data.row_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:253:0: 'Universal.Graph.Data.row_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:254:0: 'Universal.Graph.Data.row_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:255:0: 'Universal.Graph.Data.row_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:256:0: 'Universal.Graph.Data.graphShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:257:0: 'Universal.Graph.Data.split_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:258:0: 'Universal.Graph.Data.split_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:259:0: 'Universal.Graph.Data.split_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/GraphReduce.lean:260:0: 'Universal.Graph.Data.zero_symmetric' depends on axioms: [propext, Quot.sound]
+info: Universal/GraphReduce.lean:261:0: 'Universal.Graph.Data.pivot_symm' depends on axioms: [propext, Quot.sound]
+info: Universal/GraphReduce.lean:262:0: 'Universal.Graph.Data.split_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18296/18342] Built Transfer.Phase (4.9s)
+ℹ [18298/18342] Built Universal.Assembly (3.8s)
+info: Universal/Assembly.lean:58:0: 'Universal.Frequency.universalBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Assembly.lean:59:0: 'Universal.Frequency.largeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Universal/Assembly.lean:60:0: 'Universal.Frequency.reducedBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18300/18342] Built Transfer.Shifts (4.3s)
+ℹ [18302/18342] Built Closed (3.9s)
+info: Closed.lean:15:0: uniformPointCount_proved : UniformPointCount
+info: Closed.lean:16:0: uniformFourier_proved : UniformFourier
+info: Closed.lean:17:0: universalBinary_closed : ∀ (k : ℕ) (D : Graph.Data (ZMod 2) k), ∃ z, D.Good z
+info: Closed.lean:18:0: 'Universal.Frequency.uniformPointCount_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Closed.lean:19:0: 'Universal.Frequency.uniformFourier_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Closed.lean:20:0: 'Universal.Frequency.universalBinary_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18304/18342] Built Transfer.Peel (4.6s)
+✔ [18306/18342] Built Transfer.Isotropic (5.4s)
+✔ [18308/18342] Built Transfer.Count (5.9s)
+✔ [18310/18342] Built Transfer.Sieve (4.1s)
+✔ [18312/18342] Built Transfer.Net (5.0s)
+✔ [18314/18342] Built Transfer.Support (3.0s)
+✔ [18316/18342] Built Transfer.Pivot (4.7s)
+✔ [18318/18342] Built Transfer.Generic (3.9s)
+✔ [18320/18342] Built Transfer.AllGraphs (5.6s)
+✔ [18322/18342] Built NumberFieldTwoTorsion.Reciprocity (4.9s)
+✔ [18324/18342] Built NumberFieldTwoTorsion.Minors (4.3s)
+✔ [18326/18342] Built NumberFieldTwoTorsion.ClassGroup (4.0s)
+✔ [18328/18342] Built NumberFieldTwoTorsion.Dyadic (5.3s)
+✔ [18330/18342] Built NumberFieldTwoTorsionV2.Simultaneous (3.8s)
+✔ [18332/18342] Built NumberFieldTwoTorsionV2.Projection (4.3s)
+✔ [18334/18342] Built NumberFieldTwoTorsionV2.Single (4.1s)
+✔ [18336/18342] Built NumberFieldTwoTorsionV2.Narrow (4.3s)
+✔ [18338/18342] Built NumberFieldTwoTorsionV2.Menus (4.9s)
+✔ [18340/18342] Built NumberFieldTwoTorsionV2.Vertical (3.9s)
+Build completed successfully (18342 jobs).
+'Universal.Frequency.universalBinary_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.largeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.reducedBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.universalBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.span_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.principalKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.principal_of_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.extendLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.selectPrincipal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.budgetBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Chart.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Chart.detDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Chart.equationsDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Chart.evalEquations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Chart.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Chart.cramerRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.phaseSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.phaseDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.diagonalCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.inclusionExponent' depends on axioms: [propext, Quot.sound]
+'Universal.Frequency.Model.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.sqterm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.phase_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.ceq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.cpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Model.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.sqadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Blocks.front_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Blocks.back_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.output_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.value_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.value_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Layout.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Layout.total_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Layout.bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Layout.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Layout.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.uniformFourier_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.χ_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.χ_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.χ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.χ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.cancel_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.ker_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.bil_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.bil_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.splitSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.splitDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.base_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.border_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.gated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.orth1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.mask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.block_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.column_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.column_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.eval_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.system_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.row_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.pair_row_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.pair_row_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.aligned_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.satisfies_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.totalPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.localPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.selectEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.binaryDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.pair_smul_left' depends on axioms: [propext]
+'Universal.Graph.pair_smul_right' depends on axioms: [propext]
+'Universal.Graph.graphIsotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.graphQuadricRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.graphQuadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.graphDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.graphDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.graphProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.schurReciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.mix_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.mix_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.graphInterpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.samePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.endpointPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.row_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.satisfies_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.zeroType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.oneType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.support_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.recover_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.copyInjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.copyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.prolong_vecMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.prolong_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.extend_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.extend_symp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.vecMap_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.vecMap_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.restrictGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.binaryBaseDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.row_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.row_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.row_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.row_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.graphShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.split_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.split_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.split_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.normalized_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.zero_symmetric' depends on axioms: [propext, Quot.sound]
+'Universal.Graph.Data.pivot_symm' depends on axioms: [propext, Quot.sound]
+'Universal.Graph.Data.split_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.pivot_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.reduced_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.lift_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.find_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.Data.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.bordered_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Graph.schurZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.constant_aeval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.series_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.series_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.residual_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.hensel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.henselLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.reduceValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.perturbedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.countByFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.chart_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.stratum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.uniformPointCount_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.selectRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.Selected.extend_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.D_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.Pencil.selected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.smoothFamilyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.Frequency.smoothFiberBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.spanOrthog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.spanIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.restrictGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.selectLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.universalBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.selectAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.aligned_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.satisfies_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.localPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.System.selectEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.Restricted.binaryDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.sqadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.extendBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.uAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.lowZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.hd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.changePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.finalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.express' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.liftReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.rowBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.minor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.map_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.substDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.detTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.schurDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.identitySchur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.schurSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.shiftSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.sumStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.peeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Model.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.subDAG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.solScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.solRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directed.Net.supportBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.vanish_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.residual_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.two_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.class_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.Dyadic.independent' depends on axioms: [propext]
+'NumberFieldTwoTorsion.Dyadic.even_gaussian' depends on axioms: [propext]
+'NumberFieldTwoTorsion.Dyadic.even_eisenstein' depends on axioms: [propext]
+'NumberFieldTwoTorsion.Dyadic.sharp_inert' depends on axioms: [propext]
+'NumberFieldTwoTorsion.Dyadic.diagonal_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.diagonal_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.Minors.four_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.Minors.separate_of_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.Minors.replace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.loc_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.loc_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.loc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.reciprocity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsion.selectWithUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Menus.count_r7' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.count_r14' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.count_r21' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.count_i2' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.count_i1' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.count_i3' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.inert_six' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.split_33' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.split_161' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.split_7' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.local_pair' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Menus.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Menus.volume_pair' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.empty_r2' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.empty_r5' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.empty_r3' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.empty_i3' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.empty_i1' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Menus.empty_r14' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.signature_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.signature_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.real_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.negative_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.diagonal_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.real_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Projection.inverse_difference' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV2.Projection.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Projection.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Projection.no_fixed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Projection.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Test.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.replace_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.half_with_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Single.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Single.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Single.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Single.complement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Single.at_least_half' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV2.Vertical.vertical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Vertical.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Vertical.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Vertical.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV2.Vertical.quartic_signs' depends on axioms: [propext]
+'NumberFieldTwoTorsionV2.Vertical.quartic_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom audit PASS 281
+leanchecker -v Closed
+replaying Closed
+leanchecker -v Universal.Assembly
+replaying Universal.Assembly
+leanchecker -v Universal.BorderedRank
+replaying Universal.BorderedRank
+leanchecker -v Universal.Budget
+replaying Universal.Budget
+leanchecker -v Universal.ChartJacobian
+replaying Universal.ChartJacobian
+leanchecker -v Universal.CramerChart
+replaying Universal.CramerChart
+leanchecker -v Universal.Diagonal
+replaying Universal.Diagonal
+leanchecker -v Universal.FourierBlock
+replaying Universal.FourierBlock
+leanchecker -v Universal.FourierProof
+replaying Universal.FourierProof
+leanchecker -v Universal.FourierTrace
+replaying Universal.FourierTrace
+leanchecker -v Universal.FrequencyChart
+replaying Universal.FrequencyChart
+leanchecker -v Universal.Graph
+replaying Universal.Graph
+leanchecker -v Universal.GraphAlgebra
+replaying Universal.GraphAlgebra
+leanchecker -v Universal.GraphCopy
+replaying Universal.GraphCopy
+leanchecker -v Universal.GraphLift
+replaying Universal.GraphLift
+leanchecker -v Universal.GraphReduce
+replaying Universal.GraphReduce
+leanchecker -v Universal.GraphSchur
+replaying Universal.GraphSchur
+leanchecker -v Universal.HenselLift
+replaying Universal.HenselLift
+leanchecker -v Universal.MonomialBound
+replaying Universal.MonomialBound
+leanchecker -v Universal.PointCount
+replaying Universal.PointCount
+leanchecker -v Universal.PointCountProof
+replaying Universal.PointCountProof
+leanchecker -v Universal.RowChoice
+replaying Universal.RowChoice
+leanchecker -v Universal.SmoothFiberBound
+replaying Universal.SmoothFiberBound
+leanchecker -v Transfer.AllGraphs
+replaying Transfer.AllGraphs
+leanchecker -v Transfer.Count
+replaying Transfer.Count
+leanchecker -v Transfer.Generic
+replaying Transfer.Generic
+leanchecker -v Transfer.Isotropic
+replaying Transfer.Isotropic
+leanchecker -v Transfer.Net
+replaying Transfer.Net
+leanchecker -v Transfer.Peel
+replaying Transfer.Peel
+leanchecker -v Transfer.Phase
+replaying Transfer.Phase
+leanchecker -v Transfer.Pivot
+replaying Transfer.Pivot
+leanchecker -v Transfer.Principal
+replaying Transfer.Principal
+leanchecker -v Transfer.Schur
+replaying Transfer.Schur
+leanchecker -v Transfer.Shifts
+replaying Transfer.Shifts
+leanchecker -v Transfer.Sieve
+replaying Transfer.Sieve
+leanchecker -v Transfer.Support
+replaying Transfer.Support
+leanchecker -v NumberFieldTwoTorsion.ClassGroup
+replaying NumberFieldTwoTorsion.ClassGroup
+leanchecker -v NumberFieldTwoTorsion.Dyadic
+replaying NumberFieldTwoTorsion.Dyadic
+leanchecker -v NumberFieldTwoTorsion.Minors
+replaying NumberFieldTwoTorsion.Minors
+leanchecker -v NumberFieldTwoTorsion.Reciprocity
+replaying NumberFieldTwoTorsion.Reciprocity
+leanchecker -v NumberFieldTwoTorsionV2.Menus
+replaying NumberFieldTwoTorsionV2.Menus
+leanchecker -v NumberFieldTwoTorsionV2.Narrow
+replaying NumberFieldTwoTorsionV2.Narrow
+leanchecker -v NumberFieldTwoTorsionV2.Projection
+replaying NumberFieldTwoTorsionV2.Projection
+leanchecker -v NumberFieldTwoTorsionV2.Simultaneous
+replaying NumberFieldTwoTorsionV2.Simultaneous
+leanchecker -v NumberFieldTwoTorsionV2.Single
+replaying NumberFieldTwoTorsionV2.Single
+leanchecker -v NumberFieldTwoTorsionV2.Vertical
+replaying NumberFieldTwoTorsionV2.Vertical
+Serial kernel replays PASS 46
+Closed.lean: OK
+Universal/Assembly.lean: OK
+Universal/BorderedRank.lean: OK
+Universal/Budget.lean: OK
+Universal/ChartJacobian.lean: OK
+Universal/CramerChart.lean: OK
+Universal/Diagonal.lean: OK
+Universal/FourierBlock.lean: OK
+Universal/FourierProof.lean: OK
+Universal/FourierTrace.lean: OK
+Universal/FrequencyChart.lean: OK
+Universal/Graph.lean: OK
+Universal/GraphAlgebra.lean: OK
+Universal/GraphCopy.lean: OK
+Universal/GraphLift.lean: OK
+Universal/GraphReduce.lean: OK
+Universal/GraphSchur.lean: OK
+Universal/HenselLift.lean: OK
+Universal/MonomialBound.lean: OK
+Universal/PointCount.lean: OK
+Universal/PointCountProof.lean: OK
+Universal/RowChoice.lean: OK
+Universal/SmoothFiberBound.lean: OK
+Transfer/AllGraphs.lean: OK
+Transfer/Count.lean: OK
+Transfer/Generic.lean: OK
+Transfer/Isotropic.lean: OK
+Transfer/Net.lean: OK
+Transfer/Peel.lean: OK
+Transfer/Phase.lean: OK
+Transfer/Pivot.lean: OK
+Transfer/Principal.lean: OK
+Transfer/Schur.lean: OK
+Transfer/Shifts.lean: OK
+Transfer/Sieve.lean: OK
+Transfer/Support.lean: OK
+NumberFieldTwoTorsion/ClassGroup.lean: OK
+NumberFieldTwoTorsion/Dyadic.lean: OK
+NumberFieldTwoTorsion/Minors.lean: OK
+NumberFieldTwoTorsion/Reciprocity.lean: OK
+NumberFieldTwoTorsionV2/Menus.lean: OK
+NumberFieldTwoTorsionV2/Narrow.lean: OK
+NumberFieldTwoTorsionV2/Projection.lean: OK
+NumberFieldTwoTorsionV2/Simultaneous.lean: OK
+NumberFieldTwoTorsionV2/Single.lean: OK
+NumberFieldTwoTorsionV2/Vertical.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
