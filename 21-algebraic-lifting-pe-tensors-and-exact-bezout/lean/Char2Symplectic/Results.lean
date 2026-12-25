@@ -1,0 +1,16 @@
+import Char2Symplectic.Robust
+import Char2Symplectic.Transfer.AllGraphs
+import Char2Symplectic.Transfer.Binary
+import Char2Symplectic.Transfer.Rigidity
+import Char2Symplectic.Transfer.Selection
+import Char2Symplectic.Universal.Exact
+import Char2Symplectic.DirectedSelection
+import Char2Symplectic.Boundary
+import Char2Symplectic.Impossibility
+import Char2Symplectic.Stabilizer
+import Char2Symplectic.BorderedRigidity
+import Char2Symplectic.CharPRigidity
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
