@@ -1,21 +1,32 @@
-# Li–Liu operator community tasks
+# Community Tasks Manifest
 
-Each [www.goldbach.tech](https://www.goldbach.tech) task has a **480-point base**.
-Section numbers follow [Corollaries on the Li–Liu Operator](../paper/main.pdf).
-All six tasks are open. Each target is conditional on the hypotheses printed in its file.
+Each open [www.goldbach.tech](https://www.goldbach.tech) task uses a **480-point base** and a standalone `import Mathlib`-only Lean 4.36.0 template (Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`).
 
-| Task | Theorem to supply | Base | Paper | Reduction |
+## Open Tasks (1 Remaining)
+
+| Task | Target theorem | Base | Library interface | Summary |
 |---|---|---:|---|---|
-| [01](Task01_ShiftedStripAnalyticInput.lean) | `proved_ShiftedStripAnalyticInput` | 480 | §2, Theorem 2.1 | Restore boundary weights to the GRH and sieve estimates. Combine Riesz normalization, Mellin testing and the Schur estimate. |
-| [02](Task02_TwoConductorAnalyticInput.lean) | `proved_TwoConductorAnalyticInput` | 480 | §3, Theorem 3.1 | Apply odd orthogonality, identify restriction by adjunction and convert the Plancherel bound. |
-| [03](Task03_BetaKernelAnalyticInput.lean) | `proved_BetaKernelAnalyticInput` | 480 | §4, Theorem 4.1 | Sum pole and regular singular-value majorants on both strips, transfer left-block area and use dense detection. |
-| [04](Task04_CentralCompressionAnalyticInput.lean) | `proved_CentralCompressionAnalyticInput` | 480 | §5, Theorem 5.1 | Bound both Riesz maps and sum rank-two rectangle costs at each depth under the central mass estimate. |
-| [05](Task05_ShortDivisorAnalyticInput.lean) | `proved_ShortDivisorAnalyticInput` | 480 | §6, Theorem 6.1 | Difference GRH progression endpoints and pass the two RH Möbius moments to convergent series. |
-| [06](Task06_ZeroSumTruncationInput.lean) | `proved_ZeroSumTruncationInput` | 480 | §7, Theorem 7.1 | Combine three discarded ranges with the explicit formula and compare the maximizing Rayleigh vectors. |
+| [01](Task01_CentralZeroDensityGridTask.lean) | `CentralZeroDensity.Inputs.proved_GridTask` | 480 | [CentralZeroDensity/Inputs.lean](../lean/CentralZeroDensity/Inputs.lean) | Deduce the mean-square sharp-interval prime-progression grid bound with derivative (`Grid X (C * log(3X)^8)`) from `PrimitiveGRH`. |
 
-## Integration
+## Discharged and Integrated Interfaces (9 Completed)
 
-1. Use Lean 4.36.0 and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Start from one standalone file. Keep its sole import, data definitions, predicate, variables and target fixed. Replace the proof placeholder.
-2. Run `lake env lean community_tasks/Task01_ShiftedStripAnalyticInput.lean` with the chosen filename. A completed contribution should compile without warnings. Audit the target with `#print axioms`. Only `propext`, `Classical.choice` and `Quot.sound` are allowed.
-3. In the library, import [CommunityInterfaces](../lean/LiLiuOperatorCorollaries/CommunityInterfaces.lean), omit the duplicate definitions and retain the section with its explicit hypotheses. Apply the result to the same model in [MainAssembly](../lean/LiLiuOperatorCorollaries/MainAssembly.lean). The library never imports these templates.
-4. A proof of a task supplies a reduction. To instantiate the paper, also justify the section hypotheses for the actual operators, tests and prime sums. In 03 identify the sequences with the corresponding singular values. In 05 use a fixed exponent strictly between zero and one half and supply the interval partial summation, Euler convolution, correction and trace estimates of `PeelTransfer` and `PeelTraceConclusion`. In 06 choose either zero statistic, count the ordered prime pairs with the same atoms throughout and justify the truncation estimates for the stated derivative order. Positivity of the truncated statistic remains a separate question.
+The following nine interfaces have been completely proved in Lean 4.36.0 (`0 sorry`, `#print axioms ⊆ [propext, Classical.choice, Quot.sound]`, kernel-replayed via `leanchecker`) and integrated directly into `lean/`:
+
+| # | Discharged declaration | Library module | Scope |
+|---:|---|---|---|
+| 1 | `proved_ShiftedStripAnalyticInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part I shifted-strip boundary-weight and Schur reduction |
+| 2 | `proved_TwoConductorAnalyticInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part I odd-character orthogonality, adjoint restriction, and Plancherel weight transfer |
+| 3 | `proved_BetaKernelAnalyticInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part I singular-value majorant summation, left-block area transfer, and dense detection |
+| 4 | `proved_CentralCompressionAnalyticInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part I Riesz norm comparison and dyadic rank-two rectangle summation |
+| 5 | `proved_ShortDivisorAnalyticInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part I GRH progression endpoint differencing and convergent Möbius tail limit |
+| 6 | `proved_ZeroSumTruncationInput` | [AnalyticInputReductions.lean](../lean/LiLiuOperatorCorollaries/AnalyticInputReductions.lean) | Part I three-range truncation combination and extremal Rayleigh Lipschitz comparison |
+| 7 | `CentralZeroDensity.Inputs.sampling_sixteen` & `sampling_exists` | [Sampling.lean](../lean/CentralZeroDensity/Sampling.lean) | Dual Fourier large sieve (`Sampling 16`) on arbitrary translated frequency blocks |
+| 8 | `UniversalTwoTorsion.Frequency.uniformFourier_proved` | [FourierProof.lean](../lean/UniversalTwoTorsion/FourierProof.lean) | Characteristic-2 block orthogonality expansion (`UniformFourier`) for arbitrary `k` |
+| 9 | `UniversalTwoTorsion.Frequency.uniformPointCount_proved` | [PointCountProof.lean](../lean/UniversalTwoTorsion/PointCountProof.lean) | Uniform finite-field frequency count (`UniformPointCount`, $C(s) = 2^s(2s+4)^s$), closing `universalBinary_unconditional` and `universalBinary_closed` with zero unproved inputs |
+
+## Integration Protocol for Open Tasks
+
+1. Use Lean 4.36.0 and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Start from the standalone template, keep its sole `import Mathlib`, definitions, and target signature verbatim, and replace `sorry`.
+2. Verify zero errors and zero warnings with `lake env lean community_tasks/Task01_CentralZeroDensityGridTask.lean` and confirm `#print axioms CentralZeroDensity.Inputs.proved_GridTask` uses only a subset of `[propext, Classical.choice, Quot.sound]`.
+3. When integrating into `lean/CentralZeroDensity/`, import `CentralZeroDensity.Inputs` and omit duplicate definitions. The library never imports files from `community_tasks/`.
+4. Remaining paper-level analytic instantiations beyond the standalone Lean interfaces above (instantiating the concrete Li–Liu operators in Part I and supplying the circle-method `ShortArc`, `Fourth`, and `Transfer` estimates for `CentralZeroDensity` from the paper's analytic proofs) are documented in the manuscript.

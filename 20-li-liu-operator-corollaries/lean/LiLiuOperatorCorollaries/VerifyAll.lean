@@ -115,3 +115,11 @@ set_option Elab.async false
 #print axioms gap_otherwise
 #print axioms gap_examples
 #print axioms descent_count
+
+-- AnalyticInputReductions
+#print axioms proved_ShiftedStripAnalyticInput
+#print axioms proved_TwoConductorAnalyticInput
+#print axioms proved_BetaKernelAnalyticInput
+#print axioms proved_CentralCompressionAnalyticInput
+#print axioms proved_ShortDivisorAnalyticInput
+#print axioms proved_ZeroSumTruncationInput

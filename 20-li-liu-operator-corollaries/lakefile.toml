@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion"]
 allowNonModules = true
 
 [[require]]
@@ -14,3 +14,16 @@ srcDir = "lean"
 globs = ["LiLiuOperatorCorollaries", "LiLiuOperatorCorollaries.+"]
 allowNonModules = true
 leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "CentralZeroDensity"
+srcDir = "lean"
+globs = ["CentralZeroDensity", "CentralZeroDensity.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true }
+
+[[lean_lib]]
+name = "UniversalTwoTorsion"
+srcDir = "lean"
+globs = ["UniversalTwoTorsion", "UniversalTwoTorsion.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false }
