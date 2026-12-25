@@ -1,0 +1,1342 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,mathtools,amssymb,amsthm,booktabs,tikz}
+\let\mathscr\mathsf
+\usepackage[margin=1.15in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={OurGoldbachProofs},pdftitle={Corollaries on the Li--Liu Operator}}
+\emergencystretch=2em
+\raggedbottom
+\allowdisplaybreaks
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newenvironment{restated}[1]{\par\medskip\noindent\textbf{Theorem~\ref{#1}.}\ \itshape}{\par}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\G}{\mathcal G}
+\newcommand{\D}{\mathscr D}
+\newcommand{\K}{\mathscr K}
+\newcommand{\PP}{\mathscr P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\Del}{K_N^\Delta}
+\newcommand{\TT}{T_N^{\mathrm{2cond}}}
+\newcommand{\eps}{\epsilon}
+\newcommand{\br}[1]{\langle #1\rangle}
+\newcommand{\wt}{\widetilde}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\sg}{\mathfrak S}
+\newcommand{\one}{\mathbf1}
+\newcommand{\op}{\operatorname}
+\title[Corollaries on the Li--Liu operator]{Corollaries on the Li--Liu Operator}
+\author{OurGoldbachProofs}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+We move the Hardy strip in the Li--Liu formula and bound the normalized residual by the singular series times $\log\log N$ using Dirichlet GRH.
+Subtracting a second modulus removes the arithmetic diagonal at every scale.
+We determine the sharp orders of the Beta operators and transfer interval discrepancy to trace norm on the central support.
+A short divisor expansion isolates a signed tail.
+A positive eigenvalue above an explicit truncation threshold suffices for many prime pairs.
+\end{abstract}
+\maketitle
+\tableofcontents
+
+\section{The correlation and its operators}
+For a large even integer $N$ write $L:=\log N$, $\ell:=\log L$ and
+\begin{equation}
+ S:=\sg(N):=2\prod_{p>2}(1-(p-1)^{-2})
+             \prod_{p\mid N,\ p>2}\frac{p-1}{p-2}.
+\end{equation}
+Here and below $p$ denotes a prime. Comparing factors gives $S\asymp N/\varphi(N)$.
+Mertens' product up to $L$ and $\sum_{p\mid N}\log p\le L$ above $L$ give
+$1\ll S\ll\ell$. Let $I:=(1/3,2/3)$ and let $\phi$ be a nonzero nonnegative
+smooth real function supported in $\bar I$, symmetric about $1/2$.
+With $\Lambda(p^j):=\log p$ for $j\ge1$ and $\Lambda=0$ elsewhere, put
+\begin{equation}
+ \nu_N:=N^{-1}\!\!\sum_{n/N\in I,\ (n,N)=1}
+ \Lambda(n)\Lambda(N-n)\delta_{n/N},\;
+ \G(N):=\int\phi^2\,d\nu_N,\; c_\phi:=\int_I\phi^2\,du .
+\end{equation}
+The sign of $c_\phi S-\G(N)$ depends on how the primes meet their reflection.
+Li and Liu recover this difference as a single matrix element
+\cite[Theorem 7.1]{LL}. Their spectral criterion controls all directions
+\cite[Theorems 6.1 and 6.2]{LL}. We ask how much the bound changes when we
+move the strip, then when we retain only the directions used by central tests.
+
+We use Dirichlet GRH for primitive characters, including RH
+\cite{GRH,check}. The standard analytic inputs are the Dirichlet functional
+equation, Hadamard product, zero count in unit intervals, Mertens' theorems
+and the RH bound $\sum_{n\le x}\mu(n)\ll_\eta x^{1/2+\eta}$ for every
+$\eta>0$ \cite{IK,MV}. Here $\mu$ is the M\"obius function.
+The estimates below keep the target $N$ fixed throughout each character average.
+
+\subsection{Normalization}
+Write $S_{a,b}:=\{s:a<\Re s<b\}$ and give its two boundary lines $\Gamma$
+Lebesgue measure $dt$ each. Inner products are linear in the first argument.
+Use the Hardy space $H$ with boundary norm and Fourier coordinates
+\begin{equation}
+ h(s)=(2\pi)^{-1/2}\int_\R\psi(t)e^{st}dt,\qquad
+ \|h\|^2=\int_\R|\psi(t)|^2(e^{2at}+e^{2bt})dt.
+\end{equation}
+Indeed the Cauchy--Riemann equations after Fourier transformation give
+$\partial_x\widehat h_x(t)=t\widehat h_x(t)$ in distributions, and Plancherel
+gives both boundary limits and the converse. Interior evaluations are bounded
+by Cauchy--Schwarz. The original realization has
+$(a,b,W)=(\alpha,\beta,(1+s)^{-1})$, $\alpha:=1/L$, $\beta:=1/8$.
+The shifted one has $1/8\le a<b=1/2$, $\eps:=b-a$ and
+$W(s):=N^a(1+s)^{-m}$ for a fixed integer $m\ge1$.
+
+\begin{definition}
+For $M=N,2N$ let $\E_M^-$ average all odd characters modulo $M$, extended
+by zero on nonunits. For independent variables $s,z$ write $w:=s+z$ and set
+\begin{align*}
+ g_\chi(s)&:=(L'/L)(1/2+s,\chi),&
+ \PP_M(s,z)&:=\E_M^- g_\chi(s)g_{\bar\chi}(z),\\
+ \D_M(w)&:=\sum_{(n,M)=1}\Lambda(n)^2n^{-1-w},&
+ P_M(w)&:=\prod_{p>2,\ p\nmid M}(1+p^{-w}/(p-2)),\\
+ X(s)&:=\frac{\Gamma(3/4-s/2)}{\Gamma(3/4+s/2)},&
+ \K_M(s,z)&:=S(\pi/M)^w X(s)X(z)P_M(w)\zeta(1-w).
+\end{align*}
+The operator of $F$ has kernel $W(s)\overline{W(z)}F(s,\bar z)$ on $\Gamma$,
+so $w=s+\bar z$ there. Denote these operators by
+$\mathcal P_M,\mathcal D_M,\KK_M$ and put
+$T_M^{[N]}:=\mathcal P_M-\mathcal D_M-\KK_M$,
+$T_N:=T_N^{[N]}$, $\TT:=T_N-T_{2N}^{[N]}$, $\Del:=\KK_N-\KK_{2N}$.
+The superscript fixes the space, weight and testing scale. We write $T_{N,W}$
+when the weight needs emphasis.
+\end{definition}
+For a smooth compactly supported test on the positive axis let
+$\Phi_f(u):=\sqrt u f(u)$ and $\wt h(s):=\int_0^\infty h(u)u^sdu/u$.
+The Riesz vector $v_f=v_{f,W}$ and its normalization for $\phi$ are given by
+\begin{equation}
+ \br{h,v_f}:=\frac1{2\pi i}\int_{(x)}N^s\wt\Phi_f(s)h(s)\frac{ds}{W(s)},
+ \qquad a<x<b,\qquad \Q:=\|v_\phi\|^2 .
+\end{equation}
+Let $C$ project orthogonally onto the closed span of $v_f$ for
+$f\in C_c^\infty(I)$. For $m=1$ use the form
+$\br{B_\nu v_g,v_f}:=\int_I f(u)\overline{g(1-u)}\,d\nu(u)$,
+extended by zero on the complement. We justify these constructions below.
+Write $\|\cdot\|_p$ for the $\ell^p$ norm of singular values and
+$\|\cdot\|$ for the operator norm.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\footnotesize]
+\definecolor{sea}{RGB}{0,105,109}
+\definecolor{ink}{RGB}{48,62,119}
+\fill[ink!15] (.25,0) rectangle (1,2);
+\fill[sea!16] (2.25,0) rectangle (4,2);
+\foreach \x/\t in {.25/{1/L},1/{1/8},2.25/{a},4/{1/2}}{
+\draw[thin] (\x,0)--(\x,2);
+\node[below] at (\x,0) {$\t$};}
+\draw[->] (-.05,0)--(4.55,0) node[right] {$\Re s$};
+\draw[->,thick,sea] (.62,1.2) to[bend left=25] (3.1,1.2);
+\node at (2,2.36) {Hardy boundaries};
+\begin{scope}[shift={(5.65,0)}]
+\draw[->] (0,0)--(4.25,0) node[right] {$d$};
+\draw[->] (.8,0)--(.8,2.1);
+\draw[dashed] (2.5,0) node[below] {$D$}--(2.5,1.65);
+\draw[sea,very thick] (0,.65)--(2.5,1.65)--(4,.15);
+\node[left] at (.8,.97) {$\log S$};
+\node[above left,sea] at (2,1.45) {$\eps$};
+\node[right,sea] at (3.15,1.1) {$-a$};
+\node at (2,2.36) {$\log b(d)$};
+\end{scope}
+\begin{scope}[shift={(11,0)}]
+\node at (1.45,2.36) {Central support};
+\draw[->] (0,.35)--(3,.35) node[right] {$u$};
+\draw[sea,very thick] (.15,.35) node[below,black] {$1/3$}--(2.85,.35) node[below,black] {$2/3$};
+\draw[<->,ink,thick] (.55,.45) to[bend left=55] node[above] {$u\leftrightarrow 1-u$} (2.45,.45);
+\node at (1.5,1.8) {$CT_NC$};
+\end{scope}
+\end{tikzpicture}
+\caption{Moving the strip changes both slopes of the logarithmic bound
+$b(d)=\min(Se^{\eps d},L^2e^{-ad})$. Compression keeps the reflected pairs.
+The strip positions are schematic.}
+\end{figure}
+
+\subsection{Main results}
+\begin{restated}{shift}
+On the shifted strip $\G(N)=c_\phi S-\br{T_Nv_\phi,v_\phi}$,
+$\Q\asymp_{\phi,m}1$ and
+$\Q\|T_N\|\ll_{\phi,m} S(L^2/S)^{2\eps}(1+\min(L,\eps^{-1}))$.
+The choice $\eps=1/(4\ell)$ gives $O_{\phi,m}(S\ell)$.
+\end{restated}
+Put $\delta_N^2:=SL^3/N$. If $M_0$ bounds $\Q\|T_N\|$,
+the small solution of $4\eta(1-\eta)M_0^2=\delta_N^2$ is asymptotic to
+$\delta_N^2/(4M_0^2)$ when $M_0/\delta_N\to\infty$. This gives the guaranteed widths below.
+\[
+\begin{array}{lcc}\toprule
+ &M_0\text{ up to constants}&\eta\text{ up to constants}\\\midrule
+ \text{Original}&L^2&S/(NL)\\
+ \text{Fixed }a&S^{2a}L^{2-4a}&S^{1-4a}L^{8a-1}/N\\
+ \eps=1/(4\ell)&S\ell&L^3/(NS\ell^2)\\
+ \text{Central compression}&S&L^3/(NS)\\\bottomrule
+\end{array}
+\]
+\begin{restated}{two}
+The difference $\TT$ has no arithmetic diagonal and agrees with $T_N$ on
+all central matrix elements. The two odd families have mean log conductor
+gap $2\log2$ with explicit corrections at $2^a$ and $2p^e$.
+\end{restated}
+For $N=8$ the conductors in the new and lifted families are $(16,16)$
+and $(4,8)$. Thus their mean logarithms differ by $3\log2/2$.
+Writing $l_p:=\log p$ and $H_0:=l_3/2+3l_5/4$, the divisor count in
+Section~\ref{sectwo} gives
+\[
+\begin{array}{rccc}\toprule
+N&\E_+\log d_\chi&\E_-\log d_\chi&\text{difference}\\\midrule
+8&4l_2&5l_2/2&3l_2/2\\
+10&2l_2+l_5/2&l_5&2l_2-l_5/2\\
+12&3l_2+l_3/2&l_2+l_3/2&2l_2\\
+16&5l_2&13l_2/4&7l_2/4\\
+18&2l_2+4l_3/3&5l_3/3&2l_2-l_3/3\\
+30&2l_2+H_0&H_0&2l_2\\
+60&3l_2+H_0&l_2+H_0&2l_2\\\bottomrule
+\end{array}
+\]
+\begin{restated}{beta}
+Both Beta operators $\KK_N,\Del$ are injective self-adjoint trace class
+with infinitely many eigenvalues of each sign. Their original operator,
+Hilbert--Schmidt and trace norms have orders $(L,L^{3/2},L^2)$ and
+$(S,\sqrt L,L)$ respectively. Both positive parts have norm of order $S$.
+\end{restated}
+\begin{restated}{central}
+For $m=1$, $Cv_\phi=v_\phi$ and $CT_NC=C\TT C=B_{Sdu-\nu_N}$ has trace
+norm $O(S)$. Interval discrepancy $d$ and variation $V$ give the sharp
+trace bound $O(d(1+\log(V/d)))$ for $0<d\le V$.
+\end{restated}
+\begin{restated}{peel}
+Removing divisors up to $N^{1/3}$ from $\mu*\log$ leaves a tail $U_Y$.
+The negative reflected products of this tail with itself or with the
+prime weight represent $CT_NC$ within $O_\delta(N^{-1/6+\delta})$ in
+trace norm for each $\delta>0$.
+\end{restated}
+\begin{restated}{threshold}
+The exact directional threshold subtracts the proper prime powers.
+For fixed $A,b>0$ and integer $r>(A+2)/b$, a largest eigenvalue above
+$L^{-A}$ in either truncated normal derivative matrix implies
+$\gg_f NS/L^{A+2}$ ordered prime pairs.
+\end{restated}
+The last implication leaves the sign of the truncated statistic to be determined.
+
+\section{Moving the strip}
+Put $D:=2\log(L^2/S)$ and $H_a:=Se^{\eps D}(1+\min(L,\eps^{-1}))$.
+For the original boundaries write $A:=\mathcal P_N-\mathcal D_N$,
+$A_{RR}$ for its right-right block and $A_{>\tau}$ for the kernel restricted
+to heights $|t-y|>\tau$. Boundary blocks act on the ambient boundary space.
+\begin{theorem}\label{shift}
+On the shifted strip
+\[
+ \Q\asymp_{\phi,m}1,\quad
+ \G(N)=c_\phi S-\br{T_N v_\phi,v_\phi},\quad
+ \|T_N\|\ll_m H_a,\quad \|T_N\|_1\ll_m LH_a .
+\]
+The bounds hold also for $\TT$. For fixed $a$, $\Q\|T_N\|\ll_{\phi,m,a}
+S^{2a}L^{2-4a}$, and at $\eps=1/(4\ell)$ it is $\ll_{\phi,m}S\ell$.
+On the original strip $\|T_N\|_1\ll L^2$ and
+\[
+ \|A_{RR}\|\ll N^{-1/4}S^{1/4}L^{3/2},\qquad
+ \|A_{>\tau}\|_2\ll (L+\log(2+\tau))^2/\sqrt\tau\quad(\tau\ge2).
+\]
+\end{theorem}
+
+\subsection{Testing the kernel}
+Write $V_m:=(1-u\partial_u)^m\Phi_f$. Integration by parts gives
+$\wt V_m(s)=(1+s)^m\wt\Phi_f(s)$. For compact Fourier density, inversion gives
+\[
+\br{h,v_f}=N^{-a}(2\pi)^{-1/2}\int\psi(t)V_m(e^{-t}/N)dt .
+\]
+Hence it extends continuously and
+\begin{equation}
+ \|v_f\|^2=\frac1{2\pi}\int_0^\infty
+ \frac{u^{2a}|V_m(u)|^2}{1+(Nu)^{-2\eps}}\,\frac{du}{u}.
+\end{equation}
+On the original strip use $m=1$, replace $\eps$ by $\beta-\alpha$ and multiply
+by $N^{2\alpha}=e^2$. The denominator lies between one and two on $I$.
+The differential operator has trivial compactly supported nullspace, by
+uniqueness for a linear ODE. This proves the normalization. Replacing $W$
+by $cW$ for $c>0$ multiplies $T$ by $c^2$ and $\Q$ by $c^{-2}$.
+
+We record why kernel evaluation is legitimate. For an odd character induced
+by $\chi^*$ of conductor $d_\chi$, write $1/2+i\gamma$ for its primitive
+nontrivial zeros with multiplicity. There are $O(L+\log(2+|v|))$ in
+$[v,v+1]$. In the completed logarithmic derivative subtract the value at
+$2+it$. Each zero then contributes
+$(x+i(t-\gamma))^{-1}-(3/2+i(t-\gamma))^{-1}$.
+Summing by unit intervals, using Stirling and bounding missing Euler terms
+by $\sum_{p\mid M}\log p/(\sqrt p-1)$, gives
+$|g_\chi(x+it)|\ll(1+x^{-1})(L+\log(2+|t|))$ for $0<x\le1$.
+Thus the weighted Gram vectors belong to $H$. The diagonal is a positive
+sum of rank-one operators with vectors $W(s)n^{-s}$ and summable trace
+weights for fixed $N$. For the model, Stirling gives
+$X(x+it)\ll (2+|t|)^{-x}$. At $T=2+|\Im w|$, Euler summation up to $T$
+and the functional equation give
+\begin{equation}
+ |\zeta(1-w)|\ll T^{1/2}\log(2T)\quad(1/4\le\Re w\le1).
+\end{equation}
+Indeed at large height the two factors are $O(T^{\Re w-1/2})$ and
+$O(T^{1-\Re w}\log T)$. At bounded height the pole at $w=0$ is excluded.
+Since $P_M$ is bounded here and $N^{2a-x-y}\le1$, for $|t|\ge|v|$
+the squared shifted kernel at $x+it,y+iv$ is bounded by
+\[
+ C_m S^2(2+|t|)^{1-2m-2x}\log^2(2+|t|)(2+|v|)^{-2m-2y}.
+\]
+This integrates uniformly. On the original strip use the bound in
+Section~\ref{secmodel} for the regular part and fixed $N$ for the pole.
+These bounds hold throughout the respective closed strips. Thus the
+holomorphic slices have Hardy traces and the Hermitian kernels vanish on
+$H^\perp$. In particular the ambient and Hardy nonzero singular values agree.
+
+By bounded interior evaluation the two tests may be applied to the kernel
+successively (the evaluation vectors have constant norm on each interior
+vertical). Conjugating and reversing the second contour cancels the two
+weights, leaving the upward double Mellin integral with factors
+$N^{s+z}\wt\Phi_f(s)\wt{\Phi_{\bar g}}(z)$ for $\br{T_M^{[N]}v_g,v_f}$.
+For $\PP_M,\D_M$ move both lines to real part $3/4$.
+Rapid decay and the preceding bounds justify the shifts. Odd orthogonality
+on units gives $[n\equiv m'\pmod M]-[n\equiv-m'\pmod M]$. In $I$ the
+first term is the diagonal, the second is $[n+m'=N]$ for $M=N$ and zero
+for $M=2N$. Each evaluation supplies $N^{-1/2}$ after division by $\sqrt n$.
+
+For the model extend the tests by zero and put
+\begin{equation}
+ H_{f,g}(y):=\int_0^\infty
+ (f(t)\bar g(t+y)+f(t+y)\bar g(t)-f(t)\bar g(y-t))\,dt.
+\end{equation}
+At $0<\Re s,\Re z<1/2$ put $r_1:=1/2-s$, $r_2:=1/2-z$.
+The three Mellin factors are
+\begin{equation}
+ B(r_1,w)+B(r_2,w)-B(r_1,r_2)
+ =2^{1-w}\Gamma(w)\cos(\pi w/2)X(s)X(z).
+\end{equation}
+Indeed $r_1+r_2+w=1$. Reflection gives the product
+\[
+\Gamma(r_1)\Gamma(r_2)\Gamma(w)/\pi\cdot 4\sin(\pi r_1/2)\sin(\pi r_2/2)\cos(\pi w/2),
+\]
+and duplication gives
+the formula. Multiplication by $\zeta(w)$ converts the right side to
+$\pi^w\zeta(1-w)X(s)X(z)$. This combined expression is regular at $w=1$
+and $s=1/2$ on our strip. To see the inversion, fix $w$ on a small positive
+line and integrate in $s$ with $z=w-s$. In the first term insert Mellin
+inversion for $f(t)$ in $\int_{t<v} f(t)\bar g(v)(v-t)^{w-1}dt\,dv$.
+Putting $t=vx$ gives $B(r_1,w)$ and the remaining transform of $\bar g$.
+Interchange the roles for the second term and use $t/v\in(0,\infty)$
+with weight $(t+v)^{w-1}$ for the third. This gives $\wt H_{f,g}(w)$.
+The two triangles partition the quadrant, so $\wt H_{f,g}(1)=0$.
+The transform decays rapidly by integration by parts. Shift the remaining
+line to $3/2$ across the cancelled pole of $\zeta(w)$. Expanding
+$S\zeta(w)P_M(w)=\sum_{k\ge1}\sg(kM)k^{-w}$ there gives
+\begin{equation}
+ \br{\KK_M v_g,v_f}=\sum_{k\ge1}\sg(kM)H_{f,g}(kM/N).
+\end{equation}
+For central tests this is $-S\int f(u)\bar g(1-u)du$ at $N$ and zero at
+$2N$. Subtraction proves both correlation identities.
+
+\subsection{Two estimates for the same block}
+Choose a smooth partition $\sum_{j\ge0}\theta(r-j)=1$ for $r\ge\log2$,
+with support in $(-1,1)$, obtained by normalizing translates of a bump.
+For boundary input $h$ at $x$ use
+\[
+ F(r):=\int\bar h(t)(1+x+it)^{-m}e^{-itr}dt,\;
+ B_j:=\|F\|_{H^1(j-1,j+1)},\; F_j(r):=\theta(r-j)e^{-x(r-j)}F(r).
+\]
+Here $H^1$ is Sobolev. Plancherel gives $\sum B_j^2\ll\|h\|_2^2$ and
+$\|F_j\|_{H^1}+\|F_j\|_\infty\ll B_j$.
+We need the uniform estimate
+\begin{equation}\label{local}
+ \left|\sum_n\Lambda(n)\chi(n)n^{-1/2}F_j(\log n)\right|\ll LB_j .
+\end{equation}
+For $j\ge2$ first use smooth tests. The primitive explicit formula follows
+by integrating $-L'/L$ against the Mellin transform of the test on $(1,\infty)$
+and shifting left. On fixed strips choose heights at distance
+$\gg1/\log(M(2+|t|))$ from the zeros by the unit count. Hadamard subtraction
+then costs $O(\log^2(M(2+|t|)))$ there. On negative even lines the functional
+equation gives logarithmic growth and support above one gives exponential
+decay as the lines recede. The residues are the negatives of the transforms
+at the zeros, including $-1-2h$ for $h\ge0$.
+Thus with $G(u):=F_j(j+u)$ the nontrivial contribution is
+$-\sum_\gamma e^{ij\gamma}\widehat G(\gamma)$, using positive Fourier sign.
+Sobolev on each unit interval and Plancherel yield
+\[
+ \sum_{k\in\mathbb Z}(1+k^2)\sup_{[k,k+1]}|\widehat G|^2
+ \ll\|G\|_{H^1}^2+\|uG\|_{H^1}^2\ll B_j^2 .
+\]
+The complementary square sum of the zero counts divided by $1+k^2$ is
+$O(L^2)$. Trivial zeros cost a geometric series starting at
+$e^{-3(j-1)/2}$ times $O(B_j)$. Each omitted prime has boundedly many
+powers in the window, costing in total $O(LB_j)$. Density and direct
+summation for $j<2$ prove \eqref{local}. For a fixed smooth bump twisted
+by $e^{-it(r-j)}$ sum instead by distance from $t$, obtaining
+$O(L+\log(2+|t|))$. After multiplication by $e^{-xj}$ the blocks therefore
+sum locally uniformly for $x>0$ and absolutely in weighted boundary $L^2$.
+Agreement in the absolute convergence region identifies their sum with
+$-g_\chi$. This permits subtraction of the corresponding diagonal in
+each pair of blocks before estimating its absolute value.
+
+Write $X_0:=e^j$, $Y_0:=e^k$, $d:=j+k-2L$. Remove the factors
+$N^{2a}e^{-xj-yk}B_j(h)B_k(g)$ from a block pairing and denote an upper
+bound for the remaining absolute value by $A_{jk}$. Equation~\eqref{local}
+and $\sum_{n\le X}\Lambda(n)^2\ll X\log(2X)$ give
+\begin{equation}
+ A_{jk}\ll L^2+\one_{|j-k|\le2}(1+j+k).
+\end{equation}
+If $j\le L-3$ the short character mean square is exactly diagonal,
+so $L^2$ may be replaced by $L\sqrt{1+j}$. Two such short blocks cancel. This order of subtraction matters even
+for small primes. The least prime $p\nmid M$ is $O(L)$ by Chebyshev.
+Its diagonal atom alone has norm $\gg_m N^{2a}(\log p)^2p^{-1-2a}$.
+The bound for the difference below gives the same lower order for the
+Gram by the reverse triangle inequality.
+
+For $j\le k$ orthogonality after subtraction requires a sum or nonzero
+difference $hM$, $1\le h\ll Y_0/N$. Thus $Y_0\gg N$.
+For $X_0Y_0\le N^3$ we claim
+\begin{equation}\label{sieves}
+ A_{jk}\ll S e^{d/2}\frac{L}{1+\max(j,(k-L)_+)} .
+\end{equation}
+Here is the upper sieve calculation. On an interval of length at most $Z$
+exclude $\nu(p)\le2$ residues with $\nu(p)<p$, omitting primes with
+$\nu(p)=0$. Use squarefree products of primes up to $R^\kappa$,
+$R:=Z^{1/20}$, with $\kappa$ a small fixed positive constant.
+Extend $g(p):=\nu(p)/p$, $h_0(p):=g(p)/(1-g(p))$ multiplicatively.
+Set $G:=\sum_{r\le R}h_0(r)$ on these products and choose weights by
+\[
+ \sum_{d\le R,\ r\mid d}\lambda_d g(d)=\mu(r)h_0(r)/G .
+\]
+Inversion gives $\lambda_1=1$ and
+$|\lambda_d|\le h_0(d)/g(d)\le d$. Sum the square of the weights over
+divisors of the product of the hit primes at each integer. Each survivor
+contributes one. The Chinese remainder theorem gives error
+$O(\sum_{d,e\le R}de\,\nu([d,e]))=O(R^6)$, with brackets here denoting
+lcm. The main coefficient is
+$\sum\lambda_d\lambda_e g([d,e])=1/G$ by expanding
+$1/g((d,e))=\sum_{r\mid(d,e)}1/h_0(r)$.
+In the full product with masses $h_0$, the mean of $\log r$ is at most
+$2\kappa\log R+O(1)$ by Mertens. Markov's inequality therefore keeps
+a fixed fraction in $G$.
+
+For fixed $h$ and sign the two forms are $n$ and $\pm n\pm hM$ on
+an interval of length $O(X_0)$. They exclude $1+[p\nmid hM]$ residues.
+Mertens applied to $\prod(1-g(p))$ gives
+$O(X_0\sg(hM)/(1+j)^2)$ survivors. Prime powers missed by the sieve
+have base at most $R^\kappa$, each with $O(1)$ exponents in its own
+multiplicative window, so they fit this bound. The weights cost
+$O((1+j)L)$. Expanding the new prime factors gives
+$\sum_{h\le K}\sg(hM)\le KS\prod_{p>2}(1+1/(p(p-2)))$.
+Divide by $\sqrt{X_0Y_0}$ to obtain the denominator $1+j$ in
+\eqref{sieves}. Alternatively fix a short unit $n$ and sieve the long
+progression of length $O(1+Y_0/N)$, excluding one class for $p\nmid M$.
+The product is now $\ll S/(1+(k-L)_+)$.
+The same prime power count, $\sum_{n\ll X_0}\Lambda(n)\ll X_0$ and
+the long logarithm $O(L)$ give the other denominator. Bounded lengths
+use direct counting. Taking the better estimate proves \eqref{sieves}.
+
+\subsection{Summation, widths and the original boundaries}
+The restored factor $N^{2a}e^{-xj-yk}$ is at most $e^{-ad}$.
+For $d>L$ sum $(L^2+2L+d)e^{-ad}$ geometrically. For
+$-L/8\le d\le L$ the maximum in \eqref{sieves} is at least $7L/16$,
+so the bound is a constant times
+\begin{equation}
+ b(d):=\min\{Se^{\eps d},L^2e^{-ad}\}.
+\end{equation}
+The branches meet at $D$. Each row and column has unit spacing in $d$.
+The left geometric sum has $O(L)$ terms and the right ratio is at most
+$e^{-1/8}$, giving $O(H_a)$. For $d<-L/8$ renumber $k$ from
+$\lfloor L\rfloor-O(1)$ by $r\ge0$. The bound is
+$O(SLe^{-\eps L/8}/(1+j+r))$. The Hilbert matrix is bounded by Schur's
+test with weights $(1+r)^{-1/2}$, splitting at $r=j$. Since
+$Le^{-\eps L/8}\ll\min(L,\eps^{-1})$, this also suffices.
+Transpose for $j>k$ and use the square sums of the $B_j$.
+For trace norm the same numerical bounds hold per block. The twisted
+estimate bounds the unscaled Gram legs in $L^2$ by $O(Le^{-xj})$,
+and individual arithmetic atoms have norm $O(e^{-xj})$ after removing
+their scalar coefficients. Sum the bounds for $j+k\le3L$ against two
+vectors of ones of length $O(L)$, and sum the exponential tail directly.
+The model trace estimate proved independently in Section~\ref{secmodel}
+completes the bounds. Since $e^{\eps D}=(L^2/S)^{2\eps}$, the two
+specializations follow. At $x=y=a=1/8$ remove $N^{1/4}$ to obtain
+the stated right-right estimate, with trace and Hilbert--Schmidt bounds
+larger by $L$ and $\sqrt L$ respectively.
+
+The nonnegative envelope itself has norm $\gg S\ell$ for every choice:
+on the square $j,k\in[L+D/8,L+3D/8]$ every entry is at least $S$.
+For the continuous whole-line envelope reflection gives convolution of
+norm $Se^{D\eps}(\eps^{-1}+a^{-1})$, by testing long interval indicators.
+Its log derivative $D-1/\eps+1/a$ increases through zero at
+$(D+4-\sqrt{D^2+16})/(4D)$, giving minimum $\sim eSD$.
+For multiplier transfer use $W_0:=N^a/(1-a+s)$, whose boundary Sobolev
+constant after removing $N^a$ is one. For $W=W_0B$ with $B$ bounded
+holomorphic and bounded tests satisfying $\br{Bh,v_W}=\br{h,v_0}$,
+\begin{equation}
+ T_W=M_B T_0 M_B^*,\quad v_0=M_B^*v_W,\qquad
+ \inf_B\Q_W\|M_B\|^2=\Q_0\asymp_\phi1 .
+\end{equation}
+Evaluation gives the operator identity and $\|M_B\|=\sup|B|$ by testing
+evaluation vectors. Equality in the infimum holds at $B=1$.
+For $W=N^a/p(s)$ with real polynomial $p$ zero-free on the closed strip
+of degree at least one, Mellin Plancherel likewise gives
+\[
+ \Q_W\sup_t\frac{1+t^2}{|p(a+it)|^2}\ge
+ (8\pi^2)^{-1}\int(1+t^2)|\wt\Phi_\phi(a+it)|^2dt .
+\]
+These lower bounds concern the cost of transferring the envelope.
+
+For clarity we give the original energy argument of \cite[Section 6]{LL}
+with translated heights. Put $Q_x(t):=\sum_\gamma x/(x^2+(t-\gamma)^2)$,
+$H(t):=L+\log(2+|t|)$. Hadamard subtraction above gives
+$Q_x(t)=\Re g_\chi(x+it)+O(H(t))$ for $0<x\le\beta$.
+At $\sigma=2/L$ take $X_1=N/2$, $z_0=\sqrt{X_1}$, $u=1/2+\sigma+it$.
+Integrate $-L'/L(u+v,\chi)$ against
+$(X_1^v-z_0^v)/(v^2\log z_0)$ on $\Re v=2$.
+Perron inversion gives a polynomial $P$ with coefficients
+$\Lambda(n)\chi(n)n^{-u}$ weighted by
+$\min(1,\log(X_1/n)/\log z_0)_+$. Moving left as in \eqref{local}
+(the quadratic denominator kills the horizontal sides) gives
+\[
+ |-g_\chi(\sigma+it)-P|
+ \le\frac{X_1^{-\sigma}+z_0^{-\sigma}}{\sigma\log z_0}Q_\sigma(t)+O(1).
+\]
+Indeed the residue at zero is simple, trivial zeros give a geometric tail,
+and omitted Euler zeros have spacing $2\pi/\log p$ on the imaginary axis,
+costing $O(z_0^{-1/2}\sum_{p\mid M}(1+\log p)/\log z_0)$.
+The coefficient is eventually below $2/3$. Absorb it and use exact short
+orthogonality to get $\E_M^-|g_\chi(\sigma+it)|^2\ll H(t)^2$.
+Since $Q_\alpha\le2Q_\sigma$ the same bound holds for the real part at
+$\alpha$. For the full derivative apply disk Parseval to
+$G(z)=g_\chi(\alpha+iv+(1+z)/(1-z))$.
+Its logarithmic growth near $1$ gives bounded radial square means
+\cite{Duren}. The identity
+$\|G\|_2^2=2\|\Re G\|_2^2-\Re G(0)^2$ with normalized circle measure
+and $G(0)=O(1)$ yields
+\begin{equation}
+ \E_M^-\int\frac{|g_\chi(\alpha+it)|^2}{1+(t-v)^2}dt\ll H(v)^2 .
+\end{equation}
+At $\beta$ the pointwise estimate suffices. The weighted Gram thus has
+trace $O(L^2)$ and trace on $|t|>\tau/2$ of order at most
+$H(\tau)^2/\tau$ by unit summation. The diagonal satisfies the same
+bounds directly by Chebyshev. Factoring each Gram at the two legs,
+at least one in the tail, gives the stronger $O(LH(\tau)/\sqrt\tau)$
+Hilbert--Schmidt estimate. More generally, with both weights centered
+at $v$ (replace $1+s$ by $1+s-iv$) the same proof gives
+$O(H(v)(H(v)+\log(2+\tau))/\sqrt\tau)$, hence
+$O((L+\log(2+|v|))^2/\sqrt\tau)$ for $2\le\tau\le N$.
+This proves Theorem~\ref{shift} with the
+model bounds below.
+
+In more detail, split at $n<N/2$ into short and remaining vectors.
+The short Gram cancels its diagonal. The whole diagonal has norm
+$O(\sup_j(1+j)e^{-2j/L})=O(L)$ by the local Sobolev estimate.
+Each mixed product has Hilbert--Schmidt norm $O(L^{3/2})$ by factoring
+the short analysis map in operator norm and the long one in Hilbert--Schmidt
+norm. On the right boundary the short trace is $O(1)$ and the long trace
+is $O(N^{-1/4}L^2)$ by the twisted estimate summed from $N/4$ with smooth
+transition to $N/2$, using short orthogonality on the transition.
+Thus the left-right arithmetic block costs $O(L)$ in Hilbert--Schmidt norm,
+including the remaining diagonal by the same factorization.
+
+Finally for any self-adjoint Hilbert--Schmidt $U$ the product
+$\det(1-4q(1-q)U^2/\delta_N^2)$ has no zero in $\Re q>1-\eta$,
+$0<\eta<1/2$, exactly when
+$\|U\|\le\delta_N/(2\sqrt{\eta(1-\eta)})$. Solve the quadratic for
+each eigenvalue, noting that nonreal roots have real part $1/2$.
+The opening table takes $U=\Q T$ in each space. The gain
+$L^4/(S^2\ell^2)$ compares guaranteed widths of different normalized
+products. The bare product uses $U=T$ and changes under constant rescaling.
+
+
+\section{Two odd families at one scale}\label{sectwo}
+For even $N\ge4$ let $u:=1+N\bmod 2N$ and let $\E_+,\E_-$ denote the
+odd families modulo $2N$ with $\chi(u)=-1,+1$, respectively.
+Write $\Delta:=\E_+-\E_-$. The parity comparison in
+\cite[Section 2]{comp} also uses even characters. Here both families
+have the same archimedean factor.
+\begin{theorem}\label{two}
+The arithmetic diagonal cancels identically in $\TT$. The raw family
+difference has model
+$\K_N^{(2)}(s,\bar z)=-2(1-2^{-w})\K_N(s,\bar z)$.
+All central matrix elements of $\TT$ equal those of $T_N$. Moreover
+\begin{equation}
+ \Delta\log d_\chi=
+ \begin{cases}
+ (2-2^{2-a})\log2& N=2^a,\\
+ 2\log2-2\log p/\varphi(p^e)& N=2p^e,\ p>2,\\
+ 2\log2&\text{otherwise}.
+ \end{cases}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The involution $u$ differs from $\pm1$. Multiplication by $u$ adds $N$ to each unit. The indicator $(1-\chi(-1))(1+s\chi(u))/4$ for sign
+$s=\pm1$ gives $\varphi(N)/2$ characters and conditional mean at a unit $v$
+\[
+ [v=1]-[v=-1]+s([v=u]-[v=-u]).
+\]
+The sign $+1$ factors through reduction modulo $N$, whose kernel is
+$\{1,u\}$. The bad primes are unchanged. At $v=n/m'$ the difference is
+$2([n+m'\equiv N]-[n-m'\equiv N])$ modulo $2N$.
+Thus $\Delta gg^*=2(\PP_{2N}-\PP_N)$, $\D_{2N}=\D_N$ and
+$\K_{2N}=2^{-w}\K_N$. The raw model follows, while the residual uses
+$-1/2$ times the raw difference. The preceding inversion proves the
+central assertion. On a single symmetric test the two Gram values are
+the diagonal plus and minus $\G(N)$.
+
+For a direct finite calculation the number of sign $s$ characters
+descending to $d\mid2N$ is
+\begin{equation}
+ C_s(d)=\tfrac14\varphi(d)(1-[d\mid2]+s([d\mid N]-[d\mid N+2])).
+\end{equation}
+This follows by summing the same indicator modulo $d$.
+Thus $\sum_{t\mid d}\mu(d/t)C_s(t)$ counts exact conductor $d$.
+For instance at $18$ the two lists are $(4,36,36)$ and $(3,9,9)$,
+which give the fifth row of the table.
+
+Write $N=2^a m$ with $m$ odd. The new family has 2-exponent $a+1$.
+If $m>1$, parity at the odd part balances the lifted 2-part, whose
+mean exponent is $a-\sum_{j=0}^{a-1}\varphi(2^j)/\varphi(2^a)=a-1$.
+For $a\ge2$ the signs at $-1$ of the 2-part are balanced in both
+families by character orthogonality, so the odd marginals agree.
+For $a=1$ the odd parts must be even and odd respectively. Two distinct
+odd primes allow each local sign to be balanced by another. For a single
+$p^e$, the counts descending to $p^j$, $1\le j<e$, agree, but at $1$
+the even side has one extra character. This lowers its mean exponent by
+$2/\varphi(p^e)$. For $m=1$ the lifted characters must be odd, so the
+cumulative sum above starts at $j=2$, giving mean $a-1+2^{2-a}$.
+\end{proof}
+
+For the original spaces the restriction $R:H_{2N}\to H_N$ satisfies
+\[
+ \|R\|^2=\sup_t\frac{e^{2\alpha_Nt}+e^{2\beta t}}
+ {e^{2\alpha_{2N}t}+e^{2\beta t}}\le2,\qquad \alpha_M:=1/\log M .
+\]
+For $t<0$ compare the left terms and for $t\ge0$ use the common right
+term. Evaluation gives $T_{2N}^{[N]}=RT_{2N}R^*$. Li--Liu Hypothesis S
+uses $\eta=h(N)^2L^3/(NS)\le1/4$ with $h(N)\to\infty$. The quadratic
+criterion gives $\|T_N\|\le S/(2h(N)\sqrt{1-\eta})$, hence
+$\|\TT\|=o(S)$ along all even targets.
+The converse fails for abstract kernels. Take real nonzero
+$b_0\in C_c^\infty(2,3)$ and
+\[
+ h_L(s):=(1+s)^{-1}\int L^{-1/2}b_0(r/L)e^{-rs}dr .
+\]
+On the left scale height by $L$, giving norm comparable to one by
+Plancherel and dominated convergence. The right norm is exponentially
+small. Differentiating the density in $L$ gives $L^2(dr)$ norm $O(1/L)$.
+Thus $Sh_L\otimes h_L$ has norm of order $S$ but its restricted difference
+costs $O(S/L)$. Its central evaluations vanish by inversion.
+
+\section{Spectrum of the Beta operators}\label{secmodel}
+Use $U_\pm$ for the positive and negative parts of a self-adjoint $U$,
+both taken nonnegative. Write $A(s):=W(s)(\pi/N)^s X(s)$ in this section.
+\begin{theorem}\label{beta}
+On either Hardy space $\KK_N$ and $\Del$ are injective self-adjoint
+trace-class operators with infinitely many positive and negative eigenvalues.
+On the shifted strip both trace norms are $O_m(S)$. On the original strip
+the following entries give two-sided orders.
+\[
+\begin{array}{c|ccccc}
+ U&\|U\|&\|U_+\|&\|U_-\|&\|U\|_2&\|U\|_1\\\hline
+ \KK_N&L&S&L&L^{3/2}&L^2\\
+ \Del&S&S&S&\sqrt L&L
+\end{array}
+\]
+Zero belongs to the continuous spectrum. The zeros of $\det(1-zU)$
+are the reciprocals of the nonzero eigenvalues with multiplicities.
+\end{theorem}
+
+\subsection{Pole and regular part}
+For $f$ supported in the left half of $I$ let $Jf(u):=f(1-u)$.
+On $v_{f\pm Jf}$ both forms equal $\mp2S\|f\|_2^2$.
+Arbitrary finite-dimensional spaces of such $f$ give the two sign
+assertions by min--max \cite{RS}, once compactness is proved.
+A fixed test gives both lower bounds of order at least $S$.
+
+Write $P_N(w)=\sum a_d d^{-w}$ with $a_d:=\mu^2(d)\prod_{p\mid d}(p-2)^{-1}$
+on odd $d$ coprime to $N$, zero elsewhere. Put $b_d:=Sa_d$.
+We use
+\begin{equation}\label{mass}
+ \sum_{r\le\log d\le r+1}b_d\ll S,\qquad
+ \sum b_d d^{-2\alpha}\ll L .
+\end{equation}
+Indeed expand $d^{-1}\prod_{p\mid d}(1+2/(p-2))$ over squarefree divisors
+and sum over multiples, paying the convergent product
+$\prod_{p>2}(1+2/(p(p-2)))$. For the second bound put
+$C_N(w):=SP_N(w)/\zeta(1+w)$. Then for $\Re w\ge0$
+\[
+ |C_N(w)|\ll S^2,\qquad C_N(w)=1+O(\ell|w|)\quad(|w|\le c/\ell).
+\]
+In fact $C_N(0)=1$ by the local factors, including $2(1-1/2)$.
+Good factors $(1+p^{-w}/(p-2))(1-p^{-1-w})$ differ from one by
+$O(p^{-2})$ and their derivatives cost $O(p^{-2}\log p)$.
+For bad factors use $\prod_{p\mid N}(1+1/p)\ll S$ and
+$\sum_{p\mid N}\log p/p\ll\ell$ by splitting at $L$. Integrate the
+log derivative near zero, treating the finitely many small primes by
+continuity. This proves \eqref{mass} at $2\alpha$.
+
+On the original strip split $\zeta(1-w)=-1/w+R(w)$.
+The negative of the pole operator is the positive integral
+\begin{equation}
+ \int_0^\infty\left(\sum_{\log d\le r} b_d\right)
+ A_r\otimes A_r\,dr,\qquad A_r(s):=A(s)e^{-rs}.
+\end{equation}
+For the difference retain only $r-\log2<\log d\le r$.
+Since $\|A_r\|^2\ll e^{-2\alpha r}$, integration in $r$ using the second
+bound in \eqref{mass} costs $O(L^2)$ and $O(L)$ respectively.
+The densities multiplied by $e^{-2\alpha r}$ are bounded by $O(L)$
+and $O(S)$ by \eqref{mass}. In pairing against $A_r$ remove
+$e^{-\alpha r}$ and apply Plancherel to each boundary, since the remaining
+factor $e^{-(x-\alpha)r}$ is at most one. The two operator bounds follow.
+
+We detail the trace estimate for the regular kernel before multiplying by
+$SP_N$. In a fixed neighborhood of $0\le\Re w\le1/4$ Euler summation
+of $\zeta(1-w)$ up to $2+|\Im w|$ and Cauchy's inequality give
+$R^{(j)}(w)\ll_j(2+|\Im w|)^{1/3}$ on the strip. Use compactness near
+zero. Remove separable phases and take dyadic rectangles
+$1+|t|\asymp T$, $1+|v|\asymp Y$, $1\le Y\le T$, interchanging by adjunction.
+On the shorter side insert a smooth cutoff in a period of length $O(Y)$.
+Stirling and the logarithmic derivative of the Gamma quotient bound the
+$L^2$ norms of the kernel and its $v$ derivative by
+$O(T^{-1/6}Y^{-1/2}\log(2Y))$. In the orthonormal Fourier expansion
+in $v$ the sum of the $L^2(dt)$ coefficient norms is at most this times
+$O(\sqrt Y)$, by Cauchy--Schwarz with $\sum_n(1+(n/Y)^2)^{-1}\ll Y$.
+Each term is rank one, so these bounds sum in trace norm over the two
+dyadic scales. Restoring $d^{-w}$ costs at most $d^{-2\alpha}$ by
+two-sided multiplication, giving trace norm $O(L)$, also after differencing.
+
+On the shifted strip use the entire factor $\zeta(1-w)$ in that argument.
+For $|\Im w|\le 5T$ take circles of radius $c_0/\log(2T)$, $c_0$ small.
+They stay away from $w=0$. At large height the functional equation
+and Euler summation give $O(T^{1/2}\log(2T))$ on these circles:
+the additional power $T^{c_0/\log(2T)}$ is bounded. Bounded heights
+use compactness. Cauchy thus costs one additional logarithm per derivative.
+The preceding rectangle estimate after the Fourier sum becomes
+$O_m(T^{-a}\log^3(2T))$ since the long Gamma quotient contributes
+$T^{-x}$, $x\ge a$, and $N^{2a-x-y}\le1$. This sums uniformly for
+$a\ge1/8$. Now $\sum b_d d^{-2a}\ll S$ by absolute convergence.
+This proves trace class on both strips.
+
+\subsection{Sharp orders}
+To control the positive part on the original strip we need the regular
+operator norm. In unit height intervals $I_1,I_2$ expand just the smooth
+cutoff of $R(x+y+i(t-v))$ on a slightly larger square. Two integrations
+by parts in each variable give absolute coefficient sum
+$O((2+\op{dist}(I_1,I_2))^{1/3})$. For $h$ supported on a unit interval
+translate the support to the origin, preserving Fourier moduli. Local
+Sobolev, \eqref{mass} and Plancherel give
+$\sum b_d|\widehat h(\log d)|^2\ll S\|h\|_2^2$.
+The same holds at frequencies shifted by $\log2$. Apply Cauchy--Schwarz
+to the two legs of the series for each Fourier mode, absorbing its phases
+in the inputs. With $A$ restored the block norms are bounded by
+$CS(1+|t_1|)^{-2/3}(1+|t_2|)^{-2/3}$ for interval centers $t_i$.
+This rank-one matrix is bounded on $\ell^2$. Thus the regular norm is
+$O(S)$ and the pole has negative sign.
+
+On the left-left block with $|t|,|v|\le1$ and $|t-v|<1/L$,
+$|SP_N(w)\zeta(1-w)|\asymp|w|^{-2}\asymp L^2$ by the estimate for
+$C_N$. Differencing supplies a factor $\asymp|w|$. The area is
+$\asymp L^{-1}$, giving both Hilbert--Schmidt lower bounds.
+For the first operator $\|U\|_2^2\le\|U\|\|U\|_1$ now forces all remaining
+orders, since $S=o(L)$. For the difference, in $|w|\le c/\ell$ integrate
+$|w|^{-2}$ against the squared boundary weights, costing $O(L)$.
+Elsewhere use $|C_N|\ll S^2$,
+$|\zeta(1+w)|\ll |w|^{-1}+\log(2+|\Im w|)$ and the regular bound above.
+The squared integral is $O((1+\ell)^8)=o(L)$ since
+$(1+|t|)^{-2}(1+|v|)^{-2}(2+|t-v|)^{2/3}$ absorbs logarithms.
+Finally
+\[
+ \tr\Del=\sum_{x=\alpha,\beta}(1-2^{-2x})SP_N(2x)\zeta(1-2x)
+ \int_\R |A(x+it)|^2dt .
+\]
+Both terms are negative by the alternating zeta series and the first has
+magnitude $\gg L$. The diagonal trace formula is justified below.
+
+For comparison $\D_N(w)=w^{-2}+O(1+\ell^2+\log(2+|\Im w|))$
+on this strip of sums. Subtract $(\zeta'/\zeta)'(1+w)$: higher powers
+cost a convergent series and omitted primes cost
+$O(\sum_{p\mid N}\log^2p/p)=O(1+\ell^2)$ by splitting at $L$.
+After removing the pole the differentiated Hadamard product is bounded by
+the unit zero count and square denominators under RH. Hence $\mathcal D_N$
+has the same three norm orders as $\KK_N$ by the same area argument
+and the bounds in Section~2. Restricting to $|t-v|>\tau$ costs
+$O(1+\ell^2+\tau^{-3/2})$ in Hilbert--Schmidt norm by integrating
+$u^{-4}$. Positivity of the Gram now gives $T_N\ge-CL\,\op{Id}$.
+
+\subsection{The nullspace and the determinant}
+Let $\tau_x$ translate distributions to the right and define
+\[
+ D_0:=\sum_{n\ge1}n^{-1}\delta_{-\log n}-dr,\qquad
+ D_*:=\sum_d a_d\tau_{\log d}D_0 .
+\]
+For a test $f$ on a fixed compact interval compare the sum and integral
+of $t^{-1}f(\log(d/t))$ over $t>0$. Integrating its absolute derivative
+bounds the error by $O(d^{-1}(\|f\|_1+\|f'\|_1))$ with a compact-dependent
+constant. Thus $D_*\in H^{-1}_{\rm loc}$.
+At $0<\sigma<1$, $w=\sigma+it$, use the paired truncation
+\[
+ \sum_{n\le R}n^{-1+w}-R^w/w\longrightarrow\zeta(1-w).
+\]
+Euler summation gives error $O_\sigma((1+|w|)R^{\sigma-1})$.
+This is the Fourier transform with negative sign of the damped truncation
+of $D_0$ with Lebesgue part starting at $-\log R$. It converges on
+Schwartz tests. Translation supplies $d^{-w}$, summable with $a_d$,
+so $e^{-\sigma r}D_*$ has transform $P_N(w)\zeta(1-w)$.
+Use $D_*-\tau_{\log2}D_*$ for the difference.
+
+Both distributions have full support. Shrink a smooth bump of height one
+at $\log(p/n_0)$ with $p$ odd prime outside $N$ and $(p,n_0)=1$.
+The preceding variation bound is uniform under shrinking, permitting
+termwise limits. The mass left is $\sum_{k\ge1}a_{pk}/(n_0k)>0$.
+For the translate the same $d=pk$ require $n=2n_0k$, leaving half
+the mass. These centers are dense by taking large primes and rounding
+the denominator, moving it by one if necessary.
+
+Suppose $Uh=0$. Divide the interior value by $SA(s)$ and invert Fourier
+on a fixed interior line $\Re s=x$. The resulting distribution is
+$e^{-xr}D_*u_h$ or its difference version, where
+\[
+ u_h(r):=\int_\Gamma e^{-\bar z r}\overline{A(z)}h(z)|dz|.
+\]
+Indeed $0<x+\Re z<1$. First truncate $h$ in height and apply Fourier
+translation. The truncations converge in $H^1_{\rm loc}$ for $u_h$ by
+Plancherel since $(1+|v|)A(y+iv)$ is bounded. On the transform side
+Cauchy--Schwarz against Schwartz tests is valid by the kernel growth
+bounds above, using $y>0$ on the shifted strip. Thus the distribution
+identity passes to the limit. Where $u_h$ is nonzero it has a local
+$H^1$ inverse by continuity and the derivative rule. The one-dimensional
+$H^1$ product inequality then contradicts full support. Hence $u_h=0$.
+For every $f$ with smooth compact Fourier density, $f/A$ is holomorphic
+on a slightly wider strip and decreases rapidly on verticals by Stirling.
+Shift its inverse transform to the two exterior lines according to the
+sign of $r$. The extra exponential decay makes the representation of
+$f$ as an integral of $Ae^{-rs}$ norm convergent. Thus $h$ is orthogonal
+to a dense set. Injectivity and compact self-adjointness give dense
+nonclosed range and continuous spectrum at zero.
+
+For either continuous weighted kernel $k$ the scalar equation is
+\begin{equation}
+ 1+\sum_{j\ge1}\frac{(-z)^j}{j!}\int_{\Gamma^j}
+ \det[k(s_i,s_h)]_{i,h=1}^j\prod_i|ds_i|=0 .
+\end{equation}
+Compress to finite intervals and then to step functions of vanishing
+mesh. Strong convergence of the projections gives trace norm convergence
+by finite-rank approximation. Each fixed coefficient follows by Riemann
+sums, in particular the trace by diagonal integration. On exhausting
+$\Gamma$, singleton permutation cycles integrate absolutely by the
+diagonal formula and longer cycles by the Hilbert--Schmidt bound for
+the absolute kernel and the trace ideal inequality. Coefficients are
+bounded by $\|U\|_1^j/j!$ via exterior powers \cite{Simon}. The spectral
+product $\prod_\lambda(1-z\lambda)$ proves the assertion.
+
+
+\section{Central compression and interval discrepancy}
+Here and in Section~6 take $m=1$ on either strip. For a finite real
+signed Borel measure $\nu$ on $I$ write $V:=|\nu|(I)$ and
+$d:=\sup_{J\subset I}|\nu(J)|$, taking intervals with arbitrary endpoints.
+\begin{theorem}\label{central}
+One has $Cv_\phi=v_\phi$ and
+\begin{equation}
+ CT_NC=C\TT C=B_{Sdu-\nu_N},\qquad \|CT_NC\|_1\ll S .
+\end{equation}
+Moreover $\|B_\nu\|_2\ll d$ and $\|B_\nu\|_1\ll d(1+\log(V/d))$
+for $d>0$, with zero operator for $d=0$. Both orders are sharp for
+general signed measures.
+\end{theorem}
+\begin{proof}
+In $x=\log u$ the Riesz norm is uniformly equivalent to
+$\|(1-\partial_x)\Phi_f(e^x)\|_2$. The real cross term integrates to
+zero. Changing back gives the $H^1_0(I)$ norm, equivalent by Poincar\'e
+to $\|f'\|_2$. Thus the conjugate-linear map $f\mapsto v_f$ identifies
+this completion with $CH$ by a bounded isomorphism with bounded inverse.
+The endpoint traces of $\phi$ vanish. Evaluation is uniformly bounded
+and varies by $O(|u-v|^{1/2})$ in dual norm by integrating $f'$.
+The form defining $B_\nu$ therefore integrates continuous rank-one
+operators of bounded trace norm, giving $\|B_\nu\|_1\ll V$.
+Reflection invariance of the measure gives self-adjointness.
+The central identities of Section~2 now extend by density.
+The two-form sieve there with sum $N$ bounds the prime contribution by
+$O(S)$ after weighting. Proper powers up to $N$ number
+$O(\sqrt N+N^{1/3}L)$ by summing over exponents, so their contribution
+is $O(N^{-1/2}L^2)$. This proves the compression bound.
+
+Use the derivative coordinates in $L^2(I)$ of mean zero. Integrate each
+derivative from the left endpoint, then reflect the second coordinate.
+Fubini gives the kernel $\one_{s<t}\nu([s,t])$ before mean-zero compression.
+Bounded isomorphisms change singular value bounds by fixed factors in
+both directions. The ambient Hilbert--Schmidt norm is at most $|I|d$.
+Bisect each interval successively. On a left-by-right rectangle the kernel
+is $F(t)-F(s-)$ with $F$ the cumulative measure. Its rank is at most two,
+so its trace norm is at most $\sqrt2$ times its Hilbert--Schmidt norm.
+At each depth the total cost is $O(|I|d)$. In a remaining square $J^2$
+integrate $\one_{s\le u}\one_{t\ge u}$ against $\nu$ on $J$, costing
+at most $|J||\nu|(J)$. Endpoint atoms there touch null edges only.
+After $j$ levels the remainder costs at most $2^{-j}|I|V$.
+Take $j=\lceil\log_2(V/d)\rceil$ or use the Hilbert--Schmidt bound
+directly if $d=0$. The argument also works for any upper bound
+$d\le V$ on discrepancy.
+
+A single interior atom attains the Hilbert--Schmidt order. For trace
+sharpness rescale to $(0,1)$ and place masses $(-1)^i$ at $i/(2n+1)$,
+$1\le i\le2n$. Then $d=1,V=2n$. With normalized cell indicators indexed
+from zero use even rows $0,\ldots,2n-2$ and odd columns $1,\ldots,2n-1$.
+The submatrix is $-U/(2n+1)$, $U_{ij}=[i\le j]$ for $1\le i,j\le n$.
+Its triangular Toeplitz factor has inverse $D$ with diagonal one and
+superdiagonal $-1$. The equation for $D^*D$ is the second difference
+with $v_0=v_1,v_{n+1}=0$. Substitution of
+$v_j=\cos((j-1/2)\theta)$ gives $\theta_k=(2k-1)\pi/(2n+1)$,
+$1\le k\le n$, and eigenvalues $4\sin^2(\theta_k/2)$.
+Thus the trace norm is at least
+$\sum_k(2(2n+1)\sin(\theta_k/2))^{-1}\gg\log(n+1)$.
+Mean removal changes rank by at most two with bounded Hilbert--Schmidt
+cost, preserving the order. Scaling masses yields the claimed sharpness.
+\end{proof}
+
+\section{Removing the short divisors}
+The identity $\log n=\sum_{d\mid n}\Lambda(d)$ follows by prime
+factorization. M\"obius inversion gives $\Lambda=\mu*\log$. Put
+\[
+ C_Y(n):=\sum_{d\mid n,\ d\le Y}\mu(d)\log(n/d),\quad
+ U_Y(n):=\Lambda(n)-C_Y(n),\quad
+ \vartheta(n):=\one_{\{n\ {\rm prime}\}}\log n .
+\]
+For sequences use $[a,b]:=N^{-1}\sum_{n/N\in I}a(n)b(N-n)\delta_{n/N}$
+without a unit restriction. For $Y=N^{1/3}$ define the signed measure
+$\rho_Y$ by
+\begin{equation}
+ \rho_Y(J):=\frac1N\sum_{\substack{Y<d\le N/3\\(d,N)=1}}\mu(d)
+ \sum_{\substack{1-y/N\in J\\ y\le N-2d}}
+ \vartheta(y)\log\frac{N-y}{d}
+ \left(\one_{d\mid N-y}-\frac{\one_{(d,y)=1}}{\varphi(d)}\right).
+\end{equation}
+\begin{theorem}\label{peel}
+For every fixed $\delta>0$,
+\[
+ CT_NC=-B_{[U_Y,U_Y]}+E=-B_{[U_Y,\vartheta]}+E'
+       =-B_{\rho_Y}+E'',
+\]
+\begin{equation}
+ \|E\|_1+\|E'\|_1+\|E''\|_1\ll_\delta N^{-1/6+\delta}.
+\end{equation}
+The last two approximants may also be replaced by their Hermitian parts.
+\end{theorem}
+\begin{proof}
+We first give the progression estimate used here. For $q\le N$ and
+$(c,q)=1$ the sum of $\Lambda$ on $NJ$ in class $c$ is
+$N|J|/\varphi(q)+O(\sqrt N L^2)$. Indeed at half-integral endpoints
+$X\asymp N$ apply truncated Perron to $-L'/L(s,\chi^*)$ at $1+1/L$
+with height between $N$ and $N+1$. The truncation error is bounded by
+\[
+ \sum_{n\ge2}\log n(X/n)^{1+1/L}
+ \min(1,(N|\log(X/n)|)^{-1})\ll L^2
+\]
+by harmonic summation near $X$ and absolute summation outside
+$[X/2,2X]$. Move to $\Re s=1/4$ using upper and lower heights separated
+from zeros as in Section~2. The horizontal integrals cost $O(L^2)$,
+the vertical $O(N^{1/4}L^2)$ by Hadamard subtraction at fixed distance
+from the critical line. The pole contributes $X$ only for the principal
+character. By GRH the zero sum costs
+$O(\sqrt N\sum_{|\gamma|\le N+1}(1+|\gamma|)^{-1})=O(\sqrt N L^2)$.
+Missing prime powers cost $O(L^2)$. Character orthogonality and shifting
+endpoints by at most one prove the estimate. A nonunit class contributes
+only powers of primes dividing $q$, hence $O(L^2)$.
+
+Temporarily take $Y=N^\beta$, $0<\beta<1/2$. Expand $[C_Y,\Lambda]$.
+For each $d$ the progression is $N\bmod d$ on the reflected variable.
+Partial summation against $\log(Nu/d)$ therefore gives the integral on
+$J$ of
+\[
+ \sum_{d\le Y,\ (d,N)=1}\frac{\mu(d)}{\varphi(d)}\log(Nu/d)
+\]
+with error $O(N^{-1/2}YL^3)$. Reflection handles $[\Lambda,C_Y]$.
+For $[C_Y,C_Y]$ the congruences $n=0\bmod d$, $n=N\bmod e$
+are compatible exactly for $(d,e)\mid N$. Counting the single class
+modulo $[d,e]_{\rm lcm}$ and partial summation give the integral of
+\[
+ \sum_{\substack{d,e\le Y\\(d,e)\mid N}}
+ \frac{\mu(d)\mu(e)}{[d,e]_{\rm lcm}}
+ \log(Nu/d)\log(N(1-u)/e)
+\]
+within $O(N^{-1}Y^2L^2)$. All errors are absolute and uniform in $J$.
+
+We evaluate these finite densities. Insert $d^{-s}$ and $e^{-t}$ before
+applying $\log(Nu)+\partial_s$ and $\log(N(1-u))+\partial_t$ at zero.
+For positive real parts the full products have local factors
+\[
+ 1-(1-B)px/(p-1),\qquad 1-x-y+Bpxy,\quad
+ x:=p^{-1-s},\quad y:=p^{-1-t},\quad B:=\one_{p\mid N}.
+\]
+Remove $1-x$ in the first and $(1-x)(1-y)$ in the second. The remainders are
+\[
+ \frac{1-(1-B)px/(p-1)}{1-x},\qquad
+ 1+\frac{(Bp-1)xy}{(1-x)(1-y)} .
+\]
+At zero each gives $(1-1/p)^{-1}$ at bad primes and $1-1/(p-1)^2$
+elsewhere, hence total $S$. At real parts $-\sigma'$,
+$0<\sigma<\sigma'<1/2$, the sum of absolute nonconstant terms at a good
+prime is $O_{\sigma'}(p^{-2+2\sigma'})$. At bad primes it is
+$O_{\sigma'}(p^{-1+2\sigma'})$. Their product of absolute sums is
+$N^{o(1)}$ since each large bad factor is below $p^\eta$ for any fixed
+$\eta>0$. Consequently the remainder coefficients $c_{k,l}$ satisfy
+$\sum|c_{k,l}|(kl)^{\sigma'}\le N^{o(1)}$, with $l=1$ in one variable.
+
+For $j=0,1$ partial summation of the RH Mertens bound gives
+$\sum_{n>T}\mu(n)(\log n)^j/n=O_\sigma(T^{-\sigma})$ for $T\ge1$.
+Convolve with the remainder coefficients. At $k\le Y$ the omitted
+M\"obius sum costs $O_\sigma((k/Y)^\sigma)$, and at $k>Y$ the same
+bound covers the full sum. The other leg, truncated or complete, is
+bounded for each logarithmic moment. Telescoping the two cutoffs and
+absorbing factors $\log k,\log l$ in $\sigma'-\sigma$ gives error
+$Y^{-\sigma}N^{o(1)}$ including the external logarithms. At zero
+$1/\zeta(1+s)$ vanishes simply with derivative one. Thus every extracted
+factor must receive its own derivative and all three densities equal
+$S$ within this error.
+
+Expanding $[U_Y,U_Y]$ and $[U_Y,\Lambda]$ now gives
+$[\Lambda,\Lambda]-Sdu$ within interval discrepancy
+\[
+ N^{o(1)}(N^{-1/2}Y+N^{-1}Y^2+Y^{-\sigma}).
+\]
+Nonunits in the true product cost $N^{-1+o(1)}$ since their bases divide
+$N$. Replacing the remaining $\Lambda$ by $\vartheta$ costs
+$N^{-1/2+o(1)}$ by the power count and $|U_Y|\le L\tau(n)=N^{o(1)}$
+with $\tau$ the divisor function. The limiting exponent
+$\min(1/2-\beta,1-2\beta,\beta/2)$ is maximized at $1/3$.
+
+Finally write $N-y=dm$. The term $m=1$ vanishes, so $y\le N-2d$ and
+$d\le N/3$. A hit with $(d,N)>1$ forces the prime $y$ to divide $N$,
+costing $N^{-1+o(1)}$. Applying the one-variable tail argument with
+bad primes dividing $Ny$ gives uniformly for $Z>Y$
+\[
+ \left|\sum_{Y<d\le Z,\ (d,Ny)=1}\frac{\mu(d)}{\varphi(d)}\right|
+ \ll_\sigma Y^{-\sigma}N^{o(1)} .
+\]
+Partial summation thus pays the same order for the centering term.
+All measures have variation $N^{o(1)}$ by the divisor bound and
+$\sum_{d\le N}1/\varphi(d)\ll L\ell$. Apply Theorem~\ref{central}
+with the discrepancy upper bound capped by the variation. Choosing
+$\sigma$ sufficiently close to $1/2$ absorbs the extra logarithm within
+$\delta$. The sign comes from $Sdu-\nu_N$. Taking Hermitian parts
+contracts trace norm and fixes the compression.
+\end{proof}
+
+
+\section{Directional tests and their information}
+Split $\G(N)=P_{\rm pp}+P_{\rm pow}$ into prime pairs and the remaining
+pairs, counting a pair of proper powers only once. Choose fixed real
+orthonormal $f_i\in C_c^\infty(I_0)$, $1\le i\le m_0$, with
+$I_0\Subset(1/3,1/2)$, and put $g_i(v):=f_i(1-v)$.
+For an integer $r\ge1$ set
+\[
+ \mathcal E:=1+u\partial_u+v\partial_v,\quad
+ \mathcal W_{ij}:=(u+v-1)^r f_i(u)g_j(v)/r!,\quad
+ F_{ij}:=\mathcal E^r\mathcal W_{ij}.
+\]
+For a two-variable test $F$ define
+\[
+ \widehat F(t,t'):=\iint F(u,v)u^{-1/2+it}v^{-1/2-it'}du\,dv,\quad
+ B_M(F):=\E_M^-\sum_{t,t'}e^{i(t-t')L}\widehat F(t,t').
+\]
+The two ordinates belong to the same primitive inducing character,
+with multiplicity. On matrices take the real symmetric part of each
+expression below, using $F=(F_{ij})$. Put
+\begin{equation}
+ Z_{\rm one}:=-B_N(F)/S,\qquad
+ Z_{\rm two}:=(B_{2N}(F)-B_N(F))/S,
+\end{equation}
+\begin{equation}
+ P:=\frac1{NS}\sum_{\substack{p+q=N\\p,q\ {\rm prime}\\(pq,N)=1}}
+ \log p\log q\,\mathbf f(p/N)\mathbf f(p/N)^t ,
+\end{equation}
+where $\mathbf f$ is the column of tests. Given $A,b>0$, $0<\nu<1$,
+use $Z_*$ for either matrix restricted, without renormalizing, to
+$d_\chi>N^{1-\nu}$, $|t|,|t'|\le L^b$, $|t-t'|\ge L^{-b}$.
+\begin{theorem}\label{threshold}
+The exact finite criterion is
+\begin{equation}
+ \br{T_Nv_\phi,v_\phi}<c_\phi S-P_{\rm pow}
+ \quad\Longleftrightarrow\quad P_{\rm pp}>0.
+\end{equation}
+Both full matrices differ from $P\ge0$ in norm by $O_{r,f}(N^{-1/2}L^2)$.
+For any fixed integer $r>(A+2)/b$ one has $\|Z_*-P\|=o(L^{-A})$.
+Thus $\lambda_{\max}(Z_*)>L^{-A}$ implies $\gg_f NS/L^{A+2}$
+ordered prime pairs for sufficiently large $N$.
+\end{theorem}
+
+\subsection{The signed threshold and the normal derivative}
+The first equivalence follows by subtracting the actual power mass in
+Section~2. The finite arithmetic test itself works for all even $N\ge4$
+using the shifted realization. At $152$ take symmetric bumps positive at
+$81/152,71/152$ of radius below $1/304$. Both integers are units,
+$81=3^4$ and $71$ is prime. Only the two orders of this pair contribute.
+For a sufficient bound on the power mass use
+$2\|\phi\|_\infty^2 L^2/N$ times the number of proper powers in the window.
+The test concerns central units, so $p+p=2p$ lies outside it.
+In eigenvector coordinates the positive sum
+$\sum_{\lambda_j>0}\lambda_j|\br{v_\phi,e_j}|^2$ must be below the
+threshold plus the corresponding absolute negative sum. At threshold one
+and $v=e_1$, $\op{diag}(-2,3)$ passes even without negative compensation
+but fails a top-positive-eigenvalue test. The matrix $\op{diag}(0,-3)$
+passes that test but fails the norm test. For $(e_1+e_2)/\sqrt2$,
+$\op{diag}(4,-4)$ passes only with compensation.
+
+For a half-window $f$ write
+\[
+ P_\chi(f):=N^{-1/2}\sum_n\Lambda(n)\chi(n)f(n/N),\quad
+ Z_\chi(f):=\sum_t N^{it}\wt\Phi_f(it).
+\]
+The explicit formula of Section~2 applied to $N^{-1/2}f(x/N)$ gives
+$Z_\chi(f)=-P_\chi(f)-A_\chi(f)$ with
+\begin{align*}
+ A_\chi(f)&:=N^{-3/2}\sum_{j\ge0}N^{-2j}\int f(u)u^{-2-2j}du\\
+ &\quad+N^{-1/2}\sum_{\substack{p\mid M,\ p\nmid d_\chi\\k\ge1}}
+ (\log p)\chi^*(p)^k f(p^k/N).
+\end{align*}
+Both terms together are $O_f(L/\sqrt N)$ by absolute values and bounded
+powers per base in the window. Each half-window has mean square
+$\E_M^-|P_\chi(f)|^2\ll_f L$ by exact orthogonality.
+Along $u+v=1$ each of the $r$ differentiations must hit a vanishing
+factor, so $F_{ij}=f_i g_j$ there. Integration by parts gives
+$\widehat F_{ij}=(-i(t-t'))^r\widehat{\mathcal W}_{ij}$, killing every
+equal-height pair. Expand $F_{ij}$ into finitely many separated smooth
+tests. Replacing both $Z_\chi$ legs by $-P_\chi$ costs
+$O_{r,f}(N^{-1/2}L^{3/2})$ by Cauchy--Schwarz. On the disjoint windows
+the arithmetic product at $2N$ vanishes and at $N$ only the negative
+reflection remains. Removing proper powers costs $O_{r,f}(N^{-1/2}L^2)$.
+This proves the two comparisons to the positive semidefinite matrix $P$.
+
+For each character the absolute sum costs $O_{r,f}(L^2)$ by Schwartz
+decay and the unit zero count. At most
+$\sum_{d\mid2N,\ d\le N^{1-\nu}}\varphi(d)\le N^{1-\nu+o(1)}$
+characters have small conductor. High ordinates cost $O_{r,f,K}(L^{-K})$
+for any fixed $K$ by taking enough derivatives, and small separations
+supply $L^{-br}$. Thus
+\begin{equation}
+ \|Z_*-P\|\ll_{r,f,K,b}N^{-1/2}L^2+N^{-\nu+o(1)}+L^{-K}+L^{2-br}.
+\end{equation}
+Take $K>A$. The variational principle gives
+$\lambda_{\max}(P)\ge(1-o(1))L^{-A}$ under the stated test, and each
+summand has norm $O_f(L^2/(NS))$. This proves Theorem~\ref{threshold}.
+On the original strip low conductors can also be removed from the
+Gram with trace cost $N^{-\nu+o(1)}$ since the twisted series gives
+each vector norm $O(L^2)$. The shifted factor $N^a$ changes this argument.
+
+Hypothesis S implies $Z_*\to\op{Id}$ by the central matrix elements
+on $f_i,g_j$ and their bounded Riesz norms. Abstractly a density
+$2L^{-A}S$ already passes the one-sided test without this limit.
+If a symmetric matrix is within $\varepsilon$ of some positive
+semidefinite matrix, its least eigenvalue is at least $-\varepsilon$.
+Hence its closed error ball excludes zero exactly when its largest
+eigenvalue exceeds $\varepsilon$. The exact test with threshold zero
+for a prime pair with nonzero evaluation vector uses all conductors,
+heights and separations, restores $Z_\chi+A_\chi$ and subtracts proper
+powers. The necessity of the finite correction is visible even at powers
+of two.
+
+\begin{proposition}
+For $N=2^k$ sufficiently large, $m_0=1$, $f\ge0$ and positive even $r$,
+\begin{equation}
+ Z_{\rm two}-Z_{\rm one}=B_{2N}(F)/S\asymp_{r,f}N^{-3}/S>0 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Every odd conductor here is divisible by four, so only the common
+trivial-zero term of $A_\chi$ occurs. The mean of each arithmetic leg
+vanishes by orthogonality against residue $1$, since the support avoids
+$\pm1\bmod 2N$. The product also vanishes after averaging.
+Only the product of the two corrections remains.
+The adjoint $-1-u\partial_u-v\partial_v$ for $du\,dv$ acts on
+$u^{-2-2j}v^{-2-2h}$ by $3+2j+2h$. Hence
+\[
+ B_{2N}(F)=\frac{N^{-3}}{r!}\sum_{j,h\ge0}
+ N^{-2j-2h}(3+2j+2h)^r
+ \iint\frac{(u+v-1)^r f(u)g(v)}{u^{2+2j}v^{2+2h}}du\,dv .
+\]
+Compact support gives uniform geometric convergence with fixed derivatives.
+The initial integral is positive on an open set off the line and all
+later terms are nonnegative. This proves the order.
+\end{proof}
+
+For ordinary central tests the same-label diagonal in the two-family
+zero product equals $(\Delta\log d_\chi)\int f\bar g$.
+Indeed apply the completed logarithmic derivative to
+$h(t)=\wt\Phi_f(it)\overline{\wt\Phi_g(it)}$ on the real line,
+continuing the conjugate factor by reflection. Shifting from the right
+of one to the left of zero and reflecting by the functional equation
+gives the conductor term $\log(d_\chi/\pi)\int h(t)dt/(2\pi)$, a
+Gamma term common to odd characters, and prime powers evaluated at
+Fourier frequencies $\pm\log p^j$ by the two Dirichlet series.
+The contour bounds used in Section~2 apply to these rapidly decreasing
+transforms. The logarithmic supports have differences in
+$[-\log2,\log2]$ with zero endpoint overlap, so all prime terms vanish.
+Plancherel gives the assertion. Labels count multiplicities individually.
+On the same half the arithmetic difference vanishes, forcing the other
+labels to cancel that term within $O_f(N^{-1/2}L^{3/2})$.
+Across halves the conductor term itself vanishes.
+
+\subsection{Parity weights and spectral bounds}
+For central unit primes $p$ put $n=N-p$ and
+$b(n):=\log p\log n\,\phi(p/N)^2/N$. Let $B$ be the mass where the least
+prime factor of $n$ exceeds $y$. Write $E,O$ for the composite masses
+there with even and odd $\Omega(n)$, counted with multiplicity, and
+$P_{\rm out}$ for the remaining prime mass outside that rough set.
+For $\gamma>1$ put $D:=E+\gamma O$, $\theta:=1-1/\gamma$ and, for
+$D>0$, $J_{\rm all}:=4E\gamma O/D^2$. Then
+\begin{equation}
+ \begin{aligned}
+ P_{\rm pp}&=P_{\rm out}+B-D+\theta\gamma O\\
+ &\ge P_{\rm out}+B-D+\tfrac12\theta D(1-\sqrt{1-J_{\rm all}}).
+ \end{aligned}
+\end{equation}
+Indeed $B=P_{\rm pp}-P_{\rm out}+E+O$ and
+$D^2-4E\gamma O=(E-\gamma O)^2$, so the radical term equals
+$\theta\min(E,\gamma O)$. At $D=0$ use the first line.
+For $0<z:=(D-B)/(\theta D)<1/2$ positivity of the lower bound without
+$P_{\rm out}$ is equivalent by squaring to $J_{\rm all}>4z(1-z)$.
+More generally if $w\ge0$ equals one on primes and
+$\lambda(n):=(-1)^{\Omega(n)}$, summing $bw(1-\lambda)$ gives
+$2P_{\rm pp}=\sum bw-\sum bw\lambda-2\sum_{\rm odd\ composites}bw$
+over the full candidate set.
+
+For $A_v:=v\otimes v$ and $Q:=\|v\|^2>0$ its only nonzero singular
+value is $Q$, hence for $1\le p\le\infty$ and conjugate $p'$
+\[
+ \|A_v\|_{p'}=Q,\qquad
+ |\tr(A_vT)|=|\br{Tv,v}|\le Q\|T\|\le Q\|T\|_p,\qquad
+ \|T_{N,W}\|_p\ll_m L^{1/p}H_a
+\]
+with the last bound on the shifted strip. Sum
+$s_j^p\le\|T\|^{p-1}s_j$ for finite $p$ and apply Theorem~\ref{shift}.
+For $0<p<1$ use only $\sup s_j\le(\sum s_j^p)^{1/p}$.
+The rank-one choices $\pm A_v/Q$ attain the inequalities for the pairing
+and so do their tensor powers. For the actual $v_\phi$, compression gives
+$|\br{T_Nv_\phi,v_\phi}|\ll_\phi S$. On the original strip
+$\|\mathcal P_Nv_\phi\|^2\le\|\mathcal P_N\|\br{\mathcal P_Nv_\phi,v_\phi}
+\ll_\phi L^3$ by the Gram trace and the central diagonal estimate,
+so $\|T_Nv_\phi\|\ll_\phi L^{3/2}$ by Section~4. On the optimized
+shifted strip with $m=1$,
+\[
+ \|T_{N,W}v_{\phi,W}\|\ll_\phi S\sqrt\ell .
+\]
+Indeed invert one test first, writing its factor as
+$N^a n^{-a}(n/N)^a\Phi_\phi(n/N)$. Only $k=L+O(1)$ columns occur.
+Their squared sums are $O(S^2\ell)$ by summing $b(d)^2$ geometrically
+on either side of $D$, with the remote tails bounded by the estimates
+of Section~2 (here $\eps L\gg\ell$). Apply Cauchy--Schwarz to the other
+leg's $B_j$ and add the model norm. The same proof works for fixed $m$
+with an $m$-dependent constant.
+
+The spectral probability $\omega_v$ gives each eigendirection mass
+$|\br{v,e_j}|^2/Q$, including the kernel. For $k\ge1$,
+\[
+ |\br{Tv,v}|/Q\le\int|x|d\omega_v\le
+ (\int x^{2k}d\omega_v)^{1/(2k)}\nearrow\sup_{\op{supp}\omega_v}|x|.
+\]
+The limit follows by restricting to any neighborhood of a maximizing
+point. With $q=\omega_v([-t,t])$, $t>0$, the normalized moment
+$\int(x/t)^{2k}d\omega_v+q^2\ge1-q+q^2\ge3/4$.
+A polynomial majorant of $x$ gives an upper bound by integration.
+For finite prescribed support minimizing over such majorants in the span
+of the known moments is exact by finite linear programming duality
+(the primal variables are the nonnegative masses). With only even moments
+and freely chosen signs all mass can be placed on the positive side.
+The matrices $\op{diag}(1,-1)$ and its negative agree in every Schatten
+norm, undirected trace moment, resolvent trace and directional even
+moment at $e_1$, yet the signed readings differ. The directional resolvent
+$\int(1-zx)^{-1}d\omega_v$ already contains the desired reading divided
+by $Q$ as its linear coefficient for $|z|\|T\|<1$.
+
+\subsection{Examples with restricted data}
+The following constructions specify which data are preserved.
+On the original strip add $L^2h_R\otimes h_R$ to a positive Gram,
+$R:=NL^2$, $h_R(s):=R^{-s}/(1+s)$. Its norm is comparable to $L^2$
+since $R^{-1/L}\asymp1$, and it vanishes against every central test by
+Mellin inversion. Even on two separated fixed intervals of positive
+length on the left its Hilbert--Schmidt norm is comparable to $L^2$.
+It fits the block bounds at $j,k=\log R+O(1)$, $d=4\ell+O(1)$.
+This example uses only localization, positivity and size.
+
+For finite arithmetic data replace $\Lambda(n)$ on $1\le n<N$ by
+$(1+\lambda(N-n))\Lambda(n)$ and extend by zero. Orthogonality, Gram
+positivity and upper bounds from pointwise domination by $2\Lambda$
+persist. Every prime pair disappears, and with two replacements only
+even-exponent powers can survive. The modified data lack the Dirichlet
+explicit formula. A finite marginal example uses
+$m=(2,10,5,2,0,4,1)$ and $v=(2,0,0,0,0,-1,-1)$.
+The tables $mm^t/576$ and $(mm^t-vv^t)/576$ are nonnegative by inspection,
+have equal marginals since $\sum v_i=0$, and agree on multiplication by
+any column orthogonal to $v$. The first cell changes from $1/144$ to zero.
+
+Here is a frequency version using synthetic multisets of ordinates.
+Fix $u\in(1/3,1/2)$, $A_0:=\log(Nu)$, $B_0:=\log(N(1-u))$,
+$c:=B_0-A_0>0$. Choose real even smooth bumps $w_i$ about zero with
+positive integrals and radii less than $c/3$, small enough to stay in
+the respective logarithmic half-windows. Read a multiset by summing
+$e^{iA_0t}\widehat w_1(t)$ and $e^{iB_0t}\widehat w_2(t)$, with
+$\widehat w(t)=\int w(x)e^{itx}dx$. In each conjugate pair take the comb
+$2\pi(j+\sigma r_0)/A_0$, $j\in\mathbb Z$, $\sigma=\pm1$, and its
+reflection. Poisson summation gives readings
+$(A_0w_1(0)e^{2\pi i\sigma r_0},0)$.
+Add to the first member the common point
+$t_0=2\pi\lfloor\sqrt{A_0}\rfloor/A_0$ and reflect it in the other.
+Its first reading is real and its second imaginary part is
+$V=\widehat w_2(t_0)\sin(ct_0)\asymp L^{-1/2}>0$.
+
+Common symmetric points can adjust the two real parts independently.
+For $t=(2\pi j+x)/A_0$ choose $j$ so $t\to t_*>0$ with both transforms
+nonzero and $\sin(ct_*)\ne0$. The contribution of $\pm t$ tends in
+$C^1$ on bounded $x$ to
+$(2\widehat w_1(t_*)\cos x,2\widehat w_2(t_*)\cos(x+ct_*))$.
+At phases $0,\pi/2,\pi,3\pi/2$ the limiting sum vanishes and the first
+two derivatives are independent. The inverse function theorem, uniformly
+by smooth convergence, gives a fixed disk about zero for large $N$.
+Repeating $O(L)$ times realizes any required $O(L)$ adjustment.
+One may append a common even high background with count
+$T\log(dT/(2\pi e))/\pi+O(L)$ for the combined multiset up to absolute
+height $T$, $d\asymp N$: above a fixed large height subtract the comb
+density $A_0/\pi$ from the derivative of this main term and add a
+symmetric pair per two accumulated units. This positive density costs
+$O(L)$ in readings by rapid decay and can be included before adjustment.
+
+Use an active fraction $\rho=1/8$ of a family of conjugate pairs with
+an even number of active pairs, using common even backgrounds adjusted
+to zero elsewhere. Given $D_i\asymp L$, choose $r_0$ to realize
+$U=\sqrt{D_1/\rho}$ as the positive imaginary amplitude and adjust the
+real parts to $0,C=\sqrt{D_2/\rho-V^2}$. Thus active readings are
+$(i\sigma U,C+iV)$ and their conjugates. Taking all signs negative or
+half of each changes the mean real cross product from $-\rho UV$ to zero.
+All mixed modulus moments and absolute-height counts agree. The family
+one-level sums agree by reflection of the paired combs. For each member
+the Fourier transform of the difference of the two combs is supported
+on $A_0\mathbb Z\setminus\{0\}$ by Poisson summation. Expanding the
+difference of tensor squares therefore gives identical two-level tests
+in $|\xi_i|<A_0$ (the diagonal subtraction agrees after family averaging).
+This covers every fixed compact subinterval of $(-1,1)$ after scaling
+frequencies by $L$ and leaves the moving edge unconstrained.
+These synthetic data impose neither Euler coefficients nor the exact
+zero formula. The outstanding arithmetic question is the sign of the
+actual reflected tail or of the truncated matrix at each target.
+
+\begin{thebibliography}{99}
+\bibitem{Duren} P. L. Duren, \emph{Theory of $H^p$ Spaces}, Academic Press, 1970.
+\bibitem{IK} H. Iwaniec and E. Kowalski, \emph{Analytic Number Theory},
+AMS Colloquium Publications 53, 2004.
+\bibitem{LL} J. Li and J. Liu, \emph{A conditional proof of the Goldbach conjecture},
+\href{https://hexagonmath.org/pdf/2612.01076v1}{Hexagon 2612.01076v1},
+\href{https://mrc.sdu.edu.cn/english/info/1018/1514.htm}{Shandong University 1514}, 2026.
+\bibitem{comp} J. Li and J. Liu, \emph{Equations in primes and parity violation
+in physics}, Shandong University preprint 2233, 2026.
+\bibitem{MV} H. L. Montgomery and R. C. Vaughan, \emph{Multiplicative Number
+Theory I. Classical Theory}, Cambridge University Press, 2007.
+\bibitem{GRH} OpenAI, \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md}{Extended Riemann hypothesis},
+family 384, primitive Dirichlet character statement, 2026.
+\bibitem{RS} M. Reed and B. Simon, \emph{Methods of Modern Mathematical
+Physics I. Functional Analysis}, 2nd ed., Academic Press, 1980.
+\bibitem{Simon} B. Simon, \emph{Trace Ideals and Their Applications},
+2nd ed., Mathematical Surveys and Monographs 120, AMS, 2005.
+\bibitem{check} A. Sutherland, \href{https://math.mit.edu/~drew/erh/}{The extended
+Riemann hypothesis: verification status}, updated 24 December 2026.
+\end{thebibliography}
+\end{document}

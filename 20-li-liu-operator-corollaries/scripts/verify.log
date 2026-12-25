@@ -1,0 +1,17 @@
+PASS source AST and tokens, assertions active
+N 8 hist + and - {16: 2} {4: 1, 8: 1} mean + and - {2: Fraction(4, 1)} {2: Fraction(5, 2)} gap {2: Fraction(3, 2)}
+N 10 hist + and - {4: 1, 20: 1} {5: 2} mean + and - {2: Fraction(2, 1), 5: Fraction(1, 2)} {5: Fraction(1, 1)} gap {2: Fraction(2, 1), 5: Fraction(-1, 2)}
+N 12 hist + and - {8: 1, 24: 1} {3: 1, 4: 1} mean + and - {2: Fraction(3, 1), 3: Fraction(1, 2)} {3: Fraction(1, 2), 2: Fraction(1, 1)} gap {2: Fraction(2, 1)}
+N 16 hist + and - {32: 4} {4: 1, 8: 1, 16: 2} mean + and - {2: Fraction(5, 1)} {2: Fraction(13, 4)} gap {2: Fraction(7, 4)}
+N 18 hist + and - {4: 1, 36: 2} {3: 1, 9: 2} mean + and - {2: Fraction(2, 1), 3: Fraction(4, 3)} {3: Fraction(5, 3)} gap {2: Fraction(2, 1), 3: Fraction(-1, 3)}
+N 30 hist + and - {4: 1, 20: 1, 60: 2} {3: 1, 5: 2, 15: 1} mean + and - {2: Fraction(2, 1), 5: Fraction(3, 4), 3: Fraction(1, 2)} {3: Fraction(1, 2), 5: Fraction(3, 4)} gap {2: Fraction(2, 1)}
+N 60 hist + and - {8: 1, 24: 1, 40: 3, 120: 3} {3: 1, 4: 1, 5: 2, 15: 1, 20: 1, 60: 2} mean + and - {2: Fraction(3, 1), 3: Fraction(1, 2), 5: Fraction(3, 4)} {3: Fraction(1, 2), 2: Fraction(1, 1), 5: Fraction(3, 4)} gap {2: Fraction(2, 1)}
+PASS conductors 103 exceptions 36 residues 29640 ordered central cells incl nonunits 179508
+PASS Riesz rescaling, Mellin derivatives, contour and block inequalities 15972 Hilbert rows 512
+PASS Beta signs and scales, Gamma exponents, odd shift coefficients 3000
+PASS two linear forms and progression Selberg squares 30
+PASS central H1 atoms 247 rank at most two rectangles 247
+PASS formal log reflections 4836 masked powers 4 CRT, Euler, exponent optimum
+PASS normal jets, truncation, PSD threshold, two-modulus nonzero gap terms 1344
+PASS seven classes, sign and tensor obstructions, layers, phase pairs
+ALL INDEPENDENT FINITE CHECKS PASS
