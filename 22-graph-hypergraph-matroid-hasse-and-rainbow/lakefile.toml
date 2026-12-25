@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier"]
 allowNonModules = true
 
 [leanOptions]
@@ -29,4 +29,12 @@ srcDir = "lean"
 
 [[lean_lib]]
 name = "GraphMatroidExtCore"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "GraphMatroidFrontier"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "GraphMatroidFrontierCore"
 srcDir = "lean"

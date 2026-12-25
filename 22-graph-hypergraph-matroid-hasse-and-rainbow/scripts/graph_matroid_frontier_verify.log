@@ -1,0 +1,335 @@
+GraphMatroidFrontier.lean: OK
+GraphMatroidFrontierCore/BooleanForms.lean: OK
+GraphMatroidFrontierCore/Coordinates.lean: OK
+GraphMatroidFrontierCore/CountDigits.lean: OK
+GraphMatroidFrontierCore/CubeGroup.lean: OK
+GraphMatroidFrontierCore/Eight.lean: OK
+GraphMatroidFrontierCore/FiveTensor.lean: OK
+GraphMatroidFrontierCore/Lifts.lean: OK
+GraphMatroidFrontierCore/Lines.lean: OK
+GraphMatroidFrontierCore/LocalTrace.lean: OK
+GraphMatroidFrontierCore/OddOrder.lean: OK
+GraphMatroidFrontierCore/Packets.lean: OK
+GraphMatroidFrontierCore/Parabola.lean: OK
+GraphMatroidFrontierCore/Pinned.lean: OK
+GraphMatroidFrontierCore/Projection.lean: OK
+GraphMatroidFrontierCore/RowSearch.lean: OK
+GraphMatroidFrontierCore/SecondTensor.lean: OK
+GraphMatroidFrontierCore/Seventh.lean: OK
+GraphMatroidFrontierCore/ShiftAction.lean: OK
+GraphMatroidFrontierCore/ShiftBounds.lean: OK
+GraphMatroidFrontierCore/TraceDigits.lean: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 threads 24
+✔ [4062/4104] Built GraphMatroidFrontierCore.CountDigits (334ms)
+✔ [4064/4104] Built GraphMatroidFrontierCore.FiveTensor (986ms)
+✔ [4066/4104] Built GraphMatroidFrontierCore.Packets (1.5s)
+✔ [4068/4104] Built GraphMatroidFrontierCore.SecondTensor (642ms)
+✔ [4070/4104] Built GraphMatroidFrontierCore.BooleanForms (1.8s)
+✔ [4072/4104] Built GraphMatroidFrontierCore.TraceDigits (3.0s)
+✔ [4074/4104] Built GraphMatroidFrontierCore.Projection (3.8s)
+✔ [4076/4104] Built GraphMatroidFrontierCore.LocalTrace (2.3s)
+✔ [4078/4104] Built GraphMatroidFrontierCore.Lifts (2.2s)
+✔ [4080/4104] Built GraphMatroidFrontierCore.ShiftAction (3.5s)
+✔ [4082/4104] Built GraphMatroidFrontierCore.ShiftBounds (3.7s)
+✔ [4084/4104] Built GraphMatroidFrontierCore.Lines (4.6s)
+✔ [4086/4104] Built GraphMatroidFrontierCore.Parabola (4.8s)
+✔ [4088/4104] Built GraphMatroidFrontierCore.Seventh (4.2s)
+✔ [4090/4104] Built GraphMatroidFrontierCore.CubeGroup (3.1s)
+✔ [4092/4104] Built GraphMatroidFrontierCore.Coordinates (2.8s)
+✔ [4094/4104] Built GraphMatroidFrontierCore.RowSearch (3.2s)
+✔ [4096/4104] Built GraphMatroidFrontierCore.OddOrder (4.8s)
+✔ [4098/4104] Built GraphMatroidFrontierCore.Pinned (2.9s)
+✔ [4100/4104] Built GraphMatroidFrontierCore.Eight (12s)
+ℹ [4102/4104] Built GraphMatroidFrontier (2.0s)
+info: GraphMatroidFrontier.lean:22:0: 'GraphMatroidFrontier.bitZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:23:0: 'GraphMatroidFrontier.singleBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:24:0: 'GraphMatroidFrontier.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:25:0: 'GraphMatroidFrontier.zeroPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:26:0: 'GraphMatroidFrontier.quadraticVanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:27:0: 'GraphMatroidFrontier.twoTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:28:0: 'GraphMatroidFrontier.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:29:0: 'GraphMatroidFrontier.boundedTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:30:0: 'GraphMatroidFrontier.cubicTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:31:0: 'GraphMatroidFrontier.PairData.wrapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:32:0: 'GraphMatroidFrontier.PairData.swapPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:33:0: 'GraphMatroidFrontier.PairData.wordInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:34:0: 'GraphMatroidFrontier.PairData.wordMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:35:0: 'GraphMatroidFrontier.byCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:36:0: 'GraphMatroidFrontier.heisenbergDigit' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:37:0: 'GraphMatroidFrontier.modularDigit' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:38:0: 'GraphMatroidFrontier.rankTwoDigit' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:39:0: 'GraphMatroidFrontier.frobeniusDigit' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:40:0: 'GraphMatroidFrontier.eightDigit' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:41:0: 'GraphMatroidFrontier.smallCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:42:0: 'GraphMatroidFrontier.powersCentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:43:0: 'GraphMatroidFrontier.PairData.zmodPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:44:0: 'GraphMatroidFrontier.PairData.zcast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:45:0: 'GraphMatroidFrontier.PairData.za' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:46:0: 'GraphMatroidFrontier.PairData.zi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:47:0: 'GraphMatroidFrontier.PairData.zc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:48:0: 'GraphMatroidFrontier.PairData.zsur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:49:0: 'GraphMatroidFrontier.PairData.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:50:0: 'GraphMatroidFrontier.PairData.oddPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:51:0: 'GraphMatroidFrontier.PairData.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:52:0: 'GraphMatroidFrontier.pairExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:53:0: 'GraphMatroidFrontier.pointsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:54:0: 'GraphMatroidFrontier.tableEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:55:0: 'GraphMatroidFrontier.nonabelianEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:56:0: 'GraphMatroidFrontier.nonabelianCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:57:0: 'GraphMatroidFrontier.Tensor.exceptional' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:58:0: 'GraphMatroidFrontier.liftBij' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:59:0: 'GraphMatroidFrontier.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:60:0: 'GraphMatroidFrontier.bumpInj' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:61:0: 'GraphMatroidFrontier.onSupport' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:62:0: 'GraphMatroidFrontier.rowSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:63:0: 'GraphMatroidFrontier.exhaustRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:64:0: 'GraphMatroidFrontier.fullProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:65:0: 'GraphMatroidFrontier.zeroAffine' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:66:0: 'GraphMatroidFrontier.periodStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:67:0: 'GraphMatroidFrontier.periodBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:68:0: 'GraphMatroidFrontier.tableDigit' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:69:0: 'GraphMatroidFrontier.allDigits' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:70:0: 'GraphMatroidFrontier.normSquare' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:71:0: 'GraphMatroidFrontier.smallWeight' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:72:0: 'GraphMatroidFrontier.highWeight' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:73:0: 'GraphMatroidFrontier.evenLog' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:74:0: 'GraphMatroidFrontier.shortStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:75:0: 'GraphMatroidFrontier.triangleObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:76:0: 'GraphMatroidFrontier.burnside' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:77:0: 'GraphMatroidFrontier.equivariantFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:78:0: 'GraphMatroidFrontier.oddCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:79:0: 'GraphMatroidFrontier.cardFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:80:0: 'GraphMatroidFrontier.dvdFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:81:0: 'GraphMatroidFrontier.sameSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:82:0: 'GraphMatroidFrontier.Moves.eqBlock' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:83:0: 'GraphMatroidFrontier.Moves.inBlock' depends on axioms: [Quot.sound]
+info: GraphMatroidFrontier.lean:84:0: 'GraphMatroidFrontier.Moves.blockDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:85:0: 'GraphMatroidFrontier.Moves.byBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:86:0: 'GraphMatroidFrontier.Moves.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:87:0: 'GraphMatroidFrontier.twoUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:88:0: 'GraphMatroidFrontier.parabola' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:89:0: 'GraphMatroidFrontier.additiveScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:90:0: 'GraphMatroidFrontier.graphForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:91:0: 'GraphMatroidFrontier.pointedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:92:0: 'GraphMatroidFrontier.loc_zero' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:93:0: 'GraphMatroidFrontier.loc_join' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:94:0: 'GraphMatroidFrontier.loc_bij' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:95:0: 'GraphMatroidFrontier.rotate_join' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:96:0: 'GraphMatroidFrontier.rotate_inj' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:97:0: 'GraphMatroidFrontier.block_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:98:0: 'GraphMatroidFrontier.slide_mem' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:99:0: 'GraphMatroidFrontier.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:100:0: 'GraphMatroidFrontier.splitClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:101:0: 'GraphMatroidFrontier.searchCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:102:0: 'GraphMatroidFrontier.searchAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:103:0: 'GraphMatroidFrontier.Companion.secondOrbit' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:104:0: 'GraphMatroidFrontier.quadraticKitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:105:0: 'GraphMatroidFrontier.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:106:0: 'GraphMatroidFrontier.orbitNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:107:0: 'GraphMatroidFrontier.seventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:108:0: 'GraphMatroidFrontier.composition' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:109:0: 'GraphMatroidFrontier.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:110:0: 'GraphMatroidFrontier.fixedStill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:111:0: 'GraphMatroidFrontier.kitDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:112:0: 'GraphMatroidFrontier.neighbor' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:113:0: 'GraphMatroidFrontier.colHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:114:0: 'GraphMatroidFrontier.symHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:115:0: 'GraphMatroidFrontier.pureSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:116:0: 'GraphMatroidFrontier.uniquePure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:117:0: 'GraphMatroidFrontier.manyPure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:118:0: 'GraphMatroidFrontier.largeLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:119:0: 'GraphMatroidFrontier.fourShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:120:0: 'GraphMatroidFrontier.threeCycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:121:0: 'GraphMatroidFrontier.voltage' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidFrontier.lean:122:0: 'GraphMatroidFrontier.firstDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:123:0: 'GraphMatroidFrontier.mixedTrace' depends on axioms: [propext]
+info: GraphMatroidFrontier.lean:124:0: 'GraphMatroidFrontier.traceDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:125:0: 'GraphMatroidFrontier.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:126:0: 'GraphMatroidFrontier.centralFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:127:0: 'GraphMatroidFrontier.reduceEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:128:0: 'GraphMatroidFrontier.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidFrontier.lean:129:0: 'GraphMatroidFrontier.reducedDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4104 jobs).
+'GraphMatroidFrontier.bitZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.singleBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.zeroPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.quadraticVanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.twoTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.boundedTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.cubicTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.wrapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.swapPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.wordInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.wordMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.byCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.heisenbergDigit' depends on axioms: [propext]
+'GraphMatroidFrontier.modularDigit' depends on axioms: [propext]
+'GraphMatroidFrontier.rankTwoDigit' depends on axioms: [propext]
+'GraphMatroidFrontier.frobeniusDigit' depends on axioms: [propext]
+'GraphMatroidFrontier.eightDigit' depends on axioms: [propext]
+'GraphMatroidFrontier.smallCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.powersCentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.zmodPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.zcast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.za' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.zi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.zc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.zsur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.oddPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.PairData.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.pairExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.pointsAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.tableEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.nonabelianEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.nonabelianCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.Tensor.exceptional' depends on axioms: [propext]
+'GraphMatroidFrontier.liftBij' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.bumpInj' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.onSupport' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.rowSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.exhaustRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.fullProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.zeroAffine' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.periodStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.periodBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.tableDigit' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.allDigits' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.normSquare' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.smallWeight' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.highWeight' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.evenLog' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.shortStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.triangleObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.burnside' depends on axioms: [propext]
+'GraphMatroidFrontier.equivariantFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.oddCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.cardFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.dvdFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.sameSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.Moves.eqBlock' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.Moves.inBlock' depends on axioms: [Quot.sound]
+'GraphMatroidFrontier.Moves.blockDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.Moves.byBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.Moves.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.twoUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.parabola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.additiveScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.graphForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.pointedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.loc_zero' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.loc_join' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.loc_bij' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.rotate_join' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.rotate_inj' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.block_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.slide_mem' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.splitClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.searchCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.searchAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.Companion.secondOrbit' depends on axioms: [propext]
+'GraphMatroidFrontier.quadraticKitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.orbitNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.seventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.composition' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.fixedStill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.kitDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.neighbor' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.colHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.symHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.pureSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.uniquePure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.manyPure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.largeLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.fourShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.threeCycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.voltage' depends on axioms: [propext, Quot.sound]
+'GraphMatroidFrontier.firstDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.mixedTrace' depends on axioms: [propext]
+'GraphMatroidFrontier.traceDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.centralFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.reduceEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidFrontier.reducedDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+21 modules 2404 lines 323 longest 108 theorems, axiom audit PASS, forbidden 0
+replaying GraphMatroidFrontierCore.BooleanForms
+PASS GraphMatroidFrontierCore.BooleanForms
+replaying GraphMatroidFrontierCore.Coordinates
+PASS GraphMatroidFrontierCore.Coordinates
+replaying GraphMatroidFrontierCore.CountDigits
+PASS GraphMatroidFrontierCore.CountDigits
+replaying GraphMatroidFrontierCore.CubeGroup
+PASS GraphMatroidFrontierCore.CubeGroup
+replaying GraphMatroidFrontierCore.Eight
+PASS GraphMatroidFrontierCore.Eight
+replaying GraphMatroidFrontierCore.FiveTensor
+PASS GraphMatroidFrontierCore.FiveTensor
+replaying GraphMatroidFrontierCore.Lifts
+PASS GraphMatroidFrontierCore.Lifts
+replaying GraphMatroidFrontierCore.Lines
+PASS GraphMatroidFrontierCore.Lines
+replaying GraphMatroidFrontierCore.LocalTrace
+PASS GraphMatroidFrontierCore.LocalTrace
+replaying GraphMatroidFrontierCore.OddOrder
+PASS GraphMatroidFrontierCore.OddOrder
+replaying GraphMatroidFrontierCore.Packets
+PASS GraphMatroidFrontierCore.Packets
+replaying GraphMatroidFrontierCore.Parabola
+PASS GraphMatroidFrontierCore.Parabola
+replaying GraphMatroidFrontierCore.Pinned
+PASS GraphMatroidFrontierCore.Pinned
+replaying GraphMatroidFrontierCore.Projection
+PASS GraphMatroidFrontierCore.Projection
+replaying GraphMatroidFrontierCore.RowSearch
+PASS GraphMatroidFrontierCore.RowSearch
+replaying GraphMatroidFrontierCore.SecondTensor
+PASS GraphMatroidFrontierCore.SecondTensor
+replaying GraphMatroidFrontierCore.Seventh
+PASS GraphMatroidFrontierCore.Seventh
+replaying GraphMatroidFrontierCore.ShiftAction
+PASS GraphMatroidFrontierCore.ShiftAction
+replaying GraphMatroidFrontierCore.ShiftBounds
+PASS GraphMatroidFrontierCore.ShiftBounds
+replaying GraphMatroidFrontierCore.TraceDigits
+PASS GraphMatroidFrontierCore.TraceDigits
+replaying GraphMatroidFrontier
+PASS GraphMatroidFrontier
+leanchecker PASS 21 modules
+GraphMatroidFrontier.lean: OK
+GraphMatroidFrontierCore/BooleanForms.lean: OK
+GraphMatroidFrontierCore/Coordinates.lean: OK
+GraphMatroidFrontierCore/CountDigits.lean: OK
+GraphMatroidFrontierCore/CubeGroup.lean: OK
+GraphMatroidFrontierCore/Eight.lean: OK
+GraphMatroidFrontierCore/FiveTensor.lean: OK
+GraphMatroidFrontierCore/Lifts.lean: OK
+GraphMatroidFrontierCore/Lines.lean: OK
+GraphMatroidFrontierCore/LocalTrace.lean: OK
+GraphMatroidFrontierCore/OddOrder.lean: OK
+GraphMatroidFrontierCore/Packets.lean: OK
+GraphMatroidFrontierCore/Parabola.lean: OK
+GraphMatroidFrontierCore/Pinned.lean: OK
+GraphMatroidFrontierCore/Projection.lean: OK
+GraphMatroidFrontierCore/RowSearch.lean: OK
+GraphMatroidFrontierCore/SecondTensor.lean: OK
+GraphMatroidFrontierCore/Seventh.lean: OK
+GraphMatroidFrontierCore/ShiftAction.lean: OK
+GraphMatroidFrontierCore/ShiftBounds.lean: OK
+GraphMatroidFrontierCore/TraceDigits.lean: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
