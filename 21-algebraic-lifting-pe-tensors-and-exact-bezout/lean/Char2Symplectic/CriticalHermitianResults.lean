@@ -1,0 +1,15 @@
+import Char2Symplectic.FieldCases
+import Char2Symplectic.OddCopy
+import Char2Symplectic.HermCover
+import Char2Symplectic.HermExpansion
+import Char2Symplectic.HermTransport
+import Char2Symplectic.DirectedBinary
+import Char2Symplectic.DirectedSymmetric
+import Char2Symplectic.DirectedPlane
+import Char2Symplectic.DirectedSchur
+import Char2Symplectic.MultiCubic
+import Char2Symplectic.OneShot
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
