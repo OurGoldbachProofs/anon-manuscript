@@ -1,3 +1,9 @@
+import FixedResidueHughes.Lattice
+import FixedResidueHughes.Levels
+import FixedResidueHughes.LocalCycles
+import FixedResidueHughes.CycleCounting
+import FixedResidueHughes.SquareTriple
+import FixedResidueHughes.CharacterEnergy
 import FixedResidueHughes.Exponents
 import FixedResidueHughes.Kloosterman
 import FixedResidueHughes.LargeShift
