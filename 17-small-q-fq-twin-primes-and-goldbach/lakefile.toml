@@ -1,6 +1,6 @@
 name = "small_q_fq_twin_primes_and_goldbach"
 version = "0.1.0"
-defaultTargets = ["SignedDeletionBounds"]
+defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion"]
 allowNonModules = true
 
 [[require]]
@@ -12,5 +12,12 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 name = "SignedDeletionBounds"
 srcDir = "lean"
 roots = ["SignedDeletionBounds"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TernarySignedDeletion"
+srcDir = "lean"
+roots = ["LocalDepth", "TraceBounds", "ProjectedCorner", "TernarySignedDeletion"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
