@@ -36,11 +36,11 @@ r_d=\mathrm{ord}_{1/2}F_d\in\{0,1\},\qquad F_d^{(r_d)}(1/2)=L^{r_d-1/2+o(1)}.
 
 ## Lean 4.36.0 Formalisation · 形式化范围
 
-首份统一构建记录覆盖 34 个模块，含三个根模块。所审计的 254 条声明中，LiLiuOperatorCorollaries 占 98 条，CentralZeroDensity 占 47 条，UniversalTwoTorsion 占 109 条。公理依赖并集为 [propext, Classical.choice, Quot.sound]。中央库的 47 条声明有六种内核检查记录。完整接口见论文引言。
+统一构建（Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`）覆盖 **48 个模块**（含三个根模块）、**7,185 行**源码、**358 条源码声明**（**440 条**公开内核定理常量），零错误、零警告。全部 48 个模块通过 `leanchecker -v`；`Lean.collectAxioms` 显示全部 440 条公开定理常量的公理依赖严格包含于 `[propext, Classical.choice, Quot.sound]`；三个库全部通过六种内核检查（`Lean` 默认与 paranoid、`lean4lean`、`nanoda`、`con-leche --verified`、`con-ron --verified`）。完整接口见论文引言。
 
-- [算子接口](lean/LiLiuOperatorCorollaries/CommunityInterfaces.lean) 与 [六项任务](community_tasks/) 依次传入条带分块、双导子限制、Beta 谱数据、中央压缩、短除数、截零误差。形式证明给出从这些数据到结论的推导。
-- [中央库](lean/CentralZeroDensity/Inputs.lean) 证明正核加权四矩传递。PrimitiveGRH、Grid、GridTask、ShortArc、Sampling、Fourth、Transfer 记录解析命题。另附的 Sampling.lean 给出无前提的 sampling_sixteen 和 sampling_exists，单列于上述计数之外。谱计数用 Spectrum 与 Moment，后者可由 Moving 和 Compression 推出。
-- [二扭库](lean/UniversalTwoTorsion/Assembly.lean) 用 UniformPointCount 和 UniformFourier 推出二元域选图结论。现有源码合计 47 个模块。新增的十二个二扭模块中，uniformPointCount_proved 与 uniformFourier_proved 分别给出这两个输入。Assembly.lean 中 universalBinary_unconditional 将两者代入，结论针对任意大小的二元图数据。从曲线构造这些数据和最终的素数计数见第一部。
+- [算子库](lean/LiLiuOperatorCorollaries/CommunityInterfaces.lean)（11 文件 / 2,256 行 / 104 条源码声明 / 122 条内核定理，60,092 条导出声明）：保留 98 条原始定理，并在 `AnalyticInputReductions.lean` 中完成全部 6 项第五部（§§18–23）解析输入归约（条带分块、双导子限制、Beta 谱数据、中央压缩、短除数、截零误差）。
+- [中央库](lean/CentralZeroDensity/Inputs.lean)（7 文件 / 1,130 行 / 65 条源码声明 / 100 条内核定理，47,123 条导出声明）：证明正核加权四矩传递（47 条原始定理）。`Sampling.lean` 新增 18 条声明，无前提证明 `sampling_sixteen` 与 `sampling_exists` 并消去 `Sampling 16`。`community_tasks/` 中仅余 1 项开放任务 `Task01_CentralZeroDensityGridTask.lean`（对应 `GridTask`）。谱计数用 `Spectrum` 与 `Moment`，后者可由 `Moving` 和 `Compression` 推出。
+- [二扭库](lean/UniversalTwoTorsion/Assembly.lean)（30 文件 / 3,799 行 / 189 条源码声明 / 218 条内核定理，41,939 条导出声明，0 开放接口）：在 109 条原始定理基础上，新增 12 个模块分别证明 `uniformFourier_proved` 与 `uniformPointCount_proved`（常数 $`C(s)=2^s(2s+4)^s`$）。`Assembly.lean` 中的 `universalBinary_unconditional` 与 `universalBinary_closed` 无外部假设地对任意大小的二元图数据给出选图结论。从曲线构造这些数据和最终的素数计数见第一部。
 
 # 第一部　Prime twists · 同时选择局部平面
 

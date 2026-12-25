@@ -176,36 +176,42 @@ The two Selmer dimensions after subtracting rational torsion are zero
 and two respectively, although the old local conditions agree.
 \end{example}
 \paragraph{Lean 4.36.0 Formalisation}
-The accompanying sources use Mathlib revision
-\texttt{fc4f59e577fe}.
-The initial unified verification covers 34 modules including the three roots.
-
-The 254 audited declarations are distributed as follows.
+The accompanying Lean~4.36.0 sources use Mathlib revision
+\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}.
+The unified distribution contains 48 modules (7{,}185 lines),
+including the three root aggregators, and proves 358 source
+\texttt{theorem}/\texttt{lemma} declarations (440 public kernel
+theorem constants) with no errors, warnings or forbidden tokens.
 \begin{center}
-\begin{tabular}{lr}
+\begin{tabular}{lrrr}
 \toprule
-Library & Declarations\\
+Library & Files & Lines & Source (Kernel)\\
 \midrule
-\texttt{LiLiuOperatorCorollaries}&98\\
-\texttt{CentralZeroDensity}&47\\
-\texttt{UniversalTwoTorsion}&109\\
+\texttt{LiLiuOperatorCorollaries}&11&2{,}256&104 (122)\\
+\texttt{CentralZeroDensity}&7&1{,}130&65 (100)\\
+\texttt{UniversalTwoTorsion}&30&3{,}799&189 (218)\\
+\midrule
+Total&48&7{,}185&358 (440)\\
 \bottomrule
 \end{tabular}
 \end{center}
-The axiom sets returned by
-\texttt{\#print axioms} have union
-\texttt{[propext, Classical.choice, Quot.sound]}.
-For the 47 central declarations the six checks use the default and
-paranoid kernels, Lean4Lean, Nanoda, con-leche and con-ron.
-The source distribution has 47 modules including the roots. One additional module, \texttt{Sampling.lean}, gives
-\texttt{sampling\_sixteen} and \texttt{sampling\_exists} without hypotheses,
-in addition to this count.
+All 48 modules (45 submodules and 3 root aggregators) pass
+\texttt{leanchecker -v}. Under \texttt{Lean.collectAxioms}, all 440
+public theorem constants have axiom sets contained in
+\texttt{[propext, Classical.choice, Quot.sound]}. All three libraries
+pass the six-kernel check (\texttt{Lean} default and paranoid kernels,
+\texttt{lean4lean}, \texttt{nanoda}, \texttt{con-leche --verified} and
+\texttt{con-ron --verified}): 60{,}092 exported declarations for
+\texttt{LiLiuOperatorCorollaries}, 47{,}123 for
+\texttt{CentralZeroDensity} and 41{,}939 for
+\texttt{UniversalTwoTorsion}.
 
 The operator library proves the envelope optimisation, projector and
 conductor arithmetic, spectral interpolation, dyadic trace summation,
-short-divisor estimates and directional implications. The six files in
-\texttt{community\_tasks} correspond in order to the predicates in
-\texttt{CommunityInterfaces.lean}. Their mathematical inputs are as follows.
+short-divisor estimates and directional implications (98 original
+declarations). In \texttt{AnalyticInputReductions.lean}, all six
+Part~V (\S\S 18--23) analytic-input reductions corresponding to the
+predicates in \texttt{CommunityInterfaces.lean} are discharged:
 \begin{enumerate}
 \item \texttt{ShiftedStripAnalyticInput} supplies the two bounds for the
 test norm, the Gram and model identities, both block estimates and the
@@ -228,35 +234,43 @@ the combined three truncation errors and the top eigenvalue comparison.
 
 The central library proves the finite moving-window identity and kernel
 mass, the weighted fourth-moment implication, exponent inequalities and
-the rank-to-density and twin bounds. Its six analytic predicates in
-\texttt{Inputs.lean} are \texttt{PrimitiveGRH}, \texttt{Grid} (the sum and
-scaled derivative on one interval, with \texttt{GridTask} the implication
-from primitive GRH), \texttt{ShortArc}, circular dual \texttt{Sampling},
-translated \texttt{Fourth} and \texttt{Transfer}. The last requires positivity,
-integrability, exact mass, inner and outer integrability and a Bessel bound
-including the model error. The spectral deduction takes
-\texttt{Spectrum} (threshold, count, cut and decay) and \texttt{Moment}
-(full and local squared norms), or derives the latter using
-\texttt{Moving} (integrability and energy) and \texttt{Compression}
-(initial and diagonal bounds). The engine uses \texttt{Collision} or the \texttt{Band} and \texttt{Paths}
-inequalities in \texttt{Reduction} to obtain $u+2v\ge1/4$.
-The analytic realisations are given in Part IV.
+the rank-to-density and twin bounds (47 original declarations). Its six
+analytic predicates in \texttt{Inputs.lean} are \texttt{PrimitiveGRH},
+\texttt{Grid} (the sum and scaled derivative on one interval, with
+\texttt{GridTask} the implication from primitive GRH),
+\texttt{ShortArc}, circular dual \texttt{Sampling}, translated
+\texttt{Fourth} and \texttt{Transfer}. The last requires positivity,
+integrability, exact mass, inner and outer integrability and a Bessel
+bound including the model error. The module \texttt{Sampling.lean} adds
+18 declarations proving \texttt{sampling\_sixteen} and
+\texttt{sampling\_exists}, discharging \texttt{Sampling 16} without
+hypotheses. The single open task in \texttt{community\_tasks/} is
+\texttt{Task01\_CentralZeroDensityGridTask.lean}, corresponding to
+\texttt{GridTask}. The spectral deduction takes \texttt{Spectrum}
+(threshold, count, cut and decay) and \texttt{Moment} (full and local
+squared norms), or derives the latter using \texttt{Moving}
+(integrability and energy) and \texttt{Compression} (initial and
+diagonal bounds). The engine uses \texttt{Collision} or the
+\texttt{Band} and \texttt{Paths} inequalities in \texttt{Reduction} to
+obtain $u+2v\ge1/4$. The analytic realisations are given in Part~IV.
 
 The torsion library proves graph reduction, copying, lifting, the finite
-local table and budget summation. Its binary assembly uses two inputs.
+local table and budget summation (109 original declarations), with zero
+open interfaces. Its binary assembly uses two inputs:
 \texttt{UniformPointCount} requires a size-uniform bound
 $C|K|^{2d+r+1}$ on each admissible pencil stratum over finite fields of
-characteristic two. \texttt{UniformFourier} requires, for each support
-meeting the active set of a reduced graph, a pencil with $n>0$,
-$n+m=2|\mathcal S|$ whose budget dominates the number of compatible
+characteristic two, and \texttt{UniformFourier} requires, for each
+support meeting the active set of a reduced graph, a pencil with $n>0$
+and $n+m=2|\mathcal S|$ whose budget dominates the number of compatible
 copies times $|K|^{2|\mathcal S|}$. Both are arguments of
-\texttt{universalBinary}. The additional twelve torsion modules contain
-the proofs named \texttt{uniformPointCount\_proved} and
-\texttt{uniformFourier\_proved}. In \texttt{Assembly.lean} the declaration
-\texttt{universalBinary\_unconditional} applies the two proofs to give
-$\exists z,\ D.\mathrm{Good}(z)$ for binary graph data $D$ of arbitrary size.
-The passage from elliptic curves to these data and the prime count are
-proved in Part I.
+\texttt{universalBinary}. Twelve additional modules prove
+\texttt{uniformFourier\_proved} and \texttt{uniformPointCount\_proved}
+with $C(s)=2^s(2s+4)^s$. In \texttt{Assembly.lean},
+\texttt{universalBinary\_unconditional} and
+\texttt{universalBinary\_closed} apply these two proofs to give
+$\exists z,\ D.\mathrm{Good}(z)$ for binary graph data $D$ of
+arbitrary size with no external hypotheses. The passage from elliptic
+curves to these data and the prime count are proved in Part~I.
 
 \subsection{The Li--Liu correlation and its operators}
 For a large even integer $N$ write $L:=\log N$, $\ell:=\log L$ and
