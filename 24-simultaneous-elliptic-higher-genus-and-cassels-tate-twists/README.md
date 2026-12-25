@@ -1,8 +1,8 @@
 # 联立椭圆曲线、高亏格超椭圆曲线与 Cassels–Tate 短素数扭 / Simultaneous Elliptic, Higher-Genus Hyperelliptic, and Cassels–Tate Short Prime Twists
 
-**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 双库形式化（`CasselsTateHyperelliptic` + `TwistCompatibility`）：191 文件 / 19,489 行 / 1,145 条命名定理与引理 / Dual-library Lean 4.36.0 formalization (`CasselsTateHyperelliptic` + `TwistCompatibility`): 191 files, 19,489 lines, 1,145 named theorems and lemmas**
+**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 三库形式化（`CasselsTateHyperelliptic` + `TwistCompatibility` + `SelmerDescent`）：204 文件 / 21,274 行 / 1,239 条命名定理与引理 / Three-library Lean 4.36.0 formalization (`CasselsTateHyperelliptic` + `TwistCompatibility` + `SelmerDescent`): 204 files, 21,274 lines, 1,239 named theorems and lemmas**
 
-[CasselsTateHyperelliptic 入口](lean/CasselsTateHyperelliptic.lean) · [TwistCompatibility 入口](lean/TwistCompatibility.lean) · [CasselsTate 日志](scripts/lean_verify.log) · [TwistCompatibility 构建日志](scripts/twist_compatibility_verify.log) · [TwistCompatibility 内核日志](scripts/twist_compatibility_6kernel.log) · [工程配置 / Lakefile](lakefile.toml)
+[CasselsTateHyperelliptic 入口](lean/CasselsTateHyperelliptic.lean) · [TwistCompatibility 入口](lean/TwistCompatibility.lean) · [DescentAudit 入口](lean/DescentAudit.lean) · [CasselsTate 日志](scripts/lean_verify.log) · [TwistCompatibility 构建日志](scripts/twist_compatibility_verify.log) · [TwistCompatibility 内核日志](scripts/twist_compatibility_6kernel.log) · [SelmerDescent 日志](scripts/selmer_descent_verify.log) · [工程配置 / Lakefile](lakefile.toml)
 
 本轻量化 Lean 4.36.0 工具包收拢**全二扭 Cassels–Tate 配对二分**、**同余数 32-下降壁垒**、**任意算术级数（$`8 \nmid Q`$）普适短素数扭**以及**全体亏格 $`g \ge 2`$ 超椭圆曲线全二扭分类**（`CasselsTateHyperelliptic`：`Weil`、`Surplus`、`Pencil`、`Generic`、`Border`，6 文件 / 751 行 / 46 条定理与引理，`warningAsError = true`，5/5 `leanchecker -v` 通过，46/46 公理严格限于 `[propext, Classical.choice, Quot.sound]`）。后续联立椭圆曲线扭与高亏格 `TwistCompatibility` 进展将原地追加至本目录。
 
@@ -43,6 +43,7 @@ Full build, per-module `leanchecker -v` (5/5 PASS), and axiom audit logs are rec
 - **2026-12-26（初始轻量 Lean 占坑 / Initial lightweight Lean release）**：入库 `CasselsTateHyperelliptic`（6 文件 / 751 行 / 46 条定理与引理，`warningAsError = true`，5/5 `leanchecker -v` PASS，46/46 标准公理）。
 - **2026-12-26 (Initial lightweight Lean release)**: Published `CasselsTateHyperelliptic` (6 files / 751 lines / 46 theorems and lemmas, `warningAsError = true`, 5/5 `leanchecker -v` PASS, 46/46 standard axioms).
 - **2026-12-26（原地追加旗舰 185 文件 `TwistCompatibility` / In-place addition of flagship 185-file `TwistCompatibility`）**：合入 `TwistCompatibility`（185 文件 / 18,738 行 / 1,099 条命名定理，`warningAsError = true`，185/185 `leanchecker -v` PASS，1,099/1,099 标准公理，5/5 外部内核对 NDJSON 1,099/1,099 通过，[构建日志](scripts/twist_compatibility_verify.log) · [内核日志](scripts/twist_compatibility_6kernel.log)）；`#24` 现为 **191 文件 / 19,489 行 / 1,145 条命名定理与引理**。
+- **2026-12-26（原地追加 6 内核 `SelmerDescent` / In-place addition of 6-kernel `SelmerDescent`）**：合入 `DescentAudit` 与 `SelmerDescent`（13 文件 / 1,785 行 / 94 条命名证明，含 7 个新增模块 `Switching`, `Cocycle`, `Spectrum`, `Parity`, `Proportion`, `Forest`, `Dyadic`；18,276 jobs，`warningAsError = true`，13/13 `leanchecker -v` PASS，140/140 标准公理，**6/6 独立内核验收全部 3 个依赖闭包**，[日志](scripts/selmer_descent_verify.log)）：覆盖同步 CT 变动律、$`s=4`$ CT 秩谱（$`\{0,4\}`$ 经 Pfaffian 唯一排除）、同余数 8-下降精确判据 `8 ∣ T ⇔ (16 ∣ h_q ↔ q ≡ 1 mod 16)` 与全亏格 $`g \ge 2`$ 双奇坏素数极小强制；`#24` 现为 **204 文件 / 21,274 行 / 1,239 条命名定理与引理**。
 
 ## 论文、引用与许可证 / Paper, citation, and license
 

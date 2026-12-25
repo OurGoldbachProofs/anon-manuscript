@@ -1,6 +1,6 @@
 name = "simultaneous-elliptic-higher-genus-and-cassels-tate-twists"
 version = "0.1.0"
-defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility"]
+defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit"]
 allowNonModules = true
 
 [[require]]
@@ -19,5 +19,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "TwistCompatibility"
 srcDir = "lean"
 globs = ["TwistCompatibility", "TwistCompatibility.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DescentAudit"
+srcDir = "lean"
+globs = ["DescentAudit", "SelmerDescent.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
