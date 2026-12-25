@@ -1,0 +1,16 @@
+name = "simultaneous-elliptic-higher-genus-and-cassels-tate-twists"
+version = "0.1.0"
+defaultTargets = ["CasselsTateHyperelliptic"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CasselsTateHyperelliptic"
+srcDir = "lean"
+globs = ["CasselsTateHyperelliptic", "CasselsTateHyperelliptic.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
