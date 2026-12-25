@@ -1,0 +1,81 @@
+# 代数提升、奇特征 $`p^e`$-张量刚性与精确 Bézout 界 / Algebraic Lifting, Odd-Characteristic $`p^e`$-Tensor Rigidity, and Exact Bézout Bounds
+
+**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 三库联合形式化：65 文件 / 7,655 行 / 340 条源码定理/引理 / Unified three-library Lean 4.36.0 formalization: 65 files, 7,655 lines, 340 source theorems/lemmas**
+
+[Lean 4.36.0 三库入口 / Lean libraries](lean/) · [验证日志 / Verification log](scripts/lean_verify.log) · [工程配置 / Lakefile](lakefile.toml)
+
+本轻量化 Lean 4.36.0 工具包汇总三组相互衔接的纯代数与有限域计数定理（均仅依赖标准公理 `propext`、`Classical.choice`、`Quot.sound`，零 `sorry`、零 `admit`、零 `native_decide`、零 `Float`、零自定义 `axiom`）：（I）**特征二低秩更新、最大秩转移与任意有向图 $`W \in M_k(\mathbb{F}_2)`$ 的零输入二元下降**（`Char2Transfer`，44 文件 / 5,374 行 / 249 条定理与引理）；（II）**奇特征 $`p^e`$-张量对角消去、Cramer Jacobian 与低秩点刚性**（`OddCharPTensors`，10 文件 / 1,105 行 / 49 条定理与引理）；以及（III）**无概形、任意特征光滑公共零点精确 Bézout 界 $`\#Z_{\mathrm{sm}}(K) \le \prod_i D_i`$ 及其加权、分块、过定、Frobenius 与模环面推广**（`ExactBezout`，11 文件 / 1,176 行 / 42 条定理与引理）。后续同一专题的推广与完整论文将原地追加至本目录。
+
+This lightweight Lean 4.36.0 tool package collects three connected libraries of pure algebraic lifting, rigidity, and finite-field counting theorems (depending solely on the standard axioms `propext`, `Classical.choice`, and `Quot.sound`, with zero `sorry`, `admit`, `native_decide`, `Float`, or custom `axiom`): **(I)** characteristic-2 low-rank updates, binary max-rank transfer, and zero-input binary descent for arbitrary directed $`W \in M_k(\mathbb{F}_2)`$ (`Char2Transfer`, 44 files / 5,374 lines / 249 theorems and lemmas); **(II)** odd-characteristic $`p^e`$-tensor diagonal cancellation, Cramer Jacobian bounds, and low-rank rigidity (`OddCharPTensors`, 10 files / 1,105 lines / 49 theorems and lemmas); and **(III)** scheme-free, characteristic-free exact Bézout bounds $`\#Z_{\mathrm{sm}}(K) \le \prod_i D_i`$ together with weighted, triangular-block, overdetermined, Frobenius, and modular-torus extensions (`ExactBezout`, 11 files / 1,176 lines / 42 theorems and lemmas). Future extensions and full write-ups on this topic will be consolidated in place in this folder.
+
+## 主要结果 / Main results
+
+| 子库 / Library | 文件 / 行数 / Files / Lines | 核心 Lean 4.36.0 定理 / Core Verified Theorems |
+| --- | --- | --- |
+| [`Char2Transfer`](lean/Char2Transfer.lean) | 44 / 5,374 | 零输入 `Universal.Frequency.universalBinary_closed`（同时消解 `uniformPointCount_proved` 与 `uniformFourier_proved`）；任意有向 $`W \in M_k(\mathbb{F}_2)`$ 投影版与各向同性推广；特征二对称低秩更新 $`L_B(z) = zB + (z + z^2)dd^t`$ 的二元最大秩转移（定理 A）与对角秩刚性 / Zero-input `universalBinary_closed` (discharging both `uniformPointCount_proved` and `uniformFourier_proved`), arbitrary directed $`W \in M_k(\mathbb{F}_2)`$ projections and isotropic generalizations, binary max-rank transfer for char-2 symmetric updates $`L_B(z) = zB + (z + z^2)dd^t`$ (Theorem A), and diagonal rank rigidity |
+| [`OddCharPTensors`](lean/OddCharPTensors.lean) | 10 / 1,105 | 奇特征 $`p^e`$-张量展平与对角消去（`OddTensor.flattenLaw`, `cyclicDiag`, `symmetricDiag`, `multinomial_dvd`）、Cramer Jacobian 与逐图光滑纤维界（`OddTensor.jacobian`, `chartBound`, `fixedChart`, `smoothFiberBound`）、Hermitian 与非 $`p`$ 特征反例边界（`hermitianRank`, `hermitianDiag`, `averageDiag`） / Odd-char $`p^e`$-tensor flattening and diagonal cancellation (`flattenLaw`, `cyclicDiag`, `symmetricDiag`, `multinomial_dvd`), Cramer Jacobian and chart bounds (`jacobian`, `chartBound`, `fixedChart`, `smoothFiberBound`), and Hermitian / char-$`\neq p`$ boundary theorems (`hermitianRank`, `hermitianDiag`, `averageDiag`) |
+| [`ExactBezout`](lean/ExactBezout.lean) | 11 / 1,176 | 任意域光滑公共零点精确 Bézout 界 `Universal.Frequency.exactBezout`（$`\#Z_{\mathrm{sm}}(K) \le \prod_i D_i`$）、加权与严格加权界（`weightedFiberBound`, `strictWeightedBound`, `sparseFamilyBound`）、三角分块（`blockBezout`）、过定与自由维数（`selectionBound`, `overdetermined`, `freeDimensionBound`）、Frobenius 纤维（`frobeniusFiber`, `pivotFamily`）及模环面刚性界（`modularTorusBound`, `translateAverage`, `pullCharacter`） / Exact characteristic-free smooth-zero Bézout bound `exactBezout` ($`\#Z_{\mathrm{sm}}(K) \le \prod_i D_i`$), weighted and strict-weighted bounds (`weightedFiberBound`, `strictWeightedBound`, `sparseFamilyBound`), triangular block bound (`blockBezout`), overdetermined and free-dimension bounds (`selectionBound`, `overdetermined`, `freeDimensionBound`), Frobenius fiber bounds (`frobeniusFiber`, `pivotFamily`), and modular-torus rigidity bounds (`modularTorusBound`, `translateAverage`, `pullCharacter`) |
+
+### 1. 特征二低秩更新与二元最大秩转移 / Characteristic-2 low-rank updates and binary max-rank transfer
+
+对特征二域上的对称更新 $`T(z) = M_0 + \sum_{i=1}^k L_{B_i}(z_i)`$，其中 $`L_B(z) = zB + (z + z^2)dd^t`$、$`d = \mathrm{diag}(B)`$，每个主子式满足二元插值恒等式
+
+```math
+\det T[P, P](z)
+= \sum_{b \in \mathbb{F}_2^k} \det T[P, P](b)
+  \prod_{b_i = 1} z_i^2 \prod_{b_i = 0} (1 + z_i^2),
+```
+
+从而泛型秩等于二元端点的最大秩；在此基础上，`Char2Transfer` 给出零输入的 `Universal.Frequency.universalBinary_closed` 以及对任意有向 $`W \in M_k(\mathbb{F}_2)`$ 的转移与各向同性推广。
+
+For symmetric updates $`T(z) = M_0 + \sum_{i=1}^k L_{B_i}(z_i)`$ over a field of characteristic 2 with $`L_B(z) = zB + (z + z^2)dd^t`$ and $`d = \mathrm{diag}(B)`$, every principal minor satisfies the binary interpolation identity above, so the generic rank equals the maximum rank over $`b \in \mathbb{F}_2^k`$. Building on this identity, `Char2Transfer` proves the zero-input theorem `Universal.Frequency.universalBinary_closed` together with transfer and isotropic generalizations for arbitrary directed $`W \in M_k(\mathbb{F}_2)`$.
+
+### 2. 奇特征 $`p^e`$-张量对角消去与低秩刚性 / Odd-characteristic $`p^e`$-tensor diagonal cancellation and low-rank rigidity
+
+在奇特征 $`p`$ 下，对于满足 $`G`$-轨道大小均被 $`p`$ 整除（如 $`G`$ 的 Sylow $`p`$ 子群在位置上可迁）的张量族 $`T(t) = \mathrm{diag}_d(t) + S(t)`$，`OddCharPTensors` 形式化了混合轨道对角消去律、多项式系数整除判据、Cramer Jacobian 局部光滑性（$`\det\mathrm{Jac} = \Delta^{d(n-s)}`$）以及相应的逐图有限点数界，同时形式化了 Hermitian 与迹扭曲反例边界。
+
+In odd characteristic $`p`$, for tensor families $`T(t) = \mathrm{diag}_d(t) + S(t)`$ whose mixed $`G`$-orbit sizes are divisible by $`p`$ (for example, when a Sylow $`p`$-subgroup of $`G`$ acts transitively on positions), `OddCharPTensors` formalizes mixed-orbit diagonal cancellation, multinomial divisibility, Cramer Jacobian smoothness ($`\det\mathrm{Jac} = \Delta^{d(n-s)}`$ on each chart), and the resulting finite-field point bounds, alongside Hermitian and trace-twisted boundary theorems.
+
+### 3. 任意特征精确 Bézout 界与模环面刚性 / Characteristic-free exact Bézout bounds and modular-torus rigidity
+
+在**任意域** $`K`$ 上，对满足 $`\deg f_i \le D_i`$ 的多项式方程组，不要求其余零点孤立，亦不要求最高次部分无公共零点，`ExactBezout` 给出所有满秩（光滑）公共零点的有限性与精确行次数积上界
+
+```math
+\#Z_{\mathrm{sm}}(K) \le \prod_i D_i,
+```
+
+并形式化了正整数加权界 $`\deg_w f_i \le w_i d_i \implies \#Z_{\mathrm{sm}}(K) \le \prod_i d_i`$、三角分块界、过定线性组合选择界、$`\mathbb{F}_Q`$ 自由维数界 $`Q^r \prod_i D_i`$、Frobenius 纤维界以及环面拉回 $`x = zT(y)`$ 下的平移平均与等号刚性界 $`|Z| \le D`$。
+
+Over **any field** $`K`$, for a polynomial system with $`\deg f_i \le D_i`$—requiring neither isolation of singular zeros nor absence of common zeros at infinity—`ExactBezout` proves finiteness of all full-rank (smooth) common zeros and the exact row-degree product bound $`\#Z_{\mathrm{sm}}(K) \le \prod_i D_i`$. It further formalizes positive-weight bounds ($`\deg_w f_i \le w_i d_i \implies \#Z_{\mathrm{sm}}(K) \le \prod_i d_i`$), triangular-block bounds, overdetermined linear-combination selection bounds, the $`\mathbb{F}_Q`$ free-dimension bound $`Q^r \prod_i D_i`$, Frobenius fiber bounds, and modular-torus pullback rigidity $`|Z| \le D`$.
+
+## 研究背景与证明方法 / Context and proof method
+
+三组库围绕同一个基础工具链展开：特征二与奇特征的低秩更新 / 张量族先经局部 Cramer 消元与轨道消去化为带满秩 Jacobian 的多项式纤维系统；而 `ExactBezout` 通过形式参数扰动 $`f_i + t X_i^{d_i} = 0`$ 在求值对偶空间中消去盒内单项式，导出乘 $`t`$ 封闭的有限维向量空间并直接阻断多余零点，无需依赖概形论或 Gröbner 基。`Char2Transfer`、`OddCharPTensors` 与 `ExactBezout` 均以独立命名空间收拢于同一 Lean 4.36.0 工程中，所有主定理无外部公理假设。
+
+The three libraries share a unified algebraic mechanism: low-rank updates and tensor families in characteristic 2 and odd characteristic $`p`$ are reduced via Cramer elimination and orbit cancellation to polynomial fiber systems with invertible Jacobian, while `ExactBezout` perturbs $`f_i + t X_i^{d_i} = 0`$ and eliminates boxed monomials in the evaluation dual space to obtain a finite-dimensional $`t`$-invariant vector space—avoiding schemes and Gröbner bases entirely. `Char2Transfer`, `OddCharPTensors`, and `ExactBezout` coexist cleanly in a single Lean 4.36.0 package with no external axioms.
+
+## 构建与核验 / Build and verification
+
+依赖环境已固定在 `lean-toolchain`（`leanprover/lean4:v4.36.0`）与 `lake-manifest.json`（Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`）。所有三个库均开启 `autoImplicit = false`、`relaxedAutoImplicit = false`、`Elab.async = false` 与 `warningAsError = true`。
+
+Dependencies are pinned in `lean-toolchain` (`leanprover/lean4:v4.36.0`) and `lake-manifest.json` (Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). All three libraries enforce `autoImplicit = false`, `relaxedAutoImplicit = false`, `Elab.async = false`, and `warningAsError = true`.
+
+```bash
+cd 21-algebraic-lifting-pe-tensors-and-exact-bezout
+lake build --no-ansi
+```
+
+完整构建日志与 `#print axioms` 输出归档于 [`scripts/lean_verify.log`](scripts/lean_verify.log)。所有导出定理均仅依赖 `[propext, Classical.choice, Quot.sound]`，源码静态检查（零 `sorry`、`admit`、`native_decide`、`Float`、自定义 `axiom`）通过。
+
+The build output and `#print axioms` audit are recorded in [`scripts/lean_verify.log`](scripts/lean_verify.log). All exported theorems depend exclusively on `[propext, Classical.choice, Quot.sound]`, and source hygiene passes with zero `sorry`, `admit`, `native_decide`, `Float`, or custom `axiom`.
+
+## 提交与贡献 / Contributions and milestones
+
+- **2026-12-26（初始轻量 Lean 占坑 / Initial lightweight Lean release）**：整合三套 Lean 4.36.0 形式化库——`Char2Transfer`（44 文件 / 5,374 行 / 249 条定理与引理）、`OddCharPTensors`（10 文件 / 1,105 行 / 49 条定理与引理）与 `ExactBezout`（11 文件 / 1,176 行 / 42 条定理与引理）——并完成统一构建、零公理核验与公开入库。
+- **2026-12-26 (Initial lightweight Lean release)**: Unified three Lean 4.36.0 formalizations—`Char2Transfer` (44 files / 5,374 lines / 249 theorems and lemmas), `OddCharPTensors` (10 files / 1,105 lines / 49 theorems and lemmas), and `ExactBezout` (11 files / 1,176 lines / 42 theorems and lemmas)—under one package with unified compilation and zero-axiom audit.
+
+## 论文、引用与许可证 / Paper, citation, and license
+
+本目录当前为轻量化 Lean 4.36.0 工具包（`L` 级），自然语言论文（`paper/`）将在后续版本原地补充。引用时请标注仓库 `OurGoldbachProofs/anon-manuscript`、目录 `21-algebraic-lifting-pe-tensors-and-exact-bezout` 与对应提交哈希。许可证见仓库根目录 [`LICENSE`](../LICENSE)（Apache-2.0）。
+
+This folder is currently published as a lightweight Lean 4.36.0 tool (`L`); the full natural-language paper (`paper/`) will be added in place in a subsequent update. Cite `OurGoldbachProofs/anon-manuscript`, folder `21-algebraic-lifting-pe-tensors-and-exact-bezout`, and the exact commit hash. Licensed under Apache-2.0; see [`LICENSE`](../LICENSE).

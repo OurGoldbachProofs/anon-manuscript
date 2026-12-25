@@ -1,0 +1,30 @@
+name = "algebraic-lifting-pe-tensors-and-exact-bezout"
+version = "0.1.0"
+defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Char2Transfer"
+srcDir = "lean"
+globs = ["Char2Transfer", "Char2Transfer.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "OddCharPTensors"
+srcDir = "lean"
+globs = ["OddCharPTensors", "OddCharPTensors.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "ExactBezout"
+srcDir = "lean"
+globs = ["ExactBezout", "ExactBezout.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
