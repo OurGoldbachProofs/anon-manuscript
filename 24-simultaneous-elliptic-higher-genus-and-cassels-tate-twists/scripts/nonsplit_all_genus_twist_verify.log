@@ -1,0 +1,280 @@
+NonSplitAllGenusTwist.lean: OK
+NonSplitAllGenusTwist/Alternating.lean: OK
+NonSplitAllGenusTwist/BlockDeterminant.lean: OK
+NonSplitAllGenusTwist/Construction.lean: OK
+NonSplitAllGenusTwist/Coset.lean: OK
+NonSplitAllGenusTwist/Cycles.lean: OK
+NonSplitAllGenusTwist/Density.lean: OK
+NonSplitAllGenusTwist/Descent.lean: OK
+NonSplitAllGenusTwist/DyadicResidues.lean: OK
+NonSplitAllGenusTwist/DyadicSamples.lean: OK
+NonSplitAllGenusTwist/Elliptic.lean: OK
+NonSplitAllGenusTwist/FamilyCertificate.lean: OK
+NonSplitAllGenusTwist/Fiber.lean: OK
+NonSplitAllGenusTwist/Governing.lean: OK
+NonSplitAllGenusTwist/Greedy.lean: OK
+NonSplitAllGenusTwist/OneSurplus.lean: OK
+NonSplitAllGenusTwist/Padding.lean: OK
+NonSplitAllGenusTwist/RootFamily.lean: OK
+NonSplitAllGenusTwist/SeedBlocks.lean: OK
+NonSplitAllGenusTwist/ShortWindow.lean: OK
+NonSplitAllGenusTwist/Symmetric.lean: OK
+NonSplitAllGenusTwist/Transition.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source audit OK. Modules 22 maximum lines 179 declarations 188
+Clean lake build
+✔ [18250/18294] Built NonSplitAllGenusTwist.ShortWindow (3.2s)
+✔ [18251/18294] Built NonSplitAllGenusTwist.Fiber (2.9s)
+✔ [18252/18294] Built NonSplitAllGenusTwist.Greedy (2.8s)
+✔ [18253/18294] Built NonSplitAllGenusTwist.Alternating (3.3s)
+✔ [18254/18294] Built NonSplitAllGenusTwist.RootFamily (2.7s)
+✔ [18255/18294] Built NonSplitAllGenusTwist.BlockDeterminant (2.9s)
+✔ [18262/18294] Built NonSplitAllGenusTwist.Transition (3.6s)
+✔ [18263/18294] Built NonSplitAllGenusTwist.Cycles (4.5s)
+✔ [18264/18294] Built NonSplitAllGenusTwist.Symmetric (3.1s)
+✔ [18265/18294] Built NonSplitAllGenusTwist.FamilyCertificate (2.7s)
+✔ [18266/18294] Built NonSplitAllGenusTwist.OneSurplus (3.1s)
+✔ [18272/18294] Built NonSplitAllGenusTwist.Governing (3.3s)
+✔ [18273/18294] Built NonSplitAllGenusTwist.Density (2.0s)
+✔ [18274/18294] Built NonSplitAllGenusTwist.Construction (2.0s)
+✔ [18275/18294] Built NonSplitAllGenusTwist.SeedBlocks (3.3s)
+✔ [18276/18294] Built NonSplitAllGenusTwist.Coset (3.1s)
+✔ [18282/18294] Built NonSplitAllGenusTwist.Elliptic (3.4s)
+✔ [18283/18294] Built NonSplitAllGenusTwist.Padding (2.7s)
+✔ [18284/18294] Built NonSplitAllGenusTwist.DyadicResidues (3.6s)
+✔ [18288/18294] Built NonSplitAllGenusTwist.Descent (2.9s)
+✔ [18289/18294] Built NonSplitAllGenusTwist.DyadicSamples (3.2s)
+✔ [18292/18294] Built NonSplitAllGenusTwist (2.9s)
+Build completed successfully (18294 jobs).
+NonSplitAllGenusTwist.F []
+NonSplitAllGenusTwist.symmetry [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.hyperplane [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.rad [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Alt [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.smaller [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.alternating_rank [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.rk [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.even_rank [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.F []
+NonSplitAllGenusTwist.Block.detect [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.rows [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.subset_rows [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.atLabel [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.mixed [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.coeff [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.expansion [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.full [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.nullity [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.nullity_zero [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.admissible [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.low [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.model [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.degree_low [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.coefficient [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.simultaneous [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.realization [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.precise [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.CRT.split_seed [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.translate [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.bits [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.all_bits [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.restricted [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.detect_coset [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.certified [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.exact_coset [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.obstruction [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.shared [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.State []
+NonSplitAllGenusTwist.Cycles.letter [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.solution [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.closes [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.pairs [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.parity [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.stable [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.words [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.represents [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.base [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.no_flip [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.constant [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.weight_even [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.rigid [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.free [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.diagonal [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.width [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.quotient [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.even_degree [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Cycles.odd_degree [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Evaluation.Independent [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Evaluation.Stable [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Evaluation.from_generators [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Evaluation.density [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Evaluation.split_step [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.prescribed_drop [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.central_vanishing [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.Route []
+NonSplitAllGenusTwist.Governing.descent [Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.elliptic_route [Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.K [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.represents [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.lift_unit [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.rep [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.scale [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.paired [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.many [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.test [propext]
+NonSplitAllGenusTwist.Sample.u [propext]
+NonSplitAllGenusTwist.Sample.v [propext]
+NonSplitAllGenusTwist.Sample.w [propext]
+NonSplitAllGenusTwist.Sample.three [propext]
+NonSplitAllGenusTwist.Sample.encode [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.codes [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.inner [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.first [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.second [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.outer [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.level []
+NonSplitAllGenusTwist.Sample.abscissa [propext]
+NonSplitAllGenusTwist.Sample.left []
+NonSplitAllGenusTwist.Sample.right []
+NonSplitAllGenusTwist.Sample.pattern [propext]
+NonSplitAllGenusTwist.Sample.shape [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.gap [Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.formL [propext]
+NonSplitAllGenusTwist.Sample.formR [propext]
+NonSplitAllGenusTwist.Sample.factor [propext]
+NonSplitAllGenusTwist.Sample.base [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Sample.columns [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.coboundary [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.three [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.simple_of_transitive [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.plane [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.elliptic_drop [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.conjugate [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.central [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.F []
+NonSplitAllGenusTwist.Family.depth []
+NonSplitAllGenusTwist.Family.template [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.Six []
+NonSplitAllGenusTwist.Family.seed [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.transverse [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.all_blocks [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Fiber.compatible [propext]
+NonSplitAllGenusTwist.Fiber.unique_class [propext]
+NonSplitAllGenusTwist.Fiber.degree [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.Cross [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.Vanishes [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.NontrivialClass [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.SimpleAction [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.on_kernel [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.detects [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.image [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.surjects [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.prescribe [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.step [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.two_values [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.pair [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Governing.elliptic [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Greedy.intersection []
+NonSplitAllGenusTwist.Greedy.passes []
+NonSplitAllGenusTwist.Greedy.optimal [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Greedy.zero_iff [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Greedy.axes [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.repair [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.action [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.repair_bound [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.repair_iff [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.oneBit [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.one_test [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.oneCoeff [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Block.admissible_one [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Padding.preserve [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Padding.repeat_step [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Padding.full_padding [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Roots.largeCRT [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.triple [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.triple_seed [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.triple_inj [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.assemble [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.dimension [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.probes [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.generate [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Family.local_image [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.height [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.primes [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.interval [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.member [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.theta [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.Endpoints [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.budget [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.lower [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Window.witness [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Permutation.transport [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Permutation.symmetric [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Permutation.identity [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Permutation.endpoints [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Permutation.off_pair [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Permutation.vanishing [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.Chart [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.pulled [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.radical [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.Law []
+NonSplitAllGenusTwist.PT.locRank [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.slice [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.transition [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.bounds [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.zero [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.full [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.corank_one [Quot.sound, propext]
+NonSplitAllGenusTwist.PT.one [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.dichotomy [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.PT.moving [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.Coord []
+NonSplitAllGenusTwist.AtPrime [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.small_width [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.kummer [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.width_zero_iff [Classical.choice, Quot.sound, propext]
+NonSplitAllGenusTwist.nonSplit_all_genus_prime_twist [Classical.choice, Quot.sound, propext]
+#print axioms OK 188
+replaying NonSplitAllGenusTwist.Alternating
+replaying NonSplitAllGenusTwist.BlockDeterminant
+replaying NonSplitAllGenusTwist.Construction
+replaying NonSplitAllGenusTwist.Coset
+replaying NonSplitAllGenusTwist.Cycles
+replaying NonSplitAllGenusTwist.Density
+replaying NonSplitAllGenusTwist.Descent
+replaying NonSplitAllGenusTwist.DyadicResidues
+replaying NonSplitAllGenusTwist.DyadicSamples
+replaying NonSplitAllGenusTwist.Elliptic
+replaying NonSplitAllGenusTwist.FamilyCertificate
+replaying NonSplitAllGenusTwist.Fiber
+replaying NonSplitAllGenusTwist.Governing
+replaying NonSplitAllGenusTwist.Greedy
+replaying NonSplitAllGenusTwist.OneSurplus
+replaying NonSplitAllGenusTwist.Padding
+replaying NonSplitAllGenusTwist.RootFamily
+replaying NonSplitAllGenusTwist.SeedBlocks
+replaying NonSplitAllGenusTwist.ShortWindow
+replaying NonSplitAllGenusTwist.Symmetric
+replaying NonSplitAllGenusTwist.Transition
+replaying RootOnly
+leanchecker -v OK for NonSplitAllGenusTwist (byte-identical RootOnly) and all submodules
+Proof bodies 118 of 118 (100%)
+Named definitions and proofs with bodies 186 of 186
+Export records 5092854
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 36535 declarations
+con-leche: accepted 36534 declarations (--verified)
+con-ron: accepted 36534 declarations (--verified)
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 kernels passed
