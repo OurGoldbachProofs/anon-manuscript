@@ -1,0 +1,1122 @@
+Sat Dec 26 05:23:21 AM UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+name = "CondensedCrown"
+version = "0.1.0"
+defaultTargets = ["CondensedCrown"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CondensedCrown"
+Checking upstream read-only modules and adapters
+Upstream library links verified
+timeout 3600 lake --wfail build
+✔ [1/180] Built CondensedCrown.JointContract (5.0s)
+✔ [3/180] Built CondensedCrown.ShellPrice (6.7s)
+✔ [5/180] Built CondensedCrown.JointTensorCost (6.8s)
+✔ [6/180] Built CondensedCrown.CrownPrice (7.4s)
+✔ [7/180] Built CondensedCrown.ShellLine (8.3s)
+✔ [8/180] Built CondensedCrown.JointTensorSplit (8.4s)
+✔ [13/180] Built CondensedCrown.LowerTransport (10s)
+✔ [16/180] Built CondensedCrown.CrownBudget (13s)
+✔ [18/180] Built CondensedCrown.FiniteSeries (9.1s)
+✔ [20/180] Built CondensedCrown.KoszulConvolution (9.1s)
+✔ [21/180] Built CondensedCrown.UpperScale (9.2s)
+✔ [22/180] Built CondensedCrown.KoszulDeformation (10s)
+✔ [23/180] Built CondensedCrown.EndCross (11s)
+✔ [24/180] Built CondensedCrown.JointTriangular (10s)
+✔ [30/180] Built CondensedCrown.JointMean (9.1s)
+✔ [31/180] Built CondensedCrown.JointTensorTransfer (7.5s)
+✔ [34/180] Built CondensedCrown.ShellSums (7.0s)
+✔ [35/180] Built CondensedCrown.ShellWeight (8.6s)
+✔ [36/180] Built CondensedCrown.LowerTail (7.9s)
+✔ [37/180] Built CondensedCrown.LowerFacets (8.2s)
+✔ [38/180] Built CondensedCrown.CrownRate (9.2s)
+✔ [44/180] Built CondensedCrown.FiniteExponent (8.0s)
+✔ [46/180] Built CondensedCrown.KoszulExternal (24s)
+✔ [48/180] Built CondensedCrown.UpperPrefix (12s)
+✔ [49/180] Built CondensedCrown.UpperMean (11s)
+✔ [50/180] Built CondensedCrown.EndDigits (11s)
+✔ [51/180] Built CondensedCrown.JointTensor (7.5s)
+✔ [53/180] Built CondensedCrown.JointSample (9.5s)
+✔ [58/180] Built CondensedCrown.ShellMoment (8.2s)
+✔ [60/466] Built CondensedCrown.LowerOrthant (8.6s)
+✔ [1405/1825] Built CondensedCrown.LowerCuts (6.0s)
+✔ [2399/2847] Built CondensedCrown.ShellAction (12s)
+✔ [4202/4329] Built CondensedCrown.KoszulRegular (23s)
+✔ [4206/4329] Built CondensedCrown.CrownSplit (9.0s)
+✔ [4207/4329] Built CondensedCrown.UpperIntegral (10s)
+✔ [4209/4329] Built CondensedCrown.JointTable (7.0s)
+✔ [4214/4329] Built CondensedCrown.LowerPrice (6.7s)
+✔ [4215/4329] Built CondensedCrown.ShellEigen (8.4s)
+✔ [4216/4329] Built CondensedCrown.EndEntries (9.6s)
+✔ [4219/4329] Built CondensedCrown.KoszulStair (10s)
+✔ [4223/4329] Built CondensedCrown.CrownSample (10s)
+✔ [4224/4329] Built CondensedCrown.KoszulGraph (10s)
+✔ [4225/4329] Built CondensedCrown.UpperPay (14s)
+✔ [4226/4329] Built CondensedCrown.EndScalars (8.5s)
+✔ [4228/4329] Built CondensedCrown.UpperMoment (14s)
+✔ [4233/4329] Built CondensedCrown.UpperDiscount (14s)
+✔ [4234/4329] Built CondensedCrown.LowerProof (8.7s)
+✔ [4235/4329] Built CondensedCrown.ShellRank (8.7s)
+✔ [4239/4539] Built CondensedCrown.EndCompact (9.3s)
+✔ [4807/4949] Built CondensedCrown.EndValuation (7.6s)
+✔ [4808/4949] Built CondensedCrown.CrownError (8.8s)
+✔ [4818/4949] Built CondensedCrown.UpperActivation (9.0s)
+✔ [4820/4949] Built CondensedCrown.KoszulStairDual (11s)
+✔ [4826/4949] Built CondensedCrown.UpperSupport (14s)
+✔ [4837/4949] Built CondensedCrown.EndPairs (8.2s)
+✔ [4839/4951] Built CondensedCrown.CrownPiece (8.1s)
+✔ [4841/4951] Built CondensedCrown.EndFlat (9.0s)
+✔ [4845/4951] Built CondensedCrown.UpperMix (10s)
+✔ [4847/4951] Built CondensedCrown.EndDiagonal (14s)
+✔ [4848/4953] Built CondensedCrown.UpperPlan (6.3s)
+✔ [4851/4953] Built CondensedCrown.CrownLayer (9.6s)
+✔ [4852/4953] Built CondensedCrown.EndCover (11s)
+✔ [4853/4953] Built CondensedCrown.KoszulGap (13s)
+✔ [4855/4953] Built CondensedCrown.UpperVote (8.4s)
+✔ [4856/4953] Built CondensedCrown.EndVectors (69s)
+✔ [4857/4953] Built CondensedCrown.EndBaseChange (15s)
+✔ [4858/4953] Built CondensedCrown.EndRealize (7.4s)
+✔ [4859/4953] Built CondensedCrown.EndOffDiagonal (13s)
+✔ [4860/4953] Built CondensedCrown.EndSelectors (12s)
+✔ [4861/4953] Built CondensedCrown.UpperThree8 (14s)
+✔ [4862/4953] Built CondensedCrown.UpperThree6 (15s)
+✔ [4863/4953] Built CondensedCrown.UpperThree7 (19s)
+✔ [4864/4953] Built CondensedCrown.UpperThree4 (15s)
+✔ [4865/4953] Built CondensedCrown.UpperThree5 (17s)
+✔ [4866/4953] Built CondensedCrown.UpperThree3 (14s)
+✔ [4867/4953] Built CondensedCrown.UpperThree2 (14s)
+✔ [4870/4959] Built CondensedCrown.UpperThree1 (15s)
+✔ [4887/4959] Built CondensedCrown.UpperSeven2 (11s)
+✔ [4888/4959] Built CondensedCrown.UpperSeven1 (12s)
+✔ [4889/4959] Built CondensedCrown.UpperQuote (9.3s)
+✔ [4890/4959] Built CondensedCrown.UpperSeven0 (12s)
+✔ [4891/4959] Built CondensedCrown.CrownMatrix (7.5s)
+✔ [4899/4959] Built CondensedCrown.UpperCorners (10s)
+✔ [4901/4959] Built CondensedCrown.KoszulMixedDual (87s)
+✔ [4905/4959] Built CondensedCrown.EndTower (8.1s)
+✔ [4906/4959] Built CondensedCrown.KoszulTower (9.5s)
+✔ [4907/4959] Built CondensedCrown.UpperSeven (5.9s)
+✔ [4908/4959] Built CondensedCrown.CrownExponent (7.5s)
+✔ [4915/4959] Built CondensedCrown.UpperThree0 (28s)
+✔ [4916/4959] Built CondensedCrown.EndDivisibility (11s)
+✔ [4918/4959] Built CondensedCrown.EndCenter (11s)
+✔ [4921/4959] Built CondensedCrown.UpperDense (7.8s)
+✔ [4922/4959] Built CondensedCrown.UpperSparse (9.3s)
+✔ [4925/4973] Built CondensedCrown.UpperThree (6.2s)
+✔ [4927/4977] Built CondensedCrown.EndInvert (8.3s)
+✔ [4931/5059] Built CondensedCrown.KoszulTuple (8.4s)
+✔ [5029/5059] Built CondensedCrown.FakeClip (9.2s)
+✔ [5031/5059] Built CondensedCrown.KoszulBiproduct (13s)
+✔ [5034/5196] Built CondensedCrown.EndFieldCenter (10s)
+✔ [5160/5196] Built CondensedCrown.EndThin (13s)
+✔ [5162/5196] Built CondensedCrown.UpperDispatch (9.8s)
+✔ [5164/5196] Built CondensedCrown.FakeUnit (8.3s)
+✔ [5166/5196] Built CondensedCrown.EndFredholm (4.4s)
+✔ [5168/5196] Built CondensedCrown.EndIdeals (8.5s)
+✔ [5170/5196] Built CondensedCrown.EndColumn (16s)
+✔ [5172/5196] Built CondensedCrown.UpperTheorem (8.3s)
+✔ [5174/5196] Built CondensedCrown.FakeEndpoint (7.0s)
+✔ [5176/5196] Built CondensedCrown.KoszulMixedExt (36s)
+✔ [5178/5196] Built CondensedCrown.EndReduction (15s)
+✔ [5180/5196] Built CondensedCrown.KoszulMixed (5.0s)
+✔ [5182/5196] Built CondensedCrown.EndShiftKernel (6.8s)
+✔ [5184/5196] Built CondensedCrown.EndLocalization (46s)
+✔ [5186/5196] Built CondensedCrown.EndIndex (17s)
+✔ [5188/5196] Built CondensedCrown.EndField (6.8s)
+✔ [5190/5196] Built CondensedCrown.EndShiftIndex (6.6s)
+✔ [5192/5196] Built CondensedCrown.KoszulGapDual (54s)
+✔ [5194/5196] Built CondensedCrown (4.6s)
+Build completed successfully (5196 jobs).
+flagship groups 17 entries 120
+modules 117 lines 9352 longest 145 forbidden 0
+named declarations 740 {'def': 228, 'theorem': 148, 'lemma': 320, 'structure': 9, 'abbrev': 35}
+'CondensedCrown.Budget.n' does not depend on any axioms
+'CondensedCrown.Budget.b' does not depend on any axioms
+'CondensedCrown.Budget.d' does not depend on any axioms
+'CondensedCrown.Budget.a' does not depend on any axioms
+'CondensedCrown.Budget.c' does not depend on any axioms
+'CondensedCrown.Budget.s' does not depend on any axioms
+'CondensedCrown.Budget.allocation' does not depend on any axioms
+'CondensedCrown.Budget.f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.localPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.uncut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Budget.cases_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.get_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.tail_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.large_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.finite_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.identity_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.kernel_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Priced.rangeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Large.big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Large.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Large.primeSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.f_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.short_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.common_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.split_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Crown.exact_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tensorZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fractionObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fieldTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.simpleFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.baseFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.base_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.field_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fraction_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fieldHeart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.diagonal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.central_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.toCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.centerScalars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Residual' does not depend on any axioms
+'CondensedCrown.Corona.Vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.residual_prime' depends on axioms: [propext]
+'CondensedCrown.Corona.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.column_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.column_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.column_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.column_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.zero_on_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.compact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.columns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.col_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.ideal_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Tape' does not depend on any axioms
+'CondensedCrown.Corona.compatibleTapes' depends on axioms: [propext, Quot.sound]
+'CondensedCrown.Corona.tape_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.closed_tapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_ne' depends on axioms: [propext]
+'CondensedCrown.Corona.tapes_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.allTapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.evaluateAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.evaluate_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.cover_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.bounded_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalar_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.orthogonal_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.external_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.internal_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.internal_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.matrixOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.diagonalOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.diag_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.diag_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.diag_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.left_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.right_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalarAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalar_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalar_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Digit' does not depend on any axioms
+'CondensedCrown.Corona.at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.residue_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.commute_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.compatible_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.vanishesAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.multipleAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scaled_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scale_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.divide_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.multiple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.cancel_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.cell_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fromIntegers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.from_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.generator_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.row_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.row_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.matrix_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.decays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.compress_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.compress_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.simple_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.field_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.field_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.field_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.central_scale' depends on axioms: [propext]
+'CondensedCrown.Corona.center_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.centerMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.center_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.center_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.field_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.identify_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.cancel_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.prime_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.quotient_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.quotient_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalar_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.powerIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.mem_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.base_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.raise_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.lower_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.extract_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.first_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.prime_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.power_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.power_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reduce_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.defect_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.unit_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.chooseLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.chooseLift_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.indexHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scale_power_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.first_leg_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.clear_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.towerMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.towerIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.fraction_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.heartEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tensorEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.localized_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.central_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.pair_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.rowDecay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.row_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.realize_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.column_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.Linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reductionAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reductionLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reduction_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reductionMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reduce_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.finite_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.compact_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.power_place' depends on axioms: [propext]
+'CondensedCrown.Corona.finiteScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.finite_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalarPadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalarPadic_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.recover_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalarPadic_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalarPadic_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.scalars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.pickOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.pick_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.placeOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.place_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.place_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.place_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.pick_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.put_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.pick_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.next_strict' does not depend on any axioms
+'CondensedCrown.Corona.rightShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.leftShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.right_shift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.left_shift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.shift_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.shift_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.inverse_shift_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.shift_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.index_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.backward_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.backward_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.kernelCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.kernel_coordinate_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.backward_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.normalize_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.reduce_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tower_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tower_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tower_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.tower_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.leg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.extend_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.extendRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.extend_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.digit_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.mapsFromSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.mapsFromIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.external_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.external_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.vectorEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.internal_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.external_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.higher_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Corona.zero_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.Cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Clips.unit_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.fixed_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.exact_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Prices.same_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.Contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.Coord' does not depend on any axioms
+'CondensedCrown.Joint.prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.coord_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.prob_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.prob_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.prob_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.full_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.prob_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.rectangular_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.source_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.test_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.rate_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.hom_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.kernel_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.tensor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.compress_eye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.recursiveExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.tensorConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.tensorConstant_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.identity_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.split_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.split_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.price_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.transform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Joint.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.dualTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.dualTo_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.split_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.read_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.triangle_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.multiply_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.scalar_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.variable_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.power_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.Series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.actions_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.actionX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.actionY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.pair_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.retract_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.adjust_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.adjust_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.deform_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.deform_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.induced_deformation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.deform_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.cochainPre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.cochainDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.cochainDual_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.externalDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.split_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.constant_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.constant_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.two_zero_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.take_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.take_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.two_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.two_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.headPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.headRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.head_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.head_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.lowerMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.lower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.lower_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.lower_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.shifted_heads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.embedded_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.both_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graphTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graphConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graphRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graph_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graph_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graph_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graph_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.graph_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.shift_base_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.reducePlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.reduce_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.mixed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.interleave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.mixed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.mixed_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.mixed_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.mixed_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.scaled_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.specialLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.residue_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.residue_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.line_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.special_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.null_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.line_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.onPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.evaluated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.scalar_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.scalar_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.line_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.diagonal_retraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.leading_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.commuting_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.regular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.free_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.intersection_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.internal_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.block_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.external_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.specialFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.fiber_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.internal_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.external_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.Cell' does not depend on any axioms
+'CondensedCrown.Weierstrass.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.monomialIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.boundary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.grid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.corner_kills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.numbering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.off_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.cell_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.stair_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.stair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.two_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.compose_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.compose_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.stairReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.thick_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.stair_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.stair_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.stair_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.firstOrder' does not depend on any axioms
+'CondensedCrown.Weierstrass.first_order_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.first_order_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.first_order_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.first_order_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.specialization_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.specialization_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.specialize_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.translate_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.cube_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.atTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.axis_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.axis_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.axes_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.RegularTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.all_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tower_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.relationMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tower_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tuple_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tuple_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Weierstrass.tuple_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.numer' depends on axioms: [propext]
+'CondensedCrown.Tuned.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.decodeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.newCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.applyCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.initialForm' depends on axioms: [propext]
+'CondensedCrown.Tuned.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.digitAt' depends on axioms: [propext]
+'CondensedCrown.Tuned.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.pass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.tunedPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.verifyLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.allSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.fromTuned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.rank_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.resolvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.reweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.unweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.sizeAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.down_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.down_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.inv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Tuned.minimum_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.Mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.open_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.signal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.global_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.normCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.size_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.moment_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.square_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.trace_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.trace_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.moment_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.supported_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.valAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.proper_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Shell.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.turnOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.turn_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.turn_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.tiny_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.load_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.turned_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.turned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Band.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Band.witness.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Band.corner.use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Good.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Good.promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Good.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.dense_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.highGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.lowGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.proceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.discount_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.discount_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.rowPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.NoCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.basic_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.free_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.choose_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.first_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.extra_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.either_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.first_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.second_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot.reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot.deduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot.prize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot.used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Ballot.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.surplus_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.cell_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.sum_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.top_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.point_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.top_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.pooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.pooled_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.columnFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.columnMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.middle_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.remaining_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.safe_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.top_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Rate.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Rate.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.sevenRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Band.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Band.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.SevenBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.ThreeBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.prefix_spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.dense_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.fee_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.fraction_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.dense_quote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.totalCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.totalCost_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.totalCost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.cost_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.load_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.fund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.fund_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.allSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandSeven0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandSeven1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandSeven2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.seven_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.seven_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.sparse_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Contact.prove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Below.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.below_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.TooCostly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.strict_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.allThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.bandThree8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedCrown.Cut.Legal.vote' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS #print axioms 740 allowed: propext Classical.choice Quot.sound
+$ timeout 480 leanchecker -v CondensedCrown
+replaying CondensedCrown
+$ timeout 480 leanchecker -v CondensedCrown.CrownBudget
+replaying CondensedCrown.CrownBudget
+$ timeout 480 leanchecker -v CondensedCrown.CrownError
+replaying CondensedCrown.CrownError
+$ timeout 480 leanchecker -v CondensedCrown.CrownExponent
+replaying CondensedCrown.CrownExponent
+$ timeout 480 leanchecker -v CondensedCrown.CrownLayer
+replaying CondensedCrown.CrownLayer
+$ timeout 480 leanchecker -v CondensedCrown.CrownMatrix
+replaying CondensedCrown.CrownMatrix
+$ timeout 480 leanchecker -v CondensedCrown.CrownPiece
+replaying CondensedCrown.CrownPiece
+$ timeout 480 leanchecker -v CondensedCrown.CrownPrice
+replaying CondensedCrown.CrownPrice
+$ timeout 480 leanchecker -v CondensedCrown.CrownRate
+replaying CondensedCrown.CrownRate
+$ timeout 480 leanchecker -v CondensedCrown.CrownSample
+replaying CondensedCrown.CrownSample
+$ timeout 480 leanchecker -v CondensedCrown.CrownSplit
+replaying CondensedCrown.CrownSplit
+$ timeout 480 leanchecker -v CondensedCrown.EndBaseChange
+replaying CondensedCrown.EndBaseChange
+$ timeout 480 leanchecker -v CondensedCrown.EndCenter
+replaying CondensedCrown.EndCenter
+$ timeout 480 leanchecker -v CondensedCrown.EndColumn
+replaying CondensedCrown.EndColumn
+$ timeout 480 leanchecker -v CondensedCrown.EndCompact
+replaying CondensedCrown.EndCompact
+$ timeout 480 leanchecker -v CondensedCrown.EndCover
+replaying CondensedCrown.EndCover
+$ timeout 480 leanchecker -v CondensedCrown.EndCross
+replaying CondensedCrown.EndCross
+$ timeout 480 leanchecker -v CondensedCrown.EndDiagonal
+replaying CondensedCrown.EndDiagonal
+$ timeout 480 leanchecker -v CondensedCrown.EndDigits
+replaying CondensedCrown.EndDigits
+$ timeout 480 leanchecker -v CondensedCrown.EndDivisibility
+replaying CondensedCrown.EndDivisibility
+$ timeout 480 leanchecker -v CondensedCrown.EndEntries
+replaying CondensedCrown.EndEntries
+$ timeout 480 leanchecker -v CondensedCrown.EndField
+replaying CondensedCrown.EndField
+$ timeout 480 leanchecker -v CondensedCrown.EndFieldCenter
+replaying CondensedCrown.EndFieldCenter
+$ timeout 480 leanchecker -v CondensedCrown.EndFlat
+replaying CondensedCrown.EndFlat
+$ timeout 480 leanchecker -v CondensedCrown.EndFredholm
+replaying CondensedCrown.EndFredholm
+$ timeout 480 leanchecker -v CondensedCrown.EndIdeals
+replaying CondensedCrown.EndIdeals
+$ timeout 480 leanchecker -v CondensedCrown.EndIndex
+replaying CondensedCrown.EndIndex
+$ timeout 480 leanchecker -v CondensedCrown.EndInvert
+replaying CondensedCrown.EndInvert
+$ timeout 480 leanchecker -v CondensedCrown.EndLocalization
+replaying CondensedCrown.EndLocalization
+$ timeout 480 leanchecker -v CondensedCrown.EndOffDiagonal
+replaying CondensedCrown.EndOffDiagonal
+$ timeout 480 leanchecker -v CondensedCrown.EndPairs
+replaying CondensedCrown.EndPairs
+$ timeout 480 leanchecker -v CondensedCrown.EndRealize
+replaying CondensedCrown.EndRealize
+$ timeout 480 leanchecker -v CondensedCrown.EndReduction
+replaying CondensedCrown.EndReduction
+$ timeout 480 leanchecker -v CondensedCrown.EndScalars
+replaying CondensedCrown.EndScalars
+$ timeout 480 leanchecker -v CondensedCrown.EndSelectors
+replaying CondensedCrown.EndSelectors
+$ timeout 480 leanchecker -v CondensedCrown.EndShiftIndex
+replaying CondensedCrown.EndShiftIndex
+$ timeout 480 leanchecker -v CondensedCrown.EndShiftKernel
+replaying CondensedCrown.EndShiftKernel
+$ timeout 480 leanchecker -v CondensedCrown.EndThin
+replaying CondensedCrown.EndThin
+$ timeout 480 leanchecker -v CondensedCrown.EndTower
+replaying CondensedCrown.EndTower
+$ timeout 480 leanchecker -v CondensedCrown.EndValuation
+replaying CondensedCrown.EndValuation
+$ timeout 480 leanchecker -v CondensedCrown.EndVectors
+replaying CondensedCrown.EndVectors
+$ timeout 480 leanchecker -v CondensedCrown.FakeClip
+replaying CondensedCrown.FakeClip
+$ timeout 480 leanchecker -v CondensedCrown.FakeEndpoint
+replaying CondensedCrown.FakeEndpoint
+$ timeout 480 leanchecker -v CondensedCrown.FakeUnit
+replaying CondensedCrown.FakeUnit
+$ timeout 480 leanchecker -v CondensedCrown.FiniteExponent
+replaying CondensedCrown.FiniteExponent
+$ timeout 480 leanchecker -v CondensedCrown.FiniteSeries
+replaying CondensedCrown.FiniteSeries
+$ timeout 480 leanchecker -v CondensedCrown.JointContract
+replaying CondensedCrown.JointContract
+$ timeout 480 leanchecker -v CondensedCrown.JointMean
+replaying CondensedCrown.JointMean
+$ timeout 480 leanchecker -v CondensedCrown.JointSample
+replaying CondensedCrown.JointSample
+$ timeout 480 leanchecker -v CondensedCrown.JointTable
+replaying CondensedCrown.JointTable
+$ timeout 480 leanchecker -v CondensedCrown.JointTensor
+replaying CondensedCrown.JointTensor
+$ timeout 480 leanchecker -v CondensedCrown.JointTensorCost
+replaying CondensedCrown.JointTensorCost
+$ timeout 480 leanchecker -v CondensedCrown.JointTensorSplit
+replaying CondensedCrown.JointTensorSplit
+$ timeout 480 leanchecker -v CondensedCrown.JointTensorTransfer
+replaying CondensedCrown.JointTensorTransfer
+$ timeout 480 leanchecker -v CondensedCrown.JointTriangular
+replaying CondensedCrown.JointTriangular
+$ timeout 480 leanchecker -v CondensedCrown.KoszulBiproduct
+replaying CondensedCrown.KoszulBiproduct
+$ timeout 480 leanchecker -v CondensedCrown.KoszulConvolution
+replaying CondensedCrown.KoszulConvolution
+$ timeout 480 leanchecker -v CondensedCrown.KoszulDeformation
+replaying CondensedCrown.KoszulDeformation
+$ timeout 480 leanchecker -v CondensedCrown.KoszulExternal
+replaying CondensedCrown.KoszulExternal
+$ timeout 480 leanchecker -v CondensedCrown.KoszulGap
+replaying CondensedCrown.KoszulGap
+$ timeout 480 leanchecker -v CondensedCrown.KoszulGapDual
+replaying CondensedCrown.KoszulGapDual
+$ timeout 480 leanchecker -v CondensedCrown.KoszulGraph
+replaying CondensedCrown.KoszulGraph
+$ timeout 480 leanchecker -v CondensedCrown.KoszulMixed
+replaying CondensedCrown.KoszulMixed
+$ timeout 480 leanchecker -v CondensedCrown.KoszulMixedDual
+replaying CondensedCrown.KoszulMixedDual
+$ timeout 480 leanchecker -v CondensedCrown.KoszulMixedExt
+replaying CondensedCrown.KoszulMixedExt
+$ timeout 480 leanchecker -v CondensedCrown.KoszulRegular
+replaying CondensedCrown.KoszulRegular
+$ timeout 480 leanchecker -v CondensedCrown.KoszulStair
+replaying CondensedCrown.KoszulStair
+$ timeout 480 leanchecker -v CondensedCrown.KoszulStairDual
+replaying CondensedCrown.KoszulStairDual
+$ timeout 480 leanchecker -v CondensedCrown.KoszulTower
+replaying CondensedCrown.KoszulTower
+$ timeout 480 leanchecker -v CondensedCrown.KoszulTuple
+replaying CondensedCrown.KoszulTuple
+$ timeout 480 leanchecker -v CondensedCrown.LowerCuts
+replaying CondensedCrown.LowerCuts
+$ timeout 480 leanchecker -v CondensedCrown.LowerFacets
+replaying CondensedCrown.LowerFacets
+$ timeout 480 leanchecker -v CondensedCrown.LowerOrthant
+replaying CondensedCrown.LowerOrthant
+$ timeout 480 leanchecker -v CondensedCrown.LowerPrice
+replaying CondensedCrown.LowerPrice
+$ timeout 480 leanchecker -v CondensedCrown.LowerProof
+replaying CondensedCrown.LowerProof
+$ timeout 480 leanchecker -v CondensedCrown.LowerTail
+replaying CondensedCrown.LowerTail
+$ timeout 480 leanchecker -v CondensedCrown.LowerTransport
+replaying CondensedCrown.LowerTransport
+$ timeout 480 leanchecker -v CondensedCrown.ShellAction
+replaying CondensedCrown.ShellAction
+$ timeout 480 leanchecker -v CondensedCrown.ShellEigen
+replaying CondensedCrown.ShellEigen
+$ timeout 480 leanchecker -v CondensedCrown.ShellLine
+replaying CondensedCrown.ShellLine
+$ timeout 480 leanchecker -v CondensedCrown.ShellMoment
+replaying CondensedCrown.ShellMoment
+$ timeout 480 leanchecker -v CondensedCrown.ShellPrice
+replaying CondensedCrown.ShellPrice
+$ timeout 480 leanchecker -v CondensedCrown.ShellRank
+replaying CondensedCrown.ShellRank
+$ timeout 480 leanchecker -v CondensedCrown.ShellSums
+replaying CondensedCrown.ShellSums
+$ timeout 480 leanchecker -v CondensedCrown.ShellWeight
+replaying CondensedCrown.ShellWeight
+$ timeout 480 leanchecker -v CondensedCrown.UpperActivation
+replaying CondensedCrown.UpperActivation
+$ timeout 480 leanchecker -v CondensedCrown.UpperCorners
+replaying CondensedCrown.UpperCorners
+$ timeout 480 leanchecker -v CondensedCrown.UpperDense
+replaying CondensedCrown.UpperDense
+$ timeout 480 leanchecker -v CondensedCrown.UpperDiscount
+replaying CondensedCrown.UpperDiscount
+$ timeout 480 leanchecker -v CondensedCrown.UpperDispatch
+replaying CondensedCrown.UpperDispatch
+$ timeout 480 leanchecker -v CondensedCrown.UpperIntegral
+replaying CondensedCrown.UpperIntegral
+$ timeout 480 leanchecker -v CondensedCrown.UpperMean
+replaying CondensedCrown.UpperMean
+$ timeout 480 leanchecker -v CondensedCrown.UpperMix
+replaying CondensedCrown.UpperMix
+$ timeout 480 leanchecker -v CondensedCrown.UpperMoment
+replaying CondensedCrown.UpperMoment
+$ timeout 480 leanchecker -v CondensedCrown.UpperPay
+replaying CondensedCrown.UpperPay
+$ timeout 480 leanchecker -v CondensedCrown.UpperPlan
+replaying CondensedCrown.UpperPlan
+$ timeout 480 leanchecker -v CondensedCrown.UpperPrefix
+replaying CondensedCrown.UpperPrefix
+$ timeout 480 leanchecker -v CondensedCrown.UpperQuote
+replaying CondensedCrown.UpperQuote
+$ timeout 480 leanchecker -v CondensedCrown.UpperScale
+replaying CondensedCrown.UpperScale
+$ timeout 480 leanchecker -v CondensedCrown.UpperSeven
+replaying CondensedCrown.UpperSeven
+$ timeout 480 leanchecker -v CondensedCrown.UpperSeven0
+replaying CondensedCrown.UpperSeven0
+$ timeout 480 leanchecker -v CondensedCrown.UpperSeven1
+replaying CondensedCrown.UpperSeven1
+$ timeout 480 leanchecker -v CondensedCrown.UpperSeven2
+replaying CondensedCrown.UpperSeven2
+$ timeout 480 leanchecker -v CondensedCrown.UpperSparse
+replaying CondensedCrown.UpperSparse
+$ timeout 480 leanchecker -v CondensedCrown.UpperSupport
+replaying CondensedCrown.UpperSupport
+$ timeout 480 leanchecker -v CondensedCrown.UpperTheorem
+replaying CondensedCrown.UpperTheorem
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree
+replaying CondensedCrown.UpperThree
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree0
+replaying CondensedCrown.UpperThree0
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree1
+replaying CondensedCrown.UpperThree1
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree2
+replaying CondensedCrown.UpperThree2
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree3
+replaying CondensedCrown.UpperThree3
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree4
+replaying CondensedCrown.UpperThree4
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree5
+replaying CondensedCrown.UpperThree5
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree6
+replaying CondensedCrown.UpperThree6
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree7
+replaying CondensedCrown.UpperThree7
+$ timeout 480 leanchecker -v CondensedCrown.UpperThree8
+replaying CondensedCrown.UpperThree8
+$ timeout 480 leanchecker -v CondensedCrown.UpperVote
+replaying CondensedCrown.UpperVote
+PASS leanchecker -v 117 of 117

@@ -1,0 +1,810 @@
+Sat Dec 26 04:53:00 AM UTC 2026
+FiniteExponent CondensedCrown.Prices.same_price CondensedCrown.Prices.fixed_order CondensedCrown.Prices.exact_exponent
+6a7e28b356e325c1b57b22e757dcf3280c14328869f042f0a840669484870dc7  CondensedCrown/FiniteExponent.lean
++ timeout 480 leanexport CondensedCrown.FiniteExponent -- CondensedCrown.Prices.same_price CondensedCrown.Prices.fixed_order CondensedCrown.Prices.exact_exponent
+
+real	0m11.840s
+user	0m10.263s
+sys	0m1.533s
++ wc -lc .lake/checks/FiniteExponent.ndjson
+  2930727 157434737 .lake/checks/FiniteExponent.ndjson
++ sha256sum .lake/checks/FiniteExponent.ndjson
+f4ff698002d0e965e69bc85a5b7ab3b7b64416c592711542f8a2b77cf9aa9fb9  .lake/checks/FiniteExponent.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/FiniteExponent.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 28429 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 28428 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 28428 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m56.472s
+user	0m6.609s
+sys	0m0.123s
++ set +x
+PASS FiniteExponent
+Re-export CondensedCrown.FiniteExponent from final library
+
+real	0m9.876s
+user	0m8.506s
+sys	0m1.372s
+f4ff698002d0e965e69bc85a5b7ab3b7b64416c592711542f8a2b77cf9aa9fb9  .lake/checks/FiniteExponent.final.ndjson
+MATCH FiniteExponent f4ff698002d0e965e69bc85a5b7ab3b7b64416c592711542f8a2b77cf9aa9fb9 (cmp byte-identical)
+Sat Dec 26 05:02:30 AM UTC 2026
+ShellRank CondensedCrown.Shell.moment_test CondensedCrown.Shell.supported_test CondensedCrown.Shell.signal_floor CondensedCrown.Shell.balance CondensedCrown.Shell.action CondensedCrown.Shell.square CondensedCrown.Shell.moment_cap CondensedCrown.Shell.obstruction CondensedCrown.Shell.trace_holder
+dd1955e32677c1be01266ae3e46deb4d5c2a0be613b21150377a1f1f31ee962d  CondensedCrown/ShellRank.lean
++ timeout 480 leanexport CondensedCrown.ShellRank -- CondensedCrown.Shell.moment_test CondensedCrown.Shell.supported_test CondensedCrown.Shell.signal_floor CondensedCrown.Shell.balance CondensedCrown.Shell.action CondensedCrown.Shell.square CondensedCrown.Shell.moment_cap CondensedCrown.Shell.obstruction CondensedCrown.Shell.trace_holder
+
+real	0m12.144s
+user	0m10.934s
+sys	0m1.211s
++ wc -lc .lake/checks/ShellRank.ndjson
+  4492233 241238259 .lake/checks/ShellRank.ndjson
++ sha256sum .lake/checks/ShellRank.ndjson
+f7a3af89082aa18858e3a1a1e83f73ba5215dd8a4fed5bfb31db2fae80b86b73  .lake/checks/ShellRank.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/ShellRank.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 37173 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 37172 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 37172 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	2m46.576s
+user	0m6.279s
+sys	0m0.116s
++ set +x
+PASS ShellRank
+Re-export CondensedCrown.ShellRank from final library
+
+real	0m13.959s
+user	0m12.471s
+sys	0m1.493s
+f7a3af89082aa18858e3a1a1e83f73ba5215dd8a4fed5bfb31db2fae80b86b73  .lake/checks/ShellRank.final.ndjson
+MATCH ShellRank f7a3af89082aa18858e3a1a1e83f73ba5215dd8a4fed5bfb31db2fae80b86b73 (cmp byte-identical)
+Sat Dec 26 05:14:52 AM UTC 2026
+CrownExponent CondensedCrown.Crown.identity_exponent CondensedCrown.Crown.finite_bound CondensedCrown.Crown.finite_field CondensedCrown.Crown.expand CondensedCrown.Crown.exact_split CondensedCrown.Crown.two_blocks CondensedCrown.Crown.kernel_piece CondensedCrown.Crown.common_table CondensedCrown.Crown.tail_price CondensedCrown.Joint.table CondensedCrown.Joint.simultaneous CondensedCrown.Joint.descend CondensedCrown.Joint.rectangular_mean CondensedCrown.Joint.prob_ge CondensedCrown.Joint.kernel_cost CondensedCrown.Budget.cases_budget CondensedCrown.Budget.params CondensedCrown.Budget.strict
+2687df08560d6da7f1a9b72150fe263da188ff4b99b9ca76f23d06e1fa4f1ae2  CondensedCrown/CrownExponent.lean
++ timeout 480 leanexport CondensedCrown.CrownExponent -- CondensedCrown.Crown.identity_exponent CondensedCrown.Crown.finite_bound CondensedCrown.Crown.finite_field CondensedCrown.Crown.expand CondensedCrown.Crown.exact_split CondensedCrown.Crown.two_blocks CondensedCrown.Crown.kernel_piece CondensedCrown.Crown.common_table CondensedCrown.Crown.tail_price CondensedCrown.Joint.table CondensedCrown.Joint.simultaneous CondensedCrown.Joint.descend CondensedCrown.Joint.rectangular_mean CondensedCrown.Joint.prob_ge CondensedCrown.Joint.kernel_cost CondensedCrown.Budget.cases_budget CondensedCrown.Budget.params CondensedCrown.Budget.strict
+
+real	0m17.715s
+user	0m15.678s
+sys	0m2.040s
++ wc -lc .lake/checks/CrownExponent.ndjson
+  5476627 292810523 .lake/checks/CrownExponent.ndjson
++ sha256sum .lake/checks/CrownExponent.ndjson
+2f073a0ae455c24ddd1953a34af86c3b0c39f7218d1e662bbb94e253e20b880c  .lake/checks/CrownExponent.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/CrownExponent.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 41506 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 41505 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 41505 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	5m29.842s
+user	0m14.062s
+sys	0m0.356s
++ set +x
+PASS CrownExponent
+Re-export CondensedCrown.CrownExponent from final library
+
+real	0m16.615s
+user	0m14.849s
+sys	0m1.768s
+2f073a0ae455c24ddd1953a34af86c3b0c39f7218d1e662bbb94e253e20b880c  .lake/checks/CrownExponent.final.ndjson
+MATCH CrownExponent 2f073a0ae455c24ddd1953a34af86c3b0c39f7218d1e662bbb94e253e20b880c (cmp byte-identical)
+Sat Dec 26 05:23:17 AM UTC 2026
+FakeEndpoint CondensedCrown.Clips.unit_below CondensedCrown.Clips.unit CondensedCrown.Clips.double CondensedCrown.Clips.joint CondensedCrown.Clips.bracket CondensedCrown.Clips.sharpened
+93a38f97ea8e5688ed64a718fd80ae6e8e64578ccf768b202c056c7db1e3309e  CondensedCrown/FakeEndpoint.lean
++ timeout 480 leanexport CondensedCrown.FakeEndpoint -- CondensedCrown.Clips.unit_below CondensedCrown.Clips.unit CondensedCrown.Clips.double CondensedCrown.Clips.joint CondensedCrown.Clips.bracket CondensedCrown.Clips.sharpened
+
+real	0m47.214s
+user	0m28.723s
+sys	0m2.838s
++ wc -lc .lake/checks/FakeEndpoint.ndjson
+  5511582 294622661 .lake/checks/FakeEndpoint.ndjson
++ sha256sum .lake/checks/FakeEndpoint.ndjson
+7427218cdd8c77e3d3bbef97c76e0d98533303587fd15b1d8be78696676a90ff  .lake/checks/FakeEndpoint.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/FakeEndpoint.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 41578 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 41577 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 41577 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	7m1.494s
+user	0m12.105s
+sys	0m0.181s
++ set +x
+PASS FakeEndpoint
+Re-export CondensedCrown.FakeEndpoint from final library
+
+real	0m14.997s
+user	0m13.474s
+sys	0m1.524s
+7427218cdd8c77e3d3bbef97c76e0d98533303587fd15b1d8be78696676a90ff  .lake/checks/FakeEndpoint.final.ndjson
+MATCH FakeEndpoint 7427218cdd8c77e3d3bbef97c76e0d98533303587fd15b1d8be78696676a90ff (cmp byte-identical)
+Sat Dec 26 04:47:01 AM UTC 2026
+LowerProof CondensedCrown.Tuned.fromTuned CondensedCrown.Tuned.allSeries CondensedCrown.Tuned.verifyLower CondensedCrown.Tuned.applyCut CondensedCrown.Tuned.rectangle CondensedCrown.Tuned.reduction
+1939af44beeee9fe0e8c54e95d21f021caaa3c47f0f873ff4048eeebe865fa17  CondensedCrown/LowerProof.lean
++ timeout 480 leanexport CondensedCrown.LowerProof -- CondensedCrown.Tuned.fromTuned CondensedCrown.Tuned.allSeries CondensedCrown.Tuned.verifyLower CondensedCrown.Tuned.applyCut CondensedCrown.Tuned.rectangle CondensedCrown.Tuned.reduction
+
+real	0m15.454s
+user	0m13.896s
+sys	0m1.557s
++ wc -lc .lake/checks/LowerProof.ndjson
+  3796576 203529923 .lake/checks/LowerProof.ndjson
++ sha256sum .lake/checks/LowerProof.ndjson
+4dba223e9c0954d5578fd0e4cb61be1f8112769805310c5e493fcdd7e7c200dc  .lake/checks/LowerProof.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/LowerProof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 33188 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 33187 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 33187 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	3m8.260s
+user	0m6.626s
+sys	0m0.098s
++ set +x
+PASS LowerProof
+Re-export CondensedCrown.LowerProof from final library
+
+real	0m11.111s
+user	0m9.674s
+sys	0m1.443s
+4dba223e9c0954d5578fd0e4cb61be1f8112769805310c5e493fcdd7e7c200dc  .lake/checks/LowerProof.final.ndjson
+MATCH LowerProof 4dba223e9c0954d5578fd0e4cb61be1f8112769805310c5e493fcdd7e7c200dc (cmp byte-identical)
+Sat Dec 26 05:05:35 AM UTC 2026
+UpperTheorem CondensedCrown.Cut.rectangle CondensedCrown.Cut.composition CondensedCrown.Cut.upper CondensedCrown.Cut.strict_upper
+0a2490decf121da3dafdae34a7825c338f677e378510bf3f063537307853a319  CondensedCrown/UpperTheorem.lean
++ timeout 480 leanexport CondensedCrown.UpperTheorem -- CondensedCrown.Cut.rectangle CondensedCrown.Cut.composition CondensedCrown.Cut.upper CondensedCrown.Cut.strict_upper
+
+real	0m20.338s
+user	0m13.959s
+sys	0m1.325s
++ wc -lc .lake/checks/UpperTheorem.ndjson
+  4911921 261556973 .lake/checks/UpperTheorem.ndjson
++ sha256sum .lake/checks/UpperTheorem.ndjson
+591958ba00c6ecc81c49ff987062273f58539d42e7e1425abc9ff47210b12a27  .lake/checks/UpperTheorem.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/UpperTheorem.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 35794 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 35793 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 35793 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	3m13.237s
+user	0m10.366s
+sys	0m0.158s
++ set +x
+PASS UpperTheorem
+Re-export CondensedCrown.UpperTheorem from final library
+
+real	0m14.169s
+user	0m12.689s
+sys	0m1.483s
+591958ba00c6ecc81c49ff987062273f58539d42e7e1425abc9ff47210b12a27  .lake/checks/UpperTheorem.final.ndjson
+MATCH UpperTheorem 591958ba00c6ecc81c49ff987062273f58539d42e7e1425abc9ff47210b12a27 (cmp byte-identical)
+Sat Dec 26 05:09:14 AM UTC 2026
+UpperPrefix CondensedCrown.Cut.prefix_bound CondensedCrown.Cut.prefix_spent
+5c2b94ccf7a016e2c15f0da5cb6268f1da39ea01f4c80e62605097ff32632165  CondensedCrown/UpperPrefix.lean
++ timeout 480 leanexport CondensedCrown.UpperPrefix -- CondensedCrown.Cut.prefix_bound CondensedCrown.Cut.prefix_spent
+
+real	0m10.583s
+user	0m9.177s
+sys	0m1.410s
++ wc -lc .lake/checks/UpperPrefix.ndjson
+  2125972 113894153 .lake/checks/UpperPrefix.ndjson
++ sha256sum .lake/checks/UpperPrefix.ndjson
+d13f392ba97c22557f3f72f1901b3aeb06e5417424f2a1682ca71cb5cacd09b1  .lake/checks/UpperPrefix.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/UpperPrefix.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl _private.Mathlib.Analysis.Calculus.FDeriv.Pow.0.aux: lean4lean took 2483
+[anonymous]:thmDecl CondensedFrontier.Price.Axis.gap_eq: lean4lean took 1280
+[anonymous]:thmDecl Complex.arg_mul_cos_add_sin_mul_I: lean4lean took 1915
+checked 21228 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 21227 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 21227 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m52.126s
+user	0m4.712s
+sys	0m0.112s
++ set +x
+PASS UpperPrefix
+Re-export CondensedCrown.UpperPrefix from final library
+
+real	0m7.681s
+user	0m6.468s
+sys	0m1.215s
+d13f392ba97c22557f3f72f1901b3aeb06e5417424f2a1682ca71cb5cacd09b1  .lake/checks/UpperPrefix.final.ndjson
+MATCH UpperPrefix d13f392ba97c22557f3f72f1901b3aeb06e5417424f2a1682ca71cb5cacd09b1 (cmp byte-identical)
+Sat Dec 26 04:38:42 AM UTC 2026
+KoszulGraph CondensedCrown.Weierstrass.deform_pair CondensedCrown.Weierstrass.actions_commute CondensedCrown.Weierstrass.commuting_pair CondensedCrown.Weierstrass.regular_pair CondensedCrown.Weierstrass.free_quotient CondensedCrown.Weierstrass.internal_free CondensedCrown.Weierstrass.external_free CondensedCrown.Weierstrass.internal_fiber CondensedCrown.Weierstrass.external_fiber CondensedCrown.Weierstrass.graph_regular CondensedCrown.Weierstrass.graph_quotient CondensedCrown.Weierstrass.graph_internal CondensedCrown.Weierstrass.graph_external
+9a766cb1c9a5d04c513e144559b5986b6f21902fbb5bd6ff03ea9a38a0ac7211  CondensedCrown/KoszulGraph.lean
++ timeout 480 leanexport CondensedCrown.KoszulGraph -- CondensedCrown.Weierstrass.deform_pair CondensedCrown.Weierstrass.actions_commute CondensedCrown.Weierstrass.commuting_pair CondensedCrown.Weierstrass.regular_pair CondensedCrown.Weierstrass.free_quotient CondensedCrown.Weierstrass.internal_free CondensedCrown.Weierstrass.external_free CondensedCrown.Weierstrass.internal_fiber CondensedCrown.Weierstrass.external_fiber CondensedCrown.Weierstrass.graph_regular CondensedCrown.Weierstrass.graph_quotient CondensedCrown.Weierstrass.graph_internal CondensedCrown.Weierstrass.graph_external
+
+real	0m30.793s
+user	0m28.528s
+sys	0m2.257s
++ wc -lc .lake/checks/KoszulGraph.ndjson
+  9324090 495948068 .lake/checks/KoszulGraph.ndjson
++ sha256sum .lake/checks/KoszulGraph.ndjson
+c133a9c3aa8a43af6b983595093716ad282a578935a8922469df4014ba781bf7  .lake/checks/KoszulGraph.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/KoszulGraph.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 2038
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 3378
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 4389
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 17551
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.preadditiveCoyoneda_homologySequenceδ_singleTriangle_apply: lean4lean took 1229
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 2337
+checked 55875 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55874 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55874 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	67m6.793s
+user	0m13.874s
+sys	0m0.199s
++ set +x
+PASS KoszulGraph
+Re-export CondensedCrown.KoszulGraph from final library
+
+real	0m20.507s
+user	0m18.955s
+sys	0m1.552s
+c133a9c3aa8a43af6b983595093716ad282a578935a8922469df4014ba781bf7  .lake/checks/KoszulGraph.final.ndjson
+MATCH KoszulGraph c133a9c3aa8a43af6b983595093716ad282a578935a8922469df4014ba781bf7 (cmp byte-identical)
+Sat Dec 26 04:38:42 AM UTC 2026
+KoszulMixed CondensedCrown.Weierstrass.mixed_pair CondensedCrown.Weierstrass.mixed_quotient CondensedCrown.Weierstrass.special_tensor CondensedCrown.Weierstrass.line_internal CondensedCrown.Weierstrass.line_pure CondensedCrown.Weierstrass.mixed_internal CondensedCrown.Weierstrass.mixed_external
+caf5f2ca108bc87634279fd8b7361d5a8b53375d0ae375ffa06149169fc21e1a  CondensedCrown/KoszulMixed.lean
++ timeout 480 leanexport CondensedCrown.KoszulMixed -- CondensedCrown.Weierstrass.mixed_pair CondensedCrown.Weierstrass.mixed_quotient CondensedCrown.Weierstrass.special_tensor CondensedCrown.Weierstrass.line_internal CondensedCrown.Weierstrass.line_pure CondensedCrown.Weierstrass.mixed_internal CondensedCrown.Weierstrass.mixed_external
+
+real	0m31.121s
+user	0m28.775s
+sys	0m2.313s
++ wc -lc .lake/checks/KoszulMixed.ndjson
+  9296970 494344820 .lake/checks/KoszulMixed.ndjson
++ sha256sum .lake/checks/KoszulMixed.ndjson
+4fb145c58a79f9f8521a378ff49e7039fceaa784eafb3f4372537b0fb2bba344  .lake/checks/KoszulMixed.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/KoszulMixed.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 2087
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 4265
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 5363
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.preadditiveCoyoneda_homologySequenceδ_singleTriangle_apply: lean4lean took 1031
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 2845
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 18028
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.preadditiveYoneda_homologySequenceδ_singleTriangle_apply: lean4lean took 1446
+checked 55801 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55800 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55800 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	67m0.920s
+user	0m15.112s
+sys	0m0.246s
++ set +x
+PASS KoszulMixed
+Re-export CondensedCrown.KoszulMixed from final library
+
+real	0m20.378s
+user	0m18.848s
+sys	0m1.522s
+4fb145c58a79f9f8521a378ff49e7039fceaa784eafb3f4372537b0fb2bba344  .lake/checks/KoszulMixed.final.ndjson
+MATCH KoszulMixed 4fb145c58a79f9f8521a378ff49e7039fceaa784eafb3f4372537b0fb2bba344 (cmp byte-identical)
+Sat Dec 26 04:38:42 AM UTC 2026
+KoszulStairDual CondensedCrown.Weierstrass.stair_exact CondensedCrown.Weierstrass.thick_quotient CondensedCrown.Weierstrass.stair_jet CondensedCrown.Weierstrass.stair_internal CondensedCrown.Weierstrass.stair_external CondensedCrown.Weierstrass.first_order_dual CondensedCrown.Weierstrass.first_order_external
+2366f7b84c7e1ab288fc909f90f91bfa71b91d835dbc44f0cb4359e1c6559b9c  CondensedCrown/KoszulStairDual.lean
++ timeout 480 leanexport CondensedCrown.KoszulStairDual -- CondensedCrown.Weierstrass.stair_exact CondensedCrown.Weierstrass.thick_quotient CondensedCrown.Weierstrass.stair_jet CondensedCrown.Weierstrass.stair_internal CondensedCrown.Weierstrass.stair_external CondensedCrown.Weierstrass.first_order_dual CondensedCrown.Weierstrass.first_order_external
+
+real	0m31.268s
+user	0m28.917s
+sys	0m2.341s
++ wc -lc .lake/checks/KoszulStairDual.ndjson
+  9306828 494990450 .lake/checks/KoszulStairDual.ndjson
++ sha256sum .lake/checks/KoszulStairDual.ndjson
+a28c45140842bfcbeab7aebade4deee891a15e89c6abf2d77286f2ef87a136cc  .lake/checks/KoszulStairDual.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/KoszulStairDual.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 2116
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2770
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3358
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 8762
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 2420
+checked 55830 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55829 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55829 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Classical.choice, Quot.sound
+
+real	66m55.544s
+user	0m15.421s
+sys	0m0.266s
++ set +x
+PASS KoszulStairDual
+Re-export CondensedCrown.KoszulStairDual from final library
+
+real	0m20.421s
+user	0m18.742s
+sys	0m1.573s
+a28c45140842bfcbeab7aebade4deee891a15e89c6abf2d77286f2ef87a136cc  .lake/checks/KoszulStairDual.final.ndjson
+MATCH KoszulStairDual a28c45140842bfcbeab7aebade4deee891a15e89c6abf2d77286f2ef87a136cc (cmp byte-identical)
+Sat Dec 26 04:42:28 AM UTC 2026
+KoszulGapDual CondensedCrown.Weierstrass.embedded_quotient CondensedCrown.Weierstrass.split_external CondensedCrown.Weierstrass.split_internal CondensedCrown.Weierstrass.embedded_internal CondensedCrown.Weierstrass.embedded_external CondensedCrown.Weierstrass.embedded_zero CondensedCrown.Weierstrass.embedded_one CondensedCrown.Weierstrass.embedded_high CondensedCrown.Weierstrass.both_degrees
+0c11cece803530dd677e3f537b6d1c3e4a13e99a60e0333f59e1a827c9164fa2  CondensedCrown/KoszulGapDual.lean
++ timeout 480 leanexport CondensedCrown.KoszulGapDual -- CondensedCrown.Weierstrass.embedded_quotient CondensedCrown.Weierstrass.split_external CondensedCrown.Weierstrass.split_internal CondensedCrown.Weierstrass.embedded_internal CondensedCrown.Weierstrass.embedded_external CondensedCrown.Weierstrass.embedded_zero CondensedCrown.Weierstrass.embedded_one CondensedCrown.Weierstrass.embedded_high CondensedCrown.Weierstrass.both_degrees
+
+real	0m21.773s
+user	0m20.160s
+sys	0m1.612s
++ wc -lc .lake/checks/KoszulGapDual.ndjson
+  9293618 493234445 .lake/checks/KoszulGapDual.ndjson
++ sha256sum .lake/checks/KoszulGapDual.ndjson
+accd26c166e9d60614159b575ed712b075c836a20ba0f6145d8a92dd86833fd8  .lake/checks/KoszulGapDual.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/KoszulGapDual.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1591
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2515
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3484
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1223
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 5137
+checked 55776 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55775 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55775 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	41m37.435s
+user	0m20.909s
+sys	0m0.483s
++ set +x
+PASS KoszulGapDual
+Re-export CondensedCrown.KoszulGapDual from final library
+
+real	0m20.617s
+user	0m19.156s
+sys	0m1.463s
+accd26c166e9d60614159b575ed712b075c836a20ba0f6145d8a92dd86833fd8  .lake/checks/KoszulGapDual.final.ndjson
+MATCH KoszulGapDual accd26c166e9d60614159b575ed712b075c836a20ba0f6145d8a92dd86833fd8 (cmp byte-identical)
+Sat Dec 26 04:46:11 AM UTC 2026
+KoszulTuple CondensedCrown.Weierstrass.specialization_exact CondensedCrown.Weierstrass.axes_commute CondensedCrown.Weierstrass.all_regular CondensedCrown.Weierstrass.tower_exact CondensedCrown.Weierstrass.tuple_quotient CondensedCrown.Weierstrass.tuple_internal CondensedCrown.Weierstrass.tuple_external
+dd01a2c7ead19d3a267c401a3c238b356d4f137b7e01ccca44d06e3a8746e4a2  CondensedCrown/KoszulTuple.lean
++ timeout 480 leanexport CondensedCrown.KoszulTuple -- CondensedCrown.Weierstrass.specialization_exact CondensedCrown.Weierstrass.axes_commute CondensedCrown.Weierstrass.all_regular CondensedCrown.Weierstrass.tower_exact CondensedCrown.Weierstrass.tuple_quotient CondensedCrown.Weierstrass.tuple_internal CondensedCrown.Weierstrass.tuple_external
+
+real	0m23.795s
+user	0m22.159s
+sys	0m1.636s
++ wc -lc .lake/checks/KoszulTuple.ndjson
+  9239969 491563127 .lake/checks/KoszulTuple.ndjson
++ sha256sum .lake/checks/KoszulTuple.ndjson
+812d75d15931ace6b61020faa2c907e9371f425e3a7a2282b90eaa15f7cc7fee  .lake/checks/KoszulTuple.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/KoszulTuple.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1601
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 4625
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 8100
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1380
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 5161
+checked 55392 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55391 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55391 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	45m40.098s
+user	0m13.144s
+sys	0m0.198s
++ set +x
+PASS KoszulTuple
+Re-export CondensedCrown.KoszulTuple from final library
+
+real	0m21.020s
+user	0m19.448s
+sys	0m1.572s
+812d75d15931ace6b61020faa2c907e9371f425e3a7a2282b90eaa15f7cc7fee  .lake/checks/KoszulTuple.final.ndjson
+MATCH KoszulTuple 812d75d15931ace6b61020faa2c907e9371f425e3a7a2282b90eaa15f7cc7fee (cmp byte-identical)
+Sat Dec 26 04:35:10 AM UTC 2026
+EndCenter CondensedCrown.Corona.center CondensedCrown.Corona.shift_unit CondensedCrown.Corona.shift_defect CondensedCrown.Corona.ideal_criterion
+344f3d9de9dca667541cbd01804bba762d944a6f3933ba1ce552451bd28c8506  CondensedCrown/EndCenter.lean
++ timeout 480 leanexport CondensedCrown.EndCenter -- CondensedCrown.Corona.center CondensedCrown.Corona.shift_unit CondensedCrown.Corona.shift_defect CondensedCrown.Corona.ideal_criterion
+
+real	0m18.336s
+user	0m16.724s
+sys	0m1.613s
++ wc -lc .lake/checks/EndCenter.ndjson
+  7421935 394932438 .lake/checks/EndCenter.ndjson
++ sha256sum .lake/checks/EndCenter.ndjson
+6b85c8c585ddcfd3fd2d42207e0e1d3b3ea222c79b1fc1a72fb542260b69827a  .lake/checks/EndCenter.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/EndCenter.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1596
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2451
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3304
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1216
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1314
+checked 46536 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 46535 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 46535 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	9m30.893s
+user	0m10.149s
+sys	0m0.224s
++ set +x
+PASS EndCenter
+Re-export CondensedCrown.EndCenter from final library
+
+real	0m18.622s
+user	0m17.122s
+sys	0m1.500s
+6b85c8c585ddcfd3fd2d42207e0e1d3b3ea222c79b1fc1a72fb542260b69827a  .lake/checks/EndCenter.final.ndjson
+MATCH EndCenter 6b85c8c585ddcfd3fd2d42207e0e1d3b3ea222c79b1fc1a72fb542260b69827a (cmp byte-identical)
+Sat Dec 26 04:35:10 AM UTC 2026
+EndVectors CondensedCrown.Corona.external_series CondensedCrown.Corona.external_integral CondensedCrown.Corona.internal_vectors CondensedCrown.Corona.higher_vectors CondensedCrown.Corona.external_cross CondensedCrown.Corona.internal_cross
+bccb9b411840afcc07c3781efa35ecde0f186f6e9433e5863dc7ef1adaba845e  CondensedCrown/EndVectors.lean
++ timeout 480 leanexport CondensedCrown.EndVectors -- CondensedCrown.Corona.external_series CondensedCrown.Corona.external_integral CondensedCrown.Corona.internal_vectors CondensedCrown.Corona.higher_vectors CondensedCrown.Corona.external_cross CondensedCrown.Corona.internal_cross
+
+real	0m21.660s
+user	0m19.945s
+sys	0m1.719s
++ wc -lc .lake/checks/EndVectors.ndjson
+  9353425 497384261 .lake/checks/EndVectors.ndjson
++ sha256sum .lake/checks/EndVectors.ndjson
+5e31158c3fde8c51cf8026ce8a94fef1c422d9491d63c6b454796b661e5d8db5  .lake/checks/EndVectors.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/EndVectors.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1607
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2529
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3525
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1652
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 5197
+checked 56186 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 56185 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 56185 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	67m41.660s
+user	0m12.954s
+sys	0m0.208s
++ set +x
+PASS EndVectors
+Re-export CondensedCrown.EndVectors from final library
+
+real	0m23.998s
+user	0m22.185s
+sys	0m1.814s
+5e31158c3fde8c51cf8026ce8a94fef1c422d9491d63c6b454796b661e5d8db5  .lake/checks/EndVectors.final.ndjson
+MATCH EndVectors 5e31158c3fde8c51cf8026ce8a94fef1c422d9491d63c6b454796b661e5d8db5 (cmp byte-identical)
+Sat Dec 26 04:38:42 AM UTC 2026
+EndIdeals CondensedCrown.Corona.classification CondensedCrown.Corona.power_strict CondensedCrown.Corona.power_nonzero CondensedCrown.Corona.full CondensedCrown.Corona.multiple_iff CondensedCrown.Corona.cancel_scalar
+cfc70db7f7c21dbb0da4a145f38f954e893bf1e1b2323708041ca556a19716f6  CondensedCrown/EndIdeals.lean
++ timeout 480 leanexport CondensedCrown.EndIdeals -- CondensedCrown.Corona.classification CondensedCrown.Corona.power_strict CondensedCrown.Corona.power_nonzero CondensedCrown.Corona.full CondensedCrown.Corona.multiple_iff CondensedCrown.Corona.cancel_scalar
+
+real	0m24.419s
+user	0m22.379s
+sys	0m2.018s
++ wc -lc .lake/checks/EndIdeals.ndjson
+  7438838 395847371 .lake/checks/EndIdeals.ndjson
++ sha256sum .lake/checks/EndIdeals.ndjson
+9ce8c310d40e80a1365208d2571415d13e1a85e12e0aa445622e1b680babb4d3  .lake/checks/EndIdeals.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/EndIdeals.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 2508
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 3737
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 5030
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1949
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1823
+checked 46598 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 46597 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 46597 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	15m8.388s
+user	0m15.861s
+sys	0m0.249s
++ set +x
+PASS EndIdeals
+Re-export CondensedCrown.EndIdeals from final library
+
+real	0m18.256s
+user	0m16.740s
+sys	0m1.518s
+9ce8c310d40e80a1365208d2571415d13e1a85e12e0aa445622e1b680babb4d3  .lake/checks/EndIdeals.final.ndjson
+MATCH EndIdeals 9ce8c310d40e80a1365208d2571415d13e1a85e12e0aa445622e1b680babb4d3 (cmp byte-identical)
+Sat Dec 26 04:47:26 AM UTC 2026
+EndShiftIndex CondensedCrown.Corona.indexHom CondensedCrown.Corona.index_lift CondensedCrown.Corona.index_mul CondensedCrown.Corona.shift_index CondensedCrown.Corona.index_onto CondensedCrown.Corona.unit_lift CondensedCrown.Corona.compact_finite
+b0b58ce68021dc9c4ea493ba3fa39ca3d2902db8300b826bf6227dcedc2127c0  CondensedCrown/EndShiftIndex.lean
++ timeout 480 leanexport CondensedCrown.EndShiftIndex -- CondensedCrown.Corona.indexHom CondensedCrown.Corona.index_lift CondensedCrown.Corona.index_mul CondensedCrown.Corona.shift_index CondensedCrown.Corona.index_onto CondensedCrown.Corona.unit_lift CondensedCrown.Corona.compact_finite
+
+real	0m35.166s
+user	0m32.651s
+sys	0m2.509s
++ wc -lc .lake/checks/EndShiftIndex.ndjson
+  7978572 424660125 .lake/checks/EndShiftIndex.ndjson
++ sha256sum .lake/checks/EndShiftIndex.ndjson
+0865de7b9b6a31a826708df4a0fcfa34dffee791f8225e9fd249fe7fd5409f9c  .lake/checks/EndShiftIndex.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/EndShiftIndex.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1657
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2574
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 4434
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1760
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1216
+checked 50087 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 50086 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 50086 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	11m38.237s
+user	0m16.919s
+sys	0m0.270s
++ set +x
+PASS EndShiftIndex
+Re-export CondensedCrown.EndShiftIndex from final library
+
+real	0m18.076s
+user	0m16.577s
+sys	0m1.496s
+0865de7b9b6a31a826708df4a0fcfa34dffee791f8225e9fd249fe7fd5409f9c  .lake/checks/EndShiftIndex.final.ndjson
+MATCH EndShiftIndex 0865de7b9b6a31a826708df4a0fcfa34dffee791f8225e9fd249fe7fd5409f9c (cmp byte-identical)
+Sat Dec 26 04:59:39 AM UTC 2026
+EndField CondensedCrown.Corona.localized_end CondensedCrown.Corona.field_full CondensedCrown.Corona.field_simple CondensedCrown.Corona.field_center CondensedCrown.Corona.fieldHeart CondensedCrown.Corona.quotient_flat
+5a260823e79412ff3c03988b63b9385e778fb005e8a58680b284c022c3de1255  CondensedCrown/EndField.lean
++ timeout 480 leanexport CondensedCrown.EndField -- CondensedCrown.Corona.localized_end CondensedCrown.Corona.field_full CondensedCrown.Corona.field_simple CondensedCrown.Corona.field_center CondensedCrown.Corona.fieldHeart CondensedCrown.Corona.quotient_flat
+
+real	0m22.738s
+user	0m21.128s
+sys	0m1.611s
++ wc -lc .lake/checks/EndField.ndjson
+  9766427 520242999 .lake/checks/EndField.ndjson
++ sha256sum .lake/checks/EndField.ndjson
+cb53e894386bb61b4116b27e5c1d0967c2ce1b46c250c0e0a75ae87b3b37f555  .lake/checks/EndField.ndjson
++ timeout 9000 lake check --paranoid --from-export .lake/checks/EndField.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1942
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2980
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 4527
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1903
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1413
+checked 59480 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 59479 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 59479 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	50m13.608s
+user	0m13.333s
+sys	0m0.209s
++ set +x
+PASS EndField
+Re-export CondensedCrown.EndField from final library
+
+real	0m21.284s
+user	0m19.752s
+sys	0m1.535s
+cb53e894386bb61b4116b27e5c1d0967c2ce1b46c250c0e0a75ae87b3b37f555  .lake/checks/EndField.final.ndjson
+MATCH EndField cb53e894386bb61b4116b27e5c1d0967c2ce1b46c250c0e0a75ae87b3b37f555 (cmp byte-identical)
+Sat Dec 26 05:50:46 AM UTC 2026
+PASS all clean exports matched the six-kernel inputs

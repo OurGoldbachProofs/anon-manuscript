@@ -1,6 +1,6 @@
 name = "condensed-solid-cohomology-and-liquid-operator-ideals"
 version = "0.1.0"
-defaultTargets = ["CondensedDeep"]
+defaultTargets = ["CondensedDeep", "CondensedCrown"]
 allowNonModules = true
 
 [leanOptions]
@@ -27,5 +27,30 @@ allowNonModules = true
 
 [[lean_lib]]
 name = "CondensedDeep"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedDeepExt"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedFrontier"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedApex"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedZenith"
+srcDir = "lean"
+allowNonModules = true
+
+[[lean_lib]]
+name = "CondensedCrown"
 srcDir = "lean"
 allowNonModules = true
