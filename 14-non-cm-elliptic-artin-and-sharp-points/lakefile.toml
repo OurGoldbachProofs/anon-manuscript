@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy"]
 allowNonModules = true
 
 [[require]]
@@ -86,5 +86,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "AxialEnergy"
 srcDir = "lean"
 roots = ["RadialCheck", "PositiveChart", "ShellProof", "TriangleSigns", "HarmonicGram", "PartialColumns", "ProjectionRanks", "SieveCutoff"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TwinShellEnergy"
+srcDir = "lean"
+roots = ["ColourChart", "ColourInterior", "ColourIntervals", "ColourShortPrimal", "ColourSmallDual", "ColourStripLeft", "ColourStripRight", "CoupledSphere", "HeightBasis", "RankCuts", "TripleTransition", "TwinShellSum"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

@@ -1,0 +1,1927 @@
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+ColourChart.lean 109 lines 1 theorems. Static scan PASS
+ColourInterior.lean 58 lines 19 theorems. Static scan PASS
+ColourIntervals.lean 113 lines 10 theorems. Static scan PASS
+ColourShortPrimal.lean 64 lines 21 theorems. Static scan PASS
+ColourSmallDual.lean 64 lines 21 theorems. Static scan PASS
+ColourStripLeft.lean 33 lines 8 theorems. Static scan PASS
+ColourStripRight.lean 33 lines 8 theorems. Static scan PASS
+CoupledSphere.lean 68 lines 5 theorems. Static scan PASS
+HeightBasis.lean 60 lines 7 theorems. Static scan PASS
+RankCuts.lean 69 lines 10 theorems. Static scan PASS
+TripleTransition.lean 80 lines 10 theorems. Static scan PASS
+TwinShellSum.lean 343 lines 77 theorems. Static scan PASS
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU limit PASS
+ColourChart.lean: OK
+ColourInterior.lean: OK
+ColourIntervals.lean: OK
+ColourShortPrimal.lean: OK
+ColourSmallDual.lean: OK
+ColourStripLeft.lean: OK
+ColourStripRight.lean: OK
+CoupledSphere.lean: OK
+HeightBasis.lean: OK
+RankCuts.lean: OK
+TripleTransition.lean: OK
+TwinShellSum.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourChart.olean ColourChart.lean
+'ColourChart.massVal' does not depend on any axioms
+Axiom whitelist PASS 1
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourSmallDual.olean ColourSmallDual.lean
+'ColourSmallDual.price2' does not depend on any axioms
+'ColourSmallDual.seg2Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax0F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Ax2A' does not depend on any axioms
+'ColourSmallDual.seg2Ax3A' does not depend on any axioms
+'ColourSmallDual.tail2A' does not depend on any axioms
+'ColourSmallDual.seg2Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx2B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx2C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx2D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourSmallDual.seg2Bx4A' does not depend on any axioms
+'ColourSmallDual.seg2Bx5A' does not depend on any axioms
+'ColourSmallDual.tail2B' does not depend on any axioms
+Axiom whitelist PASS 21
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourInterior.olean ColourInterior.lean
+'ColourInterior.price4' does not depend on any axioms
+'ColourInterior.seg4Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Ax0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Ax0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Ax0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Ax0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Ax2A' does not depend on any axioms
+'ColourInterior.seg4Ax3A' does not depend on any axioms
+'ColourInterior.tail4A' does not depend on any axioms
+'ColourInterior.seg4Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Bx0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Bx0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Bx0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Bx0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourInterior.seg4Bx2A' does not depend on any axioms
+'ColourInterior.seg4Bx3A' does not depend on any axioms
+'ColourInterior.tail4B' does not depend on any axioms
+Axiom whitelist PASS 19
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourShortPrimal.olean ColourShortPrimal.lean
+'ColourShortPrimal.price3' does not depend on any axioms
+'ColourShortPrimal.seg3Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax2B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax2C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax2D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax2E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Ax4A' does not depend on any axioms
+'ColourShortPrimal.seg3Ax5A' does not depend on any axioms
+'ColourShortPrimal.tail3A' does not depend on any axioms
+'ColourShortPrimal.seg3Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Bx0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Bx0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Bx0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Bx0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourShortPrimal.seg3Bx2A' does not depend on any axioms
+'ColourShortPrimal.seg3Bx3A' does not depend on any axioms
+'ColourShortPrimal.tail3B' does not depend on any axioms
+Axiom whitelist PASS 21
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourStripLeft.olean ColourStripLeft.lean
+'ColourStripLeft.price0' does not depend on any axioms
+'ColourStripLeft.seg0Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourStripLeft.seg0Ax1A' does not depend on any axioms
+'ColourStripLeft.seg0Ax2A' does not depend on any axioms
+'ColourStripLeft.tail0A' does not depend on any axioms
+'ColourStripLeft.seg0Bx0A' does not depend on any axioms
+'ColourStripLeft.seg0Bx1A' does not depend on any axioms
+'ColourStripLeft.tail0B' does not depend on any axioms
+Axiom whitelist PASS 8
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourStripRight.olean ColourStripRight.lean
+'ColourStripRight.price1' does not depend on any axioms
+'ColourStripRight.seg1Ax0A' does not depend on any axioms
+'ColourStripRight.seg1Ax1A' does not depend on any axioms
+'ColourStripRight.tail1A' does not depend on any axioms
+'ColourStripRight.seg1Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourStripRight.seg1Bx1A' does not depend on any axioms
+'ColourStripRight.seg1Bx2A' does not depend on any axioms
+'ColourStripRight.tail1B' does not depend on any axioms
+Axiom whitelist PASS 8
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/ColourIntervals.olean ColourIntervals.lean
+'ColourIntervals.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.horner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourIntervals.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 10
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/TwinShellSum.olean TwinShellSum.lean
+'TwinShellSum.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.fromData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg0Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg0Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg0Ax2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg0Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg0Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg1Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg1Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg1Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg1Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg1Bx2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail1B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax0F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Ax3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx2B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx2C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx2D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx4A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg2Bx5A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail2B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax2B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax2C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax2D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax2E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax4A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Ax5A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg3Bx3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail3B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Ax3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail4A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx0A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx0B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx0C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx0D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx0E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx1A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx2A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_seg4Bx3A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.piece_tail4B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinShellSum.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 77
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/CoupledSphere.olean CoupledSphere.lean
+'CoupledSphere.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSphere.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSphere.doubleBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSphere.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSphere.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 5
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/RankCuts.olean RankCuts.lean
+'RankCuts.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.sixAndThirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.twoBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.defect' depends on axioms: [propext, Quot.sound]
+'RankCuts.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.threeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.klingen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCuts.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 10
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/TripleTransition.olean TripleTransition.lean
+'TripleTransition.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.decorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleTransition.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 10
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/HeightBasis.olean HeightBasis.lean
+'HeightBasis.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightBasis.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightBasis.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightBasis.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightBasis.support' depends on axioms: [propext]
+'HeightBasis.aBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightBasis.planeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 7
+timeout 180 lake env leanchecker -v ColourChart
+replaying ColourChart
+kernel replay ColourChart PASS
+timeout 180 lake env leanchecker -v ColourStripLeft
+replaying ColourStripLeft
+kernel replay ColourStripLeft PASS
+timeout 180 lake env leanchecker -v ColourStripRight
+replaying ColourStripRight
+kernel replay ColourStripRight PASS
+timeout 180 lake env leanchecker -v ColourSmallDual
+replaying ColourSmallDual
+kernel replay ColourSmallDual PASS
+timeout 180 lake env leanchecker -v ColourShortPrimal
+replaying ColourShortPrimal
+kernel replay ColourShortPrimal PASS
+timeout 180 lake env leanchecker -v ColourInterior
+replaying ColourInterior
+kernel replay ColourInterior PASS
+timeout 180 lake env leanchecker -v ColourIntervals
+replaying ColourIntervals
+kernel replay ColourIntervals PASS
+timeout 180 lake env leanchecker -v TwinShellSum
+replaying TwinShellSum
+kernel replay TwinShellSum PASS
+timeout 180 lake env leanchecker -v CoupledSphere
+replaying CoupledSphere
+kernel replay CoupledSphere PASS
+timeout 180 lake env leanchecker -v RankCuts
+replaying RankCuts
+kernel replay RankCuts PASS
+timeout 180 lake env leanchecker -v TripleTransition
+replaying TripleTransition
+kernel replay TripleTransition PASS
+timeout 180 lake env leanchecker -v HeightBasis
+replaying HeightBasis
+kernel replay HeightBasis PASS
+All individual modules verified. Checking the complete theorem list in batches.
+197 project.names
+Batch 0
+Exporting 2 project theorems
+ec70e91a0de35f3382cab3fb7b6ce48a70ff51d157e84894fa1d58cfba5204c9  part0.ndjson
+  599484 31739656 part0.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part0.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 15
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax0A._proof_1: lean4lean took 10594
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 17
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 70
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 16
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 0 verification 6/6 PASS
+Batch 1
+Exporting 2 project theorems
+bcdd2ed40eeaaf5853781a404d9f197768bbb5fc49c7eef421728ee6fb5b88bb  part1.ndjson
+  599484 31739656 part1.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part1.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 19
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax0B._proof_1: lean4lean took 8737
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 16
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 97
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 12
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 1 verification 6/6 PASS
+Batch 2
+Exporting 2 project theorems
+a8676a8c116fb48548af3d7ef1bd8e2ad2b85c93341cef3876ad88857cac5d7f  part2.ndjson
+  599484 31739656 part2.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part2.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 21
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax0C._proof_1: lean4lean took 13332
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 20
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 96
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 15
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 2 verification 6/6 PASS
+Batch 3
+Exporting 2 project theorems
+50aa8b23b08d550a60ea9962a62e80fe90ba53c140d1800d01945d3e2734d742  part3.ndjson
+  599484 31739656 part3.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part3.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax0D._proof_1: lean4lean took 12179
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 19
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 77
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 9
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 14
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 3 verification 6/6 PASS
+Batch 4
+Exporting 2 project theorems
+16e9d7b8ae489187e7ff2b30bbfa41377aba3242c49ec379237e9d223e709391  part4.ndjson
+  599484 31739656 part4.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part4.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 17
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax0E._proof_1: lean4lean took 11370
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 18
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 98
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 17
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 4 verification 6/6 PASS
+Batch 5
+Exporting 2 project theorems
+0504c2ac75d0ffaa1cd3f86180999981a533c26acf1f1c12f80496b77fb2cc38  part5.ndjson
+  599478 31739394 part5.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part5.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax0F._proof_1: lean4lean took 3743
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 10
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 27
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 5 verification 6/6 PASS
+Batch 6
+Exporting 2 project theorems
+b6f26074d03567f0b7b6e398036827e620d14a0d0e3f7e873385f7fb43a2098e  part6.ndjson
+  599478 31739394 part6.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part6.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 5
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 6 verification 6/6 PASS
+Batch 7
+Exporting 2 project theorems
+91dcc7ac022a7ae5eae66bac482dcd091bc376562140ea7fc0092c089a79b3ae  part7.ndjson
+  599483 31739629 part7.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part7.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 9
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Bx0A._proof_1: lean4lean took 5799
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 12
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 34
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 14
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 7 verification 6/6 PASS
+Batch 8
+Exporting 2 project theorems
+daa1cb22976dfe9f0dcfd8798dd2f03964dc793a887890fd9ee3bbfedcad7016  part8.ndjson
+  599483 31739629 part8.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part8.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 4
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 8 verification 6/6 PASS
+Batch 9
+Exporting 2 project theorems
+3a99ca9e046b055fc43e572b2b27d001c44b34c8b7ca099b33331d205e8db1a5  part9.ndjson
+  599485 31739703 part9.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part9.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Bx2A._proof_1: lean4lean took 17089
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 24
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 105
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 18
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 9 verification 6/6 PASS
+Batch 10
+Exporting 2 project theorems
+f698734122f6a5d82375887ba2a5999eb262f992e08ac63b2a4990339ced7cff  part10.ndjson
+  599485 31739703 part10.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part10.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 27
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Bx2B._proof_1: lean4lean took 18614
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 25
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 118
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 23
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 10 verification 6/6 PASS
+Batch 11
+Exporting 2 project theorems
+4607a334acb87d0fd4cf0318b1c726d2b6248f6cf6e0f571500db96ad3678588  part11.ndjson
+  599485 31739703 part11.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part11.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 24
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Bx2C._proof_1: lean4lean took 19254
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 26
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 131
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 9
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 24
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 11 verification 6/6 PASS
+Batch 12
+Exporting 2 project theorems
+fc07f0fb43d0b1d457102d8c64c9f52ec1851e56a7c3592a276d33d7ec5247bd  part12.ndjson
+  599479 31739441 part12.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part12.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 13
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Bx2D._proof_1: lean4lean took 5316
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 12
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 36
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 12 verification 6/6 PASS
+Batch 13
+Exporting 2 project theorems
+ae38b9f67a77bea144d1117a2b69706f846b73b4ba8c7f91d3045713fc8cd508  part13.ndjson
+  599479 31739441 part13.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part13.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 13 verification 6/6 PASS
+Batch 14
+Exporting 2 project theorems
+12c7962556bbaa36e06d2653900aa7877aaec1ffa467213bfca00fbc112e6545  part14.ndjson
+  599482 31739585 part14.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part14.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax0A._proof_1: lean4lean took 3565
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 27
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 14 verification 6/6 PASS
+Batch 15
+Exporting 2 project theorems
+f2256ebd29a121ad701ba8fa08b4c03556788b45f55aec3c948f19d831029fba  part15.ndjson
+  599482 31739585 part15.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part15.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 15 verification 6/6 PASS
+Batch 16
+Exporting 2 project theorems
+91113ae08b736d132a664cfe3b61364969e1963c30d039d79c7c02c338b5dc96  part16.ndjson
+  599484 31739659 part16.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part16.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax2A._proof_1: lean4lean took 10449
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 17
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 81
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 11
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 16 verification 6/6 PASS
+Batch 17
+Exporting 2 project theorems
+675118991b488542705bc73eb1465281dfc17f2974ea29e50b6895d0eff42877  part17.ndjson
+  599484 31739659 part17.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part17.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax2B._proof_1: lean4lean took 10283
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 16
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 91
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 12
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 17 verification 6/6 PASS
+Batch 18
+Exporting 2 project theorems
+d7092baa313c58f287760841879642026107c2af0ed6fd8b1a7125f72fc12183  part18.ndjson
+  599484 31739659 part18.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part18.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax2C._proof_1: lean4lean took 11967
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 18
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 82
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 12
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 18 verification 6/6 PASS
+Batch 19
+Exporting 2 project theorems
+09d302486f44c8196a4ead2f6ac98ffc852c456315eb5cbe189863707daf9866  part19.ndjson
+  599484 31739659 part19.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part19.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax2D._proof_1: lean4lean took 13328
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 20
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 77
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 11
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 19 verification 6/6 PASS
+Batch 20
+Exporting 2 project theorems
+2a7886fd9205497a0e17f67bdf349902c3f2fa648f973563e8589d1f9c7a68af  part20.ndjson
+  599478 31739397 part20.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part20.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 9
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax2E._proof_1: lean4lean took 2357
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 8
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 21
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 20 verification 6/6 PASS
+Batch 21
+Exporting 2 project theorems
+c6ff9b8018b0b1460682fbb37b77c0252cac3a952a08855aa78867fb959d7890  part21.ndjson
+  599478 31739397 part21.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part21.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 4
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 6
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 21 verification 6/6 PASS
+Batch 22
+Exporting 2 project theorems
+7a593007519733380de07665ec504b1438e7d33d0091ffa8f273a4f73f756982  part22.ndjson
+  599485 31739705 part22.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part22.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 26
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx0A._proof_1: lean4lean took 14517
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 21
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 130
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 20
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 22 verification 6/6 PASS
+Batch 23
+Exporting 2 project theorems
+5a878229c11061ed65863ed54fd3560aba37bebec7f2380f59c5d95648e02d99  part23.ndjson
+  599485 31739705 part23.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part23.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 32
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx0B._proof_1: lean4lean took 19125
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 25
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 141
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 9
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 26
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 23 verification 6/6 PASS
+Batch 24
+Exporting 2 project theorems
+5dcd10f87eef97d2195982619e33167cc6449684c07048154f346a015d6d636a  part24.ndjson
+  599485 31739705 part24.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part24.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 23
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx0C._proof_1: lean4lean took 21782
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 28
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 147
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 17
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 24 verification 6/6 PASS
+Batch 25
+Exporting 2 project theorems
+96a3030be97270b269105dd130378430693f71402a4cd875c9b84ded4178fcc3  part25.ndjson
+  599485 31739705 part25.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part25.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 31
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx0D._proof_1: lean4lean took 24572
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 30
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 157
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 24
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 25 verification 6/6 PASS
+Batch 26
+Exporting 2 project theorems
+a9de28fe03aee0e4d99c5af1909493815f6d468ed303dd8101152b9029d30993  part26.ndjson
+  599485 31739705 part26.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part26.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 31
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx0E._proof_1: lean4lean took 13181
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 19
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 98
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 13
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 26 verification 6/6 PASS
+Batch 27
+Exporting 2 project theorems
+540adf9b0b191d65702d8c2739e51efa95149e675e70deabbc3e91e850fdcc06  part27.ndjson
+  599479 31739443 part27.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part27.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 6
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 27 verification 6/6 PASS
+Batch 28
+Exporting 2 project theorems
+10fdd2b9cf7cb4c9d4a73fdbf2dab5d8a49852825fe89a3fae1d7b8911dc5108  part28.ndjson
+  599484 31739660 part28.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part28.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 19
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Ax0A._proof_1: lean4lean took 11335
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 17
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 47
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 28 verification 6/6 PASS
+Batch 29
+Exporting 2 project theorems
+ee46a5c721e07a5d2e10fab617ecb7592168e63de1aab4beff81e6acadf3f413  part29.ndjson
+  599484 31739660 part29.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part29.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 23
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Ax0B._proof_1: lean4lean took 15996
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 22
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 80
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 19
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 29 verification 6/6 PASS
+Batch 30
+Exporting 2 project theorems
+6f1bca474c2388b02df536acfe7b810b2200b491fca043d4b947d765f879c99d  part30.ndjson
+  599484 31739660 part30.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part30.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 21
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Ax0C._proof_1: lean4lean took 9872
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 17
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 88
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 16
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 30 verification 6/6 PASS
+Batch 31
+Exporting 2 project theorems
+b66b4a81d7eb87727aff5ca2a1ff6621ff3dc216aa29ead2038ee47c9cbd9b06  part31.ndjson
+  599484 31739660 part31.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part31.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 14
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Ax0D._proof_1: lean4lean took 8457
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 14
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 84
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 21
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 31 verification 6/6 PASS
+Batch 32
+Exporting 2 project theorems
+59d5e903f66cccdaa7d8f4762a9dc26f9ed09cc39644a3b9858299b67daea266  part32.ndjson
+  599478 31739398 part32.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part32.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Ax0E._proof_1: lean4lean took 3759
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 10
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 18
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 32 verification 6/6 PASS
+Batch 33
+Exporting 2 project theorems
+c015a94a04a40106a54c05afa0e7daeace979a99ef510d43a235be7faf03a27e  part33.ndjson
+  599478 31739398 part33.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part33.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 5
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 6
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 33 verification 6/6 PASS
+Batch 34
+Exporting 2 project theorems
+c0bb539a5dece65fdda280e3e3aef401a33e2b3bbe26b2d8dbd192f4f69fff05  part34.ndjson
+  599485 31739703 part34.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part34.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 20
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Bx0A._proof_1: lean4lean took 8796
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 14
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 51
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 10
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 34 verification 6/6 PASS
+Batch 35
+Exporting 2 project theorems
+e06d339f6a777a50525d2a5b5bf1a69f174f9055b02efdf2535b142270e7bfc6  part35.ndjson
+  599485 31739703 part35.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part35.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 16
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Bx0B._proof_1: lean4lean took 9917
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 15
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 57
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 35 verification 6/6 PASS
+Batch 36
+Exporting 2 project theorems
+4e010eeeb9d5bd183fd6cb2874f2f371315097423619bdc5bba30e1189c4484a  part36.ndjson
+  599485 31739703 part36.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part36.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 15
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Bx0C._proof_1: lean4lean took 7981
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 13
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 55
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 10
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 36 verification 6/6 PASS
+Batch 37
+Exporting 2 project theorems
+1b52522d4219cf0edc7d83958a761f2b0d7896edaed2c90dc578265121ffe182  part37.ndjson
+  599485 31739703 part37.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part37.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 32
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Bx0D._proof_1: lean4lean took 9615
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 15
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 88
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 13
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 37 verification 6/6 PASS
+Batch 38
+Exporting 2 project theorems
+9ffdba8f04692c53ad75afbc43284880f21a8a3302ba382b9a4ee93c6b8fa975  part38.ndjson
+  599479 31739441 part38.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part38.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Bx0E._proof_1: lean4lean took 4102
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 10
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 42
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 14
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 38 verification 6/6 PASS
+Batch 39
+Exporting 2 project theorems
+cc2d10939851a51b965bf3a9022ee18b6073b48bdebdde541c8d63df8df4a300  part39.ndjson
+  599479 31739441 part39.ndjson
+Batch export coverage PASS 2 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part39.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 6
+Running lean4lean kernel on solution
+checked 7748 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 6
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7747 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 3
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7747 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 6
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 39 verification 6/6 PASS
+Batch 40
+Exporting 8 project theorems
+c121f9541847db28538f96aba66e0bb91b179d4f4de128e73cd116d7743134da  part40.ndjson
+  602916 31916069 part40.ndjson
+Batch export coverage PASS 8 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part40.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 11
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourStripLeft.seg0Ax0A._proof_1: lean4lean took 1244
+[anonymous]:thmDecl ColourStripLeft.seg0Ax1A._proof_1: lean4lean took 2128
+checked 7785 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 10
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7784 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 7
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7784 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 8
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 40 verification 6/6 PASS
+Batch 41
+Exporting 6 project theorems
+1ac5c924cdf79c7f4ae95b1ee10b7ede3a74b6d326ab0d8522d8b6f1947af779  part41.ndjson
+  593188 31383843 part41.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part41.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 9
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourStripLeft.seg0Bx0A._proof_1: lean4lean took 2695
+[anonymous]:thmDecl ColourStripLeft.seg0Bx1A._proof_1: lean4lean took 1053
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 9
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 8
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 41 verification 6/6 PASS
+Batch 42
+Exporting 6 project theorems
+cf56e4f495d2bb57ecfcb49b4e1e0048982f3210ea4753c897713c348f6a321e  part42.ndjson
+  593189 31383894 part42.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part42.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 8
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourStripRight.seg1Ax0A._proof_1: lean4lean took 2375
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 7
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 8
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 42 verification 6/6 PASS
+Batch 43
+Exporting 8 project theorems
+3f86218f66102c1422f85d1af68939ad415c10c0e07be4e40495b8a2466cf88c  part43.ndjson
+  602917 31916123 part43.ndjson
+Batch export coverage PASS 8 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part43.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourStripRight.seg1Bx1A._proof_1: lean4lean took 2442
+[anonymous]:thmDecl ColourStripRight.seg1Bx0A._proof_1: lean4lean took 1468
+checked 7785 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7784 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 8
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7784 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Classical.choice, Quot.sound
+Batch 43 verification 6/6 PASS
+Batch 44
+Exporting 6 project theorems
+338646c8db32d9cb684af25f16fba16d07adad425ae5ce58371f682a00b8610e  part44.ndjson
+  593145 31381920 part44.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part44.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 8
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Ax3A._proof_1: lean4lean took 1078
+[anonymous]:thmDecl ColourSmallDual.seg2Ax2A._proof_1: lean4lean took 1124
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 44 verification 6/6 PASS
+Batch 45
+Exporting 6 project theorems
+c24577f78ad5df3275df189d1d4873ce577c6d449ec8e6bdc0b6cbf15ee906a3  part45.ndjson
+  593145 31381919 part45.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part45.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 7
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourSmallDual.seg2Bx4A._proof_1: lean4lean took 1261
+[anonymous]:thmDecl ColourSmallDual.seg2Bx5A._proof_1: lean4lean took 1156
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 8
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 5
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 5
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 45 verification 6/6 PASS
+Batch 46
+Exporting 6 project theorems
+8881dc152e5d9a3aea760db208a04272c729d5bf304d4bbfdf95a0aff2f1b7f2  part46.ndjson
+  593145 31381925 part46.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part46.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 8
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Ax4A._proof_1: lean4lean took 1138
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 46 verification 6/6 PASS
+Batch 47
+Exporting 6 project theorems
+bd38192ebaaf372cb54887fc37d4e8fb4894f6f48c2d77bae5fd6dc4c2cb0e2e  part47.ndjson
+  593133 31381387 part47.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part47.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx2A._proof_1: lean4lean took 1299
+[anonymous]:thmDecl ColourShortPrimal.seg3Bx3A._proof_1: lean4lean took 1454
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 8
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 9
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 47 verification 6/6 PASS
+Batch 48
+Exporting 6 project theorems
+f8940014fcf82556a087e4a251d85dde5b5037f71dd7da0f5ffffab801e0bc4c  part48.ndjson
+  593139 31381646 part48.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part48.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 9
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ColourInterior.seg4Ax3A._proof_1: lean4lean took 1003
+[anonymous]:thmDecl ColourInterior.seg4Ax2A._proof_1: lean4lean took 1073
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 9
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 5
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 6
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 7
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 48 verification 6/6 PASS
+Batch 49
+Exporting 6 project theorems
+b335185bffa6b001af0dbb90a7cc4bf7e245ae1489ce04d5f340812337c9c998  part49.ndjson
+  593127 31381111 part49.ndjson
+Batch export coverage PASS 6 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part49.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 10
+Running lean4lean kernel on solution
+checked 7604 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 7
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 1
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7603 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7603 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 7
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 8
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 49 verification 6/6 PASS
+Batch 50
+Exporting 53 project theorems
+84c40931c1d3c5b2682b337f3fbad7e82aa6e8d4de6d1b9c2dbfe37f6d486369  part50.ndjson
+ 1428692 75862112 part50.ndjson
+Batch export coverage PASS 53 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part50.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 13
+Running lean4lean kernel on solution
+checked 16313 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 14
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 2
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 16312 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 8
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 16312 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 16
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 50 verification 6/6 PASS
+Full theorem coverage 6/6 PASS
