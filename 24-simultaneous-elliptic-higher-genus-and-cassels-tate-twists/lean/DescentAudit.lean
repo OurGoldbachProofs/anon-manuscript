@@ -1,3 +1,6 @@
+import SelmerDescent.Sixteenth
+import SelmerDescent.Semidihedral
+import SelmerDescent.Inertia
 import SelmerDescent.Octic
 import SelmerDescent.Conjugacy
 import SelmerDescent.Transfer
