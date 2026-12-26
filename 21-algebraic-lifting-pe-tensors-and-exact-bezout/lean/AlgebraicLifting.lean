@@ -340,6 +340,7 @@ import AlgebraicLifting.Resultants.Sylvester import AlgebraicLifting.ProjectiveE
 import AlgebraicLifting.Resultants.Torsion import AlgebraicLifting.ProjectiveEq.Shift
 import AlgebraicLifting.Resultants.Universal import AlgebraicLifting.ProjectiveEq.TranslatedBernstein
 import AlgebraicLifting.FrontierV7
+import AlgebraicLifting.FrontierV8
 
 /-! # Algebraic lifting and intersection multiplicities
 
