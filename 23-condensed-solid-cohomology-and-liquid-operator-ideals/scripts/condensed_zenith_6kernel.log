@@ -1,0 +1,1577 @@
+Sat Dec 26 03:00:37 AM UTC 2026
+KoszulPoint CondensedZenith.Koszul.point_resolution CondensedZenith.Koszul.point_quotient CondensedZenith.Koszul.internal_point CondensedZenith.Koszul.external_point CondensedZenith.Koszul.triangular CondensedZenith.Koszul.resolution CondensedZenith.Koszul.internal_rectangle CondensedZenith.Koszul.external_rectangle
+cd342e36c5736f28898973545cca695bb00c73544ff9c5bdaa033a51c76ca322  CondensedZenith/KoszulPoint.lean
++ timeout 480 leanexport CondensedZenith.KoszulPoint -- CondensedZenith.Koszul.point_resolution CondensedZenith.Koszul.point_quotient CondensedZenith.Koszul.internal_point CondensedZenith.Koszul.external_point CondensedZenith.Koszul.triangular CondensedZenith.Koszul.resolution CondensedZenith.Koszul.internal_rectangle CondensedZenith.Koszul.external_rectangle
+
+real	0m19.886s
+user	0m18.263s
+sys	0m1.522s
++ wc -lc dev/.lake/checks/KoszulPoint.ndjson
+  9267049 492788108 dev/.lake/checks/KoszulPoint.ndjson
++ sha256sum dev/.lake/checks/KoszulPoint.ndjson
+b60adc29b3ac65925a91d03b14ce4d7b796d8bb2bab6a84c3c1ecb2d9a11d27c  dev/.lake/checks/KoszulPoint.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/KoszulPoint.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1687
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2670
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3560
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1194
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 5081
+checked 55567 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55566 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55566 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	38m6.481s
+user	0m12.777s
+sys	0m0.160s
++ set +x
+PASS KoszulPoint
+Re-export CondensedZenith.KoszulPoint from final library
+
+real	0m20.169s
+user	0m18.863s
+sys	0m1.306s
+b60adc29b3ac65925a91d03b14ce4d7b796d8bb2bab6a84c3c1ecb2d9a11d27c  final/.lake/checks/KoszulPoint.final.ndjson
+MATCH KoszulPoint b60adc29b3ac65925a91d03b14ce4d7b796d8bb2bab6a84c3c1ecb2d9a11d27c (cmp byte-identical)
+Sat Dec 26 03:01:47 AM UTC 2026
+KoszulDual CondensedZenith.Koszul.power_resolution CondensedZenith.Koszul.mod_presentation CondensedZenith.Koszul.artin_quotient CondensedZenith.Koszul.external_artin CondensedZenith.Koszul.internal_artin
+ca3a86eae1a0ddcc54275075a37e2185fdc661a9aa93d3594771bb6349abfb2d  CondensedZenith/KoszulDual.lean
++ timeout 480 leanexport CondensedZenith.KoszulDual -- CondensedZenith.Koszul.power_resolution CondensedZenith.Koszul.mod_presentation CondensedZenith.Koszul.artin_quotient CondensedZenith.Koszul.external_artin CondensedZenith.Koszul.internal_artin
+
+real	0m20.644s
+user	0m19.307s
+sys	0m1.337s
++ wc -lc dev/.lake/checks/KoszulDual.ndjson
+  9315946 495331098 dev/.lake/checks/KoszulDual.ndjson
++ sha256sum dev/.lake/checks/KoszulDual.ndjson
+0301446caf40934fd559ff259f52938ea502a71dffd0228435a03ce8e21de1d6  dev/.lake/checks/KoszulDual.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/KoszulDual.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 2175
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 3434
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 4546
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 5278
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1229
+checked 55845 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55844 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55844 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	41m1.983s
+user	0m12.889s
+sys	0m0.180s
++ set +x
+PASS KoszulDual
+Re-export CondensedZenith.KoszulDual from final library
+
+real	0m20.452s
+user	0m19.102s
+sys	0m1.352s
+0301446caf40934fd559ff259f52938ea502a71dffd0228435a03ce8e21de1d6  final/.lake/checks/KoszulDual.final.ndjson
+MATCH KoszulDual 0301446caf40934fd559ff259f52938ea502a71dffd0228435a03ce8e21de1d6 (cmp byte-identical)
+Sat Dec 26 03:05:59 AM UTC 2026
+EndObject CondensedZenith.Endomorphism.internal_end CondensedZenith.Endomorphism.external_end CondensedZenith.Endomorphism.self_ext CondensedZenith.Endomorphism.quotient_complete CondensedZenith.Endomorphism.triangular CondensedZenith.Endomorphism.extend_null CondensedZenith.Endomorphism.restrict_zero CondensedZenith.Endomorphism.outside CondensedZenith.Endomorphism.comparison_apply
+edccfd6a34af776a97065722cd6bc6c8dfbce0c1b02aaa3bb8275d8484915231  CondensedZenith/EndObject.lean
++ timeout 480 leanexport CondensedZenith.EndObject -- CondensedZenith.Endomorphism.internal_end CondensedZenith.Endomorphism.external_end CondensedZenith.Endomorphism.self_ext CondensedZenith.Endomorphism.quotient_complete CondensedZenith.Endomorphism.triangular CondensedZenith.Endomorphism.extend_null CondensedZenith.Endomorphism.restrict_zero CondensedZenith.Endomorphism.outside CondensedZenith.Endomorphism.comparison_apply
+
+real	0m20.478s
+user	0m19.019s
+sys	0m1.461s
++ wc -lc dev/.lake/checks/EndObject.ndjson
+  9201959 488666849 dev/.lake/checks/EndObject.ndjson
++ sha256sum dev/.lake/checks/EndObject.ndjson
+b26fb9ba19da5eb2825264505e60f5422aae15697678dfee9f2225dbee2c5af5  dev/.lake/checks/EndObject.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/EndObject.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1638
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2551
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3586
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1257
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 7304
+checked 55127 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55126 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55126 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Classical.choice, propext, Quot.sound
+
+real	36m16.612s
+user	0m12.536s
+sys	0m0.191s
++ set +x
+PASS EndObject
+Re-export CondensedZenith.EndObject from final library
+
+real	0m33.369s
+user	0m31.394s
+sys	0m1.975s
+b26fb9ba19da5eb2825264505e60f5422aae15697678dfee9f2225dbee2c5af5  final/.lake/checks/EndObject.final.ndjson
+MATCH EndObject b26fb9ba19da5eb2825264505e60f5422aae15697678dfee9f2225dbee2c5af5 (cmp byte-identical)
+Sat Dec 26 03:08:43 AM UTC 2026
+EndMatrix CondensedZenith.Endomorphism.every_matrix CondensedZenith.Endomorphism.kernel_matrix CondensedZenith.Endomorphism.matrix_end CondensedZenith.Endomorphism.derived_matrix
+641eb4f856af26468dd135406c770b7d05c52910df7cc50fd2e593b408a24dd4  CondensedZenith/EndMatrix.lean
++ timeout 480 leanexport CondensedZenith.EndMatrix -- CondensedZenith.Endomorphism.every_matrix CondensedZenith.Endomorphism.kernel_matrix CondensedZenith.Endomorphism.matrix_end CondensedZenith.Endomorphism.derived_matrix
+
+real	0m20.129s
+user	0m18.725s
+sys	0m1.334s
++ wc -lc dev/.lake/checks/EndMatrix.ndjson
+  9208314 489569791 dev/.lake/checks/EndMatrix.ndjson
++ sha256sum dev/.lake/checks/EndMatrix.ndjson
+c16f44e61d20ca5e0149b34831e18a4abb1cac0fe111e64adba9afbb7165adde  dev/.lake/checks/EndMatrix.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/EndMatrix.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1661
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2557
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3542
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1734
+[anonymous]:thmDecl CondensedFrontier.Internal.iso_test: lean4lean took 5204
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1815
+checked 55160 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 55159 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 55159 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	36m9.022s
+user	0m13.100s
+sys	0m0.219s
++ set +x
+PASS EndMatrix
+Re-export CondensedZenith.EndMatrix from final library
+
+real	0m20.442s
+user	0m18.924s
+sys	0m1.517s
+c16f44e61d20ca5e0149b34831e18a4abb1cac0fe111e64adba9afbb7165adde  final/.lake/checks/EndMatrix.final.ndjson
+MATCH EndMatrix c16f44e61d20ca5e0149b34831e18a4abb1cac0fe111e64adba9afbb7165adde (cmp byte-identical)
+Sat Dec 26 03:13:05 AM UTC 2026
+LowerCompression CondensedZenith.Anisotropic.compress CondensedZenith.Anisotropic.problem CondensedZenith.Anisotropic.shortTail CondensedZenith.Anisotropic.oneDistance CondensedZenith.Anisotropic.threeDistance
+baf69e472ce9dfa9dd7b67169ac835d3c9c7f4910bfc6ab92035a44e1b24fd16  CondensedZenith/LowerCompression.lean
++ timeout 480 leanexport CondensedZenith.LowerCompression -- CondensedZenith.Anisotropic.compress CondensedZenith.Anisotropic.problem CondensedZenith.Anisotropic.shortTail CondensedZenith.Anisotropic.oneDistance CondensedZenith.Anisotropic.threeDistance
+
+real	0m7.220s
+user	0m6.172s
+sys	0m1.052s
++ wc -lc dev/.lake/checks/LowerCompression.ndjson
+  2519800 135027120 dev/.lake/checks/LowerCompression.ndjson
++ sha256sum dev/.lake/checks/LowerCompression.ndjson
+1b8e24eb4f5c53466653901a7092efd887a152fbfd81f7e453aaf6b03fe77c6d  dev/.lake/checks/LowerCompression.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerCompression.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 24777 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 24776 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 24776 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m15.700s
+user	0m3.529s
+sys	0m0.105s
++ set +x
+PASS LowerCompression
+Re-export CondensedZenith.LowerCompression from final library
+
+real	0m10.426s
+user	0m9.221s
+sys	0m1.144s
+1b8e24eb4f5c53466653901a7092efd887a152fbfd81f7e453aaf6b03fe77c6d  final/.lake/checks/LowerCompression.final.ndjson
+MATCH LowerCompression 1b8e24eb4f5c53466653901a7092efd887a152fbfd81f7e453aaf6b03fe77c6d (cmp byte-identical)
+Sat Dec 26 03:13:05 AM UTC 2026
+LowerDirection CondensedZenith.Anisotropic.signedRectangles CondensedZenith.Anisotropic.validCut CondensedZenith.Anisotropic.branch CondensedZenith.Anisotropic.vertexPrice
+90f66f8b741070b8fd6ab2f0ba3c89fc3b4d793091a4f02e0ff3acad507fd383  CondensedZenith/LowerDirection.lean
++ timeout 480 leanexport CondensedZenith.LowerDirection -- CondensedZenith.Anisotropic.signedRectangles CondensedZenith.Anisotropic.validCut CondensedZenith.Anisotropic.branch CondensedZenith.Anisotropic.vertexPrice
+
+real	0m6.139s
+user	0m5.130s
+sys	0m0.930s
++ wc -lc dev/.lake/checks/LowerDirection.ndjson
+  1972099 105699859 dev/.lake/checks/LowerDirection.ndjson
++ sha256sum dev/.lake/checks/LowerDirection.ndjson
+a8cf1c17bc8064a7db4ca9949b9a1eb1e8eaf7cf9bf3d9e53f875e8d38344ae1  dev/.lake/checks/LowerDirection.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerDirection.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 20953 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 20952 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 20952 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m3.299s
+user	0m2.834s
+sys	0m0.057s
++ set +x
+PASS LowerDirection
+Re-export CondensedZenith.LowerDirection from final library
+
+real	0m9.807s
+user	0m8.456s
+sys	0m1.353s
+a8cf1c17bc8064a7db4ca9949b9a1eb1e8eaf7cf9bf3d9e53f875e8d38344ae1  final/.lake/checks/LowerDirection.final.ndjson
+MATCH LowerDirection a8cf1c17bc8064a7db4ca9949b9a1eb1e8eaf7cf9bf3d9e53f875e8d38344ae1 (cmp byte-identical)
+Sat Dec 26 03:14:18 AM UTC 2026
+LowerTree CondensedZenith.Anisotropic.sound CondensedZenith.Anisotropic.seriesFromTree CondensedZenith.Anisotropic.operatorFromTree
+05237d4895b9e01e045aa0fdec60c87ddd518fa215d39cde5c8332f4ad2af8e5  CondensedZenith/LowerTree.lean
++ timeout 480 leanexport CondensedZenith.LowerTree -- CondensedZenith.Anisotropic.sound CondensedZenith.Anisotropic.seriesFromTree CondensedZenith.Anisotropic.operatorFromTree
+
+real	0m9.742s
+user	0m8.592s
+sys	0m1.151s
++ wc -lc dev/.lake/checks/LowerTree.ndjson
+  3688755 198129714 dev/.lake/checks/LowerTree.ndjson
++ sha256sum dev/.lake/checks/LowerTree.ndjson
+a59fe24fa642a67ff652d5d1e6f6a7cbbff9c63aace13f90614da417c28b2810  dev/.lake/checks/LowerTree.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerTree.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 32833 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 32832 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 32832 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	2m4.602s
+user	0m5.987s
+sys	0m0.125s
++ set +x
+PASS LowerTree
+Re-export CondensedZenith.LowerTree from final library
+
+real	0m9.642s
+user	0m8.539s
+sys	0m1.104s
+a59fe24fa642a67ff652d5d1e6f6a7cbbff9c63aace13f90614da417c28b2810  final/.lake/checks/LowerTree.final.ndjson
+MATCH LowerTree a59fe24fa642a67ff652d5d1e6f6a7cbbff9c63aace13f90614da417c28b2810 (cmp byte-identical)
+Sat Dec 26 03:15:26 AM UTC 2026
+LowerWindow CondensedZenith.Anisotropic.upperWindow CondensedZenith.Anisotropic.exampleBound
+98c3d2bfdc14065854bd1fc98272446ce9ce09845f67086273f9963f16bb8899  CondensedZenith/LowerWindow.lean
++ timeout 480 leanexport CondensedZenith.LowerWindow -- CondensedZenith.Anisotropic.upperWindow CondensedZenith.Anisotropic.exampleBound
+
+real	0m7.040s
+user	0m5.904s
+sys	0m1.100s
++ wc -lc dev/.lake/checks/LowerWindow.ndjson
+  2164388 116181421 dev/.lake/checks/LowerWindow.ndjson
++ sha256sum dev/.lake/checks/LowerWindow.ndjson
+8d843617a2833e2ddf11fa8717ecaf4924dac15b85631d9e0e01e47ee610eb58  dev/.lake/checks/LowerWindow.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerWindow.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 22172 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 22171 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 22171 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m21.391s
+user	0m3.129s
+sys	0m0.065s
++ set +x
+PASS LowerWindow
+Re-export CondensedZenith.LowerWindow from final library
+
+real	0m6.806s
+user	0m5.735s
+sys	0m1.071s
+8d843617a2833e2ddf11fa8717ecaf4924dac15b85631d9e0e01e47ee610eb58  final/.lake/checks/LowerWindow.final.ndjson
+MATCH LowerWindow 8d843617a2833e2ddf11fa8717ecaf4924dac15b85631d9e0e01e47ee610eb58 (cmp byte-identical)
+Sat Dec 26 03:17:08 AM UTC 2026
+LowerExact CondensedZenith.Anisotropic.minimum CondensedZenith.Anisotropic.priceAttained CondensedZenith.Anisotropic.ratioWindow
+ef958a01170d9fe2f757852b421e93513bbf08c4eb25d3a872118622308583e2  CondensedZenith/LowerExact.lean
++ timeout 480 leanexport CondensedZenith.LowerExact -- CondensedZenith.Anisotropic.minimum CondensedZenith.Anisotropic.priceAttained CondensedZenith.Anisotropic.ratioWindow
+
+real	0m9.859s
+user	0m8.737s
+sys	0m1.122s
++ wc -lc dev/.lake/checks/LowerExact.ndjson
+  3573837 192137709 dev/.lake/checks/LowerExact.ndjson
++ sha256sum dev/.lake/checks/LowerExact.ndjson
+66219ef801fa6865508b0332e2d12b805ca9011561fb1057fb755496e359e4dc  dev/.lake/checks/LowerExact.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerExact.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 32313 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 32312 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 32312 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	2m7.366s
+user	0m5.201s
+sys	0m0.112s
++ set +x
+PASS LowerExact
+Re-export CondensedZenith.LowerExact from final library
+
+real	0m9.754s
+user	0m8.442s
+sys	0m1.312s
+66219ef801fa6865508b0332e2d12b805ca9011561fb1057fb755496e359e4dc  final/.lake/checks/LowerExact.final.ndjson
+MATCH LowerExact 66219ef801fa6865508b0332e2d12b805ca9011561fb1057fb755496e359e4dc (cmp byte-identical)
+Sat Dec 26 03:21:46 AM UTC 2026
+DirectExponent CondensedZenith.Direct.identity_exponent CondensedZenith.Direct.finite_exponent CondensedZenith.Direct.finite_field CondensedZenith.Direct.distinct CondensedZenith.Direct.interchange CondensedZenith.Direct.all_restrictions CondensedZenith.Direct.quadratic CondensedZenith.Direct.optimize CondensedZenith.Direct.budget
+443ec943a29d725fa6f9d00ec2140302371ce98321a47aa1bf70dd56cc684225  CondensedZenith/DirectExponent.lean
++ timeout 480 leanexport CondensedZenith.DirectExponent -- CondensedZenith.Direct.identity_exponent CondensedZenith.Direct.finite_exponent CondensedZenith.Direct.finite_field CondensedZenith.Direct.distinct CondensedZenith.Direct.interchange CondensedZenith.Direct.all_restrictions CondensedZenith.Direct.quadratic CondensedZenith.Direct.optimize CondensedZenith.Direct.budget
+
+real	0m20.045s
+user	0m13.484s
+sys	0m1.385s
++ wc -lc dev/.lake/checks/DirectExponent.ndjson
+  4779087 256084473 dev/.lake/checks/DirectExponent.ndjson
++ sha256sum dev/.lake/checks/DirectExponent.ndjson
+575763dca73ed08d6027cb8bae9e2070ad3c621ca0a36a4170c7b2af10b396b3  dev/.lake/checks/DirectExponent.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/DirectExponent.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 38551 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 38550 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 38550 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	3m23.053s
+user	0m8.319s
+sys	0m0.184s
++ set +x
+PASS DirectExponent
+Re-export CondensedZenith.DirectExponent from final library
+
+real	0m11.925s
+user	0m10.672s
+sys	0m1.257s
+575763dca73ed08d6027cb8bae9e2070ad3c621ca0a36a4170c7b2af10b396b3  final/.lake/checks/DirectExponent.final.ndjson
+MATCH DirectExponent 575763dca73ed08d6027cb8bae9e2070ad3c621ca0a36a4170c7b2af10b396b3 (cmp byte-identical)
+Sat Dec 26 03:25:04 AM UTC 2026
+UpperTheorem CondensedZenith.Cost.rectangle CondensedZenith.Cost.composition CondensedZenith.Cost.upper CondensedZenith.Cost.strict_upper
+232b87599ab5e295fb6ab9474065a7371bb1b14e142269677ff90e78a1e98529  CondensedZenith/UpperTheorem.lean
++ timeout 480 leanexport CondensedZenith.UpperTheorem -- CondensedZenith.Cost.rectangle CondensedZenith.Cost.composition CondensedZenith.Cost.upper CondensedZenith.Cost.strict_upper
+
+real	0m19.633s
+user	0m15.229s
+sys	0m1.423s
++ wc -lc dev/.lake/checks/UpperTheorem.ndjson
+  5433653 288712181 dev/.lake/checks/UpperTheorem.ndjson
++ sha256sum dev/.lake/checks/UpperTheorem.ndjson
+4d3445d7e5ca798eaa700bc8a651eb004263124ac22ee3eba2b67876aab07702  dev/.lake/checks/UpperTheorem.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/UpperTheorem.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl CondensedZenith.Cost.first_contract: lean4lean took 1430
+checked 36857 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 36856 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 36856 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	4m13.119s
+user	0m7.800s
+sys	0m0.186s
++ set +x
+PASS UpperTheorem
+Re-export CondensedZenith.UpperTheorem from final library
+
+real	0m13.874s
+user	0m12.515s
+sys	0m1.211s
+4d3445d7e5ca798eaa700bc8a651eb004263124ac22ee3eba2b67876aab07702  final/.lake/checks/UpperTheorem.final.ndjson
+MATCH UpperTheorem 4d3445d7e5ca798eaa700bc8a651eb004263124ac22ee3eba2b67876aab07702 (cmp byte-identical)
+Sat Dec 26 03:26:40 AM UTC 2026
+FakeBudget CondensedZenith.Fake.choose_signal CondensedZenith.Fake.price_identity CondensedZenith.Fake.constants CondensedZenith.Fake.endpoint_budget CondensedZenith.Fake.unit_budget CondensedZenith.Fake.finite_unit
+e1a3d382c5618c51330450d36afb9cc4b3448b0451800f17a7e3e7d692ddd594  CondensedZenith/FakeBudget.lean
++ timeout 480 leanexport CondensedZenith.FakeBudget -- CondensedZenith.Fake.choose_signal CondensedZenith.Fake.price_identity CondensedZenith.Fake.constants CondensedZenith.Fake.endpoint_budget CondensedZenith.Fake.unit_budget CondensedZenith.Fake.finite_unit
+
+real	0m14.422s
+user	0m12.865s
+sys	0m1.553s
++ wc -lc dev/.lake/checks/FakeBudget.ndjson
+  3450750 185133095 dev/.lake/checks/FakeBudget.ndjson
++ sha256sum dev/.lake/checks/FakeBudget.ndjson
+52c4c15542fcc76e5c107fae3f8f49734e8b210304e034dde011bf9bd9750262  dev/.lake/checks/FakeBudget.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/FakeBudget.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 29600 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 29599 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 29599 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	2m26.337s
+user	0m5.405s
+sys	0m0.105s
++ set +x
+PASS FakeBudget
+Re-export CondensedZenith.FakeBudget from final library
+
+real	0m14.702s
+user	0m13.134s
+sys	0m1.568s
+52c4c15542fcc76e5c107fae3f8f49734e8b210304e034dde011bf9bd9750262  final/.lake/checks/FakeBudget.final.ndjson
+MATCH FakeBudget 52c4c15542fcc76e5c107fae3f8f49734e8b210304e034dde011bf9bd9750262 (cmp byte-identical)
+Sat Dec 26 03:28:39 AM UTC 2026
+LowerFaces CondensedZenith.Anisotropic.faceMaximum CondensedZenith.Anisotropic.redundantCut
+668422f17a3635be47b6259709aeb22b75f618d068121d9a8f81286e4be044b9  CondensedZenith/LowerFaces.lean
++ timeout 480 leanexport CondensedZenith.LowerFaces -- CondensedZenith.Anisotropic.faceMaximum CondensedZenith.Anisotropic.redundantCut
+
+real	0m4.589s
+user	0m3.593s
+sys	0m0.999s
++ wc -lc dev/.lake/checks/LowerFaces.ndjson
+  704963 37322487 dev/.lake/checks/LowerFaces.ndjson
++ sha256sum dev/.lake/checks/LowerFaces.ndjson
+cd120b8041002d06ac593bb17ebcc22083122e3822641311b0c0f44873584914  dev/.lake/checks/LowerFaces.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerFaces.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8412 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8411 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8411 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m33.662s
+user	0m1.534s
+sys	0m0.065s
++ set +x
+PASS LowerFaces
+Re-export CondensedZenith.LowerFaces from final library
+
+real	0m4.084s
+user	0m3.109s
+sys	0m0.976s
+cd120b8041002d06ac593bb17ebcc22083122e3822641311b0c0f44873584914  final/.lake/checks/LowerFaces.final.ndjson
+MATCH LowerFaces cd120b8041002d06ac593bb17ebcc22083122e3822641311b0c0f44873584914 (cmp byte-identical)
+Sat Dec 26 03:28:39 AM UTC 2026
+LowerEdge CondensedZenith.Anisotropic.newVertex
+2e7f315a1dd5d70f5dae49a205b04a333a3088aeb7c2b315d36fe4551bd01c22  CondensedZenith/LowerEdge.lean
++ timeout 480 leanexport CondensedZenith.LowerEdge -- CondensedZenith.Anisotropic.newVertex
+
+real	0m9.797s
+user	0m8.366s
+sys	0m1.419s
++ wc -lc dev/.lake/checks/LowerEdge.ndjson
+ 1705750 91139016 dev/.lake/checks/LowerEdge.ndjson
++ sha256sum dev/.lake/checks/LowerEdge.ndjson
+74d3614b834cac6394d73077deb4ced5376753ea09f4978f7bea87cfe2a9103b  dev/.lake/checks/LowerEdge.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerEdge.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 19009 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 19008 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 19008 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m6.361s
+user	0m3.731s
+sys	0m0.089s
++ set +x
+PASS LowerEdge
+Re-export CondensedZenith.LowerEdge from final library
+
+real	0m5.988s
+user	0m5.058s
+sys	0m0.931s
+74d3614b834cac6394d73077deb4ced5376753ea09f4978f7bea87cfe2a9103b  final/.lake/checks/LowerEdge.final.ndjson
+MATCH LowerEdge 74d3614b834cac6394d73077deb4ced5376753ea09f4978f7bea87cfe2a9103b (cmp byte-identical)
+Sat Dec 26 03:29:54 AM UTC 2026
+CoherentSupport CondensedZenith.Coherence.glue CondensedZenith.Coherence.finite_iff CondensedZenith.Coherence.simultaneous CondensedZenith.Coherence.cofinal CondensedZenith.Coherence.transfer
+13f83086d1860fcc4f22671143b613ad1663a45b41879b188a26078dad212529  CondensedZenith/CoherentSupport.lean
++ timeout 480 leanexport CondensedZenith.CoherentSupport -- CondensedZenith.Coherence.glue CondensedZenith.Coherence.finite_iff CondensedZenith.Coherence.simultaneous CondensedZenith.Coherence.cofinal CondensedZenith.Coherence.transfer
+
+real	0m1.314s
+user	0m0.952s
+sys	0m0.357s
++ wc -lc dev/.lake/checks/CoherentSupport.ndjson
+  220516 11601772 dev/.lake/checks/CoherentSupport.ndjson
++ sha256sum dev/.lake/checks/CoherentSupport.ndjson
+7a2f08f7a4ae40ef8210cca9b5688f9dd4d61422164b077c23bd0aff64381702  dev/.lake/checks/CoherentSupport.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/CoherentSupport.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3090 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3089 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3089 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m9.155s
+user	0m0.519s
+sys	0m0.052s
++ set +x
+PASS CoherentSupport
+Re-export CondensedZenith.CoherentSupport from final library
+
+real	0m1.781s
+user	0m1.418s
+sys	0m0.364s
+7a2f08f7a4ae40ef8210cca9b5688f9dd4d61422164b077c23bd0aff64381702  final/.lake/checks/CoherentSupport.final.ndjson
+MATCH CoherentSupport 7a2f08f7a4ae40ef8210cca9b5688f9dd4d61422164b077c23bd0aff64381702 (cmp byte-identical)
+Sat Dec 26 03:31:00 AM UTC 2026
+LowerClip CondensedZenith.Anisotropic.clipped CondensedZenith.Anisotropic.incidence
+b7b3f8bf77a1e9bbaec6210097177c153ab7fe92f29c06c0e667ef06fbae3974  CondensedZenith/LowerClip.lean
++ timeout 480 leanexport CondensedZenith.LowerClip -- CondensedZenith.Anisotropic.clipped CondensedZenith.Anisotropic.incidence
+
+real	0m9.214s
+user	0m7.330s
+sys	0m1.396s
++ wc -lc dev/.lake/checks/LowerClip.ndjson
+ 1745816 93345702 dev/.lake/checks/LowerClip.ndjson
++ sha256sum dev/.lake/checks/LowerClip.ndjson
+e4373a2d8f7a9ea1b5e419f9a2aa18b0d58b67bcb61aafe573ae8839a55fe88b  dev/.lake/checks/LowerClip.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerClip.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 19265 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 19264 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 19264 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m1.408s
+user	0m2.515s
+sys	0m0.083s
++ set +x
+PASS LowerClip
+Re-export CondensedZenith.LowerClip from final library
+
+real	0m9.107s
+user	0m7.777s
+sys	0m1.218s
+e4373a2d8f7a9ea1b5e419f9a2aa18b0d58b67bcb61aafe573ae8839a55fe88b  final/.lake/checks/LowerClip.final.ndjson
+MATCH LowerClip e4373a2d8f7a9ea1b5e419f9a2aa18b0d58b67bcb61aafe573ae8839a55fe88b (cmp byte-identical)
+Sat Dec 26 03:31:01 AM UTC 2026
+LowerProjection CondensedZenith.Anisotropic.vertexProject CondensedZenith.Anisotropic.finitePrice
+43895f00cc41b3f24e2f68bd44f79eac274426484b3be08a3d011ff0aa233c7a  CondensedZenith/LowerProjection.lean
++ timeout 480 leanexport CondensedZenith.LowerProjection -- CondensedZenith.Anisotropic.vertexProject CondensedZenith.Anisotropic.finitePrice
+
+real	0m6.462s
+user	0m5.147s
+sys	0m1.301s
++ wc -lc dev/.lake/checks/LowerProjection.ndjson
+ 1369155 72784136 dev/.lake/checks/LowerProjection.ndjson
++ sha256sum dev/.lake/checks/LowerProjection.ndjson
+81ee07f91421525866bb8442a9b1030339783160802d1685082596b1e46f28d6  dev/.lake/checks/LowerProjection.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerProjection.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 16233 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 16232 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 16232 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m54.084s
+user	0m1.953s
+sys	0m0.060s
++ set +x
+PASS LowerProjection
+Re-export CondensedZenith.LowerProjection from final library
+
+real	0m8.026s
+user	0m6.616s
+sys	0m1.402s
+81ee07f91421525866bb8442a9b1030339783160802d1685082596b1e46f28d6  final/.lake/checks/LowerProjection.final.ndjson
+MATCH LowerProjection 81ee07f91421525866bb8442a9b1030339783160802d1685082596b1e46f28d6 (cmp byte-identical)
+Sat Dec 26 03:32:10 AM UTC 2026
+LowerPrimitive CondensedZenith.Anisotropic.primitiveAuthorized
+58e403016f5ca110ec15d4f9bbeb04b96f4f29f13f74725b8e8e0443386b8c05  CondensedZenith/LowerPrimitive.lean
++ timeout 480 leanexport CondensedZenith.LowerPrimitive -- CondensedZenith.Anisotropic.primitiveAuthorized
+
+real	0m5.671s
+user	0m4.057s
+sys	0m1.145s
++ wc -lc dev/.lake/checks/LowerPrimitive.ndjson
+  654005 34718319 dev/.lake/checks/LowerPrimitive.ndjson
++ sha256sum dev/.lake/checks/LowerPrimitive.ndjson
+4022a9fa55498e44841b932499cce2169096ef73dc0495d81d260024cb292594  dev/.lake/checks/LowerPrimitive.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerPrimitive.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8184 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8183 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8183 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m22.398s
+user	0m0.945s
+sys	0m0.063s
++ set +x
+PASS LowerPrimitive
+Re-export CondensedZenith.LowerPrimitive from final library
+
+real	0m5.597s
+user	0m4.375s
+sys	0m1.223s
+4022a9fa55498e44841b932499cce2169096ef73dc0495d81d260024cb292594  final/.lake/checks/LowerPrimitive.final.ndjson
+MATCH LowerPrimitive 4022a9fa55498e44841b932499cce2169096ef73dc0495d81d260024cb292594 (cmp byte-identical)
+Sat Dec 26 03:33:02 AM UTC 2026
+EndRing CondensedZenith.Endomorphism.endomorphism_ring CondensedZenith.Endomorphism.operate_surjective CondensedZenith.Endomorphism.ideal_description
+a3c3d971fad52c11102f17c329f8c0b6800fa520755f1e9bf3c6a6a6de4206be  CondensedZenith/EndRing.lean
++ timeout 480 leanexport CondensedZenith.EndRing -- CondensedZenith.Endomorphism.endomorphism_ring CondensedZenith.Endomorphism.operate_surjective CondensedZenith.Endomorphism.ideal_description
+
+real	0m15.904s
+user	0m14.623s
+sys	0m1.238s
++ wc -lc dev/.lake/checks/EndRing.ndjson
+  7073698 376115246 dev/.lake/checks/EndRing.ndjson
++ sha256sum dev/.lake/checks/EndRing.ndjson
+dcab28fc6e73ad8e7b23f46909707e6b12458d2e5d8957fbda57c67719344252  dev/.lake/checks/EndRing.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/EndRing.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 1622
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.firstMap: lean4lean took 2430
+[anonymous]:defnDecl CategoryTheory.MonoidalCategory.ofBifunctor.Pentagon.secondMap: lean4lean took 3359
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1242
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1212
+checked 44141 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 44140 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 44140 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	7m32.421s
+user	0m9.783s
+sys	0m0.153s
++ set +x
+PASS EndRing
+Re-export CondensedZenith.EndRing from final library
+
+real	0m16.257s
+user	0m14.841s
+sys	0m1.417s
+dcab28fc6e73ad8e7b23f46909707e6b12458d2e5d8957fbda57c67719344252  final/.lake/checks/EndRing.final.ndjson
+MATCH EndRing dcab28fc6e73ad8e7b23f46909707e6b12458d2e5d8957fbda57c67719344252 (cmp byte-identical)
+Sat Dec 26 03:34:09 AM UTC 2026
+LowerSimplex CondensedZenith.Anisotropic.raysExact CondensedZenith.Anisotropic.startSlice
+8aa1b2974fd7f20576099b485d2bdc88f8f45c2200875b227aa48a38c53d4fb8  CondensedZenith/LowerSimplex.lean
++ timeout 480 leanexport CondensedZenith.LowerSimplex -- CondensedZenith.Anisotropic.raysExact CondensedZenith.Anisotropic.startSlice
+
+real	0m5.763s
+user	0m4.267s
+sys	0m1.064s
++ wc -lc dev/.lake/checks/LowerSimplex.ndjson
+  690085 36495178 dev/.lake/checks/LowerSimplex.ndjson
++ sha256sum dev/.lake/checks/LowerSimplex.ndjson
+2016da19c6d228c2e847ba9724e25cae3f7c61154c1653840c423843cff5f58e  dev/.lake/checks/LowerSimplex.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerSimplex.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8389 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8388 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8388 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m26.023s
+user	0m1.305s
+sys	0m0.061s
++ set +x
+PASS LowerSimplex
+Re-export CondensedZenith.LowerSimplex from final library
+
+real	0m3.836s
+user	0m2.992s
+sys	0m0.847s
+2016da19c6d228c2e847ba9724e25cae3f7c61154c1653840c423843cff5f58e  final/.lake/checks/LowerSimplex.final.ndjson
+MATCH LowerSimplex 2016da19c6d228c2e847ba9724e25cae3f7c61154c1653840c423843cff5f58e (cmp byte-identical)
+Sat Dec 26 03:34:10 AM UTC 2026
+LowerPoly CondensedZenith.Anisotropic.updateSpec
+b7ee10a12563dca849119bb9cf7e967beb83ff95530d93c1d977efbcba6c44a9  CondensedZenith/LowerPoly.lean
++ timeout 480 leanexport CondensedZenith.LowerPoly -- CondensedZenith.Anisotropic.updateSpec
+
+real	0m5.936s
+user	0m4.949s
+sys	0m0.988s
++ wc -lc dev/.lake/checks/LowerPoly.ndjson
+ 1747492 93433814 dev/.lake/checks/LowerPoly.ndjson
++ sha256sum dev/.lake/checks/LowerPoly.ndjson
+9f211b6471e2406a85d6b10890b7e58bf594dad184133867f61726dfdab9e27e  dev/.lake/checks/LowerPoly.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerPoly.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 19273 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 19272 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 19272 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m0.595s
+user	0m2.542s
+sys	0m0.064s
++ set +x
+PASS LowerPoly
+Re-export CondensedZenith.LowerPoly from final library
+
+real	0m9.005s
+user	0m7.703s
+sys	0m1.273s
+9f211b6471e2406a85d6b10890b7e58bf594dad184133867f61726dfdab9e27e  final/.lake/checks/LowerPoly.final.ndjson
+MATCH LowerPoly 9f211b6471e2406a85d6b10890b7e58bf594dad184133867f61726dfdab9e27e (cmp byte-identical)
+Sat Dec 26 03:36:25 AM UTC 2026
+LowerInteger CondensedZenith.Anisotropic.integerCut CondensedZenith.Anisotropic.rhsEq
+17fb387a3bb788a67c6a2b6cd0f7e3158d64ce5eca6482e63d0dc700ce50fbc3  CondensedZenith/LowerInteger.lean
++ timeout 480 leanexport CondensedZenith.LowerInteger -- CondensedZenith.Anisotropic.integerCut CondensedZenith.Anisotropic.rhsEq
+
+real	0m3.727s
+user	0m2.826s
+sys	0m0.906s
++ wc -lc dev/.lake/checks/LowerInteger.ndjson
+  670818 35587777 dev/.lake/checks/LowerInteger.ndjson
++ sha256sum dev/.lake/checks/LowerInteger.ndjson
+52cf384d14ea9b5d0c6f857564a99b1e08330028278ace7b2ca679e5cc88036d  dev/.lake/checks/LowerInteger.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerInteger.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8316 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8315 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8315 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m22.023s
+user	0m0.927s
+sys	0m0.075s
++ set +x
+PASS LowerInteger
+Re-export CondensedZenith.LowerInteger from final library
+
+real	0m5.613s
+user	0m4.490s
+sys	0m1.125s
+52cf384d14ea9b5d0c6f857564a99b1e08330028278ace7b2ca679e5cc88036d  final/.lake/checks/LowerInteger.final.ndjson
+MATCH LowerInteger 52cf384d14ea9b5d0c6f857564a99b1e08330028278ace7b2ca679e5cc88036d (cmp byte-identical)
+Sat Dec 26 03:36:26 AM UTC 2026
+LowerRay CondensedZenith.Anisotropic.digitsSound
+05526efd64d63a3aed3958cd018be772808fe77f1c7ebbf9951f65194ce3bb81  CondensedZenith/LowerRay.lean
++ timeout 480 leanexport CondensedZenith.LowerRay -- CondensedZenith.Anisotropic.digitsSound
+
+real	0m5.168s
+user	0m4.232s
+sys	0m0.921s
++ wc -lc dev/.lake/checks/LowerRay.ndjson
+ 1368643 72905322 dev/.lake/checks/LowerRay.ndjson
++ sha256sum dev/.lake/checks/LowerRay.ndjson
+47de88d2e447369181ec3d13554f2adcd982af8761f9a77a139ae22840394174  dev/.lake/checks/LowerRay.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerRay.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 16199 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 16198 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 16198 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m42.952s
+user	0m3.044s
+sys	0m0.080s
++ set +x
+PASS LowerRay
+Re-export CondensedZenith.LowerRay from final library
+
+real	0m7.975s
+user	0m6.736s
+sys	0m1.241s
+47de88d2e447369181ec3d13554f2adcd982af8761f9a77a139ae22840394174  final/.lake/checks/LowerRay.final.ndjson
+MATCH LowerRay 47de88d2e447369181ec3d13554f2adcd982af8761f9a77a139ae22840394174 (cmp byte-identical)
+Sat Dec 26 03:36:27 AM UTC 2026
+LowerAudit CondensedZenith.Anisotropic.auditSound CondensedZenith.Anisotropic.fromAudit
+5a62292fbe884396db988465b6053f86ce03ee1ba99e6ea5f6e1bbde72f3c80f  CondensedZenith/LowerAudit.lean
++ timeout 480 leanexport CondensedZenith.LowerAudit -- CondensedZenith.Anisotropic.auditSound CondensedZenith.Anisotropic.fromAudit
+
+real	0m14.614s
+user	0m13.201s
+sys	0m1.355s
++ wc -lc dev/.lake/checks/LowerAudit.ndjson
+  3835989 205909964 dev/.lake/checks/LowerAudit.ndjson
++ sha256sum dev/.lake/checks/LowerAudit.ndjson
+8352b84a0de1bdbd902be034f064d8e193e9422fe3ef6f81a8860f5c05792435  dev/.lake/checks/LowerAudit.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerAudit.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl CondensedApex.Lower.test_four: lean4lean took 1228
+[anonymous]:thmDecl CondensedZenith.Anisotropic.rayVertex: lean4lean took 4093
+checked 33372 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 33371 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 33371 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	2m21.478s
+user	0m5.565s
+sys	0m0.089s
++ set +x
+PASS LowerAudit
+Re-export CondensedZenith.LowerAudit from final library
+
+real	0m16.172s
+user	0m14.641s
+sys	0m1.531s
+8352b84a0de1bdbd902be034f064d8e193e9422fe3ef6f81a8860f5c05792435  final/.lake/checks/LowerAudit.final.ndjson
+MATCH LowerAudit 8352b84a0de1bdbd902be034f064d8e193e9422fe3ef6f81a8860f5c05792435 (cmp byte-identical)
+Sat Dec 26 03:37:53 AM UTC 2026
+LowerScale CondensedZenith.Anisotropic.integerScale CondensedZenith.Anisotropic.totalScale CondensedZenith.Anisotropic.integerCross
+dfef55d1d72c4c5f9ce3205898f4697ace0914c5ee1490c222ba624ad8249612  CondensedZenith/LowerScale.lean
++ timeout 480 leanexport CondensedZenith.LowerScale -- CondensedZenith.Anisotropic.integerScale CondensedZenith.Anisotropic.totalScale CondensedZenith.Anisotropic.integerCross
+
+real	0m8.499s
+user	0m3.897s
+sys	0m1.176s
++ wc -lc dev/.lake/checks/LowerScale.ndjson
+  690727 36486145 dev/.lake/checks/LowerScale.ndjson
++ sha256sum dev/.lake/checks/LowerScale.ndjson
+8f5039f5046fd09cd3cc77c4041c1e2ca82b77b95641e6f8fb4b819cc8f801fe  dev/.lake/checks/LowerScale.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerScale.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8536 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8535 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8535 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m25.936s
+user	0m1.514s
+sys	0m0.082s
++ set +x
+PASS LowerScale
+Re-export CondensedZenith.LowerScale from final library
+
+real	0m5.643s
+user	0m4.393s
+sys	0m1.252s
+8f5039f5046fd09cd3cc77c4041c1e2ca82b77b95641e6f8fb4b819cc8f801fe  final/.lake/checks/LowerScale.final.ndjson
+MATCH LowerScale 8f5039f5046fd09cd3cc77c4041c1e2ca82b77b95641e6f8fb4b819cc8f801fe (cmp byte-identical)
+Sat Dec 26 03:39:11 AM UTC 2026
+FakeThreshold CondensedZenith.Fake.minimax CondensedZenith.Fake.finite_stages CondensedZenith.Fake.discrete_barrier
+ec5ad26e4f7453ab1e97b8663e8b40814476c901bc4c3544e21ee4eb0e4123fa  CondensedZenith/FakeThreshold.lean
++ timeout 480 leanexport CondensedZenith.FakeThreshold -- CondensedZenith.Fake.minimax CondensedZenith.Fake.finite_stages CondensedZenith.Fake.discrete_barrier
+
+real	0m3.495s
+user	0m2.581s
+sys	0m0.916s
++ wc -lc dev/.lake/checks/FakeThreshold.ndjson
+  591160 31154324 dev/.lake/checks/FakeThreshold.ndjson
++ sha256sum dev/.lake/checks/FakeThreshold.ndjson
+00e40a504cc4ce483cb338bb49c2680740b40a756994dbe6b0172a05441fbbf1  dev/.lake/checks/FakeThreshold.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/FakeThreshold.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7198 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7197 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7197 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m19.399s
+user	0m0.870s
+sys	0m0.024s
++ set +x
+PASS FakeThreshold
+Re-export CondensedZenith.FakeThreshold from final library
+
+real	0m5.494s
+user	0m4.276s
+sys	0m1.217s
+00e40a504cc4ce483cb338bb49c2680740b40a756994dbe6b0172a05441fbbf1  final/.lake/checks/FakeThreshold.final.ndjson
+MATCH FakeThreshold 00e40a504cc4ce483cb338bb49c2680740b40a756994dbe6b0172a05441fbbf1 (cmp byte-identical)
+Sat Dec 26 03:40:11 AM UTC 2026
+LowerMasks CondensedZenith.Anisotropic.narrowSpec CondensedZenith.Anisotropic.maskSound
+8f61927fd58d5ba6521260552b8a43057264ffa6de4441356d253524361bc812  CondensedZenith/LowerMasks.lean
++ timeout 480 leanexport CondensedZenith.LowerMasks -- CondensedZenith.Anisotropic.narrowSpec CondensedZenith.Anisotropic.maskSound
+
+real	0m3.583s
+user	0m2.603s
+sys	0m0.983s
++ wc -lc dev/.lake/checks/LowerMasks.ndjson
+  565605 29970347 dev/.lake/checks/LowerMasks.ndjson
++ sha256sum dev/.lake/checks/LowerMasks.ndjson
+241ae18d24410d186013e5f09a55db96c1dfb4ce2fbe631d717460bd7b5e9c62  dev/.lake/checks/LowerMasks.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerMasks.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7183 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7182 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7182 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m18.203s
+user	0m0.820s
+sys	0m0.039s
++ set +x
+PASS LowerMasks
+Re-export CondensedZenith.LowerMasks from final library
+
+real	0m5.286s
+user	0m3.978s
+sys	0m1.309s
+241ae18d24410d186013e5f09a55db96c1dfb4ce2fbe631d717460bd7b5e9c62  final/.lake/checks/LowerMasks.final.ndjson
+MATCH LowerMasks 241ae18d24410d186013e5f09a55db96c1dfb4ce2fbe631d717460bd7b5e9c62 (cmp byte-identical)
+Sat Dec 26 03:40:11 AM UTC 2026
+LowerRows CondensedZenith.Anisotropic.rowValue CondensedZenith.Anisotropic.cutRowSpec
+fa26c99177fab1d58b112408440492363cf5a758adbe91128c2fc9b8559459bf  CondensedZenith/LowerRows.lean
++ timeout 480 leanexport CondensedZenith.LowerRows -- CondensedZenith.Anisotropic.rowValue CondensedZenith.Anisotropic.cutRowSpec
+
+real	0m3.619s
+user	0m2.728s
+sys	0m0.894s
++ wc -lc dev/.lake/checks/LowerRows.ndjson
+  580320 30685257 dev/.lake/checks/LowerRows.ndjson
++ sha256sum dev/.lake/checks/LowerRows.ndjson
+eae54ba3c030c1843571ab2a8e6cb9baa7066c6bc13dac4df80835de7ea8edaf  dev/.lake/checks/LowerRows.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerRows.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7311 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7310 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7310 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m18.550s
+user	0m0.816s
+sys	0m0.044s
++ set +x
+PASS LowerRows
+Re-export CondensedZenith.LowerRows from final library
+
+real	0m5.563s
+user	0m4.273s
+sys	0m1.196s
+eae54ba3c030c1843571ab2a8e6cb9baa7066c6bc13dac4df80835de7ea8edaf  final/.lake/checks/LowerRows.final.ndjson
+MATCH LowerRows eae54ba3c030c1843571ab2a8e6cb9baa7066c6bc13dac4df80835de7ea8edaf (cmp byte-identical)
+Sat Dec 26 03:43:21 AM UTC 2026
+LowerGCD CondensedZenith.Anisotropic.meetSpec
+bbaf6506b99c34af046ab5d76c66bb75f66fbf803e5c1b1b17b89fedcd283d07  CondensedZenith/LowerGCD.lean
++ timeout 480 leanexport CondensedZenith.LowerGCD -- CondensedZenith.Anisotropic.meetSpec
+
+real	0m3.932s
+user	0m2.851s
+sys	0m1.084s
++ wc -lc dev/.lake/checks/LowerGCD.ndjson
+  623791 33052021 dev/.lake/checks/LowerGCD.ndjson
++ sha256sum dev/.lake/checks/LowerGCD.ndjson
+9652acef2d65ba0731c62e2bc35f5c9d1f1e37d4edadc9938eb435aea625af7d  dev/.lake/checks/LowerGCD.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerGCD.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7894 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7893 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7893 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m20.379s
+user	0m0.881s
+sys	0m0.057s
++ set +x
+PASS LowerGCD
+Re-export CondensedZenith.LowerGCD from final library
+
+real	0m5.501s
+user	0m4.305s
+sys	0m1.199s
+9652acef2d65ba0731c62e2bc35f5c9d1f1e37d4edadc9938eb435aea625af7d  final/.lake/checks/LowerGCD.final.ndjson
+MATCH LowerGCD 9652acef2d65ba0731c62e2bc35f5c9d1f1e37d4edadc9938eb435aea625af7d (cmp byte-identical)
+Sat Dec 26 03:43:22 AM UTC 2026
+LowerBits CondensedZenith.Anisotropic.neighborsSpec
+12fc82c7eb7db5fb71e65a323ae3202ecf9e330f7ca44b545be885aa68e9d1ec  CondensedZenith/LowerBits.lean
++ timeout 480 leanexport CondensedZenith.LowerBits -- CondensedZenith.Anisotropic.neighborsSpec
+
+real	0m3.904s
+user	0m2.757s
+sys	0m1.150s
++ wc -lc dev/.lake/checks/LowerBits.ndjson
+  614987 32583723 dev/.lake/checks/LowerBits.ndjson
++ sha256sum dev/.lake/checks/LowerBits.ndjson
+b6921099e7fb28ac541217f6043a91e1d3c511fc60abb1c189058d5e6b7a31ba  dev/.lake/checks/LowerBits.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerBits.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7716 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 7715 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 7715 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m20.087s
+user	0m0.898s
+sys	0m0.054s
++ set +x
+PASS LowerBits
+Re-export CondensedZenith.LowerBits from final library
+
+real	0m5.806s
+user	0m4.397s
+sys	0m1.187s
+b6921099e7fb28ac541217f6043a91e1d3c511fc60abb1c189058d5e6b7a31ba  final/.lake/checks/LowerBits.final.ndjson
+MATCH LowerBits b6921099e7fb28ac541217f6043a91e1d3c511fc60abb1c189058d5e6b7a31ba (cmp byte-identical)
+Sat Dec 26 03:43:22 AM UTC 2026
+LowerStep CondensedZenith.Anisotropic.stepSpec
+03d16840889d3afa20755f879ee849e3c99859dc3cdcdbb7d448424dfbbdd8aa  CondensedZenith/LowerStep.lean
++ timeout 480 leanexport CondensedZenith.LowerStep -- CondensedZenith.Anisotropic.stepSpec
+
+real	0m4.015s
+user	0m2.988s
+sys	0m1.028s
++ wc -lc dev/.lake/checks/LowerStep.ndjson
+  679484 36010009 dev/.lake/checks/LowerStep.ndjson
++ sha256sum dev/.lake/checks/LowerStep.ndjson
+2d715ddaf45bb41646e61a085b62fa58c4b9b57c9aa58ce8d1c037e96cd4ee3c  dev/.lake/checks/LowerStep.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerStep.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8490 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 8489 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 8489 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m21.021s
+user	0m0.944s
+sys	0m0.052s
++ set +x
+PASS LowerStep
+Re-export CondensedZenith.LowerStep from final library
+
+real	0m5.774s
+user	0m4.515s
+sys	0m1.262s
+2d715ddaf45bb41646e61a085b62fa58c4b9b57c9aa58ce8d1c037e96cd4ee3c  final/.lake/checks/LowerStep.final.ndjson
+MATCH LowerStep 2d715ddaf45bb41646e61a085b62fa58c4b9b57c9aa58ce8d1c037e96cd4ee3c (cmp byte-identical)
+Sat Dec 26 03:43:56 AM UTC 2026
+LowerReplay CondensedZenith.Anisotropic.replaySound CondensedZenith.Anisotropic.fromReplay
+a110e7cfd710c216f74900c84be0f93b779d06723a489ac81959594a9d35a40c  CondensedZenith/LowerReplay.lean
++ timeout 480 leanexport CondensedZenith.LowerReplay -- CondensedZenith.Anisotropic.replaySound CondensedZenith.Anisotropic.fromReplay
+
+real	0m9.686s
+user	0m8.434s
+sys	0m1.200s
++ wc -lc dev/.lake/checks/LowerReplay.ndjson
+  3870984 207363891 dev/.lake/checks/LowerReplay.ndjson
++ sha256sum dev/.lake/checks/LowerReplay.ndjson
+4b853eca972d9e378f87e3cca6803559d1ee053505c5749e60a373a8ca37de59  dev/.lake/checks/LowerReplay.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/LowerReplay.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 33526 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 33525 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 33525 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m58.859s
+user	0m5.309s
+sys	0m0.089s
++ set +x
+PASS LowerReplay
+Re-export CondensedZenith.LowerReplay from final library
+
+real	0m16.246s
+user	0m14.699s
+sys	0m1.541s
+4b853eca972d9e378f87e3cca6803559d1ee053505c5749e60a373a8ca37de59  final/.lake/checks/LowerReplay.final.ndjson
+MATCH LowerReplay 4b853eca972d9e378f87e3cca6803559d1ee053505c5749e60a373a8ca37de59 (cmp byte-identical)
+Sat Dec 26 03:44:04 AM UTC 2026
+DirectStrata CondensedZenith.Strata.critical CondensedZenith.Strata.price CondensedZenith.Strata.small_defect CondensedZenith.Strata.large_defect
+10f075096b4d6b565710c97f79c7a6feccd32fe6eb7926dfbb94109229240776  CondensedZenith/DirectStrata.lean
++ timeout 480 leanexport CondensedZenith.DirectStrata -- CondensedZenith.Strata.critical CondensedZenith.Strata.price CondensedZenith.Strata.small_defect CondensedZenith.Strata.large_defect
+
+real	0m4.062s
+user	0m3.108s
+sys	0m0.959s
++ wc -lc dev/.lake/checks/DirectStrata.ndjson
+  840131 44708034 dev/.lake/checks/DirectStrata.ndjson
++ sha256sum dev/.lake/checks/DirectStrata.ndjson
+7e679bdc64593577b632331b0ffbbfcf792b0d34c2b68f41f7d279aab952fe5f  dev/.lake/checks/DirectStrata.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/DirectStrata.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10646 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10645 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10645 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m24.645s
+user	0m1.161s
+sys	0m0.058s
++ set +x
+PASS DirectStrata
+Re-export CondensedZenith.DirectStrata from final library
+
+real	0m4.328s
+user	0m3.204s
+sys	0m1.025s
+7e679bdc64593577b632331b0ffbbfcf792b0d34c2b68f41f7d279aab952fe5f  final/.lake/checks/DirectStrata.final.ndjson
+MATCH DirectStrata 7e679bdc64593577b632331b0ffbbfcf792b0d34c2b68f41f7d279aab952fe5f (cmp byte-identical)
+Sat Dec 26 03:46:42 AM UTC 2026
+FakeRank CondensedZenith.Fake.trace_rank_bound CondensedZenith.Fake.witness_rank CondensedZenith.Fake.orthogonal CondensedZenith.Fake.eigen CondensedZenith.Fake.antichain_rank
+4f8f60247bf5fc4865b8c2230c84feda2054b9b1ba6755ffb8616f299ed1f85c  CondensedZenith/FakeRank.lean
++ timeout 480 leanexport CondensedZenith.FakeRank -- CondensedZenith.Fake.trace_rank_bound CondensedZenith.Fake.witness_rank CondensedZenith.Fake.orthogonal CondensedZenith.Fake.eigen CondensedZenith.Fake.antichain_rank
+
+real	0m6.692s
+user	0m6.117s
+sys	0m0.576s
++ wc -lc dev/.lake/checks/FakeRank.ndjson
+  3050818 163357932 dev/.lake/checks/FakeRank.ndjson
++ sha256sum dev/.lake/checks/FakeRank.ndjson
+92262a5d86e12d8acaeffad328ea2e1aa57a5bbb001e1e01e6fa606864d08e2f  dev/.lake/checks/FakeRank.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/FakeRank.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 28425 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 28424 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 28424 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	1m50.542s
+user	0m4.320s
+sys	0m0.069s
++ set +x
+PASS FakeRank
+Re-export CondensedZenith.FakeRank from final library
+
+real	0m11.405s
+user	0m10.638s
+sys	0m0.730s
+92262a5d86e12d8acaeffad328ea2e1aa57a5bbb001e1e01e6fa606864d08e2f  final/.lake/checks/FakeRank.final.ndjson
+MATCH FakeRank 92262a5d86e12d8acaeffad328ea2e1aa57a5bbb001e1e01e6fa606864d08e2f (cmp byte-identical)
+Sat Dec 26 04:06:29 AM UTC 2026
+FakeEnvelope CondensedZenith.Fake.Filter.layer CondensedZenith.Fake.Filter.interior CondensedZenith.Fake.Filter.margins CondensedZenith.Fake.Filter.critical_values
+f579e586df678f2f26ade4d306471a9d34309df0bf80ffc8a2475841b499364a  CondensedZenith/FakeEnvelope.lean
++ timeout 480 leanexport CondensedZenith.FakeEnvelope -- CondensedZenith.Fake.Filter.layer CondensedZenith.Fake.Filter.interior CondensedZenith.Fake.Filter.margins CondensedZenith.Fake.Filter.critical_values
+
+real	0m3.669s
+user	0m2.702s
+sys	0m0.924s
++ wc -lc dev/.lake/checks/FakeEnvelope.ndjson
+  591483 31201985 dev/.lake/checks/FakeEnvelope.ndjson
++ sha256sum dev/.lake/checks/FakeEnvelope.ndjson
+16576c87de9940e8b53285cdf90b4fe5b0087354d61ae144a30eb12eb434fe68  dev/.lake/checks/FakeEnvelope.ndjson
++ timeout 9000 lake check --paranoid --from-export dev/.lake/checks/FakeEnvelope.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7240 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7239 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7239 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+real	0m30.239s
+user	0m1.453s
+sys	0m0.046s
++ set +x
+PASS FakeEnvelope
+Re-export CondensedZenith.FakeEnvelope from final library
+
+real	0m4.996s
+user	0m3.807s
+sys	0m1.190s
+16576c87de9940e8b53285cdf90b4fe5b0087354d61ae144a30eb12eb434fe68  final/.lake/checks/FakeEnvelope.final.ndjson
+MATCH FakeEnvelope 16576c87de9940e8b53285cdf90b4fe5b0087354d61ae144a30eb12eb434fe68 (cmp byte-identical)
+Sat Dec 26 04:19:37 AM UTC 2026
+PASS all clean exports matched the six-kernel inputs

@@ -1,0 +1,1027 @@
+Sat Dec 26 04:06:38 AM UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+name = "CondensedZenith"
+version = "0.1.0"
+defaultTargets = ["CondensedZenith"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CondensedZenith"
+Checking upstream read-only modules and adapters
+Upstream library links verified
+timeout 3600 lake --wfail build
+✔ [5118/5296] Built CondensedZenith.CoherentGrid (1.8s)
+✔ [5119/5296] Built CondensedZenith.DirectBudget (5.1s)
+✔ [5120/5296] Built CondensedZenith.DirectFlag (5.1s)
+✔ [5124/5296] Built CondensedZenith.FakeTrace (4.8s)
+✔ [5126/5296] Built CondensedZenith.KoszulActions (5.7s)
+✔ [5127/5296] Built CondensedZenith.CoherentDigits (1.0s)
+✔ [5128/5296] Built CondensedZenith.KoszulPair (8.0s)
+✔ [5129/5296] Built CondensedZenith.LowerScalar (7.3s)
+✔ [5131/5296] Built CondensedZenith.FakeSignal (5.8s)
+✔ [5136/5296] Built CondensedZenith.FakeWitness (3.1s)
+✔ [5137/5296] Built CondensedZenith.DirectStrata (5.7s)
+✔ [5140/5296] Built CondensedZenith.UpperTranspose (7.8s)
+✔ [5142/5296] Built CondensedZenith.CoherentSupport (1.4s)
+✔ [5144/5296] Built CondensedZenith.DirectMatrix (5.3s)
+✔ [5146/5296] Built CondensedZenith.LowerDistance (11s)
+✔ [5148/5296] Built CondensedZenith.FakeProjection (3.5s)
+✔ [5150/5296] Built CondensedZenith.KoszulBlocks (5.3s)
+✔ [5152/5296] Built CondensedZenith.FakeBudget (5.4s)
+✔ [5154/5296] Built CondensedZenith.UpperControl (5.3s)
+✔ [5156/5296] Built CondensedZenith.DirectExponent (5.6s)
+✔ [5158/5296] Built CondensedZenith.FakeRank (2.7s)
+✔ [5160/5296] Built CondensedZenith.LowerRepair (6.5s)
+✔ [5162/5296] Built CondensedZenith.KoszulPower (6.0s)
+✔ [5164/5296] Built CondensedZenith.FakeThreshold (6.0s)
+✔ [5166/5296] Built CondensedZenith.UpperFeedback (7.1s)
+✔ [5168/5296] Built CondensedZenith.UpperArcs (8.5s)
+✔ [5170/5296] Built CondensedZenith.LowerCompression (5.9s)
+✔ [5172/5296] Built CondensedZenith.FakeEnvelope (4.5s)
+✔ [5174/5296] Built CondensedZenith.KoszulRectangle (8.3s)
+✔ [5176/5296] Built CondensedZenith.EndComplete (32s)
+✔ [5178/5296] Built CondensedZenith.LowerLayer (4.5s)
+✔ [5180/5296] Built CondensedZenith.LowerVertex (4.7s)
+✔ [5182/5296] Built CondensedZenith.KoszulPoint (5.5s)
+✔ [5184/5296] Built CondensedZenith.LowerFaces (4.6s)
+✔ [5186/5296] Built CondensedZenith.LowerDirection (4.7s)
+✔ [5188/5296] Built CondensedZenith.KoszulCone (39s)
+✔ [5190/5296] Built CondensedZenith.LowerPrimitive (4.5s)
+✔ [5192/5296] Built CondensedZenith.LowerEdge (4.7s)
+✔ [5194/5296] Built CondensedZenith.LowerTree (4.9s)
+✔ [5196/5296] Built CondensedZenith.KoszulResidue (5.9s)
+✔ [5198/5296] Built CondensedZenith.UpperIntervals (17s)
+✔ [5200/5296] Built CondensedZenith.LowerProjection (4.5s)
+✔ [5202/5296] Built CondensedZenith.LowerInteger (4.9s)
+✔ [5204/5296] Built CondensedZenith.KoszulDual (4.3s)
+✔ [5206/5296] Built CondensedZenith.LowerClip (4.8s)
+✔ [5208/5296] Built CondensedZenith.LowerWindow (7.6s)
+✔ [5210/5296] Built CondensedZenith.UpperDiscount (7.5s)
+✔ [5212/5296] Built CondensedZenith.LowerRay (4.4s)
+✔ [5214/5296] Built CondensedZenith.LowerPoly (4.3s)
+✔ [5216/5296] Built CondensedZenith.LowerMasks (5.2s)
+✔ [5218/5296] Built CondensedZenith.LowerMinimum (3.8s)
+✔ [5220/5296] Built CondensedZenith.UpperPlan (3.3s)
+✔ [5222/5296] Built CondensedZenith.EndTriangle (23s)
+✔ [5223/5296] Built CondensedZenith.LowerSimplex (10s)
+✔ [5224/5296] Built CondensedZenith.LowerExact (5.5s)
+✔ [5228/5296] Built CondensedZenith.UpperThree5 (6.4s)
+✔ [5229/5296] Built CondensedZenith.UpperThree6 (6.4s)
+✔ [5230/5296] Built CondensedZenith.UpperThree4 (6.6s)
+✔ [5231/5296] Built CondensedZenith.UpperThree7 (6.6s)
+✔ [5236/5296] Built CondensedZenith.UpperThree8 (7.1s)
+✔ [5238/5296] Built CondensedZenith.UpperThree3 (7.1s)
+✔ [5239/5296] Built CondensedZenith.UpperThree2 (6.8s)
+✔ [5240/5296] Built CondensedZenith.UpperSeven1 (5.4s)
+✔ [5244/5296] Built CondensedZenith.UpperThree1 (7.1s)
+✔ [5246/5296] Built CondensedZenith.UpperSeven0 (5.7s)
+✔ [5248/5296] Built CondensedZenith.UpperThree0 (6.5s)
+✔ [5250/5296] Built CondensedZenith.LowerScale (5.6s)
+✔ [5252/5296] Built CondensedZenith.UpperCorners (7.5s)
+✔ [5254/5296] Built CondensedZenith.LowerAudit (4.3s)
+✔ [5256/5296] Built CondensedZenith.UpperThree (3.1s)
+✔ [5258/5296] Built CondensedZenith.UpperSeven (4.0s)
+✔ [5260/5296] Built CondensedZenith.UpperCharge (6.2s)
+✔ [5262/5296] Built CondensedZenith.LowerRows (6.4s)
+✔ [5264/5296] Built CondensedZenith.LowerGCD (4.5s)
+✔ [5266/5296] Built CondensedZenith.UpperTriplePay (4.7s)
+✔ [5268/5296] Built CondensedZenith.UpperSevenPay (5.1s)
+✔ [5270/5296] Built CondensedZenith.LowerBits (3.1s)
+✔ [5272/5296] Built CondensedZenith.UpperDispatch (3.9s)
+✔ [5274/5296] Built CondensedZenith.LowerStep (3.1s)
+✔ [5276/5296] Built CondensedZenith.LowerReplay (3.2s)
+✔ [5278/5296] Built CondensedZenith.UpperTheorem (5.5s)
+✔ [5280/5296] Built CondensedZenith.EndVanishing (33s)
+✔ [5282/5296] Built CondensedZenith.EndModels (38s)
+✔ [5284/5296] Built CondensedZenith.EndKernel (3.7s)
+✔ [5286/5296] Built CondensedZenith.EndExact (25s)
+✔ [5288/5296] Built CondensedZenith.EndObject (26s)
+✔ [5290/5296] Built CondensedZenith.EndMatrix (5.2s)
+✔ [5292/5296] Built CondensedZenith.EndRing (4.9s)
+✔ [5294/5296] Built CondensedZenith (4.2s)
+Build completed successfully (5296 jobs).
+flagship groups 35 entries 114
+modules 89 lines 7650 longest 161 forbidden 0
+named declarations 729 {'def': 264, 'lemma': 304, 'theorem': 125, 'abbrev': 18, 'structure': 16, 'inductive': 2}
+'CondensedZenith.Coherence.admissible' does not depend on any axioms
+'CondensedZenith.Coherence.canonical' does not depend on any axioms
+'CondensedZenith.Coherence.weaker' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Coherence.finer' does not depend on any axioms
+'CondensedZenith.Coherence.joint' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Coherence.compatible' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Coherence.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.Cell' does not depend on any axioms
+'CondensedZenith.Coherence.Labels' does not depend on any axioms
+'CondensedZenith.Coherence.Weight' does not depend on any axioms
+'CondensedZenith.Coherence.region' does not depend on any axioms
+'CondensedZenith.Coherence.box' does not depend on any axioms
+'CondensedZenith.Coherence.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.label_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.label_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.fromBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.bound' depends on axioms: [Classical.choice]
+'CondensedZenith.Coherence.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.difference' does not depend on any axioms
+'CondensedZenith.Coherence.principle' does not depend on any axioms
+'CondensedZenith.Coherence.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.column' does not depend on any axioms
+'CondensedZenith.Coherence.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Coherence.agreement' does not depend on any axioms
+'CondensedZenith.Coherence.compatibleColumns' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Coherence.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.sampling' does not depend on any axioms
+'CondensedZenith.Direct.allocation' depends on axioms: [propext]
+'CondensedZenith.Direct.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.optimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.sampling_bound' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Direct.exact_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.finite_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.finite_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.identity_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.restrict_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.read_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.one_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.all_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Direct.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.fluctuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.small_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.large_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Strata.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.ontoQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.quotient_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.complete_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.on_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.single_killed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.restrictB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.lift_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.injective_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.restrictToGenerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.ringObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.solid_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.restrict_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.onto_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.every_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.kernel_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.matrixQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.matrix_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.derived_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.series_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.integral_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.comparison_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.comparison_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.comparison_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.internal_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.self_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.external_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.operate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.operate_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.ideal_description' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.endomorphism_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.product_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.erase_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.erase_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.corner_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.extend_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.series_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.integral_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.null_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.null_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.powerAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Endomorphism.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.aspect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.price_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.all_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.endpoint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.unit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.finite_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.balances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.Filter.critical_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.sumBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.sumAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.sector_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.on_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.spectral_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.antichain_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.first_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.choose_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.localPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.pooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.three_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.betweenPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.finite_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.discrete_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.cauchy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.trace_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.energy_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.energy_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.trace_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.witness_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Fake.witness_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.coefficients_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.right_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.left_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.shift_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.drop_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.lower_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.distinguished_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonalMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonal_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonal_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonal_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.diagonal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.oneBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.pre_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.scalarTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.scalar_distinguished' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.scalar_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.scalar_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.scalar_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.adic_window_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.jet_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.artin_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.residue_window_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.internal_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.internal_artin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.first_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.exact_of_desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.exact_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.quotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.d_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.second_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.Resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.post_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.xShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.yShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.xPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.yPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.power_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.atX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.atY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.linear_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.linearX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.linearY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.atPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.point_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.pointQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.point_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.internal_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.external_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.exact_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.prefix_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.correctionIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.correction_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.outer_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.outer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.outer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.outer_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.remainder_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.alongX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.alongY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.reduceY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.reduceBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.normalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.quotient_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.internal_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.external_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.modMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.modSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.three_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.mod_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.artin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.rectangle_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.finiteResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.artin_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Koszul.external_artin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.DataTree' does not depend on any axioms
+'CondensedZenith.Anisotropic.interpret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.initialExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.audit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.auditSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.audited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.fromAudit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Cone' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Anisotropic.Cone.view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Cone.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.sameRay' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.sameRaySpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.bitsSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.sharedBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.coveredBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.neighborsSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pairingCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.slackCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.crossPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.crossFeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.crossTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.insertTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.fixedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.endpointFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.cutEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.freeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.minBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.trinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.layerTrinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.allCovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Gate' does not depend on any axioms
+'CondensedZenith.Anisotropic.compareAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.clipMag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.clipSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.layerCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.authorized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.testFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.validCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.wt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.invZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.radPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.wtPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.totalZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.invSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.minorCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.minorTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.priceError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.oneDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.crossingPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.fromFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.oneDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.vertexPast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.sameSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.lineSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.segmentPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.newVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.productMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.readEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pricedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.minSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.priceAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.ratioWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.noEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.nullDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pairingDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pairingScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.feasibleInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.tightMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.memNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.nullInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.tightRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.oldRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.noEscapeInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.faceMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.redundantCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.commonFactor' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.shorten' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.mix' does not depend on any axioms
+'CondensedZenith.Anisotropic.rawMeet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.mixEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.reducedSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.meetSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Code' does not depend on any axioms
+'CondensedZenith.Anisotropic.digit' does not depend on any axioms
+'CondensedZenith.Anisotropic.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.weightNumerator' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.baseCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.signMatrix' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.Form' does not depend on any axioms
+'CondensedZenith.Anisotropic.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rightSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.codeTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.restrictedCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.wholeCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.branchCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.codeOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.atomCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.scaledCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.amplitudeEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rhsEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.integerCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.polarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.polarityAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.polarityMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.liftLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.priceExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.liftRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.billSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.probeSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.signedRectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Masks' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Anisotropic.standard' does not depend on any axioms
+'CondensedZenith.Anisotropic.originals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.gateValue' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.narrow' depends on axioms: [propext, Quot.sound]
+'CondensedZenith.Anisotropic.follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.turn' does not depend on any axioms
+'CondensedZenith.Anisotropic.breaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.maskTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.triangularCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.originalsSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.gateDecode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.gateReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.narrowSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.standardSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.turnDecode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.breaksSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.maskSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.maskSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.compactBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.compactDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.lengthBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.shortLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.inBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.edgeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.recompute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.edgeTestSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.recomputeSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.updateSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.firstPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.admitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.disjointAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.partitioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.atomRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.chooseSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.smallerAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.addDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.reverseAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.testAtoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.atomChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.primitiveAuthorized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.projectPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.unproject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.projectInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.slackProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.unprojectProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.feasibleSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pairProjected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.vertexProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.isolationTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.finitePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Ray' does not depend on any axioms
+'CondensedZenith.Anisotropic.Ray.tail' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.Ray.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Ray.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.checkedRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.clearScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.clearMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.lowerDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.digitsSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.threeDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.repairCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.basicCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.firstCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.basicRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.normalGenerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.generatorsSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.firstSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.newton' does not depend on any axioms
+'CondensedZenith.Anisotropic.rootDigit' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.endpointCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.endpointPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.replayPass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.replaySound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.fromReplay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Row' does not depend on any axioms
+'CondensedZenith.Anisotropic.scale' depends on axioms: [propext]
+'CondensedZenith.Anisotropic.Row.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Row.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.cutRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.massRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.basicRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.scalePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.planeExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rowInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.cutRowSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.massRowSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.basicSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rowValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rowPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rowNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rowNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rowZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.capRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.tailPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.goodLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.lineWest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.lineEast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.twoUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.farUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.spanLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.shortTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.formValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.totalValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.projectedScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.integerScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.totalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.reducedMeet' does not depend on any axioms
+'CondensedZenith.Anisotropic.reducedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.meetCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.integerCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.totalPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.initialRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.simplexBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.isolatedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rayVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.vertexRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.raysExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.startSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rebuild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pathPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pathLifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.rebuildSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.noCutSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.stepSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.startPlanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.startFeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.positivePlanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.frameTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.startFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.inspect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.floorPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.approved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.seriesFromTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.operatorFromTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.Plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.linePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.onLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.reversePairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.advancing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.needsPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.vertexBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.vertexPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.priceUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.exhibit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.exampleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.frameWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.claimEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.upperPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Anisotropic.upperWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.estimate_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.wide_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.pooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.pooled_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.top_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.middle_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.budget_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.totalCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.totalCost_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.totalCost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.cost_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.load_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bank_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Window.check.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Window.side.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Valid.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Valid.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Valid.promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Valid.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.proceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.discount_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.discount_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.rowPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.NoCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.basic_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.free_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.choose_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.tail_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.first_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.second_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.first_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.either_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.second_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Rebate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Rebate.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Rebate.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Window.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Window.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Window.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.topFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.sevenRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.Three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.SevenBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.ThreeBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.allSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandSeven0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandSeven1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.seven_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.seven_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.sparse_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.TooCostly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.strict_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.allThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.bandThree8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.axisVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.probe_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.probe_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.measured_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.reverseTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.reverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.dense_quote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedZenith.Cost.dense_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS #print axioms 729 allowed: propext Classical.choice Quot.sound
+$ timeout 480 leanchecker -v CondensedZenith
+replaying CondensedZenith
+$ timeout 480 leanchecker -v CondensedZenith.CoherentDigits
+replaying CondensedZenith.CoherentDigits
+$ timeout 480 leanchecker -v CondensedZenith.CoherentGrid
+replaying CondensedZenith.CoherentGrid
+$ timeout 480 leanchecker -v CondensedZenith.CoherentSupport
+replaying CondensedZenith.CoherentSupport
+$ timeout 480 leanchecker -v CondensedZenith.DirectBudget
+replaying CondensedZenith.DirectBudget
+$ timeout 480 leanchecker -v CondensedZenith.DirectExponent
+replaying CondensedZenith.DirectExponent
+$ timeout 480 leanchecker -v CondensedZenith.DirectFlag
+replaying CondensedZenith.DirectFlag
+$ timeout 480 leanchecker -v CondensedZenith.DirectMatrix
+replaying CondensedZenith.DirectMatrix
+$ timeout 480 leanchecker -v CondensedZenith.DirectStrata
+replaying CondensedZenith.DirectStrata
+$ timeout 480 leanchecker -v CondensedZenith.EndComplete
+replaying CondensedZenith.EndComplete
+$ timeout 480 leanchecker -v CondensedZenith.EndExact
+replaying CondensedZenith.EndExact
+$ timeout 480 leanchecker -v CondensedZenith.EndKernel
+replaying CondensedZenith.EndKernel
+$ timeout 480 leanchecker -v CondensedZenith.EndMatrix
+replaying CondensedZenith.EndMatrix
+$ timeout 480 leanchecker -v CondensedZenith.EndModels
+replaying CondensedZenith.EndModels
+$ timeout 480 leanchecker -v CondensedZenith.EndObject
+replaying CondensedZenith.EndObject
+$ timeout 480 leanchecker -v CondensedZenith.EndRing
+replaying CondensedZenith.EndRing
+$ timeout 480 leanchecker -v CondensedZenith.EndTriangle
+replaying CondensedZenith.EndTriangle
+$ timeout 480 leanchecker -v CondensedZenith.EndVanishing
+replaying CondensedZenith.EndVanishing
+$ timeout 480 leanchecker -v CondensedZenith.FakeBudget
+replaying CondensedZenith.FakeBudget
+$ timeout 480 leanchecker -v CondensedZenith.FakeEnvelope
+replaying CondensedZenith.FakeEnvelope
+$ timeout 480 leanchecker -v CondensedZenith.FakeProjection
+replaying CondensedZenith.FakeProjection
+$ timeout 480 leanchecker -v CondensedZenith.FakeRank
+replaying CondensedZenith.FakeRank
+$ timeout 480 leanchecker -v CondensedZenith.FakeSignal
+replaying CondensedZenith.FakeSignal
+$ timeout 480 leanchecker -v CondensedZenith.FakeThreshold
+replaying CondensedZenith.FakeThreshold
+$ timeout 480 leanchecker -v CondensedZenith.FakeTrace
+replaying CondensedZenith.FakeTrace
+$ timeout 480 leanchecker -v CondensedZenith.FakeWitness
+replaying CondensedZenith.FakeWitness
+$ timeout 480 leanchecker -v CondensedZenith.KoszulActions
+replaying CondensedZenith.KoszulActions
+$ timeout 480 leanchecker -v CondensedZenith.KoszulBlocks
+replaying CondensedZenith.KoszulBlocks
+$ timeout 480 leanchecker -v CondensedZenith.KoszulCone
+replaying CondensedZenith.KoszulCone
+$ timeout 480 leanchecker -v CondensedZenith.KoszulDual
+replaying CondensedZenith.KoszulDual
+$ timeout 480 leanchecker -v CondensedZenith.KoszulPair
+replaying CondensedZenith.KoszulPair
+$ timeout 480 leanchecker -v CondensedZenith.KoszulPoint
+replaying CondensedZenith.KoszulPoint
+$ timeout 480 leanchecker -v CondensedZenith.KoszulPower
+replaying CondensedZenith.KoszulPower
+$ timeout 480 leanchecker -v CondensedZenith.KoszulRectangle
+replaying CondensedZenith.KoszulRectangle
+$ timeout 480 leanchecker -v CondensedZenith.KoszulResidue
+replaying CondensedZenith.KoszulResidue
+$ timeout 480 leanchecker -v CondensedZenith.LowerAudit
+replaying CondensedZenith.LowerAudit
+$ timeout 480 leanchecker -v CondensedZenith.LowerBits
+replaying CondensedZenith.LowerBits
+$ timeout 480 leanchecker -v CondensedZenith.LowerClip
+replaying CondensedZenith.LowerClip
+$ timeout 480 leanchecker -v CondensedZenith.LowerCompression
+replaying CondensedZenith.LowerCompression
+$ timeout 480 leanchecker -v CondensedZenith.LowerDirection
+replaying CondensedZenith.LowerDirection
+$ timeout 480 leanchecker -v CondensedZenith.LowerDistance
+replaying CondensedZenith.LowerDistance
+$ timeout 480 leanchecker -v CondensedZenith.LowerEdge
+replaying CondensedZenith.LowerEdge
+$ timeout 480 leanchecker -v CondensedZenith.LowerExact
+replaying CondensedZenith.LowerExact
+$ timeout 480 leanchecker -v CondensedZenith.LowerFaces
+replaying CondensedZenith.LowerFaces
+$ timeout 480 leanchecker -v CondensedZenith.LowerGCD
+replaying CondensedZenith.LowerGCD
+$ timeout 480 leanchecker -v CondensedZenith.LowerInteger
+replaying CondensedZenith.LowerInteger
+$ timeout 480 leanchecker -v CondensedZenith.LowerLayer
+replaying CondensedZenith.LowerLayer
+$ timeout 480 leanchecker -v CondensedZenith.LowerMasks
+replaying CondensedZenith.LowerMasks
+$ timeout 480 leanchecker -v CondensedZenith.LowerMinimum
+replaying CondensedZenith.LowerMinimum
+$ timeout 480 leanchecker -v CondensedZenith.LowerPoly
+replaying CondensedZenith.LowerPoly
+$ timeout 480 leanchecker -v CondensedZenith.LowerPrimitive
+replaying CondensedZenith.LowerPrimitive
+$ timeout 480 leanchecker -v CondensedZenith.LowerProjection
+replaying CondensedZenith.LowerProjection
+$ timeout 480 leanchecker -v CondensedZenith.LowerRay
+replaying CondensedZenith.LowerRay
+$ timeout 480 leanchecker -v CondensedZenith.LowerRepair
+replaying CondensedZenith.LowerRepair
+$ timeout 480 leanchecker -v CondensedZenith.LowerReplay
+replaying CondensedZenith.LowerReplay
+$ timeout 480 leanchecker -v CondensedZenith.LowerRows
+replaying CondensedZenith.LowerRows
+$ timeout 480 leanchecker -v CondensedZenith.LowerScalar
+replaying CondensedZenith.LowerScalar
+$ timeout 480 leanchecker -v CondensedZenith.LowerScale
+replaying CondensedZenith.LowerScale
+$ timeout 480 leanchecker -v CondensedZenith.LowerSimplex
+replaying CondensedZenith.LowerSimplex
+$ timeout 480 leanchecker -v CondensedZenith.LowerStep
+replaying CondensedZenith.LowerStep
+$ timeout 480 leanchecker -v CondensedZenith.LowerTree
+replaying CondensedZenith.LowerTree
+$ timeout 480 leanchecker -v CondensedZenith.LowerVertex
+replaying CondensedZenith.LowerVertex
+$ timeout 480 leanchecker -v CondensedZenith.LowerWindow
+replaying CondensedZenith.LowerWindow
+$ timeout 480 leanchecker -v CondensedZenith.UpperArcs
+replaying CondensedZenith.UpperArcs
+$ timeout 480 leanchecker -v CondensedZenith.UpperCharge
+replaying CondensedZenith.UpperCharge
+$ timeout 480 leanchecker -v CondensedZenith.UpperControl
+replaying CondensedZenith.UpperControl
+$ timeout 480 leanchecker -v CondensedZenith.UpperCorners
+replaying CondensedZenith.UpperCorners
+$ timeout 480 leanchecker -v CondensedZenith.UpperDiscount
+replaying CondensedZenith.UpperDiscount
+$ timeout 480 leanchecker -v CondensedZenith.UpperDispatch
+replaying CondensedZenith.UpperDispatch
+$ timeout 480 leanchecker -v CondensedZenith.UpperFeedback
+replaying CondensedZenith.UpperFeedback
+$ timeout 480 leanchecker -v CondensedZenith.UpperIntervals
+replaying CondensedZenith.UpperIntervals
+$ timeout 480 leanchecker -v CondensedZenith.UpperPlan
+replaying CondensedZenith.UpperPlan
+$ timeout 480 leanchecker -v CondensedZenith.UpperSeven
+replaying CondensedZenith.UpperSeven
+$ timeout 480 leanchecker -v CondensedZenith.UpperSeven0
+replaying CondensedZenith.UpperSeven0
+$ timeout 480 leanchecker -v CondensedZenith.UpperSeven1
+replaying CondensedZenith.UpperSeven1
+$ timeout 480 leanchecker -v CondensedZenith.UpperSevenPay
+replaying CondensedZenith.UpperSevenPay
+$ timeout 480 leanchecker -v CondensedZenith.UpperTheorem
+replaying CondensedZenith.UpperTheorem
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree
+replaying CondensedZenith.UpperThree
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree0
+replaying CondensedZenith.UpperThree0
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree1
+replaying CondensedZenith.UpperThree1
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree2
+replaying CondensedZenith.UpperThree2
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree3
+replaying CondensedZenith.UpperThree3
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree4
+replaying CondensedZenith.UpperThree4
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree5
+replaying CondensedZenith.UpperThree5
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree6
+replaying CondensedZenith.UpperThree6
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree7
+replaying CondensedZenith.UpperThree7
+$ timeout 480 leanchecker -v CondensedZenith.UpperThree8
+replaying CondensedZenith.UpperThree8
+$ timeout 480 leanchecker -v CondensedZenith.UpperTranspose
+replaying CondensedZenith.UpperTranspose
+$ timeout 480 leanchecker -v CondensedZenith.UpperTriplePay
+replaying CondensedZenith.UpperTriplePay
+PASS leanchecker -v 89 of 89
