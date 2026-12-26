@@ -1,0 +1,977 @@
+Sat Dec 26 12:23:04 AM UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+name = "CondensedFrontier"
+version = "0.1.0"
+defaultTargets = ["CondensedFrontier"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CondensedFrontier"
+Building four scope adapters from read-only imports
+timeout 3600 lake --wfail build
+✔ [2/140] Built CondensedFrontier.LowerPowers (5.8s)
+✔ [4/140] Built CondensedFrontier.LowerThreshold (8.1s)
+✔ [6/140] Built CondensedFrontier.PriceProfile (8.0s)
+✔ [8/140] Built CondensedFrontier.Sequence (8.3s)
+✔ [10/140] Built CondensedFrontier.PriceVote (8.4s)
+✔ [11/140] Built CondensedFrontier.JointGap (8.5s)
+✔ [14/140] Built CondensedFrontier.PriceAveragePack (8.8s)
+✔ [16/140] Built CondensedFrontier.JointRectangle (9.1s)
+✔ [18/140] Built CondensedFrontier.LowerWalsh (3.5s)
+✔ [20/140] Built CondensedFrontier.PriceBox (4.5s)
+✔ [22/140] Built CondensedFrontier.PricePrimitive (5.7s)
+✔ [24/140] Built CondensedFrontier.JointEstimate (4.9s)
+✔ [26/140] Built CondensedFrontier.LowerCosts (6.3s)
+✔ [28/140] Built CondensedFrontier.Evaluate (6.5s)
+✔ [29/140] Built CondensedFrontier.JointRank (5.7s)
+✔ [30/140] Built CondensedFrontier.Difference (10s)
+✔ [31/140] Built CondensedFrontier.PricePool (5.4s)
+✔ [35/140] Built CondensedFrontier.JointTest (4.6s)
+✔ [38/140] Built CondensedFrontier.JointSketch (4.7s)
+✔ [39/140] Built CondensedFrontier.PriceAverage (5.9s)
+✔ [41/140] Built CondensedFrontier.PriceChord (7.6s)
+✔ [44/140] Built CondensedFrontier.LowerTail (7.1s)
+✔ [45/141] Built CondensedFrontier.JointDual (4.6s)
+✔ [47/141] Built CondensedFrontier.LowerPair (5.6s)
+✔ [51/141] Built CondensedFrontier.Shift (5.7s)
+✔ [53/146] Built CondensedFrontier.LowerMajor (7.2s)
+✔ [1152/1552] Built CondensedFrontier.DiscreteNull (6.4s)
+✔ [1429/1552] Built CondensedFrontier.PriceTransport (5.5s)
+✔ [1432/1552] Built CondensedFrontier.JointCascade (5.3s)
+✔ [1433/1552] Built CondensedFrontier.Iterated (1.1s)
+✔ [1435/1552] Built CondensedFrontier.LowerHeavy (5.9s)
+✔ [1438/1552] Built CondensedFrontier.Growth (4.4s)
+✔ [1440/1552] Built CondensedFrontier.Union (4.6s)
+✔ [1442/1552] Built CondensedFrontier.LowerFrame (5.9s)
+✔ [1444/1552] Built CondensedFrontier.PriceBands (8.0s)
+✔ [1446/1552] Built CondensedFrontier.Uniform (5.2s)
+✔ [1448/1552] Built CondensedFrontier.PriceCoupled (4.6s)
+✔ [1450/1552] Built CondensedFrontier.LowerQuad (5.0s)
+✔ [1452/1552] Built CondensedFrontier.PriceTop (5.3s)
+✔ [1454/1552] Built CondensedFrontier.Divisibility (4.8s)
+✔ [1456/1552] Built CondensedFrontier.LowerHeads (3.5s)
+✔ [1458/1552] Built CondensedFrontier.PriceRate (4.6s)
+✔ [1460/1552] Built CondensedFrontier.LowerSquare (3.4s)
+✔ [1462/1552] Built CondensedFrontier.TensorNull (35s)
+✔ [1464/1552] Built CondensedFrontier.LowerRepair (3.5s)
+✔ [1466/1552] Built CondensedFrontier.LowerSeries (3.0s)
+✔ [1468/1552] Built CondensedFrontier.PriceCharge (4.9s)
+✔ [1470/1552] Built CondensedFrontier.LowerCountable (3.5s)
+✔ [1472/1552] Built CondensedFrontier.PriceResidual (3.7s)
+✔ [1474/1552] Built CondensedFrontier.PriceContradiction (3.3s)
+✔ [1476/1552] Built CondensedFrontier.LowerOperator (5.2s)
+✔ [1478/1552] Built CondensedFrontier.PriceMatrix (3.2s)
+✔ [1480/1552] Built CondensedFrontier.PriceBound (2.8s)
+✔ [1482/1552] Built CondensedFrontier.Dual (39s)
+✔ [1484/1552] Built CondensedFrontier.Basis (4.9s)
+✔ [1486/1552] Built CondensedFrontier.Flatten (7.2s)
+✔ [1488/1552] Built CondensedFrontier.NullRange (3.4s)
+✔ [1490/1552] Built CondensedFrontier.TensorField (38s)
+✔ [1492/1552] Built CondensedFrontier.Quotient (17s)
+✔ [1494/1552] Built CondensedFrontier.Grid (4.9s)
+✔ [1496/1552] Built CondensedFrontier.Residue (5.5s)
+✔ [1498/1552] Built CondensedFrontier.Dilation (4.6s)
+✔ [1500/1552] Built CondensedFrontier.Truncate (4.8s)
+✔ [1502/1552] Built CondensedFrontier.Cover (3.3s)
+✔ [1504/1552] Built CondensedFrontier.Corona (15s)
+✔ [1506/1552] Built CondensedFrontier.Separation (3.0s)
+✔ [1508/1552] Built CondensedFrontier.TensorSeries (21s)
+✔ [1510/1552] Built CondensedFrontier.ResidueDual (16s)
+✔ [1512/1552] Built CondensedFrontier.FilteredCover (4.4s)
+✔ [1514/1552] Built CondensedFrontier.FlatCoefficient (8.8s)
+✔ [1516/1552] Built CondensedFrontier.Detection (9.3s)
+✔ [1518/1552] Built CondensedFrontier.FlatAdic (5.4s)
+✔ [1520/1552] Built CondensedFrontier.Silence (6.5s)
+✔ [1522/1552] Built CondensedFrontier.Jets (17s)
+✔ [1524/1552] Built CondensedFrontier.StagePower (29s)
+✔ [1526/1552] Built CondensedFrontier.InternalRestrict (13s)
+✔ [1528/1552] Built CondensedFrontier.InternalProduct (15s)
+✔ [1530/1552] Built CondensedFrontier.StageAdic (45s)
+✔ [1532/1552] Built CondensedFrontier.Bilinear (31s)
+✔ [1534/1552] Built CondensedFrontier.FilteredClean (43s)
+✔ [1536/1552] Built CondensedFrontier.SquareOff (7.4s)
+✔ [1538/1552] Built CondensedFrontier.InternalSeries (34s)
+✔ [1540/1552] Built CondensedFrontier.InternalSum (3.0s)
+✔ [1542/1552] Built CondensedFrontier.InternalDual (2.9s)
+✔ [1544/1552] Built CondensedFrontier.Stage (35s)
+✔ [1546/1552] Built CondensedFrontier.SquareMap (33s)
+✔ [1548/1552] Built CondensedFrontier.Square (2.9s)
+✔ [1550/1552] Built CondensedFrontier (2.6s)
+Build completed successfully (1552 jobs).
+flagship groups 19 entries 105
+modules 88 lines 7772 longest 157 forbidden 0
+named declarations 683 {'def': 212, 'lemma': 341, 'abbrev': 38, 'theorem': 84, 'structure': 6, 'instance': 2}
+'CondensedFrontier.onePointArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.onePoint_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.atUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.dirac_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.summand_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.basis_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.observe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.observe_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.tensorDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.tensorColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.actPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.tensor_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.embedding_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.pointQuot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.pointQuot_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.pointQuot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.extension_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.gridCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.gridUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.bij_square' depends on axioms: [propext, Quot.sound]
+'CondensedFrontier.Internal.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.iso_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.differenceMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.difference_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.difference_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.compatible_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.complete_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.dilate_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.dilate_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.step_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.weighted_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.leg_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.leg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.evalTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.evalTrace_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jointTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.makeSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.make_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.makeHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.make_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.finiteMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.finite_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.truncated_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.finite_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.scale_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.multiple_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.divide_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.finiteUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.functor_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.scalarRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.scalarHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.scalarHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.onGenerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.onGenerators_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integralDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.seriesDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.series_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.series_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.nullObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.sample_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.read_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.item_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.includeSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.include_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.read_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.discrete_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.split_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.first_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.clean_colimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.lift_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.lift_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.augmentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.augmentationColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.Resolution.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.adic_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.adic_image_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.integral_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.series_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.adic_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.flat_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.coeff_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.coeff_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.coeff_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.coeff_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.representNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.flattened_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.rational_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.single_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.grid_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.grid_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.by_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.circle_power_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.discrete_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.Weight' does not depend on any axioms
+'CondensedFrontier.Scale.weightOrder' does not depend on any axioms
+'CondensedFrontier.Scale.common' depends on axioms: [propext, Quot.sound]
+'CondensedFrontier.Scale.weightFiltered' depends on axioms: [propext, Quot.sound]
+'CondensedFrontier.Scale.diagonal_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.box_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.square_cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.box_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.assembleDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.assemble_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.assemble_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.integral_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.series_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.AtSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.Pwr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.singleton_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.read_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.first_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.premap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.premap_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.premap_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.changeInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualAdic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.dualIntegralToSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.funSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.funSum_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.restrictEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.entry_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.sumProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.sum_represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Iterated.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Iterated.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Iterated.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Iterated.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.layersExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.special_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.endpoint_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.gap_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.next_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.stop_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.one_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.no_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.coord_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.eval_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.trial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.openInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.interval_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.level' does not depend on any axioms
+'CondensedFrontier.Rectangular.tariff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.along_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.along_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.low_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.exponent_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Rectangular.level_le' depends on axioms: [propext]
+'CondensedFrontier.Rectangular.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.encoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.seven_eighths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.full_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Joint.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.charge_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.surplus_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.packed_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.I' does not depend on any axioms
+'CondensedFrontier.Lower.Vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.Mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.absH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.symmH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.zeroH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.orthH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.inverseH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.lengthV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.length_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.length_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.mass_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.mass_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.frame_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.dots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.trace_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.row_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.cover_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.entrysum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.entry_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.row_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.cell_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.row_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.row_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.test_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.bounded_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.single_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.slope_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.slope_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.indices' does not depend on any axioms
+'CondensedFrontier.Lower.unitOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.matrixOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.matrix_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.output_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.entry_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.input_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.output_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.radius_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.any_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.hadamard_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.Data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.Pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.swap_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.turn_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.bits' does not depend on any axioms
+'CondensedFrontier.LowerPowers.cap' does not depend on any axioms
+'CondensedFrontier.LowerPowers.side' depends on axioms: [propext]
+'CondensedFrontier.LowerPowers.check' depends on axioms: [propext]
+'CondensedFrontier.LowerPowers.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.cap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.weighted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.Controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.bill_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.four_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.repair_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.Rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.max_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.rep_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.residual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.first_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.weight_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.inv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.CJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.mass_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.length_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.weighted_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.segment_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.segment_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.segment_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.shift_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.tangent_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.tiny_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.below_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.two_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Lower.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.left2' does not depend on any axioms
+'CondensedFrontier.LowerPowers.right2' does not depend on any axioms
+'CondensedFrontier.LowerPowers.roots2' does not depend on any axioms
+'CondensedFrontier.LowerPowers.tensor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.LowerPowers.left3' does not depend on any axioms
+'CondensedFrontier.LowerPowers.right3' does not depend on any axioms
+'CondensedFrontier.LowerPowers.roots3' does not depend on any axioms
+'CondensedFrontier.LowerPowers.tensor3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.points_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.include_basis_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.restrict_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.rise_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.spanFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.spanFee_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.span_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.mean_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.RandomPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.avg_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.RandomPack.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.RandomPack.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.merge_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.C_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.C_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.C_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.shape_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.affine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.fixedFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Ready.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.ready_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.saving_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.diff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Band.charge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Band.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Band.atom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.charge_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.activityFlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.utilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.utilization_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.used_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.gap_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.deriv_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.gap_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.local_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.tangent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.tangent_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.mean_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.load_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.joint_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.uncapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.pack_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.pack_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.pack_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.pack_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.piece_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.piece_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.reserve_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.reserve_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.reserve_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.gap_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.reserve_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.reserve_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.reserve_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.wid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.small_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.large_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.rem_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.sum_wid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.sum_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.height_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.potential_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.credit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.fee_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.cost_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.rad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.rad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.load_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.height_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.rate_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.limit_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.cost_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.mass_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.load_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.limit_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.axis_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.buy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.residual_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.residual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.quote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.widest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.cell_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Band.shape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.top_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.tail_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Axis.vote_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.gain_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.gain_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.Ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Price.ready_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.short_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.delta_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.delta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.quotient_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.quotient_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.mulAdic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.adic_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.mult_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.first_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.first_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.multiple' depends on axioms: [propext]
+'CondensedFrontier.multiple_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.multiple_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.residueIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.pointReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.reduction_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.residue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.residue_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.residue_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.residue_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.pointOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.first_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.constant_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.corona_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.cZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.productSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.copiesIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.powerFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.copies_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.copies_colimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.power_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.assemble_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.power_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.rational_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.series_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.nullProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.probe_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.integral_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.rational_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shiftRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shiftLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shift_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shift_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.single_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.specialMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.special_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.constantTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.special_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.no_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.power_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Internal.vanish_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.integral_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.square_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.mixed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.rational_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.encode_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.encode_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.actPair_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.actPair_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.weighted_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.encode_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.shapeIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.pass_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.square_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.compare_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.stage_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.stage_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.stage_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.presentedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.diagonalQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.series_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.expand_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.stage_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.grid_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.grid_right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.grid_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.invert_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.invert_primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.invert_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.integral_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.extendScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.scalarRetract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.powerAdj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.nullHeart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.retract_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.scalar_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.integral_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.integral_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.seriesMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.series_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.atHeart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.seriesTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.series_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.cross_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Tensor.local_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shiftIter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.shiftIter_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.single_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.truncated_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jetMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.jet_desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.uniformNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.uniform_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.evalLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.evalLeg_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.evalSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.eval_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedFrontier.Scale.bySections' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS #print axioms 683 allowed: propext Classical.choice Quot.sound
+$ timeout 480 leanchecker -v CondensedFrontier
+replaying CondensedFrontier
+$ timeout 480 leanchecker -v CondensedFrontier.Basis
+replaying CondensedFrontier.Basis
+$ timeout 480 leanchecker -v CondensedFrontier.Bilinear
+replaying CondensedFrontier.Bilinear
+$ timeout 480 leanchecker -v CondensedFrontier.Corona
+replaying CondensedFrontier.Corona
+$ timeout 480 leanchecker -v CondensedFrontier.Cover
+replaying CondensedFrontier.Cover
+$ timeout 480 leanchecker -v CondensedFrontier.Detection
+replaying CondensedFrontier.Detection
+$ timeout 480 leanchecker -v CondensedFrontier.Difference
+replaying CondensedFrontier.Difference
+$ timeout 480 leanchecker -v CondensedFrontier.Dilation
+replaying CondensedFrontier.Dilation
+$ timeout 480 leanchecker -v CondensedFrontier.DiscreteNull
+replaying CondensedFrontier.DiscreteNull
+$ timeout 480 leanchecker -v CondensedFrontier.Divisibility
+replaying CondensedFrontier.Divisibility
+$ timeout 480 leanchecker -v CondensedFrontier.Dual
+replaying CondensedFrontier.Dual
+$ timeout 480 leanchecker -v CondensedFrontier.Evaluate
+replaying CondensedFrontier.Evaluate
+$ timeout 480 leanchecker -v CondensedFrontier.FilteredClean
+replaying CondensedFrontier.FilteredClean
+$ timeout 480 leanchecker -v CondensedFrontier.FilteredCover
+replaying CondensedFrontier.FilteredCover
+$ timeout 480 leanchecker -v CondensedFrontier.FlatAdic
+replaying CondensedFrontier.FlatAdic
+$ timeout 480 leanchecker -v CondensedFrontier.FlatCoefficient
+replaying CondensedFrontier.FlatCoefficient
+$ timeout 480 leanchecker -v CondensedFrontier.Flatten
+replaying CondensedFrontier.Flatten
+$ timeout 480 leanchecker -v CondensedFrontier.Grid
+replaying CondensedFrontier.Grid
+$ timeout 480 leanchecker -v CondensedFrontier.Growth
+replaying CondensedFrontier.Growth
+$ timeout 480 leanchecker -v CondensedFrontier.InternalDual
+replaying CondensedFrontier.InternalDual
+$ timeout 480 leanchecker -v CondensedFrontier.InternalProduct
+replaying CondensedFrontier.InternalProduct
+$ timeout 480 leanchecker -v CondensedFrontier.InternalRestrict
+replaying CondensedFrontier.InternalRestrict
+$ timeout 480 leanchecker -v CondensedFrontier.InternalSeries
+replaying CondensedFrontier.InternalSeries
+$ timeout 480 leanchecker -v CondensedFrontier.InternalSum
+replaying CondensedFrontier.InternalSum
+$ timeout 480 leanchecker -v CondensedFrontier.Iterated
+replaying CondensedFrontier.Iterated
+$ timeout 480 leanchecker -v CondensedFrontier.Jets
+replaying CondensedFrontier.Jets
+$ timeout 480 leanchecker -v CondensedFrontier.JointCascade
+replaying CondensedFrontier.JointCascade
+$ timeout 480 leanchecker -v CondensedFrontier.JointDual
+replaying CondensedFrontier.JointDual
+$ timeout 480 leanchecker -v CondensedFrontier.JointEstimate
+replaying CondensedFrontier.JointEstimate
+$ timeout 480 leanchecker -v CondensedFrontier.JointGap
+replaying CondensedFrontier.JointGap
+$ timeout 480 leanchecker -v CondensedFrontier.JointRank
+replaying CondensedFrontier.JointRank
+$ timeout 480 leanchecker -v CondensedFrontier.JointRectangle
+replaying CondensedFrontier.JointRectangle
+$ timeout 480 leanchecker -v CondensedFrontier.JointSketch
+replaying CondensedFrontier.JointSketch
+$ timeout 480 leanchecker -v CondensedFrontier.JointTest
+replaying CondensedFrontier.JointTest
+$ timeout 480 leanchecker -v CondensedFrontier.LowerCosts
+replaying CondensedFrontier.LowerCosts
+$ timeout 480 leanchecker -v CondensedFrontier.LowerCountable
+replaying CondensedFrontier.LowerCountable
+$ timeout 480 leanchecker -v CondensedFrontier.LowerFrame
+replaying CondensedFrontier.LowerFrame
+$ timeout 480 leanchecker -v CondensedFrontier.LowerHeads
+replaying CondensedFrontier.LowerHeads
+$ timeout 480 leanchecker -v CondensedFrontier.LowerHeavy
+replaying CondensedFrontier.LowerHeavy
+$ timeout 480 leanchecker -v CondensedFrontier.LowerMajor
+replaying CondensedFrontier.LowerMajor
+$ timeout 480 leanchecker -v CondensedFrontier.LowerOperator
+replaying CondensedFrontier.LowerOperator
+$ timeout 480 leanchecker -v CondensedFrontier.LowerPair
+replaying CondensedFrontier.LowerPair
+$ timeout 480 leanchecker -v CondensedFrontier.LowerPowers
+replaying CondensedFrontier.LowerPowers
+$ timeout 480 leanchecker -v CondensedFrontier.LowerQuad
+replaying CondensedFrontier.LowerQuad
+$ timeout 480 leanchecker -v CondensedFrontier.LowerRepair
+replaying CondensedFrontier.LowerRepair
+$ timeout 480 leanchecker -v CondensedFrontier.LowerSeries
+replaying CondensedFrontier.LowerSeries
+$ timeout 480 leanchecker -v CondensedFrontier.LowerSquare
+replaying CondensedFrontier.LowerSquare
+$ timeout 480 leanchecker -v CondensedFrontier.LowerTail
+replaying CondensedFrontier.LowerTail
+$ timeout 480 leanchecker -v CondensedFrontier.LowerThreshold
+replaying CondensedFrontier.LowerThreshold
+$ timeout 480 leanchecker -v CondensedFrontier.LowerWalsh
+replaying CondensedFrontier.LowerWalsh
+$ timeout 480 leanchecker -v CondensedFrontier.NullRange
+replaying CondensedFrontier.NullRange
+$ timeout 480 leanchecker -v CondensedFrontier.PriceAverage
+replaying CondensedFrontier.PriceAverage
+$ timeout 480 leanchecker -v CondensedFrontier.PriceAveragePack
+replaying CondensedFrontier.PriceAveragePack
+$ timeout 480 leanchecker -v CondensedFrontier.PriceBands
+replaying CondensedFrontier.PriceBands
+$ timeout 480 leanchecker -v CondensedFrontier.PriceBound
+replaying CondensedFrontier.PriceBound
+$ timeout 480 leanchecker -v CondensedFrontier.PriceBox
+replaying CondensedFrontier.PriceBox
+$ timeout 480 leanchecker -v CondensedFrontier.PriceCharge
+replaying CondensedFrontier.PriceCharge
+$ timeout 480 leanchecker -v CondensedFrontier.PriceChord
+replaying CondensedFrontier.PriceChord
+$ timeout 480 leanchecker -v CondensedFrontier.PriceContradiction
+replaying CondensedFrontier.PriceContradiction
+$ timeout 480 leanchecker -v CondensedFrontier.PriceCoupled
+replaying CondensedFrontier.PriceCoupled
+$ timeout 480 leanchecker -v CondensedFrontier.PriceMatrix
+replaying CondensedFrontier.PriceMatrix
+$ timeout 480 leanchecker -v CondensedFrontier.PricePool
+replaying CondensedFrontier.PricePool
+$ timeout 480 leanchecker -v CondensedFrontier.PricePrimitive
+replaying CondensedFrontier.PricePrimitive
+$ timeout 480 leanchecker -v CondensedFrontier.PriceProfile
+replaying CondensedFrontier.PriceProfile
+$ timeout 480 leanchecker -v CondensedFrontier.PriceRate
+replaying CondensedFrontier.PriceRate
+$ timeout 480 leanchecker -v CondensedFrontier.PriceResidual
+replaying CondensedFrontier.PriceResidual
+$ timeout 480 leanchecker -v CondensedFrontier.PriceTop
+replaying CondensedFrontier.PriceTop
+$ timeout 480 leanchecker -v CondensedFrontier.PriceTransport
+replaying CondensedFrontier.PriceTransport
+$ timeout 480 leanchecker -v CondensedFrontier.PriceVote
+replaying CondensedFrontier.PriceVote
+$ timeout 480 leanchecker -v CondensedFrontier.Quotient
+replaying CondensedFrontier.Quotient
+$ timeout 480 leanchecker -v CondensedFrontier.Residue
+replaying CondensedFrontier.Residue
+$ timeout 480 leanchecker -v CondensedFrontier.ResidueDual
+replaying CondensedFrontier.ResidueDual
+$ timeout 480 leanchecker -v CondensedFrontier.Separation
+replaying CondensedFrontier.Separation
+$ timeout 480 leanchecker -v CondensedFrontier.Sequence
+replaying CondensedFrontier.Sequence
+$ timeout 480 leanchecker -v CondensedFrontier.Shift
+replaying CondensedFrontier.Shift
+$ timeout 480 leanchecker -v CondensedFrontier.Silence
+replaying CondensedFrontier.Silence
+$ timeout 480 leanchecker -v CondensedFrontier.Square
+replaying CondensedFrontier.Square
+$ timeout 480 leanchecker -v CondensedFrontier.SquareMap
+replaying CondensedFrontier.SquareMap
+$ timeout 480 leanchecker -v CondensedFrontier.SquareOff
+replaying CondensedFrontier.SquareOff
+$ timeout 480 leanchecker -v CondensedFrontier.Stage
+replaying CondensedFrontier.Stage
+$ timeout 480 leanchecker -v CondensedFrontier.StageAdic
+replaying CondensedFrontier.StageAdic
+$ timeout 480 leanchecker -v CondensedFrontier.StagePower
+replaying CondensedFrontier.StagePower
+$ timeout 480 leanchecker -v CondensedFrontier.TensorField
+replaying CondensedFrontier.TensorField
+$ timeout 480 leanchecker -v CondensedFrontier.TensorNull
+replaying CondensedFrontier.TensorNull
+$ timeout 480 leanchecker -v CondensedFrontier.TensorSeries
+replaying CondensedFrontier.TensorSeries
+$ timeout 480 leanchecker -v CondensedFrontier.Truncate
+replaying CondensedFrontier.Truncate
+$ timeout 480 leanchecker -v CondensedFrontier.Uniform
+replaying CondensedFrontier.Uniform
+$ timeout 480 leanchecker -v CondensedFrontier.Union
+replaying CondensedFrontier.Union
+PASS leanchecker -v 88 of 88
