@@ -1,3 +1,9 @@
+import FixedResidueHughes.JoinedDispersion
+import FixedResidueHughes.ShiftFrontier
+import FixedResidueHughes.SquareSlopes
+import FixedResidueHughes.CycleBalance
+import FixedResidueHughes.CubicDual
+import FixedResidueHughes.SieveBoxes
 import FixedResidueHughes.LocalProducts
 import FixedResidueHughes.ThirdShift
 import FixedResidueHughes.HarmanRanges
