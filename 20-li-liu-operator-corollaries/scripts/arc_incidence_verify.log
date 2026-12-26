@@ -1,0 +1,168 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+ArcSlope.lean: OK
+DilationCore.lean: OK
+IncidenceTests.lean: OK
+MixedRows.lean: OK
+ShortWindows.lean: OK
+SpectralCounts.lean: OK
+StripLift.lean: OK
+WeightedBudget.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+name = "arcIncidence"
+version = "0.1.0"
+defaultTargets = ["ArcIncidence"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "ArcIncidence"
+globs = ["DilationCore", "MixedRows", "ArcSlope", "StripLift", "WeightedBudget", "SpectralCounts", "ShortWindows", "IncidenceTests"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   84 ArcSlope.lean
+   90 DilationCore.lean
+  117 IncidenceTests.lean
+   74 MixedRows.lean
+  102 ShortWindows.lean
+   72 SpectralCounts.lean
+   80 StripLift.lean
+   74 WeightedBudget.lean
+  693 total
+source scan PASS
+lake build
+ℹ [2088/2104] Replayed DilationCore
+info: DilationCore.lean:82:0: 'ArcIncidence.image_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DilationCore.lean:83:0: 'ArcIncidence.determinant_dvd' depends on axioms: [propext, Quot.sound]
+info: DilationCore.lean:84:0: 'ArcIncidence.scaled_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DilationCore.lean:85:0: 'ArcIncidence.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DilationCore.lean:86:0: 'ArcIncidence.fine_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DilationCore.lean:87:0: 'ArcIncidence.coarse_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DilationCore.lean:88:0: 'ArcIncidence.row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DilationCore.lean:89:0: 'ArcIncidence.reattach' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2104] Replayed MixedRows
+info: MixedRows.lean:66:0: 'ArcIncidence.two_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:67:0: 'ArcIncidence.diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:68:0: 'ArcIncidence.graph_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:69:0: 'ArcIncidence.two_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:70:0: 'ArcIncidence.optimize_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:71:0: 'ArcIncidence.short_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:72:0: 'ArcIncidence.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedRows.lean:73:0: 'ArcIncidence.path_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2104] Replayed ArcSlope
+info: ArcSlope.lean:79:0: 'ArcIncidence.slot_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArcSlope.lean:80:0: 'ArcIncidence.primal_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArcSlope.lean:81:0: 'ArcIncidence.arc_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArcSlope.lean:82:0: 'ArcIncidence.arc_lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArcSlope.lean:83:0: 'ArcIncidence.arc_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2094/2104] Replayed StripLift
+info: StripLift.lean:73:0: 'ArcIncidence.lift_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripLift.lean:74:0: 'ArcIncidence.shared_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripLift.lean:75:0: 'ArcIncidence.lifted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripLift.lean:76:0: 'ArcIncidence.asymmetric_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripLift.lean:77:0: 'ArcIncidence.retained_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripLift.lean:78:0: 'ArcIncidence.target_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripLift.lean:79:0: 'ArcIncidence.old_row_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2104] Replayed WeightedBudget
+info: WeightedBudget.lean:68:0: 'ArcIncidence.strip_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeightedBudget.lean:69:0: 'ArcIncidence.strip_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeightedBudget.lean:70:0: 'ArcIncidence.diagonal_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeightedBudget.lean:71:0: 'ArcIncidence.tight_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeightedBudget.lean:72:0: 'ArcIncidence.tight_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeightedBudget.lean:73:0: 'ArcIncidence.breakpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2098/2104] Replayed SpectralCounts
+info: SpectralCounts.lean:63:0: 'ArcIncidence.mixed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:64:0: 'ArcIncidence.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:65:0: 'ArcIncidence.central_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:66:0: 'ArcIncidence.central_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:67:0: 'ArcIncidence.wide_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:68:0: 'ArcIncidence.middle_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:69:0: 'ArcIncidence.narrow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:70:0: 'ArcIncidence.narrow_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralCounts.lean:71:0: 'ArcIncidence.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2100/2104] Replayed ShortWindows
+info: ShortWindows.lean:87:0: 'ArcIncidence.localized_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:88:0: 'ArcIncidence.prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:89:0: 'ArcIncidence.direction_product' depends on axioms: [propext, Quot.sound]
+info: ShortWindows.lean:90:0: 'ArcIncidence.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:91:0: 'ArcIncidence.shared_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:92:0: 'ArcIncidence.compose_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:93:0: 'ArcIncidence.length_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:94:0: 'ArcIncidence.line_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:95:0: 'ArcIncidence.short_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:96:0: 'ArcIncidence.refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:97:0: 'ArcIncidence.iterated_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:98:0: 'ArcIncidence.repeat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:99:0: 'ArcIncidence.terminal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:100:0: 'ArcIncidence.moment_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWindows.lean:101:0: 'ArcIncidence.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2102/2104] Built IncidenceTests (4.4s)
+info: IncidenceTests.lean:106:0: 'ArcIncidence.four_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:107:0: 'ArcIncidence.product_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:108:0: 'ArcIncidence.necessary_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:109:0: 'ArcIncidence.below_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:110:0: 'ArcIncidence.half_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:111:0: 'ArcIncidence.third_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:112:0: 'ArcIncidence.cone_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:113:0: 'ArcIncidence.coupled_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:114:0: 'ArcIncidence.projection_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:115:0: 'ArcIncidence.joint_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncidenceTests.lean:116:0: 'ArcIncidence.four_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2104 jobs).
+69 axiom checks PASS
+lake env leanchecker -v DilationCore
+replaying DilationCore
+lake env leanchecker -v MixedRows
+replaying MixedRows
+lake env leanchecker -v ArcSlope
+replaying ArcSlope
+lake env leanchecker -v StripLift
+replaying StripLift
+lake env leanchecker -v WeightedBudget
+replaying WeightedBudget
+lake env leanchecker -v SpectralCounts
+replaying SpectralCounts
+lake env leanchecker -v ShortWindows
+replaying ShortWindows
+lake env leanchecker -v IncidenceTests
+replaying IncidenceTests
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+69 exported theorem records PASS
+9c9acaee433c7ff8d8f97c0bb4c8023d42b86038a0bf9f5fbdc65b8837163108  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7497 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7496 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7496 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+ArcSlope.lean: OK
+DilationCore.lean: OK
+IncidenceTests.lean: OK
+MixedRows.lean: OK
+ShortWindows.lean: OK
+SpectralCounts.lean: OK
+StripLift.lean: OK
+WeightedBudget.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
