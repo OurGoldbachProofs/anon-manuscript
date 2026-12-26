@@ -1,0 +1,452 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+BlockTransfer.lean: OK
+CharacterBudget.lean: OK
+CofactorSteps.lean: OK
+LatticeThickness.lean: OK
+LayerRigidity.lean: OK
+MarkerBalance.lean: OK
+PrimeSignWindows.lean: OK
+RefundMultiplicity.lean: OK
+ShiftedCells.lean: OK
+StationarySlices.lean: OK
+TripleSieve.lean: OK
+source audit passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o BlockTransfer.olean BlockTransfer.lean
+'BlockTransfer.phaseProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockTransfer.symmetricDifferences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockTransfer.blockEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockTransfer.centredSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockTransfer.exponentChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockTransfer.constantObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v BlockTransfer
+replaying BlockTransfer
+BlockTransfer checker passed
+timeout 180 leanexport BlockTransfer -- BlockTransfer.phaseProjection
+BlockTransfer.symmetricDifferences
+BlockTransfer.blockEnergy
+BlockTransfer.centredSecond
+BlockTransfer.exponentChoice
+BlockTransfer.constantObstruction
+4de0d66853a8ce05d7f4bcce29cdc0f07d0de78466c74d969626054fff2797ff  BlockTransfer.ndjson
+BlockTransfer 6 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export BlockTransfer.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10696 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10695 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10695 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+BlockTransfer all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o CharacterBudget.olean CharacterBudget.lean
+'CharacterBudget.parsevalFibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CharacterBudget.productMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CharacterBudget.twoLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CharacterBudget.sharpProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v CharacterBudget
+replaying CharacterBudget
+CharacterBudget checker passed
+timeout 180 leanexport CharacterBudget -- CharacterBudget.parsevalFibres
+CharacterBudget.productMoment
+CharacterBudget.twoLevel
+CharacterBudget.sharpProjection
+fb917701b8aa9c34f179359f88692af1787b34c43a30c5521398ec5ee34699b0  CharacterBudget.ndjson
+CharacterBudget 4 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export CharacterBudget.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 14089 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 14088 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 14088 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+CharacterBudget all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o CofactorSteps.olean CofactorSteps.lean
+'CofactorSteps.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CofactorSteps.forcedCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CofactorSteps.foldCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CofactorSteps.abelStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CofactorSteps.cubicNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CofactorSteps.pairedGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v CofactorSteps
+replaying CofactorSteps
+CofactorSteps checker passed
+timeout 180 leanexport CofactorSteps -- CofactorSteps.abel
+CofactorSteps.forcedCost
+CofactorSteps.foldCoefficient
+CofactorSteps.abelStep
+CofactorSteps.cubicNumerator
+CofactorSteps.pairedGain
+f3fcd32dd9d2cf23027aed62ffe4268ae3dfa22f2d40db80215de033b7e622f9  CofactorSteps.ndjson
+CofactorSteps 6 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export CofactorSteps.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7440 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 7439 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 7439 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+CofactorSteps all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o LatticeThickness.olean LatticeThickness.lean
+'LatticeThickness.thinLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeThickness.volumeGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeThickness.countFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeThickness.fifthLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeThickness.splitMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeThickness.splitCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeThickness.normalisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v LatticeThickness
+replaying LatticeThickness
+LatticeThickness checker passed
+timeout 180 leanexport LatticeThickness -- LatticeThickness.thinLoss
+LatticeThickness.volumeGain
+LatticeThickness.countFive
+LatticeThickness.fifthLoss
+LatticeThickness.splitMinimum
+LatticeThickness.splitCost
+LatticeThickness.normalisation
+440aeeb5faa3f18c8957b3d49e04cbda4a22454e2abe2c58b4a28aa2be1926f0  LatticeThickness.ndjson
+LatticeThickness 7 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export LatticeThickness.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 6992 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 6991 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 6991 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+LatticeThickness all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o LayerRigidity.olean LayerRigidity.lean
+'LayerRigidity.narrowBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerRigidity.deficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerRigidity.tightBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerRigidity.strictGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerRigidity.endpointBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v LayerRigidity
+replaying LayerRigidity
+LayerRigidity checker passed
+timeout 180 leanexport LayerRigidity -- LayerRigidity.narrowBand
+LayerRigidity.deficiency
+LayerRigidity.tightBand
+LayerRigidity.strictGap
+LayerRigidity.endpointBudget
+61b37ff627a05b37c1b29f28f7da7da52712496b2f1984546f3d344977506ab1  LayerRigidity.ndjson
+LayerRigidity 5 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export LayerRigidity.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7127 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7126 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7126 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+LayerRigidity all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o MarkerBalance.olean MarkerBalance.lean
+'MarkerBalance.shiftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkerBalance.pairedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkerBalance.oldBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkerBalance.cancelZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkerBalance.slabLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkerBalance.newTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkerBalance.thresholdLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v MarkerBalance
+replaying MarkerBalance
+MarkerBalance checker passed
+timeout 180 leanexport MarkerBalance -- MarkerBalance.shiftWindow
+MarkerBalance.pairedWindow
+MarkerBalance.oldBarrier
+MarkerBalance.cancelZero
+MarkerBalance.slabLoss
+MarkerBalance.newTable
+MarkerBalance.thresholdLoss
+84683f94195e6bf7ee7dd70d462259ded11d584e70c8a7cee93e90a3b6021cbe  MarkerBalance.ndjson
+MarkerBalance 7 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export MarkerBalance.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7144 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7143 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7143 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+MarkerBalance all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o PrimeSignWindows.olean PrimeSignWindows.lean
+'PrimeSignWindows.positiveRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSignWindows.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSignWindows.extractTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSignWindows.commonSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSignWindows.coherentSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSignWindows.noAdditionalFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSignWindows.thinNeighbourhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v PrimeSignWindows
+replaying PrimeSignWindows
+PrimeSignWindows checker passed
+timeout 180 leanexport PrimeSignWindows -- PrimeSignWindows.positiveRange
+PrimeSignWindows.eliminate
+PrimeSignWindows.extractTriple
+PrimeSignWindows.commonSign
+PrimeSignWindows.coherentSum
+PrimeSignWindows.noAdditionalFactor
+PrimeSignWindows.thinNeighbourhood
+d73c55dc0654c27c5557d9d33634283c8b1b6efedbdf4c9859a04c9203537b0e  PrimeSignWindows.ndjson
+PrimeSignWindows 7 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export PrimeSignWindows.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7264 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7263 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7263 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+PrimeSignWindows all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o RefundMultiplicity.olean RefundMultiplicity.lean
+'RefundMultiplicity.remainingPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.sumCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.starCentre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.starCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.oneLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.truncatedCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefundMultiplicity.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v RefundMultiplicity
+replaying RefundMultiplicity
+RefundMultiplicity checker passed
+timeout 180 leanexport RefundMultiplicity -- RefundMultiplicity.remainingPair
+RefundMultiplicity.sumCredit
+RefundMultiplicity.gate
+RefundMultiplicity.starCentre
+RefundMultiplicity.starCredit
+RefundMultiplicity.oneLarge
+RefundMultiplicity.singleton
+RefundMultiplicity.truncatedCube
+RefundMultiplicity.bracket
+34b2feaf08404ad69a93bcb4549e077cc2e7980e43cf1edeaab5a0ddb614afdb  RefundMultiplicity.ndjson
+RefundMultiplicity 9 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export RefundMultiplicity.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10677 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10676 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10676 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+RefundMultiplicity all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o ShiftedCells.olean ShiftedCells.lean
+'ShiftedCells.movingAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedCells.binaryVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedCells.secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedCells.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedCells.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftedCells.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v ShiftedCells
+replaying ShiftedCells
+ShiftedCells checker passed
+timeout 180 leanexport ShiftedCells -- ShiftedCells.movingAverage
+ShiftedCells.binaryVariance
+ShiftedCells.secondOrder
+ShiftedCells.margin
+ShiftedCells.shifts
+ShiftedCells.trim
+b33cd015a19f79df696331e1f6266e030369cd300cfc37369e8543630f1b5eaf  ShiftedCells.ndjson
+ShiftedCells 6 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export ShiftedCells.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10690 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 10689 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 10689 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ShiftedCells all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o StationarySlices.olean StationarySlices.lean
+'StationarySlices.shortRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StationarySlices.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StationarySlices.derivativeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StationarySlices.offDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StationarySlices.lowCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StationarySlices.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StationarySlices.phaseGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v StationarySlices
+replaying StationarySlices
+StationarySlices checker passed
+timeout 180 leanexport StationarySlices -- StationarySlices.shortRange
+StationarySlices.diagonal
+StationarySlices.derivativeTest
+StationarySlices.offDiagonal
+StationarySlices.lowCorner
+StationarySlices.compression
+StationarySlices.phaseGap
+598a48d48dbbbabe583d9794b394d556b932fc6b4fb05fb8feb68d620880af05  StationarySlices.ndjson
+StationarySlices 7 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export StationarySlices.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7139 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7138 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7138 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+StationarySlices all checks passed
+timeout 180 lean -j 6 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o TripleSieve.olean TripleSieve.lean
+'TripleSieve.primeDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.badDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.coupledTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.mainTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.productInWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.limitingPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.balancing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.largeLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleSieve.sieveError' depends on axioms: [propext, Classical.choice, Quot.sound]
+timeout 180 leanchecker -v TripleSieve
+replaying TripleSieve
+TripleSieve checker passed
+timeout 180 leanexport TripleSieve -- TripleSieve.primeDensity
+TripleSieve.badDensity
+TripleSieve.coupledTerms
+TripleSieve.mainTerm
+TripleSieve.productInWindow
+TripleSieve.limitingPower
+TripleSieve.balancing
+TripleSieve.largeLeg
+TripleSieve.sieveError
+9ddb1ab706d18208eb122aa747978e2e03c94c10a2129df30c4bf65aeea95350  TripleSieve.ndjson
+TripleSieve 9 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export TripleSieve.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7076 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7075 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7075 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+TripleSieve all checks passed

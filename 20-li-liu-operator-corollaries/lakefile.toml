@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates", "BlockTransfer", "CharacterBudget", "CofactorSteps", "LatticeThickness", "LayerRigidity", "MarkerBalance", "PrimeSignWindows", "RefundMultiplicity", "ShiftedCells", "StationarySlices", "TripleSieve"]
 allowNonModules = true
 
 [[require]]
@@ -389,4 +389,81 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "CoupledArcBounds"
 srcDir = "lean/CoupledArcBounds"
 roots = ["WindowNormals", "PairedChains", "PackedWindows", "RayDirections", "DoubledFrequencies", "SpectralMargin"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "BlockTransfer"
+srcDir = "lean"
+roots = ["BlockTransfer"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CharacterBudget"
+srcDir = "lean"
+roots = ["CharacterBudget"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CofactorSteps"
+srcDir = "lean"
+roots = ["CofactorSteps"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LatticeThickness"
+srcDir = "lean"
+roots = ["LatticeThickness"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LayerRigidity"
+srcDir = "lean"
+roots = ["LayerRigidity"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MarkerBalance"
+srcDir = "lean"
+roots = ["MarkerBalance"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PrimeSignWindows"
+srcDir = "lean"
+roots = ["PrimeSignWindows"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "RefundMultiplicity"
+srcDir = "lean"
+roots = ["RefundMultiplicity"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ShiftedCells"
+srcDir = "lean"
+roots = ["ShiftedCells"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "StationarySlices"
+srcDir = "lean"
+roots = ["StationarySlices"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TripleSieve"
+srcDir = "lean"
+roots = ["TripleSieve"]
+allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
