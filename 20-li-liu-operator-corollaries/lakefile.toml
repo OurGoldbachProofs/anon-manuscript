@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement"]
 allowNonModules = true
 
 [[require]]
@@ -246,6 +246,12 @@ name = "GRHCanonSuite"
 srcDir = "lean"
 globs = ["GRHCanonSuite", "GRHCanon.+"]
 allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PrimeWindowRefinement"
+srcDir = "lean/PrimeWindowRefinement"
+roots = ["PencilFrame", "PencilSavings", "AnchoredScales", "WindowReturn", "HybridProjection", "StripTransition", "SlopeCover", "SparseAnchor"]
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
 
 [[lean_lib]]

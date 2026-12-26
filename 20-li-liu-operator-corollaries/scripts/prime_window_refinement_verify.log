@@ -1,0 +1,187 @@
+PrimeWindowRefinement
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+AnchoredScales.lean: OK
+HybridProjection.lean: OK
+PencilFrame.lean: OK
+PencilSavings.lean: OK
+SlopeCover.lean: OK
+SparseAnchor.lean: OK
+StripTransition.lean: OK
+WindowReturn.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+name = "PrimeWindowRefinement"
+name = "mathlib"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+name = "PrimeWindowRefinement"
+globs = ["PencilFrame", "PencilSavings", "AnchoredScales", "WindowReturn", "HybridProjection", "StripTransition", "SlopeCover", "SparseAnchor"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   99 AnchoredScales.lean
+   98 HybridProjection.lean
+   96 PencilFrame.lean
+   96 PencilSavings.lean
+   81 SlopeCover.lean
+   82 SparseAnchor.lean
+   70 StripTransition.lean
+   82 WindowReturn.lean
+  704 total
+source scan PASS
+lake build
+ℹ [2088/2104] Replayed PencilFrame
+info: PencilFrame.lean:84:0: 'PrimeWindowRefinement.pencil_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:85:0: 'PrimeWindowRefinement.pencil_resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:86:0: 'PrimeWindowRefinement.common_modulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:87:0: 'PrimeWindowRefinement.rescale_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:88:0: 'PrimeWindowRefinement.shear_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:89:0: 'PrimeWindowRefinement.ratio_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:90:0: 'PrimeWindowRefinement.line_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:91:0: 'PrimeWindowRefinement.paired_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:92:0: 'PrimeWindowRefinement.dyadic_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:93:0: 'PrimeWindowRefinement.difference_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilFrame.lean:94:0: 'PrimeWindowRefinement.modulation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2104] Replayed PencilSavings
+info: PencilSavings.lean:84:0: 'PrimeWindowRefinement.forced_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:85:0: 'PrimeWindowRefinement.coarse_pencil_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:86:0: 'PrimeWindowRefinement.dual_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:87:0: 'PrimeWindowRefinement.thin_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:88:0: 'PrimeWindowRefinement.saturated_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:89:0: 'PrimeWindowRefinement.below_half_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:90:0: 'PrimeWindowRefinement.six_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:91:0: 'PrimeWindowRefinement.degree_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:92:0: 'PrimeWindowRefinement.mixed_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:93:0: 'PrimeWindowRefinement.rank_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilSavings.lean:94:0: 'PrimeWindowRefinement.unweighted_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2104] Replayed AnchoredScales
+info: AnchoredScales.lean:83:0: 'PrimeWindowRefinement.paired_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:84:0: 'PrimeWindowRefinement.interval_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:85:0: 'PrimeWindowRefinement.common_factor' depends on axioms: [propext, Quot.sound]
+info: AnchoredScales.lean:86:0: 'PrimeWindowRefinement.block_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:87:0: 'PrimeWindowRefinement.schedule_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:88:0: 'PrimeWindowRefinement.initial_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:89:0: 'PrimeWindowRefinement.final_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:90:0: 'PrimeWindowRefinement.interval_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:91:0: 'PrimeWindowRefinement.envelope_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:92:0: 'PrimeWindowRefinement.block_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:93:0: 'PrimeWindowRefinement.block_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:94:0: 'PrimeWindowRefinement.early_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:95:0: 'PrimeWindowRefinement.middle_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:96:0: 'PrimeWindowRefinement.second_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchoredScales.lean:97:0: 'PrimeWindowRefinement.general_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2094/2104] Replayed WindowReturn
+info: WindowReturn.lean:68:0: 'PrimeWindowRefinement.terminal_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:69:0: 'PrimeWindowRefinement.place_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:70:0: 'PrimeWindowRefinement.factor_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:71:0: 'PrimeWindowRefinement.count_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:72:0: 'PrimeWindowRefinement.terminal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:73:0: 'PrimeWindowRefinement.twist_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:74:0: 'PrimeWindowRefinement.single_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:75:0: 'PrimeWindowRefinement.pressure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:76:0: 'PrimeWindowRefinement.small_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:77:0: 'PrimeWindowRefinement.two_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:78:0: 'PrimeWindowRefinement.curve_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:79:0: 'PrimeWindowRefinement.last_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowReturn.lean:80:0: 'PrimeWindowRefinement.square_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2104] Replayed HybridProjection
+info: HybridProjection.lean:84:0: 'PrimeWindowRefinement.residual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:85:0: 'PrimeWindowRefinement.quotient_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:86:0: 'PrimeWindowRefinement.bounded_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:87:0: 'PrimeWindowRefinement.projection_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:88:0: 'PrimeWindowRefinement.energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:89:0: 'PrimeWindowRefinement.small_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:90:0: 'PrimeWindowRefinement.weighted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:91:0: 'PrimeWindowRefinement.projection_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:92:0: 'PrimeWindowRefinement.original_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:93:0: 'PrimeWindowRefinement.early_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:94:0: 'PrimeWindowRefinement.full_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:95:0: 'PrimeWindowRefinement.moment_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HybridProjection.lean:96:0: 'PrimeWindowRefinement.repeated_lift' depends on axioms: [propext, Quot.sound]
+ℹ [2098/2104] Replayed StripTransition
+info: StripTransition.lean:61:0: 'PrimeWindowRefinement.capped_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:62:0: 'PrimeWindowRefinement.plateau_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:63:0: 'PrimeWindowRefinement.end_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:64:0: 'PrimeWindowRefinement.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:65:0: 'PrimeWindowRefinement.relation_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:66:0: 'PrimeWindowRefinement.common_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:67:0: 'PrimeWindowRefinement.weighted_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripTransition.lean:68:0: 'PrimeWindowRefinement.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2100/2104] Replayed SlopeCover
+info: SlopeCover.lean:68:0: 'PrimeWindowRefinement.walk_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:69:0: 'PrimeWindowRefinement.path_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:70:0: 'PrimeWindowRefinement.cluster_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:71:0: 'PrimeWindowRefinement.representative_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:72:0: 'PrimeWindowRefinement.subcover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:73:0: 'PrimeWindowRefinement.discard_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:74:0: 'PrimeWindowRefinement.overlap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:75:0: 'PrimeWindowRefinement.compress_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:76:0: 'PrimeWindowRefinement.cap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:77:0: 'PrimeWindowRefinement.linear_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:78:0: 'PrimeWindowRefinement.chain_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopeCover.lean:79:0: 'PrimeWindowRefinement.curve_specializations' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2102/2104] Built SparseAnchor (4.2s)
+info: SparseAnchor.lean:69:0: 'PrimeWindowRefinement.sparse_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:70:0: 'PrimeWindowRefinement.sparse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:71:0: 'PrimeWindowRefinement.block_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:72:0: 'PrimeWindowRefinement.small_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:73:0: 'PrimeWindowRefinement.shorten_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:74:0: 'PrimeWindowRefinement.real_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:75:0: 'PrimeWindowRefinement.residual_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:76:0: 'PrimeWindowRefinement.next_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:77:0: 'PrimeWindowRefinement.second_expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:78:0: 'PrimeWindowRefinement.early_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:79:0: 'PrimeWindowRefinement.late_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseAnchor.lean:80:0: 'PrimeWindowRefinement.contact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2104 jobs).
+95 axiom checks PASS
+lake env leanchecker -v PencilFrame
+replaying PencilFrame
+lake env leanchecker -v PencilSavings
+replaying PencilSavings
+lake env leanchecker -v AnchoredScales
+replaying AnchoredScales
+lake env leanchecker -v WindowReturn
+replaying WindowReturn
+lake env leanchecker -v HybridProjection
+replaying HybridProjection
+lake env leanchecker -v StripTransition
+replaying StripTransition
+lake env leanchecker -v SlopeCover
+replaying SlopeCover
+lake env leanchecker -v SparseAnchor
+replaying SparseAnchor
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+95 exported theorem records PASS
+40a5e8c6359c6dcc30c63570466f2136765ff335e1996b6eaf046a5a91c3abf3  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7486 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7485 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7485 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+AnchoredScales.lean: OK
+HybridProjection.lean: OK
+PencilFrame.lean: OK
+PencilSavings.lean: OK
+SlopeCover.lean: OK
+SparseAnchor.lean: OK
+StripTransition.lean: OK
+WindowReturn.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
