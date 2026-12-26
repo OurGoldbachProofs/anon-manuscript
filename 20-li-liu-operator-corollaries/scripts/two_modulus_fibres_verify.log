@@ -1,0 +1,144 @@
+PrimeCellGeometry
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+AffineGridTrade.lean: OK
+AnchorReuse.lean: OK
+CentralWalkSwitch.lean: OK
+ShortWalkRanks.lean: OK
+TargetFibreMoments.lean: OK
+TransposedStars.lean: OK
+TwoModulusFibres.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK
+name = "PrimeCellGeometry"
+name = "mathlib"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+name = "PrimeCellGeometry"
+globs = ["TwoModulusFibres", "TransposedStars", "ShortWalkRanks", "AffineGridTrade", "AnchorReuse", "CentralWalkSwitch", "TargetFibreMoments"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   74 AffineGridTrade.lean
+   62 AnchorReuse.lean
+   50 CentralWalkSwitch.lean
+   52 ShortWalkRanks.lean
+   46 TargetFibreMoments.lean
+   61 TransposedStars.lean
+   79 TwoModulusFibres.lean
+  424 total
+source scan PASS
+lake build
+ℹ [2/16] Built TwoModulusFibres (563ms)
+info: TwoModulusFibres.lean:70:0: 'PrimeCellGeometry.compatible_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:71:0: 'PrimeCellGeometry.opposite_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:72:0: 'PrimeCellGeometry.disjoint_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:73:0: 'PrimeCellGeometry.bounded_multiple' depends on axioms: [propext, Quot.sound]
+info: TwoModulusFibres.lean:74:0: 'PrimeCellGeometry.common_root_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:75:0: 'PrimeCellGeometry.primitive_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:76:0: 'PrimeCellGeometry.cube_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:77:0: 'PrimeCellGeometry.three_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoModulusFibres.lean:78:0: 'PrimeCellGeometry.paired_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/16] Built AnchorReuse (563ms)
+info: AnchorReuse.lean:54:0: 'PrimeCellGeometry.row_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchorReuse.lean:55:0: 'PrimeCellGeometry.separated_fractions' depends on axioms: [propext, Quot.sound]
+info: AnchorReuse.lean:56:0: 'PrimeCellGeometry.group_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchorReuse.lean:57:0: 'PrimeCellGeometry.new_packing' depends on axioms: [propext, Quot.sound]
+info: AnchorReuse.lean:58:0: 'PrimeCellGeometry.small_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchorReuse.lean:59:0: 'PrimeCellGeometry.anchor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchorReuse.lean:60:0: 'PrimeCellGeometry.shortened_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AnchorReuse.lean:61:0: 'PrimeCellGeometry.total_loss' depends on axioms: [propext, Quot.sound]
+ℹ [6/16] Built TransposedStars (667ms)
+info: TransposedStars.lean:52:0: 'PrimeCellGeometry.denominator_pair_gain' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:53:0: 'PrimeCellGeometry.many_rows' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:54:0: 'PrimeCellGeometry.lower_ray' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:55:0: 'PrimeCellGeometry.star_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TransposedStars.lean:56:0: 'PrimeCellGeometry.next_rank_budget' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:57:0: 'PrimeCellGeometry.star_grid' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:58:0: 'PrimeCellGeometry.clip_root' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:59:0: 'PrimeCellGeometry.rare_fixed_label' depends on axioms: [propext, Quot.sound]
+info: TransposedStars.lean:60:0: 'PrimeCellGeometry.second_rank_substitution' depends on axioms: [propext, Quot.sound]
+ℹ [8/16] Built ShortWalkRanks (704ms)
+info: ShortWalkRanks.lean:44:0: 'PrimeCellGeometry.path_cost' depends on axioms: [propext, Quot.sound]
+info: ShortWalkRanks.lean:45:0: 'PrimeCellGeometry.reduced_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWalkRanks.lean:46:0: 'PrimeCellGeometry.unit_walks' depends on axioms: [propext, Quot.sound]
+info: ShortWalkRanks.lean:47:0: 'PrimeCellGeometry.primitive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShortWalkRanks.lean:48:0: 'PrimeCellGeometry.shortest_multiple' depends on axioms: [propext, Quot.sound]
+info: ShortWalkRanks.lean:49:0: 'PrimeCellGeometry.reverse_budget' depends on axioms: [propext, Quot.sound]
+info: ShortWalkRanks.lean:50:0: 'PrimeCellGeometry.reverse_zero' depends on axioms: [propext, Quot.sound]
+info: ShortWalkRanks.lean:51:0: 'PrimeCellGeometry.raw_envelope' depends on axioms: [propext, Quot.sound]
+ℹ [10/16] Built AffineGridTrade (843ms)
+info: AffineGridTrade.lean:64:0: 'PrimeCellGeometry.diagonal_balance' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:65:0: 'PrimeCellGeometry.meeting_point' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:66:0: 'PrimeCellGeometry.optimal_under_contact' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:67:0: 'PrimeCellGeometry.budget_truncation' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:68:0: 'PrimeCellGeometry.coupled_gain' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:69:0: 'PrimeCellGeometry.band_trade' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:70:0: 'PrimeCellGeometry.small_prefix' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:71:0: 'PrimeCellGeometry.pair_group' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:72:0: 'PrimeCellGeometry.backward_contact' depends on axioms: [propext, Quot.sound]
+info: AffineGridTrade.lean:73:0: 'PrimeCellGeometry.equal_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/16] Built CentralWalkSwitch (943ms)
+info: CentralWalkSwitch.lean:43:0: 'PrimeCellGeometry.direct_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CentralWalkSwitch.lean:44:0: 'PrimeCellGeometry.full_anchor_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CentralWalkSwitch.lean:45:0: 'PrimeCellGeometry.last_group_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CentralWalkSwitch.lean:46:0: 'PrimeCellGeometry.early_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CentralWalkSwitch.lean:47:0: 'PrimeCellGeometry.remaining_farey' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CentralWalkSwitch.lean:48:0: 'PrimeCellGeometry.joint_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CentralWalkSwitch.lean:49:0: 'PrimeCellGeometry.two_flat_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/16] Built TargetFibreMoments (3.0s)
+info: TargetFibreMoments.lean:39:0: 'PrimeCellGeometry.forced_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TargetFibreMoments.lean:40:0: 'PrimeCellGeometry.forced_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TargetFibreMoments.lean:41:0: 'PrimeCellGeometry.projected_determinant' depends on axioms: [propext, Quot.sound]
+info: TargetFibreMoments.lean:42:0: 'PrimeCellGeometry.rows_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TargetFibreMoments.lean:43:0: 'PrimeCellGeometry.incidence_root' depends on axioms: [propext, Quot.sound]
+info: TargetFibreMoments.lean:44:0: 'PrimeCellGeometry.strip_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TargetFibreMoments.lean:45:0: 'PrimeCellGeometry.endpoint_comparison' depends on axioms: [propext, Quot.sound]
+Build completed successfully (16 jobs).
+58 axiom checks PASS
+lake env leanchecker -v TwoModulusFibres
+replaying TwoModulusFibres
+lake env leanchecker -v TransposedStars
+replaying TransposedStars
+lake env leanchecker -v ShortWalkRanks
+replaying ShortWalkRanks
+lake env leanchecker -v AffineGridTrade
+replaying AffineGridTrade
+lake env leanchecker -v AnchorReuse
+replaying AnchorReuse
+lake env leanchecker -v CentralWalkSwitch
+replaying CentralWalkSwitch
+lake env leanchecker -v TargetFibreMoments
+replaying TargetFibreMoments
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+58 exported theorem records PASS
+05f161a9951e4eeb80d67172c25c42bd03739556a995aa33b436157d2edef198  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2628 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2627 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2627 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+AffineGridTrade.lean: OK
+AnchorReuse.lean: OK
+CentralWalkSwitch.lean: OK
+ShortWalkRanks.lean: OK
+TargetFibreMoments.lean: OK
+TransposedStars.lean: OK
+TwoModulusFibres.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK

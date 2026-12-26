@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates", "BlockTransfer", "CharacterBudget", "CofactorSteps", "LatticeThickness", "LayerRigidity", "MarkerBalance", "PrimeSignWindows", "RefundMultiplicity", "ShiftedCells", "StationarySlices", "TripleSieve"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates", "BlockTransfer", "CharacterBudget", "CofactorSteps", "LatticeThickness", "LayerRigidity", "MarkerBalance", "PrimeSignWindows", "RefundMultiplicity", "ShiftedCells", "StationarySlices", "TripleSieve", "AffineGridTrade", "AnchorReuse", "CentralWalkSwitch", "ShortWalkRanks", "TargetFibreMoments", "TransposedStars", "TwoModulusFibres"]
 allowNonModules = true
 
 [[require]]
@@ -465,5 +465,54 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "TripleSieve"
 srcDir = "lean"
 roots = ["TripleSieve"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "AffineGridTrade"
+srcDir = "lean"
+roots = ["AffineGridTrade"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "AnchorReuse"
+srcDir = "lean"
+roots = ["AnchorReuse"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CentralWalkSwitch"
+srcDir = "lean"
+roots = ["CentralWalkSwitch"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ShortWalkRanks"
+srcDir = "lean"
+roots = ["ShortWalkRanks"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TargetFibreMoments"
+srcDir = "lean"
+roots = ["TargetFibreMoments"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TransposedStars"
+srcDir = "lean"
+roots = ["TransposedStars"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TwoModulusFibres"
+srcDir = "lean"
+roots = ["TwoModulusFibres"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
