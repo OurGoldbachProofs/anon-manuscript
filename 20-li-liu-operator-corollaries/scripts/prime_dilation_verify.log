@@ -1,0 +1,158 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Asymmetric.lean: OK
+Bounds.lean: OK
+Endpoint.lean: OK
+Grid.lean: OK
+MainScale.lean: OK
+Slots.lean: OK
+Transfer.lean: OK
+Windows.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+name = "primeDilation"
+version = "0.1.0"
+defaultTargets = ["PrimeDilation"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "PrimeDilation"
+globs = ["Grid", "MainScale", "Slots", "Asymmetric", "Bounds", "Transfer", "Windows", "Endpoint"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   72 Asymmetric.lean
+  111 Bounds.lean
+   92 Endpoint.lean
+   71 Grid.lean
+   97 MainScale.lean
+  106 Slots.lean
+   82 Transfer.lean
+   61 Windows.lean
+  692 total
+source scan PASS
+lake build
+ℹ [2088/2104] Replayed Grid
+info: Grid.lean:64:0: 'PrimeDilation.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Grid.lean:65:0: 'PrimeDilation.two_ratios' depends on axioms: [propext, Quot.sound]
+info: Grid.lean:66:0: 'PrimeDilation.small_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Grid.lean:67:0: 'PrimeDilation.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Grid.lean:68:0: 'PrimeDilation.three_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Grid.lean:69:0: 'PrimeDilation.projected_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Grid.lean:70:0: 'PrimeDilation.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2104] Replayed MainScale
+info: MainScale.lean:89:0: 'PrimeDilation.one_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:90:0: 'PrimeDilation.first_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:91:0: 'PrimeDilation.row_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:92:0: 'PrimeDilation.no_thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:93:0: 'PrimeDilation.graph_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:94:0: 'PrimeDilation.graph_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:95:0: 'PrimeDilation.rotation_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainScale.lean:96:0: 'PrimeDilation.old_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2104] Replayed Slots
+info: Slots.lean:102:0: 'PrimeDilation.small_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Slots.lean:103:0: 'PrimeDilation.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Slots.lean:104:0: 'PrimeDilation.cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Slots.lean:105:0: 'PrimeDilation.middle_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2094/2104] Replayed Asymmetric
+info: Asymmetric.lean:66:0: 'PrimeDilation.sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Asymmetric.lean:67:0: 'PrimeDilation.asymmetric_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Asymmetric.lean:68:0: 'PrimeDilation.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Asymmetric.lean:69:0: 'PrimeDilation.restricted_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Asymmetric.lean:70:0: 'PrimeDilation.repeated_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Asymmetric.lean:71:0: 'PrimeDilation.vertex_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2104] Replayed Bounds
+info: Bounds.lean:103:0: 'PrimeDilation.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:104:0: 'PrimeDilation.path_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:105:0: 'PrimeDilation.remove_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:106:0: 'PrimeDilation.rotation_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:107:0: 'PrimeDilation.five_group_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:108:0: 'PrimeDilation.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:109:0: 'PrimeDilation.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bounds.lean:110:0: 'PrimeDilation.weighted_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2098/2104] Replayed Transfer
+info: Transfer.lean:71:0: 'PrimeDilation.weighted_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:72:0: 'PrimeDilation.schur_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:73:0: 'PrimeDilation.two_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:74:0: 'PrimeDilation.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:75:0: 'PrimeDilation.prefix_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:76:0: 'PrimeDilation.sorted_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:77:0: 'PrimeDilation.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:78:0: 'PrimeDilation.rank_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:79:0: 'PrimeDilation.rank_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:80:0: 'PrimeDilation.main_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:81:0: 'PrimeDilation.four_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2100/2104] Replayed Windows
+info: Windows.lean:52:0: 'PrimeDilation.mean_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:53:0: 'PrimeDilation.annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:54:0: 'PrimeDilation.short_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:55:0: 'PrimeDilation.inverse_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:56:0: 'PrimeDilation.small_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:57:0: 'PrimeDilation.center_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:58:0: 'PrimeDilation.short_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:59:0: 'PrimeDilation.square_root_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Windows.lean:60:0: 'PrimeDilation.fixed_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2102/2104] Built Endpoint (13s)
+info: Endpoint.lean:86:0: 'PrimeDilation.cap_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:87:0: 'PrimeDilation.strip_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:88:0: 'PrimeDilation.strip_sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:89:0: 'PrimeDilation.strip_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:90:0: 'PrimeDilation.strip_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:91:0: 'PrimeDilation.first_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2104 jobs).
+59 axiom checks PASS
+lake env leanchecker -v Grid
+replaying Grid
+lake env leanchecker -v MainScale
+replaying MainScale
+lake env leanchecker -v Slots
+replaying Slots
+lake env leanchecker -v Asymmetric
+replaying Asymmetric
+lake env leanchecker -v Bounds
+replaying Bounds
+lake env leanchecker -v Transfer
+replaying Transfer
+lake env leanchecker -v Windows
+replaying Windows
+lake env leanchecker -v Endpoint
+replaying Endpoint
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+59 exported theorem records PASS
+2a2043d5cb78388433a9aaf19cc9118a1d92934d73c3c5785cbb0782382bbc7e  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8423 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8422 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8422 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+Asymmetric.lean: OK
+Bounds.lean: OK
+Endpoint.lean: OK
+Grid.lean: OK
+MainScale.lean: OK
+Slots.lean: OK
+Transfer.lean: OK
+Windows.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
