@@ -1,0 +1,10 @@
+import Char2Symplectic.Response
+import Char2Symplectic.FourSites
+import Char2Symplectic.Anchor
+import Char2Symplectic.Gadget
+import Char2Symplectic.Contexts
+import Char2Symplectic.PortProjection
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false

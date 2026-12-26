@@ -1,0 +1,304 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Char2Symplectic/Anchor.lean: OK
+Char2Symplectic/Contexts.lean: OK
+Char2Symplectic/CycleSplit.lean: OK
+Char2Symplectic/FourSites.lean: OK
+Char2Symplectic/Gadget.lean: OK
+Char2Symplectic/HermExchange.lean: OK
+Char2Symplectic/HermPivot.lean: OK
+Char2Symplectic/OrbitPlane.lean: OK
+Char2Symplectic/Orientation.lean: OK
+Char2Symplectic/PortProjection.lean: OK
+Char2Symplectic/Response.lean: OK
+Char2Symplectic/Results.lean: OK
+Char2Symplectic/Rooted.lean: OK
+Char2Symplectic/SixPorts.lean: OK
+Char2Symplectic/TwoUpdates.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+  101 Char2Symplectic/Anchor.lean
+   86 Char2Symplectic/Contexts.lean
+  105 Char2Symplectic/CycleSplit.lean
+   90 Char2Symplectic/FourSites.lean
+  108 Char2Symplectic/Gadget.lean
+   74 Char2Symplectic/HermExchange.lean
+  134 Char2Symplectic/HermPivot.lean
+   47 Char2Symplectic/OrbitPlane.lean
+   77 Char2Symplectic/Orientation.lean
+  132 Char2Symplectic/PortProjection.lean
+  111 Char2Symplectic/Response.lean
+   10 Char2Symplectic/Results.lean
+   98 Char2Symplectic/Rooted.lean
+   49 Char2Symplectic/SixPorts.lean
+   65 Char2Symplectic/TwoUpdates.lean
+ 1287 total
+Forbidden tokens 0
+Theorem/lemma declarations 65 audited source names 88
+✔ [18250/18280] Built Char2Symplectic.CycleSplit (3.9s)
+✔ [18252/18280] Built Char2Symplectic.HermPivot (4.9s)
+✔ [18254/18280] Built Char2Symplectic.TwoUpdates (3.9s)
+✔ [18256/18280] Built Char2Symplectic.HermExchange (3.2s)
+✔ [18258/18280] Built Char2Symplectic.Orientation (3.4s)
+✔ [18260/18280] Built Char2Symplectic.PortProjection (3.8s)
+✔ [18262/18280] Built Char2Symplectic.OrbitPlane (3.3s)
+✔ [18264/18280] Built Char2Symplectic.FourSites (3.5s)
+✔ [18266/18280] Built Char2Symplectic.Rooted (3.3s)
+✔ [18268/18280] Built Char2Symplectic.Anchor (3.2s)
+✔ [18270/18280] Built Char2Symplectic.Response (3.0s)
+✔ [18272/18280] Built Char2Symplectic.Contexts (10s)
+✔ [18274/18280] Built Char2Symplectic.SixPorts (4.4s)
+✔ [18276/18280] Built Char2Symplectic.Gadget (4.3s)
+✔ [18278/18280] Built Char2Symplectic.Results (7.7s)
+Build completed successfully (18280 jobs).
+
+real	0m35.849s
+user	0m53.855s
+sys	0m15.566s
+BUILD PASS
+'Char2Symplectic.Hermitian.Mandatory' does not depend on any axioms
+'Char2Symplectic.Hermitian.mandatory_of_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.Protected' does not depend on any axioms
+'Char2Symplectic.Hermitian.Compatible' does not depend on any axioms
+'Char2Symplectic.Hermitian.protected_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.Anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.transfer_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.restore_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.activate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.join' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Hermitian.join_star' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Hermitian.join_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.swapBlock' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Hermitian.swap_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.tailBlock' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Hermitian.seven' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Hermitian.swap_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.seven_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.tailTest' depends on axioms: [propext]
+'Char2Symplectic.Hermitian.tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.seven_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.splitTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.mixedDiscriminant' depends on axioms: [propext]
+'Char2Symplectic.Network.cycleDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.octicDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.octicDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.quarticCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.twoSites' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Network.triangleProportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.projectionAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.commonAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.exceptionalAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.varyBoth' depends on axioms: [propext, Quot.sound]
+'Char2Symplectic.Network.coupleDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.onEvenPorts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.connect_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.ExchangeLaw' does not depend on any axioms
+'Char2Symplectic.Hermitian.feasible_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.singleton_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pairIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pair_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.small_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.Feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.det_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pivot_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pivot_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pivot_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.signedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.signedRows_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.sign_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.signed_pivot_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.pivot_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.oneOrbitInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.nonzeroSelfExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.orientationFork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.productCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.saturatedReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.connect' does not depend on any axioms
+'Char2Symplectic.Hermitian.onPorts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.connect_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.noThreeCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.numeratorInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.liftNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.thirdDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.smallOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.Budget' does not depend on any axioms
+'Char2Symplectic.Network.reverseBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.lastProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.Shield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.Rooted' does not depend on any axioms
+'Char2Symplectic.Hermitian.root_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.rooted_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.Agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.minimal_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Hermitian.EvenMoves' does not depend on any axioms
+'Char2Symplectic.Hermitian.sixPortBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.updatePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.responsePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.twoUpdates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.crossJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Symplectic.Network.separatedCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.416s
+user	0m2.183s
+sys	0m1.127s
+Axiom audit PASS 88
+checking Char2Symplectic.Anchor
+replaying Char2Symplectic.Anchor
+checking Char2Symplectic.Contexts
+replaying Char2Symplectic.Contexts
+checking Char2Symplectic.CycleSplit
+replaying Char2Symplectic.CycleSplit
+checking Char2Symplectic.FourSites
+replaying Char2Symplectic.FourSites
+checking Char2Symplectic.Gadget
+replaying Char2Symplectic.Gadget
+checking Char2Symplectic.HermExchange
+replaying Char2Symplectic.HermExchange
+checking Char2Symplectic.HermPivot
+replaying Char2Symplectic.HermPivot
+checking Char2Symplectic.OrbitPlane
+replaying Char2Symplectic.OrbitPlane
+checking Char2Symplectic.Orientation
+replaying Char2Symplectic.Orientation
+checking Char2Symplectic.PortProjection
+replaying Char2Symplectic.PortProjection
+checking Char2Symplectic.Response
+replaying Char2Symplectic.Response
+checking Char2Symplectic.Results
+replaying Char2Symplectic.Results
+checking Char2Symplectic.Rooted
+replaying Char2Symplectic.Rooted
+checking Char2Symplectic.SixPorts
+replaying Char2Symplectic.SixPorts
+checking Char2Symplectic.TwoUpdates
+replaying Char2Symplectic.TwoUpdates
+
+real	0m16.612s
+user	0m20.643s
+sys	0m39.444s
+Module replay PASS 15 / 15
+Export root Char2Symplectic.Hermitian.mandatory_of_minimum
+Export root Char2Symplectic.Hermitian.protected_sound
+Export root Char2Symplectic.Hermitian.transfer_anchor
+Export root Char2Symplectic.Hermitian.restore_anchor
+Export root Char2Symplectic.Hermitian.activate
+Export root Char2Symplectic.Hermitian.join_star
+Export root Char2Symplectic.Hermitian.join_feasible
+Export root Char2Symplectic.Hermitian.swap_test
+Export root Char2Symplectic.Hermitian.swap_star
+Export root Char2Symplectic.Hermitian.seven_star
+Export root Char2Symplectic.Hermitian.tail_test
+Export root Char2Symplectic.Hermitian.seven_test
+Export root Char2Symplectic.Network.splitTail
+Export root Char2Symplectic.Network.mixedDiscriminant
+Export root Char2Symplectic.Network.cycleDegree
+Export root Char2Symplectic.Network.octicDegrees
+Export root Char2Symplectic.Network.octicDrop
+Export root Char2Symplectic.Network.quarticCycle
+Export root Char2Symplectic.Network.twoSites
+Export root Char2Symplectic.Network.triangleProportional
+Export root Char2Symplectic.Network.projectionAxes
+Export root Char2Symplectic.Network.commonAxis
+Export root Char2Symplectic.Network.exceptionalAxes
+Export root Char2Symplectic.Network.varyBoth
+Export root Char2Symplectic.Network.coupleDirections
+Export root Char2Symplectic.Hermitian.onEvenPorts
+Export root Char2Symplectic.Hermitian.connect_even
+Export root Char2Symplectic.Hermitian.feasible_reindex
+Export root Char2Symplectic.Hermitian.singleton_feasible
+Export root Char2Symplectic.Hermitian.pair_feasible
+Export root Char2Symplectic.Hermitian.small_move
+Export root Char2Symplectic.Hermitian.exchange
+Export root Char2Symplectic.Hermitian.det_rows
+Export root Char2Symplectic.Hermitian.feasible_iff
+Export root Char2Symplectic.Hermitian.pivot_graph
+Export root Char2Symplectic.Hermitian.pivot_rows
+Export root Char2Symplectic.Hermitian.pivot_twist
+Export root Char2Symplectic.Hermitian.signedRows_apply
+Export root Char2Symplectic.Hermitian.sign_preserves
+Export root Char2Symplectic.Hermitian.balance
+Export root Char2Symplectic.Hermitian.signed_pivot_hermitian
+Export root Char2Symplectic.Hermitian.pivot_hermitian
+Export root Char2Symplectic.Network.oneOrbitInside
+Export root Char2Symplectic.Network.nonzeroSelfExcluded
+Export root Char2Symplectic.Network.orientationFork
+Export root Char2Symplectic.Network.productCap
+Export root Char2Symplectic.Network.saturatedReverse
+Export root Char2Symplectic.Hermitian.onPorts
+Export root Char2Symplectic.Hermitian.connect_exchange
+Export root Char2Symplectic.Hermitian.noThreeCopies
+Export root Char2Symplectic.Network.numeratorInjective
+Export root Char2Symplectic.Network.liftNumerator
+Export root Char2Symplectic.Network.thirdDegree
+Export root Char2Symplectic.Network.smallOrbit
+Export root Char2Symplectic.Network.reverseBounds
+Export root Char2Symplectic.Network.lastProfile
+Export root Char2Symplectic.Hermitian.root_entry
+Export root Char2Symplectic.Hermitian.rooted_exchange
+Export root Char2Symplectic.Hermitian.shortcut
+Export root Char2Symplectic.Hermitian.restore
+Export root Char2Symplectic.Hermitian.minimal_transfer
+Export root Char2Symplectic.Hermitian.sixPortBarrier
+Export root Char2Symplectic.Network.twoUpdates
+Export root Char2Symplectic.Network.crossJacobi
+Export root Char2Symplectic.Network.separatedCross
+
+real	0m12.557s
+user	0m10.993s
+sys	0m1.573s
+  3625739 192566789 flagship.ndjson
+aa5bcdb9b95415fae9ddd54bcdc07af290085e7a6dccaf1311fb2d5e1bc80cfe  flagship.ndjson
+Export theorem proof bodies PASS 65 / 65
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 27600 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 27599 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 27599 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice
+
+real	1m59.131s
+user	0m4.878s
+sys	0m0.135s
+Paranoid export PASS 6/6
+Char2Symplectic/Anchor.lean: OK
+Char2Symplectic/Contexts.lean: OK
+Char2Symplectic/CycleSplit.lean: OK
+Char2Symplectic/FourSites.lean: OK
+Char2Symplectic/Gadget.lean: OK
+Char2Symplectic/HermExchange.lean: OK
+Char2Symplectic/HermPivot.lean: OK
+Char2Symplectic/OrbitPlane.lean: OK
+Char2Symplectic/Orientation.lean: OK
+Char2Symplectic/PortProjection.lean: OK
+Char2Symplectic/Response.lean: OK
+Char2Symplectic/Results.lean: OK
+Char2Symplectic/Rooted.lean: OK
+Char2Symplectic/SixPorts.lean: OK
+Char2Symplectic/TwoUpdates.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+638f6e128546f73169623491a8568cc6aa06d6af99216e10f780959542ee1669  sources.sha256
+Verification PASS
