@@ -1,3 +1,4 @@
+import FixedResidueHughes.AverageLemmas
 import FixedResidueHughes.JoinedDispersion
 import FixedResidueHughes.ShiftFrontier
 import FixedResidueHughes.SquareSlopes
