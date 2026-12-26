@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates"]
 allowNonModules = true
 
 [[require]]
@@ -246,6 +246,19 @@ name = "GRHCanonSuite"
 srcDir = "lean"
 globs = ["GRHCanonSuite", "GRHCanon.+"]
 allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "GRHSynthesisSuite"
+srcDir = "lean"
+globs = ["GRHSynthesisSuite", "GRHSynthesis.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SharedPrimeEstimates"
+srcDir = "lean/SharedPrimeEstimates"
+roots = ["DualRowWalk", "LiftedDensity", "PencilBands", "SlopePacking", "LayeredSavings", "LatticeFork", "StripEnvelope"]
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
 
 [[lean_lib]]

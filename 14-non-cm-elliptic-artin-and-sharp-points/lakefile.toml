@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity"]
 allowNonModules = true
 
 [[require]]
@@ -100,5 +100,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "ShellRigidity"
 srcDir = "lean/ShellRigidity"
 roots = ["AffineGap", "AxialPoisson", "DeterminantWindow", "FourthSupport", "RootWindow", "SexticEnvelope"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "E6E7Rigidity"
+srcDir = "lean/E6E7Rigidity"
+roots = ["BernsteinSound", "BlockPricing", "DigitGuard", "E6FamilyStability", "E6Laguerre", "E6Mellin", "E6Orbit", "E6RootRigidity", "E6Tail", "E7Stability", "GegenbauerCore", "MarkA", "MarkB", "MarkC", "MarkD", "MarkE", "MarkF", "MarkG", "MarkH", "MarkI", "MarkJ", "MarkK", "MarkL", "MarkM", "MarkN", "MarkO", "MarkP", "MarkQ", "MarkR", "MarkS", "MarkT", "MarkU", "MarkV", "MarkW", "MarkX", "MarkY", "MarkZ", "MarkZA", "MarkZB", "MarkZC", "NetHalves", "NetRestriction", "NetSlices", "NetSound", "PackedIntervals", "PairAxisA", "PairAxisB", "PairAxisC", "PairAxisD", "PairAxisE", "PairAxisF", "PairAxisG", "PairAxisH", "PairAxisI", "PairAxisJ", "PairAxisK", "PairAxisL", "PairAxisM", "PairAxisN", "PairAxisO", "PairAxisP", "PairAxisQ", "PairAxisR", "PairAxisS", "PairAxisT", "PairAxisU", "PairAxisV", "PairAxisW", "PairAxisX", "PairAxisY", "PairAxisZ", "PairAxisZA", "PairAxisZB", "PairAxisZC", "PairStripC", "PairStripD", "PairStripE", "PairStripF", "PairStripG", "PairStripH", "PairStripI", "PairStripJ", "PairStripK", "PairStripL", "PricingAA", "PricingAB", "PricingAC", "PricingAD", "PricingAE", "PricingAF", "PricingOA", "PricingOB", "PricingOC", "RootArithmetic", "ShellEnclosures", "SlotArithmetic", "StripA", "StripB", "StripC", "StripD", "StripE", "StripF", "StripG", "StripH", "StripI", "StripJ", "StripK", "StripL", "StripSound", "WeylRank"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

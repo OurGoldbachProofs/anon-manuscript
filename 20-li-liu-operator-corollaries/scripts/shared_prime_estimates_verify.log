@@ -1,0 +1,142 @@
+SharedPrimeEstimates
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DualRowWalk.lean: OK
+LatticeFork.lean: OK
+LayeredSavings.lean: OK
+LiftedDensity.lean: OK
+PencilBands.lean: OK
+SlopePacking.lean: OK
+StripEnvelope.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK
+name = "SharedPrimeEstimates"
+name = "mathlib"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+name = "SharedPrimeEstimates"
+globs = ["DualRowWalk", "LiftedDensity", "PencilBands", "SlopePacking", "LayeredSavings", "LatticeFork", "StripEnvelope"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   91 DualRowWalk.lean
+   54 LatticeFork.lean
+   62 LayeredSavings.lean
+   67 LiftedDensity.lean
+   61 PencilBands.lean
+   72 SlopePacking.lean
+   56 StripEnvelope.lean
+  463 total
+source scan PASS
+lake build
+ℹ [2088/2102] Replayed DualRowWalk
+info: DualRowWalk.lean:82:0: 'SharedPrimeEstimates.common_edge_mod' depends on axioms: [propext, Quot.sound]
+info: DualRowWalk.lean:83:0: 'SharedPrimeEstimates.rotate_pair' depends on axioms: [propext, Quot.sound]
+info: DualRowWalk.lean:84:0: 'SharedPrimeEstimates.row_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualRowWalk.lean:85:0: 'SharedPrimeEstimates.rotated_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualRowWalk.lean:86:0: 'SharedPrimeEstimates.rotating_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualRowWalk.lean:87:0: 'SharedPrimeEstimates.singly_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualRowWalk.lean:88:0: 'SharedPrimeEstimates.reduced_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualRowWalk.lean:89:0: 'SharedPrimeEstimates.two_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2102] Replayed LiftedDensity
+info: LiftedDensity.lean:57:0: 'SharedPrimeEstimates.image_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:58:0: 'SharedPrimeEstimates.next_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:59:0: 'SharedPrimeEstimates.next_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:60:0: 'SharedPrimeEstimates.first_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:61:0: 'SharedPrimeEstimates.small_slot_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:62:0: 'SharedPrimeEstimates.old_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:63:0: 'SharedPrimeEstimates.old_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:64:0: 'SharedPrimeEstimates.five_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LiftedDensity.lean:65:0: 'SharedPrimeEstimates.joint_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2102] Replayed PencilBands
+info: PencilBands.lean:52:0: 'SharedPrimeEstimates.full_rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:53:0: 'SharedPrimeEstimates.principal_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:54:0: 'SharedPrimeEstimates.dual_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:55:0: 'SharedPrimeEstimates.derivative_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:56:0: 'SharedPrimeEstimates.pencil_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:57:0: 'SharedPrimeEstimates.pencil_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:58:0: 'SharedPrimeEstimates.pencil_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PencilBands.lean:59:0: 'SharedPrimeEstimates.twist_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2094/2102] Replayed LayeredSavings
+info: LayeredSavings.lean:54:0: 'SharedPrimeEstimates.dyadic_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LayeredSavings.lean:55:0: 'SharedPrimeEstimates.paired_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LayeredSavings.lean:56:0: 'SharedPrimeEstimates.occupied_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LayeredSavings.lean:57:0: 'SharedPrimeEstimates.rejoin_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LayeredSavings.lean:58:0: 'SharedPrimeEstimates.two_flat_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LayeredSavings.lean:59:0: 'SharedPrimeEstimates.half_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LayeredSavings.lean:60:0: 'SharedPrimeEstimates.tiny_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2102] Replayed StripEnvelope
+info: StripEnvelope.lean:47:0: 'SharedPrimeEstimates.short_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:48:0: 'SharedPrimeEstimates.long_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:49:0: 'SharedPrimeEstimates.balanced_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:50:0: 'SharedPrimeEstimates.endpoint_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:51:0: 'SharedPrimeEstimates.strip_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:52:0: 'SharedPrimeEstimates.old_right_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:53:0: 'SharedPrimeEstimates.left_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StripEnvelope.lean:54:0: 'SharedPrimeEstimates.strip_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2098/2102] Built SlopePacking (1.2s)
+info: SlopePacking.lean:62:0: 'SharedPrimeEstimates.hit_divisor' depends on axioms: [propext]
+info: SlopePacking.lean:63:0: 'SharedPrimeEstimates.rational_spacing' depends on axioms: [propext, Quot.sound]
+info: SlopePacking.lean:64:0: 'SharedPrimeEstimates.sparse_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopePacking.lean:65:0: 'SharedPrimeEstimates.remaining_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopePacking.lean:66:0: 'SharedPrimeEstimates.discard_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopePacking.lean:67:0: 'SharedPrimeEstimates.improved_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopePacking.lean:68:0: 'SharedPrimeEstimates.shared_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopePacking.lean:69:0: 'SharedPrimeEstimates.iteration_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SlopePacking.lean:70:0: 'SharedPrimeEstimates.output_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2100/2102] Built LatticeFork (1.4s)
+info: LatticeFork.lean:46:0: 'SharedPrimeEstimates.line_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LatticeFork.lean:47:0: 'SharedPrimeEstimates.volume_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LatticeFork.lean:48:0: 'SharedPrimeEstimates.twist_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LatticeFork.lean:49:0: 'SharedPrimeEstimates.walk_from_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LatticeFork.lean:50:0: 'SharedPrimeEstimates.walk_from_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LatticeFork.lean:51:0: 'SharedPrimeEstimates.half_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LatticeFork.lean:52:0: 'SharedPrimeEstimates.linear_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2102 jobs).
+56 axiom checks PASS
+lake env leanchecker -v DualRowWalk
+replaying DualRowWalk
+lake env leanchecker -v LiftedDensity
+replaying LiftedDensity
+lake env leanchecker -v PencilBands
+replaying PencilBands
+lake env leanchecker -v SlopePacking
+replaying SlopePacking
+lake env leanchecker -v LayeredSavings
+replaying LayeredSavings
+lake env leanchecker -v LatticeFork
+replaying LatticeFork
+lake env leanchecker -v StripEnvelope
+replaying StripEnvelope
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+56 exported theorem records PASS
+4fddaeea684c3c8d5ad31f048d07c52a7d3d8f57e5c9fc0bcda19a49291cb378  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7111 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7110 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7110 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+DualRowWalk.lean: OK
+LatticeFork.lean: OK
+LayeredSavings.lean: OK
+LiftedDensity.lean: OK
+PencilBands.lean: OK
+SlopePacking.lean: OK
+StripEnvelope.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK
