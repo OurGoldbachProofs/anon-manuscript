@@ -1,0 +1,188 @@
+Clean verification
++ lean --version  
+Lean (version 4.36.0)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+NumberFieldTwoTorsionV7.Assembly.lean: OK
+NumberFieldTwoTorsionV7.Binary.lean: OK
+NumberFieldTwoTorsionV7.Depth.lean: OK
+NumberFieldTwoTorsionV7.Envelope.lean: OK
+NumberFieldTwoTorsionV7.Paired.lean: OK
+NumberFieldTwoTorsionV7.Quartets.lean: OK
+NumberFieldTwoTorsionV7.Residue.lean: OK
+NumberFieldTwoTorsionV7.RootFactors.lean: OK
+NumberFieldTwoTorsionV7.Separation.lean: OK
+NumberFieldTwoTorsionV7.Six.lean: OK
+NumberFieldTwoTorsionV7.Targets.lean: OK
+NumberFieldTwoTorsionV7.Truth.lean: OK
+source audit PASS 12 modules 85 statements
++ lake build  
+✔ [3458/3482] Built NumberFieldTwoTorsionV7.Truth (428ms)
+✔ [3460/3482] Built NumberFieldTwoTorsionV7.RootFactors (464ms)
+✔ [3462/3482] Built NumberFieldTwoTorsionV7.Quartets (655ms)
+✔ [3464/3482] Built NumberFieldTwoTorsionV7.Six (695ms)
+✔ [3466/3482] Built NumberFieldTwoTorsionV7.Targets (1.2s)
+✔ [3468/3482] Built NumberFieldTwoTorsionV7.Separation (2.2s)
+✔ [3470/3482] Built NumberFieldTwoTorsionV7.Paired (1.7s)
+✔ [3472/3482] Built NumberFieldTwoTorsionV7.Depth (2.8s)
+✔ [3474/3482] Built NumberFieldTwoTorsionV7.Envelope (6.8s)
+✔ [3476/3482] Built NumberFieldTwoTorsionV7.Binary (1.8s)
+✔ [3478/3482] Built NumberFieldTwoTorsionV7.Residue (2.7s)
+✔ [3480/3482] Built NumberFieldTwoTorsionV7.Assembly (1.7s)
+Build completed successfully (3482 jobs).
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Assembly
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Binary
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Depth
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Envelope
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Paired
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Quartets
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Residue
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.RootFactors
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Separation
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Six
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Targets
++ lake env leanchecker -v
+replaying NumberFieldTwoTorsionV7.Truth
+'NumberFieldTwoTorsionV7.count_mono' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.sharp_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.two_quartets' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Binary.cubic' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Binary.root_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Binary.opposite_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.choose_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.residue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.match_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.infinity_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.paired_point' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.leading_difference' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Depth.truncate' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.all_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Depth.octic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.small_meets' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Envelope.mid_meets' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Envelope.long_meets' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Envelope.weights' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Envelope.guards' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Envelope.bit_bound' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.slice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.from_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Envelope.intersect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Paired.diff_kills' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Paired.kernel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Paired.one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Paired.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Paired.idle_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Quartets.mask2_0' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask2_1' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask2_2' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask2_3' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.obstruction2' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask5_0' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask5_1' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask5_2' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.mask5_3' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Quartets.obstruction5' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Residue.same_residue' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Residue.correct' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Residue.chosen' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Residue.move' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV7.Residue.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Residue.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Residue.all_residue_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots6_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.roots6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.RootFactors.prime_tests' does not depend on any axioms
+'NumberFieldTwoTorsionV7.RootFactors.separated' does not depend on any axioms
+'NumberFieldTwoTorsionV7.Separation.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Separation.line_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Separation.separated_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Separation.idle_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Separation.common_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Separation.shallow_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Six.mask0' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Six.disc0' does not depend on any axioms
+'NumberFieldTwoTorsionV7.Six.mask1' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Six.disc1' does not depend on any axioms
+'NumberFieldTwoTorsionV7.Six.mask2' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Six.disc2' does not depend on any axioms
+'NumberFieldTwoTorsionV7.Six.obstruction' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Targets.case2_2_matrix' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Targets.case2_2_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Targets.case2_3_matrix' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Targets.case2_3_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Targets.case5_2_matrix' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Targets.case5_2_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV7.Targets.case5_3_matrix' depends on axioms: [propext]
+'NumberFieldTwoTorsionV7.Targets.case5_3_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+all theorem dependencies PASS 85
+leanexport NumberFieldTwoTorsionV7.Assembly -- NumberFieldTwoTorsionV7.count_mono NumberFieldTwoTorsionV7.all_pairs NumberFieldTwoTorsionV7.sharp_six NumberFieldTwoTorsionV7.two_quartets NumberFieldTwoTorsionV7.Binary.cubic NumberFieldTwoTorsionV7.Binary.root_elimination NumberFieldTwoTorsionV7.Binary.opposite_columns NumberFieldTwoTorsionV7.Depth.choose_level NumberFieldTwoTorsionV7.Depth.residue_kernel NumberFieldTwoTorsionV7.Depth.match_lead NumberFieldTwoTorsionV7.Depth.infinity_product NumberFieldTwoTorsionV7.Depth.paired_point NumberFieldTwoTorsionV7.Depth.leading_difference NumberFieldTwoTorsionV7.Depth.truncate NumberFieldTwoTorsionV7.Depth.all_layers NumberFieldTwoTorsionV7.Depth.minimum NumberFieldTwoTorsionV7.Depth.octic NumberFieldTwoTorsionV7.Envelope.small_meets NumberFieldTwoTorsionV7.Envelope.mid_meets NumberFieldTwoTorsionV7.Envelope.long_meets NumberFieldTwoTorsionV7.Envelope.weights NumberFieldTwoTorsionV7.Envelope.guards NumberFieldTwoTorsionV7.Envelope.bit_bound NumberFieldTwoTorsionV7.Envelope.slice_bound NumberFieldTwoTorsionV7.Envelope.from_rows NumberFieldTwoTorsionV7.Envelope.bands NumberFieldTwoTorsionV7.Envelope.lower NumberFieldTwoTorsionV7.Envelope.ordered NumberFieldTwoTorsionV7.Envelope.intersect NumberFieldTwoTorsionV7.Paired.diff_kills NumberFieldTwoTorsionV7.Paired.kernel_line NumberFieldTwoTorsionV7.Paired.one_side NumberFieldTwoTorsionV7.Paired.vanishes NumberFieldTwoTorsionV7.Paired.idle_choice NumberFieldTwoTorsionV7.Quartets.mask2_0 NumberFieldTwoTorsionV7.Quartets.mask2_1 NumberFieldTwoTorsionV7.Quartets.mask2_2 NumberFieldTwoTorsionV7.Quartets.mask2_3 NumberFieldTwoTorsionV7.Quartets.obstruction2 NumberFieldTwoTorsionV7.Quartets.mask5_0 NumberFieldTwoTorsionV7.Quartets.mask5_1 NumberFieldTwoTorsionV7.Quartets.mask5_2 NumberFieldTwoTorsionV7.Quartets.mask5_3 NumberFieldTwoTorsionV7.Quartets.obstruction5 NumberFieldTwoTorsionV7.Residue.same_residue NumberFieldTwoTorsionV7.Residue.correct NumberFieldTwoTorsionV7.Residue.chosen NumberFieldTwoTorsionV7.Residue.move NumberFieldTwoTorsionV7.Residue.points NumberFieldTwoTorsionV7.Residue.uniform NumberFieldTwoTorsionV7.Residue.all_residue_degrees NumberFieldTwoTorsionV7.RootFactors.roots2_0 NumberFieldTwoTorsionV7.RootFactors.roots2_1 NumberFieldTwoTorsionV7.RootFactors.roots2_2 NumberFieldTwoTorsionV7.RootFactors.roots2_3 NumberFieldTwoTorsionV7.RootFactors.roots5_0 NumberFieldTwoTorsionV7.RootFactors.roots5_1 NumberFieldTwoTorsionV7.RootFactors.roots5_2 NumberFieldTwoTorsionV7.RootFactors.roots5_3 NumberFieldTwoTorsionV7.RootFactors.roots6_0 NumberFieldTwoTorsionV7.RootFactors.roots6_1 NumberFieldTwoTorsionV7.RootFactors.roots6_2 NumberFieldTwoTorsionV7.RootFactors.prime_tests NumberFieldTwoTorsionV7.RootFactors.separated NumberFieldTwoTorsionV7.Separation.singular NumberFieldTwoTorsionV7.Separation.line_kernel NumberFieldTwoTorsionV7.Separation.separated_row NumberFieldTwoTorsionV7.Separation.idle_nonzero NumberFieldTwoTorsionV7.Separation.common_annihilator NumberFieldTwoTorsionV7.Separation.shallow_choice NumberFieldTwoTorsionV7.Six.mask0 NumberFieldTwoTorsionV7.Six.disc0 NumberFieldTwoTorsionV7.Six.mask1 NumberFieldTwoTorsionV7.Six.disc1 NumberFieldTwoTorsionV7.Six.mask2 NumberFieldTwoTorsionV7.Six.disc2 NumberFieldTwoTorsionV7.Six.obstruction NumberFieldTwoTorsionV7.Targets.case2_2_matrix NumberFieldTwoTorsionV7.Targets.case2_2_data NumberFieldTwoTorsionV7.Targets.case2_3_matrix NumberFieldTwoTorsionV7.Targets.case2_3_data NumberFieldTwoTorsionV7.Targets.case5_2_matrix NumberFieldTwoTorsionV7.Targets.case5_2_data NumberFieldTwoTorsionV7.Targets.case5_3_matrix NumberFieldTwoTorsionV7.Targets.case5_3_data
+  340904 17585004
+2b39a065300cf1d8ae4e9572edfbf0bd2e57871971fa249f4881fce9cd869413  -
++ lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl NumberFieldTwoTorsionV7.Envelope.weights._proof_1: lean4lean took 1139
+[anonymous]:thmDecl NumberFieldTwoTorsionV7.Envelope.small_meets._proof_1: lean4lean took 3150
+checked 4038 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 4037 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 4037 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+NumberFieldTwoTorsionV7.Assembly.lean: OK
+NumberFieldTwoTorsionV7.Binary.lean: OK
+NumberFieldTwoTorsionV7.Depth.lean: OK
+NumberFieldTwoTorsionV7.Envelope.lean: OK
+NumberFieldTwoTorsionV7.Paired.lean: OK
+NumberFieldTwoTorsionV7.Quartets.lean: OK
+NumberFieldTwoTorsionV7.Residue.lean: OK
+NumberFieldTwoTorsionV7.RootFactors.lean: OK
+NumberFieldTwoTorsionV7.Separation.lean: OK
+NumberFieldTwoTorsionV7.Six.lean: OK
+NumberFieldTwoTorsionV7.Targets.lean: OK
+NumberFieldTwoTorsionV7.Truth.lean: OK
+PASS
