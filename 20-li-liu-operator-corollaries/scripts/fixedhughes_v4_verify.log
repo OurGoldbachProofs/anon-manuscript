@@ -1,0 +1,505 @@
+Mathlib .git/config before b73dd428e8f272f70654d190fe6ff7f7f0a085ef516f716baeb1fbd6a5db8717
+private config b73dd428e8f272f70654d190fe6ff7f7f0a085ef516f716baeb1fbd6a5db8717
+Private read-only overlay and effective CPU list
+<work> ro,nosuid,nodev,relatime
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lake build, warningAsError=true
+✔ [4648/4692] Built FixedResidueHughes.Kloosterman (1.0s)
+✔ [4650/4692] Built FixedResidueHughes.LargeShift (1.9s)
+✔ [4652/4692] Built FixedResidueHughes.LocalCycles (1.7s)
+✔ [4654/4692] Built FixedResidueHughes.IdealAssignments (2.1s)
+✔ [4656/4692] Built FixedResidueHughes.Lattice (2.3s)
+✔ [4658/4692] Built FixedResidueHughes.QuotientMoments (1.6s)
+✔ [4660/4692] Built FixedResidueHughes.Exponents (6.8s)
+✔ [4662/4692] Built FixedResidueHughes.Pareto (1.6s)
+✔ [4664/4692] Built FixedResidueHughes.SquarePowers (3.6s)
+✔ [4666/4692] Built FixedResidueHughes.Factored (4.7s)
+✔ [4668/4692] Built FixedResidueHughes.TraceRange (2.1s)
+✔ [4670/4692] Built FixedResidueHughes.CharacterEnergy (1.7s)
+✔ [4672/4692] Built FixedResidueHughes.SquareTriple (2.6s)
+✔ [4674/4692] Built FixedResidueHughes.CycleCounting (2.6s)
+✔ [4676/4692] Built FixedResidueHughes.Levels (5.9s)
+✔ [4678/4692] Built FixedResidueHughes.DualLattice (2.5s)
+✔ [4680/4692] Built FixedResidueHughes.SquareAveraging (5.8s)
+✔ [4682/4692] Built FixedResidueHughes.HarmanRanges (2.7s)
+✔ [4684/4692] Built FixedResidueHughes.SignedDispersion (6.2s)
+✔ [4686/4692] Built FixedResidueHughes.ThirdShift (2.5s)
+✔ [4688/4692] Built FixedResidueHughes.LocalProducts (1.4s)
+✔ [4690/4692] Built FixedResidueHughes (1.4s)
+Build completed successfully (4692 jobs).
+build exit 0
+FixedResidueHughes/CharacterEnergy.lean 125 lines, 18 declarations, 18 theorems
+FixedResidueHughes/CycleCounting.lean 272 lines, 35 declarations, 34 theorems
+FixedResidueHughes/DualLattice.lean 108 lines, 12 declarations, 12 theorems
+FixedResidueHughes/Exponents.lean 257 lines, 36 declarations, 28 theorems
+FixedResidueHughes/Factored.lean 118 lines, 14 declarations, 13 theorems
+FixedResidueHughes/HarmanRanges.lean 110 lines, 17 declarations, 17 theorems
+FixedResidueHughes/IdealAssignments.lean 118 lines, 12 declarations, 6 theorems
+FixedResidueHughes/Kloosterman.lean 219 lines, 24 declarations, 13 theorems
+FixedResidueHughes/LargeShift.lean 125 lines, 15 declarations, 14 theorems
+FixedResidueHughes/Lattice.lean 142 lines, 13 declarations, 13 theorems
+FixedResidueHughes/Levels.lean 138 lines, 18 declarations, 17 theorems
+FixedResidueHughes/LocalCycles.lean 170 lines, 16 declarations, 14 theorems
+FixedResidueHughes/LocalProducts.lean 88 lines, 9 declarations, 8 theorems
+FixedResidueHughes/Pareto.lean 77 lines, 9 declarations, 8 theorems
+FixedResidueHughes/QuotientMoments.lean 131 lines, 7 declarations, 6 theorems
+FixedResidueHughes/SignedDispersion.lean 132 lines, 14 declarations, 13 theorems
+FixedResidueHughes/SquareAveraging.lean 171 lines, 20 declarations, 17 theorems
+FixedResidueHughes/SquarePowers.lean 182 lines, 23 declarations, 19 theorems
+FixedResidueHughes/SquareTriple.lean 127 lines, 16 declarations, 16 theorems
+FixedResidueHughes/ThirdShift.lean 85 lines, 7 declarations, 7 theorems
+FixedResidueHughes/TraceRange.lean 129 lines, 16 declarations, 13 theorems
+FixedResidueHughes.lean 45 lines, 1 declarations, 1 theorems
+forbidden tokens 0
+352 unique source declarations
+'FixedResidueHughes.characterEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.restrictedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.compatibleFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.supportObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sharedFactorCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.denominatorDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.logarithmicLargeSieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.explicitBias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.orderExample' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.commonEquation' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.commonZeroCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.commonNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.averageDivisorPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.oneFixedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.oneFixedTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourSlotOpening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.averagedCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cappedActivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.positionPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.numeratorWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.frequencyMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.divisorCrossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.adjacentWidths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.twoWidths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.clearedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.exactLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.incidenceCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.positionGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.positionIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.singleCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cheapStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.phaseCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.chargedStages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.allOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.chooseStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.finalPayment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.oldPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.doubleLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.chargeFourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.nonunitCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.firstCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.movingStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.totalPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.periodTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cutoffIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.singletonDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.weightedIncidences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.noDoubleCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.stageSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.merikoskiUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.dualChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.dualDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.dualQuadratic' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.allTranslates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.exposedRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.dualWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.dualBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.dualEasy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.conductorTrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.densityWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.stripCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fixedCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.variableCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.openSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.segmentGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.segmentSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.doubleExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.relativeSieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.pathBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.holderCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.peakValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cappedSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.exactMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.feasible' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.rateProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.splitBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.shortDispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.longDispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.spectralLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.amplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.orderSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.bestOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.factoredSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.combinedDivisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.highAmplifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussSurplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussBest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.densityGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.strictLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.doubleCentre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.killedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.tripleSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.liftRanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.twoLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.splitLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.middleRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.stopRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.highRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourRough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.manyRough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.smallPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.noBalancedSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.badPrimePeriod' depends on axioms: [propext]
+'FixedResidueHughes.optimizedCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cubicLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cubicExamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.bilinearWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.smoothLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.smoothCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.openCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.splitPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.upperPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.reverseChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourthChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.needSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sixthVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.unsievedFifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.massCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.reversalLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.Assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.finiteAssignments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.idealTau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.productQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.Core' does not depend on any axioms
+'FixedResidueHughes.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.maximalBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.minor' does not depend on any axioms
+'FixedResidueHughes.signedMinors' does not depend on any axioms
+'FixedResidueHughes.binaryMinors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.Triple' does not depend on any axioms
+'FixedResidueHughes.forms' does not depend on any axioms
+'FixedResidueHughes.smith' depends on axioms: [propext]
+'FixedResidueHughes.eliminate' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.forms_eq' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.TwoTorsion' depends on axioms: [propext]
+'FixedResidueHughes.Fiber' does not depend on any axioms
+'FixedResidueHughes.fiberBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.intTorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.GaussMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.tauThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.memMultiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.boxCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.productCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.momentCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.integerMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.degreeLattice' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.degreeSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.quotientDegree' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.gcdBudget' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.coprimeRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.pairWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.geometricSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.binaryClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cauchyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.criticalLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareLiftDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.frequencyCollapse' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.primitiveLine' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.determinantShift' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.adjugateFormula' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.latticeInverse' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.determinantPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.changeToTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.omittedLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.oneExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.latticeVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.volumeWithDivisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.baseSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.rootBudgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.latticeRanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.determinantSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.tightDeterminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.greedyBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.nearBalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.newTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.twoFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourFreeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.stoppingNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.amplifierNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.manyNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.smallNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.envelopeNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.latticeLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.angularCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.angularOrder' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.poleNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.numeratorAtPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.numeratorDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.stationaryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.quarticRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cubicShift' depends on axioms: [propext]
+'FixedResidueHughes.inverseJet' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.jetThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.binaryThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.alternatingWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.walkProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourthCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.oneEigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.topOrthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.topDigitSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.radicalFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.radicalClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.radicalPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.normAtPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.finiteStationaryCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.crossingBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cutWeight' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.positivePrimePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.boxLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.tent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.boundaryAnchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.boundarySlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.negativeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.shortWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.paretoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.centralBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.simultaneousBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.originalBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.Quad' does not depend on any axioms
+'FixedResidueHughes.quadrupleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.projectedBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cubicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.polynomialMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gaussianMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.conjugateTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.signedFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.reciprocalMerge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.differenceEnergy' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.improvedShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.shortThresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.longerLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.longerTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.manyLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.smallLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.amplifierDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.signedTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.amplifierOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.positionFrequency' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.dualSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.slopeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cornerUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.liftDerivative' depends on axioms: [propext]
+'FixedResidueHughes.pairedNorm' depends on axioms: [propext]
+'FixedResidueHughes.pairChange' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.polePattern' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.positionBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.bandSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.outerBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.residualBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sharedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.doubleSwitchLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.centerBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sideBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.variableSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.openBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.openResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fixedSieveLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.basePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.freqPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.liftIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.ordinaryDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.uniformInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.uniformPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.averagedBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.averageCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.gridPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.forestCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.forestIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.connectedSavings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.differencePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.retainedDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sharperTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sharperCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.twoPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sharperCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.sharperEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.threeRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.highDigit' depends on axioms: [propext]
+'FixedResidueHughes.shiftedCube' depends on axioms: [propext]
+'FixedResidueHughes.equalStationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.correlationRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareTripleRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.centralSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.flankSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.commonRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareBadPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.squareBadDigit' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.threeCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fifthsFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.merikoskiGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.groupRadii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cornerDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.distinctExtreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.smallMultiple' depends on axioms: [propext, Quot.sound]
+'FixedResidueHughes.thirdBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.thirdLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fourShiftObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.phasePeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.fullCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.cycleSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.endDen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.allPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.regularCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.necessaryPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.chooseRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.twoMomentRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.binaryTwoMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.realCostTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.completionRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.shortWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.traceTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.higherLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.evenPerfectDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.splitOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedResidueHughes.commonSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom checks passed 352
+leanchecker -v FixedResidueHughes.CharacterEnergy
+replaying FixedResidueHughes.CharacterEnergy
+FixedResidueHughes.CharacterEnergy exit 0
+leanchecker -v FixedResidueHughes.CycleCounting
+replaying FixedResidueHughes.CycleCounting
+FixedResidueHughes.CycleCounting exit 0
+leanchecker -v FixedResidueHughes.DualLattice
+replaying FixedResidueHughes.DualLattice
+FixedResidueHughes.DualLattice exit 0
+leanchecker -v FixedResidueHughes.Exponents
+replaying FixedResidueHughes.Exponents
+FixedResidueHughes.Exponents exit 0
+leanchecker -v FixedResidueHughes.Factored
+replaying FixedResidueHughes.Factored
+FixedResidueHughes.Factored exit 0
+leanchecker -v FixedResidueHughes.HarmanRanges
+replaying FixedResidueHughes.HarmanRanges
+FixedResidueHughes.HarmanRanges exit 0
+leanchecker -v FixedResidueHughes.IdealAssignments
+replaying FixedResidueHughes.IdealAssignments
+FixedResidueHughes.IdealAssignments exit 0
+leanchecker -v FixedResidueHughes.Kloosterman
+replaying FixedResidueHughes.Kloosterman
+FixedResidueHughes.Kloosterman exit 0
+leanchecker -v FixedResidueHughes.LargeShift
+replaying FixedResidueHughes.LargeShift
+FixedResidueHughes.LargeShift exit 0
+leanchecker -v FixedResidueHughes.Lattice
+replaying FixedResidueHughes.Lattice
+FixedResidueHughes.Lattice exit 0
+leanchecker -v FixedResidueHughes.Levels
+replaying FixedResidueHughes.Levels
+FixedResidueHughes.Levels exit 0
+leanchecker -v FixedResidueHughes.LocalCycles
+replaying FixedResidueHughes.LocalCycles
+FixedResidueHughes.LocalCycles exit 0
+leanchecker -v FixedResidueHughes.LocalProducts
+replaying FixedResidueHughes.LocalProducts
+FixedResidueHughes.LocalProducts exit 0
+leanchecker -v FixedResidueHughes.Pareto
+replaying FixedResidueHughes.Pareto
+FixedResidueHughes.Pareto exit 0
+leanchecker -v FixedResidueHughes.QuotientMoments
+replaying FixedResidueHughes.QuotientMoments
+FixedResidueHughes.QuotientMoments exit 0
+leanchecker -v FixedResidueHughes.SignedDispersion
+replaying FixedResidueHughes.SignedDispersion
+FixedResidueHughes.SignedDispersion exit 0
+leanchecker -v FixedResidueHughes.SquareAveraging
+replaying FixedResidueHughes.SquareAveraging
+FixedResidueHughes.SquareAveraging exit 0
+leanchecker -v FixedResidueHughes.SquarePowers
+replaying FixedResidueHughes.SquarePowers
+FixedResidueHughes.SquarePowers exit 0
+leanchecker -v FixedResidueHughes.SquareTriple
+replaying FixedResidueHughes.SquareTriple
+FixedResidueHughes.SquareTriple exit 0
+leanchecker -v FixedResidueHughes.ThirdShift
+replaying FixedResidueHughes.ThirdShift
+FixedResidueHughes.ThirdShift exit 0
+leanchecker -v FixedResidueHughes.TraceRange
+replaying FixedResidueHughes.TraceRange
+FixedResidueHughes.TraceRange exit 0
+leanchecker -v FixedResidueHughes
+Exact root path, identical root inode and original imports by symlink
+replaying FixedResidueHughes
+FixedResidueHughes exit 0
+Mathlib .git/config after b73dd428e8f272f70654d190fe6ff7f7f0a085ef516f716baeb1fbd6a5db8717
+Remote input hashes
+d5c769fed01adc8b48d604ff98153c875a2723aa47db135d559045d4175d5cfc  FixedResidueHughes/CharacterEnergy.lean
+0d82b7287dea5c4239bba12af237aa9db8421de037e82fa3f79afaaf95470acc  FixedResidueHughes/CycleCounting.lean
+9620b03ef4e8d23b00669b4f80965371ae74a1b3b59f4369090339769b824cbb  FixedResidueHughes/DualLattice.lean
+3f06a7424b1901ac69a8a72ae4440dd01f0f22555cc5f42e052719671fdcba50  FixedResidueHughes/Exponents.lean
+d83a6d8afc3aa8ddd11b064e1a9a6788d71e2b3e66e8c59401253df0bbb732fa  FixedResidueHughes/Factored.lean
+16a8f671bdd582f6d2227595778c4c4c121f2739a3fc713e3f13a0324d080512  FixedResidueHughes/HarmanRanges.lean
+97532f2a9cf1b8d6b930ffc318e4ef7ca899efedda530f7df720125866f86a55  FixedResidueHughes/IdealAssignments.lean
+ebe3520631beb6c9eb6edd07abdb1fc769ed13b5b0899c4ff512373762948de5  FixedResidueHughes/Kloosterman.lean
+37ce908aae05829450d831d48f906ccb1969cd32da4d000ecec8228bb8f8bdf8  FixedResidueHughes/LargeShift.lean
+4804c1b2afd2b808cdf54252e341f8f06d8b4fbaae33c1a2174794792cc56d9e  FixedResidueHughes/Lattice.lean
+a8e4cbb4f13752ea58dded107f1b19bcd8bcdc64d4585f39f4fafc5269383022  FixedResidueHughes/Levels.lean
+b6ce14422e68e0631717248cecc4da9a88307141a50de5d8d0a150c58cbc56cc  FixedResidueHughes/LocalCycles.lean
+9db0bd11ccb1f7ca27e302c1060fc9bc22cd995578a37fef20c25a13f1939cdc  FixedResidueHughes/LocalProducts.lean
+de5fbc52db15b1b13ac0946b5b762684e38abf0bf2e27674ff396d8a65d6e371  FixedResidueHughes/Pareto.lean
+c669ec259e3501b00a0c8659f9478423ff4fbb83d52ebf7e6cf0e1e822e28e3e  FixedResidueHughes/QuotientMoments.lean
+b5ef38f3c8773135eb3f8f60e858ed80fcc948b5f6cb6920dbc3549e4149a901  FixedResidueHughes/SignedDispersion.lean
+a03dd52aa40b2000f391c84ff327267615cc92afd1c50524e027f40f95211380  FixedResidueHughes/SquareAveraging.lean
+fc4503d141f791af9d3bb3c8c06d1cc73db75ed537cec8263e4f0f228461bcf6  FixedResidueHughes/SquarePowers.lean
+c6c2fee5b7ac3550fc0a70a5bce23cf2d7b16f4d29d3185285dd764b0a153c21  FixedResidueHughes/SquareTriple.lean
+d976290d4eb006bb3bce4a3f4e09233e5c86be1d64690cd04c8d921139905978  FixedResidueHughes/ThirdShift.lean
+dd6601d1eeccc196e2aa5fa491e0e22f834689228df514484d2cb22391078ee0  FixedResidueHughes/TraceRange.lean
+524e7e23d397560870889f908eb25f0c485305fc1b3ef33f66a9d759acde9744  FixedResidueHughes.lean
+01cd490714cbe9a06e268aa387fa9b469886bcf70483dfae3b7614c0915570a0  env.sh
+7b7f58331984dac77e6c8cd237b5772b8638be3dd46d265f51061a7c556722ae  verify.sh
+8d0cc133fd510f761cbf561426bdaf31cd8ff4c8ebbcef8ed89f62d0f26a78e1  lakefile.toml
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+b4c5bc1199de401a318643aae15fa026a942bc9a92a16e68c924947f1bf4df57  lake-manifest.json
+PASS

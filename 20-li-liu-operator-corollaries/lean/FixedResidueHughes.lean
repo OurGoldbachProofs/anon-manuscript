@@ -1,3 +1,9 @@
+import FixedResidueHughes.LocalProducts
+import FixedResidueHughes.ThirdShift
+import FixedResidueHughes.HarmanRanges
+import FixedResidueHughes.SquareAveraging
+import FixedResidueHughes.DualLattice
+import FixedResidueHughes.SignedDispersion
 import FixedResidueHughes.Lattice
 import FixedResidueHughes.Levels
 import FixedResidueHughes.LocalCycles
