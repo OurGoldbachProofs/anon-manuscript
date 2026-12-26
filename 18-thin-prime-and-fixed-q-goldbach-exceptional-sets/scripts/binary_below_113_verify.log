@@ -1,0 +1,240 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DigitProjection.lean: OK
+LayerMinorant.lean: OK
+OrdinaryMinorant.lean: OK
+PeriodicDensity.lean: OK
+ThinIncidence.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+'OrdinaryMinorant.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.balanced_debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.repeated_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.rank_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.flat_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryMinorant.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean OrdinaryMinorant passed
+replaying OrdinaryMinorant
+leanchecker OrdinaryMinorant passed
+Export target OrdinaryMinorant.erase
+Export target OrdinaryMinorant.balanced_debit
+Export target OrdinaryMinorant.crossing
+Export target OrdinaryMinorant.complement
+Export target OrdinaryMinorant.repeated
+Export target OrdinaryMinorant.repeated_budget
+Export target OrdinaryMinorant.rank_exclusion
+Export target OrdinaryMinorant.moment
+Export target OrdinaryMinorant.flat_model
+Export target OrdinaryMinorant.mass
+c05fe41925d379ff8c4fcf8174ed67d9148f686982ea3b59f66b7be7b6bf849e  ../OrdinaryMinorant.ndjson
+Checked complete axiom lists 10 OrdinaryMinorant
+Confirmed exported theorem bodies 10 OrdinaryMinorant
+lake check --paranoid --from-export ../OrdinaryMinorant.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 6991 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 6990 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 6990 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid OrdinaryMinorant passed
+'DigitProjection.ramp_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.mixed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.projected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.area_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.common_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.cs_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.cross_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.volume_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.rank_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.gap_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitProjection.prefix_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean DigitProjection passed
+replaying DigitProjection
+leanchecker DigitProjection passed
+Export target DigitProjection.ramp_three
+Export target DigitProjection.mixed_zero
+Export target DigitProjection.projected_pair
+Export target DigitProjection.area_saving
+Export target DigitProjection.common_line
+Export target DigitProjection.cs_absorption
+Export target DigitProjection.cross_sum
+Export target DigitProjection.volume_rank
+Export target DigitProjection.rank_budget
+Export target DigitProjection.gap_interval
+Export target DigitProjection.prefix_balance
+46d806b2eec4efbfc14dfa47d0b537d99a72debcaf0c2e6a0967b643d4755b12  ../DigitProjection.ndjson
+Checked complete axiom lists 11 DigitProjection
+Confirmed exported theorem bodies 11 DigitProjection
+lake check --paranoid --from-export ../DigitProjection.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10925 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10924 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10924 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid DigitProjection passed
+'LayerMinorant.credit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.debit_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.debit_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.pair_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.five_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.six_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.flat_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerMinorant.variable_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean LayerMinorant passed
+replaying LayerMinorant
+leanchecker LayerMinorant passed
+Export target LayerMinorant.credit_le
+Export target LayerMinorant.debit_nonneg
+Export target LayerMinorant.debit_large
+Export target LayerMinorant.pair_complement
+Export target LayerMinorant.five_affine
+Export target LayerMinorant.five_bound
+Export target LayerMinorant.six_bound
+Export target LayerMinorant.flat_pressure
+Export target LayerMinorant.variable_cost
+21d98b2eb4c6920b1690999fc85763cb48f827e8b4e4249f77d77421138e88ed  ../LayerMinorant.ndjson
+Checked complete axiom lists 9 LayerMinorant
+Confirmed exported theorem bodies 9 LayerMinorant
+lake check --paranoid --from-export ../LayerMinorant.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7347 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7346 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7346 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid LayerMinorant passed
+'ThinIncidence.fibre_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.reduced_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.weighted_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.dense_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.sparse_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.small_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThinIncidence.cubic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean ThinIncidence passed
+replaying ThinIncidence
+leanchecker ThinIncidence passed
+Export target ThinIncidence.fibre_product
+Export target ThinIncidence.width
+Export target ThinIncidence.reduced_width
+Export target ThinIncidence.row
+Export target ThinIncidence.weighted_row
+Export target ThinIncidence.layer
+Export target ThinIncidence.major
+Export target ThinIncidence.dense_fourth
+Export target ThinIncidence.sparse_fourth
+Export target ThinIncidence.small_height
+Export target ThinIncidence.cubic_budget
+2d46a632517b474cafed6bbeadd52f013af7071137a31866821eff1a1aa4b027  ../ThinIncidence.ndjson
+Checked complete axiom lists 11 ThinIncidence
+Confirmed exported theorem bodies 11 ThinIncidence
+lake check --paranoid --from-export ../ThinIncidence.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7012 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7011 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7011 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid ThinIncidence passed
+'PeriodicDensity.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.lift_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.square_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.ramp_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.reciprocal_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.clipped_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.density_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicDensity.refined_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean PeriodicDensity passed
+replaying PeriodicDensity
+leanchecker PeriodicDensity passed
+Export target PeriodicDensity.lift
+Export target PeriodicDensity.lift_ratio
+Export target PeriodicDensity.reflection
+Export target PeriodicDensity.square_cost
+Export target PeriodicDensity.ramp_moment
+Export target PeriodicDensity.reciprocal_cost
+Export target PeriodicDensity.clipped_expectation
+Export target PeriodicDensity.density_gap
+Export target PeriodicDensity.refined_gap
+f03785662809eed8aca4c6acc30aa0362fa95f4d9047a717b815f6a7c601f23e  ../PeriodicDensity.ndjson
+Checked complete axiom lists 9 PeriodicDensity
+Confirmed exported theorem bodies 9 PeriodicDensity
+lake check --paranoid --from-export ../PeriodicDensity.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10842 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10841 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10841 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid PeriodicDensity passed

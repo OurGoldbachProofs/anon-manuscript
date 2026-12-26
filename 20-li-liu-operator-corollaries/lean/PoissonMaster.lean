@@ -1,3 +1,4 @@
+import PoissonMaster.MultiPacket.Proportions
 import PoissonMaster.JointMargins
 import PoissonMaster.CertifiedTransfer
 import PoissonMaster.WickTransfer

@@ -1,3 +1,7 @@
+import AffineShiftedStrip.ThreeStep.Results
+import AffineShiftedStrip.CanonicalModulus
+import AffineShiftedStrip.PhaseReduction
+import AffineShiftedStrip.LaurentEdges
 import AffineShiftedStrip.BinaryGap
 import AffineShiftedStrip.BlockFraction
 import AffineShiftedStrip.ComparisonRecords
