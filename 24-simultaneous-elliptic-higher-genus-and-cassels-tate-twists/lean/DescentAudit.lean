@@ -1,3 +1,8 @@
+import SelmerDescent.Rigidity
+import SelmerDescent.NonConstant
+import SelmerDescent.OrbitCount
+import SelmerDescent.Quartic
+import SelmerDescent.Projection
 import SelmerDescent.Realization
 import SelmerDescent.Elimination
 import SelmerDescent.Flags
