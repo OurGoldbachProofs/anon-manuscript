@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes"]
 allowNonModules = true
 
 [[require]]
@@ -107,5 +107,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "E6E7Rigidity"
 srcDir = "lean/E6E7Rigidity"
 roots = ["BernsteinSound", "BlockPricing", "DigitGuard", "E6FamilyStability", "E6Laguerre", "E6Mellin", "E6Orbit", "E6RootRigidity", "E6Tail", "E7Stability", "GegenbauerCore", "MarkA", "MarkB", "MarkC", "MarkD", "MarkE", "MarkF", "MarkG", "MarkH", "MarkI", "MarkJ", "MarkK", "MarkL", "MarkM", "MarkN", "MarkO", "MarkP", "MarkQ", "MarkR", "MarkS", "MarkT", "MarkU", "MarkV", "MarkW", "MarkX", "MarkY", "MarkZ", "MarkZA", "MarkZB", "MarkZC", "NetHalves", "NetRestriction", "NetSlices", "NetSound", "PackedIntervals", "PairAxisA", "PairAxisB", "PairAxisC", "PairAxisD", "PairAxisE", "PairAxisF", "PairAxisG", "PairAxisH", "PairAxisI", "PairAxisJ", "PairAxisK", "PairAxisL", "PairAxisM", "PairAxisN", "PairAxisO", "PairAxisP", "PairAxisQ", "PairAxisR", "PairAxisS", "PairAxisT", "PairAxisU", "PairAxisV", "PairAxisW", "PairAxisX", "PairAxisY", "PairAxisZ", "PairAxisZA", "PairAxisZB", "PairAxisZC", "PairStripC", "PairStripD", "PairStripE", "PairStripF", "PairStripG", "PairStripH", "PairStripI", "PairStripJ", "PairStripK", "PairStripL", "PricingAA", "PricingAB", "PricingAC", "PricingAD", "PricingAE", "PricingAF", "PricingOA", "PricingOB", "PricingOC", "RootArithmetic", "ShellEnclosures", "SlotArithmetic", "StripA", "StripB", "StripC", "StripD", "StripE", "StripF", "StripG", "StripH", "StripI", "StripJ", "StripK", "StripL", "StripSound", "WeylRank"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LatticeEnvelopes"
+srcDir = "lean/LatticeEnvelopes"
+roots = ["CompactFaceHex0", "CompactFaceHex1", "CompactFaceHex2", "CompactFaceHex3", "CompactFaceHex4", "CompactFaceHex5", "CompactFaceHex6", "CompactFaceSep0", "CompactFaceSep1", "CompactFaceSep2", "CompactFaceSep3", "CompactFaceSep4", "CompactFaceSep5", "CompactFaceSep6", "CompactFaceSep7", "CompactPairHex0", "CompactPairHex1", "CompactPairHex2", "CompactPairHex3", "CompactPairHex4", "CompactPairHex5", "CompactPairHex6", "CompactPairSep0", "CompactPairSep1", "CompactPairSep2", "CompactPairSep3", "CompactPairSep4", "CompactPairSep5", "CompactPairSep6", "CompactPairSep7", "CompactPricing", "CompactRate6G0", "CompactRate6G4", "CompactRate7G0", "CompactRate7G4", "E6MomentLift", "E6RayTransfer", "E6RowSums", "E6WindowChain", "E7RayTransfer", "PowerCover", "ShellStability", "ThetaRay"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
