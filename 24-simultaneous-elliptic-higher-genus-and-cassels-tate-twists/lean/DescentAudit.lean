@@ -1,3 +1,6 @@
+import SelmerDescent.Octic
+import SelmerDescent.Conjugacy
+import SelmerDescent.Transfer
 import SelmerDescent.Rigidity
 import SelmerDescent.NonConstant
 import SelmerDescent.OrbitCount
