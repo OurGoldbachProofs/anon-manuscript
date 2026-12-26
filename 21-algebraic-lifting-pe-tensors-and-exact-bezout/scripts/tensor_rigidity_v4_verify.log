@@ -1,0 +1,242 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+SupportTraceAudit.lean: OK
+ModularTorus/BoxShadow.lean: OK
+TensorRigidity/ConjugateBudget.lean: OK
+TensorRigidity/CrossingCost.lean: OK
+TensorRigidity/EvenSpecialization.lean: OK
+TensorRigidity/SuccessiveSections.lean: OK
+TensorRigidity/TernaryPencils.lean: OK
+TensorRigidity/TraceObstruction.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Source audit passed for 41 theorems and 8 modules
+Build completed successfully (3072 jobs).
+ModularTorus.BoxShadow.sound propext
+ModularTorus.BoxShadow.four_masks propext
+ModularTorus.BoxShadow.six_masks propext
+TensorRigidity.ConjugateBudget.independent_intersections propext Quot.sound
+TensorRigidity.ConjugateBudget.positive_difference propext Quot.sound
+TensorRigidity.ConjugateBudget.packing propext Quot.sound
+TensorRigidity.ConjugateBudget.projective_total propext Quot.sound
+TensorRigidity.CrossingCost.count_forms propext Quot.sound
+TensorRigidity.CrossingCost.line_case propext Quot.sound
+TensorRigidity.CrossingCost.line_case_eight propext Quot.sound
+TensorRigidity.CrossingCost.two_planes propext Classical.choice Quot.sound
+TensorRigidity.CrossingCost.spill propext Classical.choice Quot.sound
+TensorRigidity.CrossingCost.new_support propext Quot.sound
+TensorRigidity.CrossingCost.intersection_line propext Classical.choice Quot.sound
+TensorRigidity.CrossingCost.small_contraction propext Quot.sound
+TensorRigidity.CrossingCost.eight_gap propext Quot.sound
+TensorRigidity.EvenSpecialization.grid_hit propext Classical.choice Quot.sound
+TensorRigidity.EvenSpecialization.squares_injective propext Classical.choice Quot.sound
+TensorRigidity.EvenSpecialization.even_grid_hit propext Classical.choice Quot.sound
+TensorRigidity.EvenSpecialization.four_values propext Classical.choice Quot.sound
+TensorRigidity.EvenSpecialization.subcritical propext Classical.choice Quot.sound
+TensorRigidity.EvenSpecialization.step_preserves_max propext Classical.choice Quot.sound
+TensorRigidity.SuccessiveSections.large propext Quot.sound
+TensorRigidity.SuccessiveSections.short_table closed
+TensorRigidity.SuccessiveSections.offset propext Quot.sound
+TensorRigidity.SuccessiveSections.all_offsets propext Quot.sound
+TensorRigidity.TernaryPencils.residual_incidence propext Classical.choice Quot.sound
+TensorRigidity.TernaryPencils.disjoint_count propext Classical.choice Quot.sound
+TensorRigidity.TernaryPencils.rank_of_pair propext Quot.sound
+TensorRigidity.TernaryPencils.six_space propext Quot.sound
+TensorRigidity.TernaryPencils.five_space propext Quot.sound
+TensorRigidity.TernaryPencils.three_circuit propext Quot.sound
+TensorRigidity.TernaryPencils.four_circuit propext Quot.sound
+TensorRigidity.TernaryPencils.active_budget propext Quot.sound
+TensorRigidity.TernaryPencils.two_lifts propext Quot.sound
+TensorRigidity.TraceObstruction.tangent_kernel propext Classical.choice Quot.sound
+TensorRigidity.TraceObstruction.trace_unit propext Classical.choice Quot.sound
+TensorRigidity.TraceObstruction.tangent_traceless propext Classical.choice Quot.sound
+TensorRigidity.TraceObstruction.second_trace propext Classical.choice Quot.sound
+TensorRigidity.TraceObstruction.singular_slice propext Classical.choice Quot.sound
+TensorRigidity.TraceObstruction.coefficient_difference propext Quot.sound
+replaying ModularTorus.BoxShadow
+replaying TensorRigidity.ConjugateBudget
+replaying TensorRigidity.CrossingCost
+replaying TensorRigidity.EvenSpecialization
+replaying TensorRigidity.SuccessiveSections
+replaying TensorRigidity.TernaryPencils
+replaying TensorRigidity.TraceObstruction
+replaying SupportTraceAudit
+SupportTraceAudit.lean: OK
+ModularTorus/BoxShadow.lean: OK
+TensorRigidity/ConjugateBudget.lean: OK
+TensorRigidity/CrossingCost.lean: OK
+TensorRigidity/EvenSpecialization.lean: OK
+TensorRigidity/SuccessiveSections.lean: OK
+TensorRigidity/TernaryPencils.lean: OK
+TensorRigidity/TraceObstruction.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking BoxShadow
+917153 BoxShadow.ndjson
+fc2ac5567e75bd725d5bc369a60d78aeaac98dd0af5ffa475f05ba1e3d7f920f  BoxShadow.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ModularTorus.BoxShadow.six_masks._proof_1: lean4lean took 14017
+checked 391 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 391 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 391 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext
+BoxShadow.ndjson: OK
+Checking ConjugateBudget
+6627372 ConjugateBudget.ndjson
+5ea0c2bfba8c387043e14413bee4a6609da285626665c0e7ed1a8ee01565013f  ConjugateBudget.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1968 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1967 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1967 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound
+ConjugateBudget.ndjson: OK
+Checking CrossingCost
+5391004 CrossingCost.ndjson
+9f6eec92c84cadb8dfb3146c6f712e441a4833dbe17649d2907edd3c276cb982  CrossingCost.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1435 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1434 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1434 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+CrossingCost.ndjson: OK
+Checking EvenSpecialization
+38667231 EvenSpecialization.ndjson
+c6a692f9f8a3efa9d8dbb0c7e15419aefdcb7e9990c861302ec1a7206d4632e9  EvenSpecialization.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8669 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8668 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8668 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+EvenSpecialization.ndjson: OK
+Checking SuccessiveSections
+5636467 SuccessiveSections.ndjson
+a0ef790a12c8325266bfa361f12eceda822a79cb5011a289419b7a53d69cc0fc  SuccessiveSections.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1678 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1677 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1677 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound
+SuccessiveSections.ndjson: OK
+Checking TraceObstruction
+17854733 TraceObstruction.ndjson
+051f08cd6952e422339786a4ee3ac01e3c89987c89cbe6a8c16e0d6a0d306e32  TraceObstruction.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 4438 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 4437 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 4437 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+TraceObstruction.ndjson: OK
+Checking TernaryPencils
+13270375 TernaryPencils.ndjson
+8a986e47913f0e795cf1bb5ebbcf95781c370898e5fd499f68efbe7a6574cfea  TernaryPencils.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3304 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3303 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3303 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+TernaryPencils.ndjson: OK
+SupportTraceAudit.lean: OK
+ModularTorus/BoxShadow.lean: OK
+TensorRigidity/ConjugateBudget.lean: OK
+TensorRigidity/CrossingCost.lean: OK
+TensorRigidity/EvenSpecialization.lean: OK
+TensorRigidity/SuccessiveSections.lean: OK
+TensorRigidity/TernaryPencils.lean: OK
+TensorRigidity/TraceObstruction.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
