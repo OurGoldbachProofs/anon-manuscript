@@ -1,0 +1,363 @@
+import GraphMatroidUltimateCore.CubeBridge
+import GraphMatroidUltimateCore.CubeCarry
+import GraphMatroidUltimateCore.CubeFix
+import GraphMatroidUltimateCore.CubeGroupAction
+import GraphMatroidUltimateCore.CubeGroupDefs
+import GraphMatroidUltimateCore.CubeGroupKeys
+import GraphMatroidUltimateCore.CubeGroupOrbits
+import GraphMatroidUltimateCore.CubeGroupSpill
+import GraphMatroidUltimateCore.CubeLines
+import GraphMatroidUltimateCore.CubeMixed
+import GraphMatroidUltimateCore.CubePower
+import GraphMatroidUltimateCore.ExtCut
+import GraphMatroidUltimateCore.ExtDet
+import GraphMatroidUltimateCore.ExtForget
+import GraphMatroidUltimateCore.ExtRows
+import GraphMatroidUltimateCore.ExtSchedule
+import GraphMatroidUltimateCore.ExtTop
+import GraphMatroidUltimateCore.FlatBad
+import GraphMatroidUltimateCore.FlatBasic
+import GraphMatroidUltimateCore.FlatFlags
+import GraphMatroidUltimateCore.FlatGroup
+import GraphMatroidUltimateCore.FlatMass
+import GraphMatroidUltimateCore.FlatOrbits
+import GraphMatroidUltimateCore.FlatProjection
+import GraphMatroidUltimateCore.FlatSingular
+import GraphMatroidUltimateCore.FourException
+import GraphMatroidUltimateCore.FrequencyAssembly
+import GraphMatroidUltimateCore.FrequencyCorrection
+import GraphMatroidUltimateCore.FrequencyDigit
+import GraphMatroidUltimateCore.FrequencyExpansion
+import GraphMatroidUltimateCore.FrequencyLabels
+import GraphMatroidUltimateCore.FrequencyLines
+import GraphMatroidUltimateCore.FrequencyPackets
+import GraphMatroidUltimateCore.FrequencyPencil
+import GraphMatroidUltimateCore.FrequencyQuadratic
+import GraphMatroidUltimateCore.FrequencyResidue
+import GraphMatroidUltimateCore.FrequencyStabilizers
+import GraphMatroidUltimateCore.FrequencyWeights
+import GraphMatroidUltimateCore.LatinGraph
+import GraphMatroidUltimateCore.LatinInvariant
+import GraphMatroidUltimateCore.LatinMinor
+import GraphMatroidUltimateCore.LatinNorm
+import GraphMatroidUltimateCore.OddCube
+import GraphMatroidUltimateCore.PlaneBasis
+import GraphMatroidUltimateCore.PlaneCancellation
+import GraphMatroidUltimateCore.PlaneConic
+import GraphMatroidUltimateCore.PlaneDiagonal
+import GraphMatroidUltimateCore.PlaneDigit
+import GraphMatroidUltimateCore.PlaneDirections
+import GraphMatroidUltimateCore.PlaneFrequencies
+import GraphMatroidUltimateCore.PlaneMass
+import GraphMatroidUltimateCore.PlanePotential
+import GraphMatroidUltimateCore.PlaneQuadrics
+import GraphMatroidUltimateCore.PlaneTotal
+import GraphMatroidUltimateCore.PlaneValues
+import GraphMatroidUltimateCore.RankBound
+import GraphMatroidUltimateCore.RankCount
+import GraphMatroidUltimateCore.RankExceptional
+import GraphMatroidUltimateCore.RankFamily
+import GraphMatroidUltimateCore.RankLayers
+import GraphMatroidUltimateCore.RankOrder
+import GraphMatroidUltimateCore.ShearBasic
+import GraphMatroidUltimateCore.ShearBijection
+import GraphMatroidUltimateCore.ShearCount
+import GraphMatroidUltimateCore.ShearData
+import GraphMatroidUltimateCore.ShearKeys
+import GraphMatroidUltimateCore.ShearMatch
+import GraphMatroidUltimateCore.ShearPath
+import GraphMatroidUltimateCore.ShearPotential
+import GraphMatroidUltimateCore.ShearRegular
+import GraphMatroidUltimateCore.ShearSpread
+import GraphMatroidUltimateCore.SingCount
+import GraphMatroidUltimateCore.SingData
+import GraphMatroidUltimateCore.SingEquiv
+import GraphMatroidUltimateCore.SingMixed
+import GraphMatroidUltimateCore.SingPairs
+import GraphMatroidUltimateCore.SingRebase
+import GraphMatroidUltimateCore.SingSpread
+import GraphMatroidUltimateCore.SingSwitch
+import GraphMatroidUltimateCore.SixCosets
+import GraphMatroidUltimateCore.SixData
+import GraphMatroidUltimateCore.SixDet
+import GraphMatroidUltimateCore.SixMinimum
+import GraphMatroidUltimateCore.SixRaw
+import GraphMatroidUltimateCore.SixSupport
+import GraphMatroidUltimateCore.TransCommute
+import GraphMatroidUltimateCore.TransCount
+import GraphMatroidUltimateCore.TransLinear
+import GraphMatroidUltimateCore.TransOrbits
+import GraphMatroidUltimateCore.TransPotential
+import GraphMatroidUltimateCore.TransRecover
+import GraphMatroidUltimateCore.TransSupport
+
+#print axioms GraphMatroidUltimate.carryEight
+#print axioms GraphMatroidUltimate.cubeWords
+#print axioms GraphMatroidUltimate.cubePowerZero
+#print axioms GraphMatroidUltimate.oddCubeCarryEight
+#print axioms GraphMatroidUltimate.cubePeriod
+#print axioms GraphMatroidUltimate.cubeFix
+#print axioms GraphMatroidUltimate.cubeTurnVal
+#print axioms GraphMatroidUltimate.cubeTurnInjective
+#print axioms GraphMatroidUltimate.cubeTurnUnit
+#print axioms GraphMatroidUltimate.cubeTurnJoin
+#print axioms GraphMatroidUltimate.cubeTurnPattern
+#print axioms GraphMatroidUltimate.cubeActInj
+#print axioms GraphMatroidUltimate.cubeActJoin
+#print axioms GraphMatroidUltimate.cubeBlockDivides
+#print axioms GraphMatroidUltimate.cubeKeyCard
+#print axioms GraphMatroidUltimate.cubeStepJoin
+#print axioms GraphMatroidUltimate.cubeRowJoin
+#print axioms GraphMatroidUltimate.cubeColJoin
+#print axioms GraphMatroidUltimate.cubeJoinLeft
+#print axioms GraphMatroidUltimate.cubeJoinRight
+#print axioms GraphMatroidUltimate.cubeImageEq
+#print axioms GraphMatroidUltimate.cubeBlockSize
+#print axioms GraphMatroidUltimate.cubeOtherLayers
+#print axioms GraphMatroidUltimate.cubeOrbits
+#print axioms GraphMatroidUltimate.cubeCarryCocycle
+#print axioms GraphMatroidUltimate.cubeCarryFour
+#print axioms GraphMatroidUltimate.cubeFactorAssoc
+#print axioms GraphMatroidUltimate.cubeStepBij
+#print axioms GraphMatroidUltimate.cubeStepZero
+#print axioms GraphMatroidUltimate.cubeProduct
+#print axioms GraphMatroidUltimate.horizontalDifference
+#print axioms GraphMatroidUltimate.horizontalProfile
+#print axioms GraphMatroidUltimate.horizontalSeparate
+#print axioms GraphMatroidUltimate.horizontalNonconstant
+#print axioms GraphMatroidUltimate.regularShearFourth
+#print axioms GraphMatroidUltimate.singularShearNinth
+#print axioms GraphMatroidUltimate.translationTotal_ninth
+#print axioms GraphMatroidUltimate.translationTotal_sharp
+#print axioms GraphMatroidUltimate.cubeAffine
+#print axioms GraphMatroidUltimate.cubeMixedHeight
+#print axioms GraphMatroidUltimate.spillSum_eq
+#print axioms GraphMatroidUltimate.spillSum_step
+#print axioms GraphMatroidUltimate.spillSum_last
+#print axioms GraphMatroidUltimate.cubeIterate
+#print axioms GraphMatroidUltimate.extCut_gen
+#print axioms GraphMatroidUltimate.extSweep_cons
+#print axioms GraphMatroidUltimate.extSweep_cross
+#print axioms GraphMatroidUltimate.extSweep_slide
+#print axioms GraphMatroidUltimate.extForget_comm
+#print axioms GraphMatroidUltimate.extPaired_perm
+#print axioms GraphMatroidUltimate.extPaired_group
+#print axioms GraphMatroidUltimate.extCut_absent
+#print axioms GraphMatroidUltimate.extSweep_standard
+#print axioms GraphMatroidUltimate.extRowDual_same
+#print axioms GraphMatroidUltimate.extRowDual_ne
+#print axioms GraphMatroidUltimate.extCoDual_same
+#print axioms GraphMatroidUltimate.extCoDual_ne
+#print axioms GraphMatroidUltimate.extEntries_factors
+#print axioms GraphMatroidUltimate.extEntries_perm
+#print axioms GraphMatroidUltimate.extEntries_append
+#print axioms GraphMatroidUltimate.extEntries_row
+#print axioms GraphMatroidUltimate.extEntries_all
+#print axioms GraphMatroidUltimate.extCoVolume_standard
+#print axioms GraphMatroidUltimate.extCoVolume_det
+#print axioms GraphMatroidUltimate.exteriorDeterminant
+#print axioms GraphMatroidUltimate.exteriorPairedDeterminant
+#print axioms GraphMatroidUltimate.extPaired_append
+#print axioms GraphMatroidUltimate.extCut_paired
+#print axioms GraphMatroidUltimate.extCut_mul_absent
+#print axioms GraphMatroidUltimate.extPaired_mul_absent
+#print axioms GraphMatroidUltimate.extEntries_central
+#print axioms GraphMatroidUltimate.extAway_cuts
+#print axioms GraphMatroidUltimate.extJoin
+#print axioms GraphMatroidUltimate.extForget_before
+#print axioms GraphMatroidUltimate.extFactor_smul
+#print axioms GraphMatroidUltimate.extFactor_central
+#print axioms GraphMatroidUltimate.extFactor_merge
+#print axioms GraphMatroidUltimate.extFactor_row
+#print axioms GraphMatroidUltimate.extCut_through_factor
+#print axioms GraphMatroidUltimate.extCut_past_rows
+#print axioms GraphMatroidUltimate.extCut_current_row
+#print axioms GraphMatroidUltimate.extSweep_rows
+#print axioms GraphMatroidUltimate.extRun_invariant
+#print axioms GraphMatroidUltimate.extRun_complete
+#print axioms GraphMatroidUltimate.extRun_entries
+#print axioms GraphMatroidUltimate.extRun_finish
+#print axioms GraphMatroidUltimate.extRun_exists
+#print axioms GraphMatroidUltimate.extEntries_filter
+#print axioms GraphMatroidUltimate.extRun_sparse
+#print axioms GraphMatroidUltimate.extFermat
+#print axioms GraphMatroidUltimate.extRun_readout
+#print axioms GraphMatroidUltimate.extSweep_join
+#print axioms GraphMatroidUltimate.extSweep_map
+#print axioms GraphMatroidUltimate.extSweep_zero_step
+#print axioms GraphMatroidUltimate.extSweep_short
+#print axioms GraphMatroidUltimate.extSweep_standard_mul
+#print axioms GraphMatroidUltimate.extGrouped_short
+#print axioms GraphMatroidUltimate.extGrouped_volume
+#print axioms GraphMatroidUltimate.extForget_pair
+#print axioms GraphMatroidUltimate.extForget_missing
+#print axioms GraphMatroidUltimate.flatDotSurj
+#print axioms GraphMatroidUltimate.flatMixedKit
+#print axioms GraphMatroidUltimate.flatMixedSpread
+#print axioms GraphMatroidUltimate.flatBad
+#print axioms GraphMatroidUltimate.flatKernel
+#print axioms GraphMatroidUltimate.flatRightSize
+#print axioms GraphMatroidUltimate.flatLine
+#print axioms GraphMatroidUltimate.flatPerp
+#print axioms GraphMatroidUltimate.flatTranslate
+#print axioms GraphMatroidUltimate.flatNoRow
+#print axioms GraphMatroidUltimate.flatNoCol
+#print axioms GraphMatroidUltimate.flatNoSym
+#print axioms GraphMatroidUltimate.flatRowEq
+#print axioms GraphMatroidUltimate.flatColEq
+#print axioms GraphMatroidUltimate.flatSymEq
+#print axioms GraphMatroidUltimate.flatScale
+#print axioms GraphMatroidUltimate.flatScaleH
+#print axioms GraphMatroidUltimate.flatHorizontal
+#print axioms GraphMatroidUltimate.flatShearAny
+#print axioms GraphMatroidUltimate.flatShearNormalize
+#print axioms GraphMatroidUltimate.flatShearUnique
+#print axioms GraphMatroidUltimate.flatStableTurn
+#print axioms GraphMatroidUltimate.flatStableJoin
+#print axioms GraphMatroidUltimate.flatStableId
+#print axioms GraphMatroidUltimate.flatJoinId
+#print axioms GraphMatroidUltimate.flatIdJoin
+#print axioms GraphMatroidUltimate.flatAssoc
+#print axioms GraphMatroidUltimate.flatInvJoin
+#print axioms GraphMatroidUltimate.flatJoinInv
+#print axioms GraphMatroidUltimate.flatStableInv
+#print axioms GraphMatroidUltimate.flatStep
+#print axioms GraphMatroidUltimate.flatSpreadTurn
+#print axioms GraphMatroidUltimate.flatMass
+#print axioms GraphMatroidUltimate.flatMassTurn
+#print axioms GraphMatroidUltimate.flatSmallBlock
+#print axioms GraphMatroidUltimate.flatSparseTurn
+#print axioms GraphMatroidUltimate.flatSparseCount
+#print axioms GraphMatroidUltimate.flatSplit
+#print axioms GraphMatroidUltimate.flatFlagCount
+#print axioms GraphMatroidUltimate.flatPartition
+#print axioms GraphMatroidUltimate.flatOrbits
+#print axioms GraphMatroidUltimate.flatFlagDisjoint
+#print axioms GraphMatroidUltimate.flatTranslationPair
+#print axioms GraphMatroidUltimate.flatSmallOfHorizontal
+#print axioms GraphMatroidUltimate.flatHeightEq
+#print axioms GraphMatroidUltimate.flatSmall
+#print axioms GraphMatroidUltimate.flatLarge
+#print axioms GraphMatroidUltimate.flatNoFlags
+#print axioms GraphMatroidUltimate.flatNonzeroHeights
+#print axioms GraphMatroidUltimate.flatSingular
+#print axioms GraphMatroidUltimate.fourCubic
+#print axioms GraphMatroidUltimate.frequencyDirections_main
+#print axioms GraphMatroidUltimate.frequencyAllLines
+#print axioms GraphMatroidUltimate.frequencyPlane_total
+#print axioms GraphMatroidUltimate.frequencyOnce
+#print axioms GraphMatroidUltimate.frequencySingleton
+#print axioms GraphMatroidUltimate.frequencySelect_linear
+#print axioms GraphMatroidUltimate.frequencySelect_add
+#print axioms GraphMatroidUltimate.frequencyCorrection
+#print axioms GraphMatroidUltimate.frequencyPoint_fourth
+#print axioms GraphMatroidUltimate.frequencyGood_square
+#print axioms GraphMatroidUltimate.frequencyPair_card
+#print axioms GraphMatroidUltimate.frequencyLinear
+#print axioms GraphMatroidUltimate.frequencyFourth
+#print axioms GraphMatroidUltimate.frequencyFactorial
+#print axioms GraphMatroidUltimate.frequencySignedDigit
+#print axioms GraphMatroidUltimate.frequencyProduct_error
+#print axioms GraphMatroidUltimate.frequencyPower_error
+#print axioms GraphMatroidUltimate.frequencyError_sum
+#print axioms GraphMatroidUltimate.frequencyI_and
+#print axioms GraphMatroidUltimate.frequencyI_card
+#print axioms GraphMatroidUltimate.frequencyI_eq
+#print axioms GraphMatroidUltimate.frequencyHist_value
+#print axioms GraphMatroidUltimate.frequencyI_prod
+#print axioms GraphMatroidUltimate.frequencyHist_total
+#print axioms GraphMatroidUltimate.frequencySelect_card
+#print axioms GraphMatroidUltimate.frequencyLabel_count
+#print axioms GraphMatroidUltimate.frequencyLabel_all
+#print axioms GraphMatroidUltimate.frequencyLabel_square
+#print axioms GraphMatroidUltimate.frequencyLabel_affine
+#print axioms GraphMatroidUltimate.frequencyPencil
+#print axioms GraphMatroidUltimate.frequencyLine_size
+#print axioms GraphMatroidUltimate.frequencyLine_unique
+#print axioms GraphMatroidUltimate.frequencyWord_correction
+#print axioms GraphMatroidUltimate.frequencyLine_square
+#print axioms GraphMatroidUltimate.frequencyPackets
+#print axioms GraphMatroidUltimate.frequencySum_pairs
+#print axioms GraphMatroidUltimate.frequencyRotate_unit
+#print axioms GraphMatroidUltimate.frequencyRotate_comp
+#print axioms GraphMatroidUltimate.frequencyTranslate_unit
+#print axioms GraphMatroidUltimate.frequencyTranslate_comp
+#print axioms GraphMatroidUltimate.frequencyRotate_word
+#print axioms GraphMatroidUltimate.frequencyTranslate_word
+#print axioms GraphMatroidUltimate.frequencyTranslate_free
+#print axioms GraphMatroidUltimate.frequencyPeriod
+#print axioms GraphMatroidUltimate.frequencyRotate_free
+#print axioms GraphMatroidUltimate.frequencySlope_sum
+#print axioms GraphMatroidUltimate.frequencyRestriction_sum
+#print axioms GraphMatroidUltimate.frequencyDirection_sum
+#print axioms GraphMatroidUltimate.frequencyI_weight
+#print axioms GraphMatroidUltimate.frequencyLine_hist
+#print axioms GraphMatroidUltimate.frequencyPrecompose
+#print axioms GraphMatroidUltimate.frequencyQuadratic
+#print axioms GraphMatroidUltimate.frequencyLinear_profile
+#print axioms GraphMatroidUltimate.frequencyConstant_profile
+#print axioms GraphMatroidUltimate.frequencyAffine_sum
+#print axioms GraphMatroidUltimate.frequencyNonaffine_sum
+#print axioms GraphMatroidUltimate.frequencyResidue
+#print axioms GraphMatroidUltimate.frequencyPoint_residue
+#print axioms GraphMatroidUltimate.frequencyPoint_digit
+#print axioms GraphMatroidUltimate.frequencySlopes_card
+#print axioms GraphMatroidUltimate.frequencyAffine_word
+#print axioms GraphMatroidUltimate.frequencyAffine_injective
+#print axioms GraphMatroidUltimate.frequencyAffine_back
+#print axioms GraphMatroidUltimate.frequencyAffine_closed
+#print axioms GraphMatroidUltimate.frequencyAffine_free
+#print axioms GraphMatroidUltimate.frequencyCriterion
+#print axioms GraphMatroidUltimate.frequencyFermat
+#print axioms GraphMatroidUltimate.frequencySquare
+#print axioms GraphMatroidUltimate.frequencyMass
+#print axioms GraphMatroidUltimate.frequencyAffine
+#print axioms GraphMatroidUltimate.latinRank_bound
+#print axioms GraphMatroidUltimate.latinRank_all
+#print axioms GraphMatroidUltimate.latinCorner_bound
+#print axioms GraphMatroidUltimate.latinMatching_size
+#print axioms GraphMatroidUltimate.latinChoice
+#print axioms GraphMatroidUltimate.latinRank_deleted
+#print axioms GraphMatroidUltimate.latinFree_bound
+#print axioms GraphMatroidUltimate.latinShear
+#print axioms GraphMatroidUltimate.latinDiagonal
+#print axioms GraphMatroidUltimate.latinChart
+#print axioms GraphMatroidUltimate.latinExtreme
+#print axioms GraphMatroidUltimate.latinCofactor_rows
+#print axioms GraphMatroidUltimate.latinCofactor_cols
+#print axioms GraphMatroidUltimate.latinCofactor_eq
+#print axioms GraphMatroidUltimate.latinMinor_mod
+#print axioms GraphMatroidUltimate.latinTour_mod
+#print axioms GraphMatroidUltimate.latinNorm_map
+#print axioms GraphMatroidUltimate.latinNorm_mod
+#print axioms GraphMatroidUltimate.latinNorm_integral
+#print axioms GraphMatroidUltimate.latinNorm_roots
+#print axioms GraphMatroidUltimate.latinNorm_powers
+#print axioms GraphMatroidUltimate.latinNorm_expansion
+#print axioms GraphMatroidUltimate.shearEight
+#print axioms GraphMatroidUltimate.translationEight
+#print axioms GraphMatroidUltimate.flatEight
+#print axioms GraphMatroidUltimate.oddCubeEight
+#print axioms GraphMatroidUltimate.planeShearCount
+#print axioms GraphMatroidUltimate.planeSwapCount
+#print axioms GraphMatroidUltimate.planeFirst
+#print axioms GraphMatroidUltimate.planeSecond
+#print axioms GraphMatroidUltimate.planeCount
+#print axioms GraphMatroidUltimate.planeZeroCount
+#print axioms GraphMatroidUltimate.planeRankOne
+#print axioms GraphMatroidUltimate.planeRegular
+#print axioms GraphMatroidUltimate.planeBResidue
+#print axioms GraphMatroidUltimate.planeEntireCount
+#print axioms GraphMatroidUltimate.planeEntireSigned
+#print axioms GraphMatroidUltimate.planeIsotropicCount
+#print axioms GraphMatroidUltimate.planeOtherDirections
+#print axioms GraphMatroidUltimate.planeTwoDigits
+#print axioms GraphMatroidUltimate.planeThirdDigit
+#print axioms GraphMatroidUltimate.planeVertical
+#print axioms GraphMatroidUltimate.planeIsotropic
+#print axioms GraphMatroidUltimate.planeSlice
+#print axioms GraphMatroidUltimate.planeSlopeSum
+#print axioms GraphMatroidUltimate.planeConic
+#print axioms GraphMatroidUltimate.planeGridSum
+#print axioms GraphMatroidUltimate.planeEliminate
+#print axioms GraphMatroidUltimate.planeBadSum

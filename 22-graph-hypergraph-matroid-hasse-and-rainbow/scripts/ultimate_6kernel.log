@@ -1,0 +1,126 @@
+GraphMatroidFrontier source audit PASS
+GraphMatroidApex source audit PASS
+GraphMatroidUltimate.lean: OK
+GraphMatroidUltimateCore/AuditFirst.lean: OK
+GraphMatroidUltimateCore/CubeBridge.lean: OK
+GraphMatroidUltimateCore/CubeCarry.lean: OK
+GraphMatroidUltimateCore/CubeFix.lean: OK
+GraphMatroidUltimateCore/CubeGroupAction.lean: OK
+GraphMatroidUltimateCore/CubeGroupDefs.lean: OK
+GraphMatroidUltimateCore/CubeGroupKeys.lean: OK
+GraphMatroidUltimateCore/CubeGroupOrbits.lean: OK
+GraphMatroidUltimateCore/CubeGroupSpill.lean: OK
+GraphMatroidUltimateCore/CubeLines.lean: OK
+GraphMatroidUltimateCore/CubeMixed.lean: OK
+GraphMatroidUltimateCore/CubePower.lean: OK
+GraphMatroidUltimateCore/ExtCut.lean: OK
+GraphMatroidUltimateCore/ExtDet.lean: OK
+GraphMatroidUltimateCore/ExtForget.lean: OK
+GraphMatroidUltimateCore/ExtRows.lean: OK
+GraphMatroidUltimateCore/ExtSchedule.lean: OK
+GraphMatroidUltimateCore/ExtTop.lean: OK
+GraphMatroidUltimateCore/FlatBad.lean: OK
+GraphMatroidUltimateCore/FlatBasic.lean: OK
+GraphMatroidUltimateCore/FlatFlags.lean: OK
+GraphMatroidUltimateCore/FlatGroup.lean: OK
+GraphMatroidUltimateCore/FlatMass.lean: OK
+GraphMatroidUltimateCore/FlatOrbits.lean: OK
+GraphMatroidUltimateCore/FlatProjection.lean: OK
+GraphMatroidUltimateCore/FlatSingular.lean: OK
+GraphMatroidUltimateCore/FourException.lean: OK
+GraphMatroidUltimateCore/FrequencyAssembly.lean: OK
+GraphMatroidUltimateCore/FrequencyCorrection.lean: OK
+GraphMatroidUltimateCore/FrequencyDigit.lean: OK
+GraphMatroidUltimateCore/FrequencyExpansion.lean: OK
+GraphMatroidUltimateCore/FrequencyLabels.lean: OK
+GraphMatroidUltimateCore/FrequencyLines.lean: OK
+GraphMatroidUltimateCore/FrequencyPackets.lean: OK
+GraphMatroidUltimateCore/FrequencyPencil.lean: OK
+GraphMatroidUltimateCore/FrequencyQuadratic.lean: OK
+GraphMatroidUltimateCore/FrequencyResidue.lean: OK
+GraphMatroidUltimateCore/FrequencyStabilizers.lean: OK
+GraphMatroidUltimateCore/FrequencyWeights.lean: OK
+GraphMatroidUltimateCore/LatinGraph.lean: OK
+GraphMatroidUltimateCore/LatinInvariant.lean: OK
+GraphMatroidUltimateCore/LatinMinor.lean: OK
+GraphMatroidUltimateCore/LatinNorm.lean: OK
+GraphMatroidUltimateCore/OddCube.lean: OK
+GraphMatroidUltimateCore/PlaneBasis.lean: OK
+GraphMatroidUltimateCore/PlaneCancellation.lean: OK
+GraphMatroidUltimateCore/PlaneConic.lean: OK
+GraphMatroidUltimateCore/PlaneDiagonal.lean: OK
+GraphMatroidUltimateCore/PlaneDigit.lean: OK
+GraphMatroidUltimateCore/PlaneDirections.lean: OK
+GraphMatroidUltimateCore/PlaneFrequencies.lean: OK
+GraphMatroidUltimateCore/PlaneMass.lean: OK
+GraphMatroidUltimateCore/PlanePotential.lean: OK
+GraphMatroidUltimateCore/PlaneQuadrics.lean: OK
+GraphMatroidUltimateCore/PlaneTotal.lean: OK
+GraphMatroidUltimateCore/PlaneValues.lean: OK
+GraphMatroidUltimateCore/RankBound.lean: OK
+GraphMatroidUltimateCore/RankCount.lean: OK
+GraphMatroidUltimateCore/RankExceptional.lean: OK
+GraphMatroidUltimateCore/RankFamily.lean: OK
+GraphMatroidUltimateCore/RankLayers.lean: OK
+GraphMatroidUltimateCore/RankOrder.lean: OK
+GraphMatroidUltimateCore/ShearBasic.lean: OK
+GraphMatroidUltimateCore/ShearBijection.lean: OK
+GraphMatroidUltimateCore/ShearCount.lean: OK
+GraphMatroidUltimateCore/ShearData.lean: OK
+GraphMatroidUltimateCore/ShearKeys.lean: OK
+GraphMatroidUltimateCore/ShearMatch.lean: OK
+GraphMatroidUltimateCore/ShearPath.lean: OK
+GraphMatroidUltimateCore/ShearPotential.lean: OK
+GraphMatroidUltimateCore/ShearRegular.lean: OK
+GraphMatroidUltimateCore/ShearSpread.lean: OK
+GraphMatroidUltimateCore/SingCount.lean: OK
+GraphMatroidUltimateCore/SingData.lean: OK
+GraphMatroidUltimateCore/SingEquiv.lean: OK
+GraphMatroidUltimateCore/SingMixed.lean: OK
+GraphMatroidUltimateCore/SingPairs.lean: OK
+GraphMatroidUltimateCore/SingRebase.lean: OK
+GraphMatroidUltimateCore/SingSpread.lean: OK
+GraphMatroidUltimateCore/SingSwitch.lean: OK
+GraphMatroidUltimateCore/SixCosets.lean: OK
+GraphMatroidUltimateCore/SixData.lean: OK
+GraphMatroidUltimateCore/SixDet.lean: OK
+GraphMatroidUltimateCore/SixMinimum.lean: OK
+GraphMatroidUltimateCore/SixRaw.lean: OK
+GraphMatroidUltimateCore/SixSupport.lean: OK
+GraphMatroidUltimateCore/TransCommute.lean: OK
+GraphMatroidUltimateCore/TransCount.lean: OK
+GraphMatroidUltimateCore/TransLinear.lean: OK
+GraphMatroidUltimateCore/TransOrbits.lean: OK
+GraphMatroidUltimateCore/TransPotential.lean: OK
+GraphMatroidUltimateCore/TransRecover.lean: OK
+GraphMatroidUltimateCore/TransSupport.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+cd09c28ecbaca2a9cdeaf22aba1aba929f3fee4c12aba48f9d0db9f3668ff60b  project.ndjson
+Export contains all 532 audited theorems.
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1168
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 2345
+[anonymous]:thmDecl GraphMatroidUltimate.sixSupport_eq._proof_1: lean4lean took 4894
+[anonymous]:thmDecl GraphMatroidUltimate.sixLong_odd._proof_1: lean4lean took 1373
+[anonymous]:thmDecl GraphMatroidUltimate.sixCollision._proof_1: lean4lean took 1207
+[anonymous]:thmDecl GraphMatroidUltimate.sixShort_odd._proof_1: lean4lean took 1262
+checked 46849 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 46848 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 46848 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
