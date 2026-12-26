@@ -1,6 +1,6 @@
 name = "small_q_fq_twin_primes_and_goldbach"
 version = "0.1.0"
-defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion", "JointResults", "ExactOddChar5", "ExactOddThreshold", "UniversalBreach", "SmallOddPAudit"]
+defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion", "JointResults", "ExactOddChar5", "ExactOddThreshold", "UniversalBreach", "SmallOddPAudit", "ExactOddAveraging"]
 allowNonModules = true
 
 [[require]]
@@ -54,5 +54,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SmallOddPAudit"
 srcDir = "lean"
 globs = ["SmallOddPAudit", "AllQGoldbach.SmallOddP.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ExactOddAveraging"
+srcDir = "lean"
+globs = ["ExactOddAsymptotic.Averaging.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
