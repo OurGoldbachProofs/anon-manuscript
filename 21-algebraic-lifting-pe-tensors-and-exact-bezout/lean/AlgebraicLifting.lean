@@ -267,78 +267,78 @@ import AlgebraicLifting.Convex.DiscDiagonal
 import AlgebraicLifting.Convex.DiscMinors
 import AlgebraicLifting.Convex.DiscOrthogonal
 import AlgebraicLifting.Convex.DiscPolarization
-import AlgebraicLifting.Convex.DiscPositivity
-import AlgebraicLifting.Convex.Expansion
-import AlgebraicLifting.Convex.FirstInequality
-import AlgebraicLifting.Convex.GridApproximation
-import AlgebraicLifting.Convex.LatticeDegree
-import AlgebraicLifting.Convex.Minkowski
-import AlgebraicLifting.Convex.Multilinearity
-import AlgebraicLifting.Convex.NewtonFactors
-import AlgebraicLifting.Convex.Paving
-import AlgebraicLifting.Convex.PavingCover
-import AlgebraicLifting.Convex.PavingSum
-import AlgebraicLifting.Convex.Polarization
-import AlgebraicLifting.Convex.SkewPrism
-import AlgebraicLifting.Convex.VolumeDegree
-import AlgebraicLifting.Convex.Zonotope
-import AlgebraicLifting.Convex.ZonotopeRoots
-import AlgebraicLifting.Projective.AffineChart
-import AlgebraicLifting.Projective.Bezout
-import AlgebraicLifting.Projective.BinaryQuartic
-import AlgebraicLifting.Projective.BlockScaling
-import AlgebraicLifting.Projective.ChartChange
-import AlgebraicLifting.Projective.Classes
-import AlgebraicLifting.Projective.CommonChart
-import AlgebraicLifting.Projective.Dehomogenize
-import AlgebraicLifting.Projective.FacetCompletion
-import AlgebraicLifting.Projective.FacetConverse
-import AlgebraicLifting.Projective.FacetCount
-import AlgebraicLifting.Projective.FacetDeficit
-import AlgebraicLifting.Projective.FacetEvaluation
-import AlgebraicLifting.Projective.FacetExample
-import AlgebraicLifting.Projective.FacetGeometry
-import AlgebraicLifting.Projective.FacetInfinity
-import AlgebraicLifting.Projective.FacetPowers
-import AlgebraicLifting.Projective.FieldChange
-import AlgebraicLifting.Projective.FieldTensor
-import AlgebraicLifting.Projective.Jacobian
-import AlgebraicLifting.Projective.LocalLift
-import AlgebraicLifting.Projective.ProjectiveChart
-import AlgebraicLifting.Projective.ThreeDeficit
-import AlgebraicLifting.Projective.ThreeFaces
-import AlgebraicLifting.Resultants.BinaryConics
-import AlgebraicLifting.Resultants.BlockCount
-import AlgebraicLifting.Resultants.Complement
-import AlgebraicLifting.Resultants.Conics
-import AlgebraicLifting.Resultants.CorrectionDet
-import AlgebraicLifting.Resultants.CriticalSocle
-import AlgebraicLifting.Resultants.DiscriminantConic
-import AlgebraicLifting.Resultants.DiscriminantCriterion
-import AlgebraicLifting.Resultants.DiscriminantExample
-import AlgebraicLifting.Resultants.DiscriminantGradient
-import AlgebraicLifting.Resultants.DiscriminantIndependent
-import AlgebraicLifting.Resultants.DiscriminantSystem
-import AlgebraicLifting.Resultants.DiscriminantUniversal
-import AlgebraicLifting.Resultants.Elimination
-import AlgebraicLifting.Resultants.Exceptional
-import AlgebraicLifting.Resultants.GenericRegular
-import AlgebraicLifting.Resultants.HomogeneousRegular
-import AlgebraicLifting.Resultants.HomogeneousSlices
-import AlgebraicLifting.Resultants.LineSection
-import AlgebraicLifting.Resultants.Linear
-import AlgebraicLifting.Resultants.Macaulay
-import AlgebraicLifting.Resultants.MacaulayCriterion
-import AlgebraicLifting.Resultants.Partition
-import AlgebraicLifting.Resultants.Reduced
-import AlgebraicLifting.Resultants.Restriction
-import AlgebraicLifting.Resultants.ResultantCriterion
-import AlgebraicLifting.Resultants.SaturationStep
-import AlgebraicLifting.Resultants.SimplexBoundary
-import AlgebraicLifting.Resultants.Sparse
-import AlgebraicLifting.Resultants.Sylvester
-import AlgebraicLifting.Resultants.Torsion
-import AlgebraicLifting.Resultants.Universal
+import AlgebraicLifting.Convex.DiscPositivity import AlgebraicLifting.Ehrhart.Assembly
+import AlgebraicLifting.Convex.Expansion import AlgebraicLifting.Ehrhart.BMCuts
+import AlgebraicLifting.Convex.FirstInequality import AlgebraicLifting.Ehrhart.BMEquality
+import AlgebraicLifting.Convex.GridApproximation import AlgebraicLifting.Ehrhart.BMMoment
+import AlgebraicLifting.Convex.LatticeDegree import AlgebraicLifting.Ehrhart.BMQuantiles
+import AlgebraicLifting.Convex.Minkowski import AlgebraicLifting.Ehrhart.BMRadius
+import AlgebraicLifting.Convex.Multilinearity import AlgebraicLifting.Ehrhart.BMTelescope
+import AlgebraicLifting.Convex.NewtonFactors import AlgebraicLifting.Ehrhart.Box
+import AlgebraicLifting.Convex.Paving import AlgebraicLifting.Ehrhart.Cells
+import AlgebraicLifting.Convex.PavingCover import AlgebraicLifting.Ehrhart.ConeSlices
+import AlgebraicLifting.Convex.PavingSum import AlgebraicLifting.Ehrhart.FacetCounts
+import AlgebraicLifting.Convex.Polarization import AlgebraicLifting.Ehrhart.FacetSpace
+import AlgebraicLifting.Convex.SkewPrism import AlgebraicLifting.Ehrhart.Families
+import AlgebraicLifting.Convex.VolumeDegree import AlgebraicLifting.Ehrhart.Frame
+import AlgebraicLifting.Convex.Zonotope import AlgebraicLifting.Ehrhart.HalfOpen
+import AlgebraicLifting.Convex.ZonotopeRoots import AlgebraicLifting.Ehrhart.PickBridge
+import AlgebraicLifting.Projective.AffineChart import AlgebraicLifting.Ehrhart.Polynomiality
+import AlgebraicLifting.Projective.Bezout import AlgebraicLifting.Ehrhart.Pulling
+import AlgebraicLifting.Projective.BinaryQuartic import AlgebraicLifting.Ehrhart.Rational
+import AlgebraicLifting.Projective.BlockScaling import AlgebraicLifting.Ehrhart.Relative
+import AlgebraicLifting.Projective.ChartChange import AlgebraicLifting.Ehrhart.SecondCoefficient
+import AlgebraicLifting.Projective.Classes import AlgebraicLifting.Ehrhart.Series
+import AlgebraicLifting.Projective.CommonChart import AlgebraicLifting.Ehrhart.Shells
+import AlgebraicLifting.Projective.Dehomogenize import AlgebraicLifting.Ehrhart.Simplex
+import AlgebraicLifting.Projective.FacetCompletion import AlgebraicLifting.Ehrhart.Translated
+import AlgebraicLifting.Projective.FacetConverse import AlgebraicLifting.Macaulay.Applications
+import AlgebraicLifting.Projective.FacetCount import AlgebraicLifting.Macaulay.ApplicationsSimplex
+import AlgebraicLifting.Projective.FacetDeficit import AlgebraicLifting.Macaulay.BinaryRows
+import AlgebraicLifting.Projective.FacetEvaluation import AlgebraicLifting.Macaulay.BinarySylvester
+import AlgebraicLifting.Projective.FacetExample import AlgebraicLifting.Macaulay.Blocks
+import AlgebraicLifting.Projective.FacetGeometry import AlgebraicLifting.Macaulay.Boundary
+import AlgebraicLifting.Projective.FacetInfinity import AlgebraicLifting.Macaulay.Cancellation
+import AlgebraicLifting.Projective.FacetPowers import AlgebraicLifting.Macaulay.Complex
+import AlgebraicLifting.Projective.FieldChange import AlgebraicLifting.Macaulay.Criterion
+import AlgebraicLifting.Projective.FieldTensor import AlgebraicLifting.Macaulay.Cross
+import AlgebraicLifting.Projective.Jacobian import AlgebraicLifting.Macaulay.Degree
+import AlgebraicLifting.Projective.LocalLift import AlgebraicLifting.Macaulay.DegreeCount
+import AlgebraicLifting.Projective.ProjectiveChart import AlgebraicLifting.Macaulay.DegreeFormula
+import AlgebraicLifting.Projective.ThreeDeficit import AlgebraicLifting.Macaulay.Divisor
+import AlgebraicLifting.Projective.ThreeFaces import AlgebraicLifting.Macaulay.Elimination
+import AlgebraicLifting.Resultants.BinaryConics import AlgebraicLifting.Macaulay.Endpoint
+import AlgebraicLifting.Resultants.BlockCount import AlgebraicLifting.Macaulay.Layers
+import AlgebraicLifting.Resultants.Complement import AlgebraicLifting.Macaulay.Matrix
+import AlgebraicLifting.Resultants.Conics import AlgebraicLifting.Macaulay.Maximal
+import AlgebraicLifting.Resultants.CorrectionDet import AlgebraicLifting.Macaulay.Orient
+import AlgebraicLifting.Resultants.CriticalSocle import AlgebraicLifting.Macaulay.Pairing
+import AlgebraicLifting.Resultants.DiscriminantConic import AlgebraicLifting.Macaulay.RegularFamily
+import AlgebraicLifting.Resultants.DiscriminantCriterion import AlgebraicLifting.Macaulay.RegularSocle
+import AlgebraicLifting.Resultants.DiscriminantExample import AlgebraicLifting.Macaulay.RegularTranslation
+import AlgebraicLifting.Resultants.DiscriminantGradient import AlgebraicLifting.Macaulay.Replacement
+import AlgebraicLifting.Resultants.DiscriminantIndependent import AlgebraicLifting.Macaulay.Ternary
+import AlgebraicLifting.Resultants.DiscriminantSystem import AlgebraicLifting.Macaulay.Toggle
+import AlgebraicLifting.Resultants.DiscriminantUniversal import AlgebraicLifting.Macaulay.Triangular
+import AlgebraicLifting.Resultants.Elimination import AlgebraicLifting.Macaulay.Universal
+import AlgebraicLifting.Resultants.Exceptional import AlgebraicLifting.Macaulay.VertexCriterion
+import AlgebraicLifting.Resultants.GenericRegular import AlgebraicLifting.Macaulay.VertexDeformation
+import AlgebraicLifting.Resultants.HomogeneousRegular import AlgebraicLifting.Macaulay.VertexSlice
+import AlgebraicLifting.Resultants.HomogeneousSlices import AlgebraicLifting.ProjectiveEq.BlockFace
+import AlgebraicLifting.Resultants.LineSection import AlgebraicLifting.ProjectiveEq.ChartQuotient
+import AlgebraicLifting.Resultants.Linear import AlgebraicLifting.ProjectiveEq.Classical
+import AlgebraicLifting.Resultants.Macaulay import AlgebraicLifting.ProjectiveEq.DimensionZero
+import AlgebraicLifting.Resultants.MacaulayCriterion import AlgebraicLifting.ProjectiveEq.Equality
+import AlgebraicLifting.Resultants.Partition import AlgebraicLifting.ProjectiveEq.FaceValue
+import AlgebraicLifting.Resultants.Reduced import AlgebraicLifting.ProjectiveEq.FatPoint
+import AlgebraicLifting.Resultants.Restriction import AlgebraicLifting.ProjectiveEq.HomogeneousIdeal
+import AlgebraicLifting.Resultants.ResultantCriterion import AlgebraicLifting.ProjectiveEq.LocalShift
+import AlgebraicLifting.Resultants.SaturationStep import AlgebraicLifting.ProjectiveEq.Locus
+import AlgebraicLifting.Resultants.SimplexBoundary import AlgebraicLifting.ProjectiveEq.Nullstellensatz
+import AlgebraicLifting.Resultants.Sparse import AlgebraicLifting.ProjectiveEq.Pole
+import AlgebraicLifting.Resultants.Sylvester import AlgebraicLifting.ProjectiveEq.Saturation
+import AlgebraicLifting.Resultants.Torsion import AlgebraicLifting.ProjectiveEq.Shift
+import AlgebraicLifting.Resultants.Universal import AlgebraicLifting.ProjectiveEq.TranslatedBernstein
 
 /-! # Algebraic lifting and intersection multiplicities
 
