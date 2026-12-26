@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum"]
 allowNonModules = true
 
 [[require]]
@@ -245,4 +245,46 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "DilationWindows"
 srcDir = "lean/DilationWindows"
 roots = ["CircularRows", "DenseLift", "LocalGeometry", "SpectralTests", "ThirdStep", "WindowBudget"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CofactorPrices"
+srcDir = "lean"
+roots = ["CofactorPrices"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DivisorLifts"
+srcDir = "lean"
+roots = ["DivisorLifts"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DoubleCompletion"
+srcDir = "lean"
+roots = ["DoubleCompletion"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LocalPower"
+srcDir = "lean"
+roots = ["LocalPower"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LogarithmicLoss"
+srcDir = "lean"
+roots = ["LogarithmicLoss"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SparseSpectrum"
+srcDir = "lean"
+roots = ["SparseSpectrum"]
+allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
