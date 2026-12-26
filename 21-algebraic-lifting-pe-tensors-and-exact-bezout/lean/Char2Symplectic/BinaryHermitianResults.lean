@@ -1,0 +1,14 @@
+import Char2Symplectic.Restrictions
+import Char2Symplectic.Pendant
+import Char2Symplectic.HermCover
+import Char2Symplectic.SixPorts
+import Char2Symplectic.PairFilter
+import Char2Symplectic.Intersection
+import Char2Symplectic.TwoUpdates
+import Char2Symplectic.Krylov
+import Char2Symplectic.LeafGeometry
+import Char2Symplectic.Determinants
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
