@@ -1,0 +1,230 @@
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+CriticalMoments.lean 80 lines 7 theorems. Static scan PASS
+EnergyBounds.lean 221 lines 27 theorems. Static scan PASS
+EnergyData.lean 166 lines 25 theorems. Static scan PASS
+EnergyTransfer.lean 161 lines 14 theorems. Static scan PASS
+IntersectingEdges.lean 132 lines 15 theorems. Static scan PASS
+ShiftPath.lean 98 lines 6 theorems. Static scan PASS
+SurfaceCounts.lean 175 lines 20 theorems. Static scan PASS
+TriangleTest.lean 34 lines 4 theorems. Static scan PASS
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CriticalMoments.lean: OK
+EnergyBounds.lean: OK
+EnergyData.lean: OK
+EnergyTransfer.lean: OK
+IntersectingEdges.lean: OK
+ShiftPath.lean: OK
+SurfaceCounts.lean: OK
+TriangleTest.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/EnergyData.olean EnergyData.lean
+'EnergyData.value0' does not depend on any axioms
+'EnergyData.cells0A0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells0A1' does not depend on any axioms
+'EnergyData.end0A' does not depend on any axioms
+'EnergyData.cells0B0' does not depend on any axioms
+'EnergyData.end0B' does not depend on any axioms
+'EnergyData.value1' does not depend on any axioms
+'EnergyData.cells1A0' does not depend on any axioms
+'EnergyData.end1A' does not depend on any axioms
+'EnergyData.cells1B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells1B1' does not depend on any axioms
+'EnergyData.end1B' does not depend on any axioms
+'EnergyData.value2' does not depend on any axioms
+'EnergyData.cells2A0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2A2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2A3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2A4' does not depend on any axioms
+'EnergyData.end2A' does not depend on any axioms
+'EnergyData.cells2B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2B3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyData.cells2B4' does not depend on any axioms
+'EnergyData.end2B' does not depend on any axioms
+Axiom whitelist PASS 25
+timeout 180 lake env leanchecker -v EnergyData
+replaying EnergyData
+kernel replay EnergyData PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/TriangleTest.olean TriangleTest.lean
+'TriangleTest.first' depends on axioms: [propext]
+'TriangleTest.second' depends on axioms: [propext]
+'TriangleTest.third' depends on axioms: [propext]
+'TriangleTest.fourth' depends on axioms: [propext]
+Axiom whitelist PASS 4
+timeout 180 lake env leanchecker -v TriangleTest
+replaying TriangleTest
+kernel replay TriangleTest PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/EnergyBounds.olean EnergyBounds.lean
+'EnergyBounds.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.green_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.chart_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.chart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval0A0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval0A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval0B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval1A0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval1B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval1B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2A0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2A2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2A3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2A4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2B3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyBounds.interval2B4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 27
+timeout 180 lake env leanchecker -v EnergyBounds
+replaying EnergyBounds
+kernel replay EnergyBounds PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/EnergyTransfer.olean EnergyTransfer.lean
+'EnergyTransfer.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.grouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.shortShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.scaleTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.triangleOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.summed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.atZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.liftTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.fromData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyTransfer.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 14
+timeout 180 lake env leanchecker -v EnergyTransfer
+replaying EnergyTransfer
+kernel replay EnergyTransfer PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/IntersectingEdges.olean IntersectingEdges.lean
+'IntersectingEdges.proper' depends on axioms: [propext, Quot.sound]
+'IntersectingEdges.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.cauchyBinet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.manyPartitions' depends on axioms: [propext, Quot.sound]
+'IntersectingEdges.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingEdges.dependentBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 15
+timeout 180 lake env leanchecker -v IntersectingEdges
+replaying IntersectingEdges
+kernel replay IntersectingEdges PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/CriticalMoments.olean CriticalMoments.lean
+'CriticalMoments.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMoments.surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMoments.productGoursat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMoments.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMoments.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMoments.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMoments.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 7
+timeout 180 lake env leanchecker -v CriticalMoments
+replaying CriticalMoments
+kernel replay CriticalMoments PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/ShiftPath.olean ShiftPath.lean
+'ShiftPath.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftPath.pathSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftPath.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftPath.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftPath.cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftPath.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 6
+timeout 180 lake env leanchecker -v ShiftPath
+replaying ShiftPath
+kernel replay ShiftPath PASS
+timeout 180 lake env lean -j 6 -DwarningAsError=true -o .lake/build/lib/lean/SurfaceCounts.olean SurfaceCounts.lean
+'SurfaceCounts.expandBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.smith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.jetSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.noFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.heckeCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.blockLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurfaceCounts.totalLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 20
+timeout 180 lake env leanchecker -v SurfaceCounts
+replaying SurfaceCounts
+kernel replay SurfaceCounts PASS
+All individual modules verified. Checking joint declaration closure.
+Exporting 118 project theorems
+dfcee75c2e6ed83776323f59beb29880d7f935255b8631ee424710a44d7c8f77  all.ndjson
+ 1585467 84230658 all.ndjson
+Joint export coverage PASS 118 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export <work> 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 37
+Running lean4lean kernel on solution
+[anonymous]:thmDecl EnergyData.cells1B0._proof_1: lean4lean took 1976
+[anonymous]:thmDecl EnergyData.cells2B3._proof_1: lean4lean took 1182
+[anonymous]:thmDecl EnergyData.cells1B1._proof_1: lean4lean took 1406
+[anonymous]:thmDecl EnergyData.cells0B0._proof_1: lean4lean took 1416
+[anonymous]:thmDecl EnergyData.cells2A3._proof_1: lean4lean took 1010
+[anonymous]:thmDecl EnergyData.cells2A0._proof_1: lean4lean took 3576
+[anonymous]:thmDecl EnergyData.cells2A2._proof_1: lean4lean took 1002
+[anonymous]:thmDecl EnergyData.cells0A0._proof_1: lean4lean took 1019
+[anonymous]:thmDecl EnergyData.cells2B2._proof_1: lean4lean took 1292
+[anonymous]:thmDecl EnergyData.cells2B1._proof_1: lean4lean took 1318
+[anonymous]:thmDecl EnergyData.cells1A0._proof_1: lean4lean took 1035
+[anonymous]:thmDecl EnergyData.cells2B0._proof_1: lean4lean took 4286
+checked 17459 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 36
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 5
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 17458 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 44
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 17458 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 11
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 31
+Uses axioms: propext, Quot.sound, Classical.choice
+Joint verification 6/6 PASS
