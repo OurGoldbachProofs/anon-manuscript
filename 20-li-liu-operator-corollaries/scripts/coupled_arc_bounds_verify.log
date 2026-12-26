@@ -1,0 +1,130 @@
+CoupledArcBounds
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DoubledFrequencies.lean: OK
+PackedWindows.lean: OK
+PairedChains.lean: OK
+RayDirections.lean: OK
+SpectralMargin.lean: OK
+WindowNormals.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK
+name = "CoupledArcBounds"
+name = "mathlib"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+name = "CoupledArcBounds"
+globs = ["WindowNormals", "PairedChains", "PackedWindows", "RayDirections", "DoubledFrequencies", "SpectralMargin"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   71 DoubledFrequencies.lean
+   59 PackedWindows.lean
+   74 PairedChains.lean
+   89 RayDirections.lean
+   57 SpectralMargin.lean
+   83 WindowNormals.lean
+  433 total
+source scan PASS
+lake build
+ℹ [2088/2100] Replayed WindowNormals
+info: WindowNormals.lean:73:0: 'CoupledArcBounds.joined_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:74:0: 'CoupledArcBounds.local_cofactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:75:0: 'CoupledArcBounds.primitive_plane' depends on axioms: [propext]
+info: WindowNormals.lean:76:0: 'CoupledArcBounds.fixed_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:77:0: 'CoupledArcBounds.normal_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:78:0: 'CoupledArcBounds.line_shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:79:0: 'CoupledArcBounds.volume_shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:80:0: 'CoupledArcBounds.denominator_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowNormals.lean:81:0: 'CoupledArcBounds.one_twist_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2100] Replayed PairedChains
+info: PairedChains.lean:62:0: 'CoupledArcBounds.anchor_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:63:0: 'CoupledArcBounds.initial_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:64:0: 'CoupledArcBounds.successive_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:65:0: 'CoupledArcBounds.overlap_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:66:0: 'CoupledArcBounds.cross_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:67:0: 'CoupledArcBounds.integer_near_zero' depends on axioms: [propext, Quot.sound]
+info: PairedChains.lean:68:0: 'CoupledArcBounds.short_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:69:0: 'CoupledArcBounds.long_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:70:0: 'CoupledArcBounds.sharp_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:71:0: 'CoupledArcBounds.two_flat_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedChains.lean:72:0: 'CoupledArcBounds.one_flat_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2100] Replayed PackedWindows
+info: PackedWindows.lean:52:0: 'CoupledArcBounds.walk_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PackedWindows.lean:53:0: 'CoupledArcBounds.first_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PackedWindows.lean:54:0: 'CoupledArcBounds.scale_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PackedWindows.lean:55:0: 'CoupledArcBounds.next_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PackedWindows.lean:56:0: 'CoupledArcBounds.terminal_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PackedWindows.lean:57:0: 'CoupledArcBounds.two_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2094/2100] Replayed RayDirections
+info: RayDirections.lean:79:0: 'CoupledArcBounds.row_cross' depends on axioms: [propext, Quot.sound]
+info: RayDirections.lean:80:0: 'CoupledArcBounds.line_divisor' depends on axioms: [propext, Quot.sound]
+info: RayDirections.lean:81:0: 'CoupledArcBounds.unique_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RayDirections.lean:82:0: 'CoupledArcBounds.outgoing_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RayDirections.lean:83:0: 'CoupledArcBounds.outgoing_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RayDirections.lean:84:0: 'CoupledArcBounds.primitive_or_removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RayDirections.lean:85:0: 'CoupledArcBounds.high_ray_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RayDirections.lean:86:0: 'CoupledArcBounds.triple_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RayDirections.lean:87:0: 'CoupledArcBounds.endpoint_shortage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2100] Replayed DoubledFrequencies
+info: DoubledFrequencies.lean:61:0: 'CoupledArcBounds.projected_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:62:0: 'CoupledArcBounds.three_factor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:63:0: 'CoupledArcBounds.first_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:64:0: 'CoupledArcBounds.rank_tightness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:65:0: 'CoupledArcBounds.retained_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:66:0: 'CoupledArcBounds.image_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:67:0: 'CoupledArcBounds.second_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:68:0: 'CoupledArcBounds.twice_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DoubledFrequencies.lean:69:0: 'CoupledArcBounds.excess_of_raw_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2098/2100] Built SpectralMargin (1.7s)
+info: SpectralMargin.lean:50:0: 'CoupledArcBounds.high_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralMargin.lean:51:0: 'CoupledArcBounds.rotated_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralMargin.lean:52:0: 'CoupledArcBounds.below_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralMargin.lean:53:0: 'CoupledArcBounds.above_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralMargin.lean:54:0: 'CoupledArcBounds.spectral_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralMargin.lean:55:0: 'CoupledArcBounds.endpoint_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2100 jobs).
+50 axiom checks PASS
+lake env leanchecker -v WindowNormals
+replaying WindowNormals
+lake env leanchecker -v PairedChains
+replaying PairedChains
+lake env leanchecker -v PackedWindows
+replaying PackedWindows
+lake env leanchecker -v RayDirections
+replaying RayDirections
+lake env leanchecker -v DoubledFrequencies
+replaying DoubledFrequencies
+lake env leanchecker -v SpectralMargin
+replaying SpectralMargin
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+50 exported theorem records PASS
+570c1268b822d9edba5e712f9910d84f0c106c733ca5a37339f63cd689a456cf  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7067 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7066 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7066 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+DoubledFrequencies.lean: OK
+PackedWindows.lean: OK
+PairedChains.lean: OK
+RayDirections.lean: OK
+SpectralMargin.lean: OK
+WindowNormals.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+verify.sh: OK
