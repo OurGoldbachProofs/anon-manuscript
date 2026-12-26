@@ -1,6 +1,6 @@
 name = "thin_prime_fixed_q_goldbach"
 version = "0.1.0"
-defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve", "DigitProjection", "LayerMinorant", "OrdinaryMinorant", "PeriodicDensity", "ThinIncidence", "HighLayer", "LayerCells", "NestedProjection", "PrimeStopping", "SlopePaths", "SurvivalProfile", "AnchoredPaths", "CellMeans", "DigitObstruction", "LayerRanks", "RampMoments", "SurvivalVariance", "ClippedSurvival", "DigitFrame", "PressureEnvelope", "RankThresholds", "ReciprocalSlice", "SlopePacking", "SubsetWindow", "WeightedReversal"]
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve", "DigitProjection", "LayerMinorant", "OrdinaryMinorant", "PeriodicDensity", "ThinIncidence", "HighLayer", "LayerCells", "NestedProjection", "PrimeStopping", "SlopePaths", "SurvivalProfile", "AnchoredPaths", "CellMeans", "DigitObstruction", "LayerRanks", "RampMoments", "SurvivalVariance", "ClippedSurvival", "DigitFrame", "PressureEnvelope", "RankThresholds", "ReciprocalSlice", "SlopePacking", "SubsetWindow", "WeightedReversal", "ClippedTags", "ClusterBudget", "DigitGridPoles", "DigitSixSlots", "FrequencyRows", "MovingSieveLevel", "OverweightSieve", "PrefixCredits", "PrimitiveCollision", "ResidueLoss"]
 allowNonModules = true
 
 [[require]]
@@ -302,5 +302,75 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "WeightedReversal"
 srcDir = "lean"
 roots = ["WeightedReversal"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ClippedTags"
+srcDir = "lean"
+roots = ["ClippedTags"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ClusterBudget"
+srcDir = "lean"
+roots = ["ClusterBudget"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DigitGridPoles"
+srcDir = "lean"
+roots = ["DigitGridPoles"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DigitSixSlots"
+srcDir = "lean"
+roots = ["DigitSixSlots"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "FrequencyRows"
+srcDir = "lean"
+roots = ["FrequencyRows"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MovingSieveLevel"
+srcDir = "lean"
+roots = ["MovingSieveLevel"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "OverweightSieve"
+srcDir = "lean"
+roots = ["OverweightSieve"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PrefixCredits"
+srcDir = "lean"
+roots = ["PrefixCredits"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PrimitiveCollision"
+srcDir = "lean"
+roots = ["PrimitiveCollision"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ResidueLoss"
+srcDir = "lean"
+roots = ["ResidueLoss"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
