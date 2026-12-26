@@ -1,116 +1,116 @@
-import AlgebraicLifting.CharTwo.AllGraphs
-import AlgebraicLifting.CharTwo.Assembly
-import AlgebraicLifting.CharTwo.Binary
-import AlgebraicLifting.CharTwo.BorderedRank
-import AlgebraicLifting.CharTwo.Budget
-import AlgebraicLifting.CharTwo.ChartJacobian
-import AlgebraicLifting.CharTwo.Closed
-import AlgebraicLifting.CharTwo.Compression
-import AlgebraicLifting.CharTwo.Costs
-import AlgebraicLifting.CharTwo.Count
-import AlgebraicLifting.CharTwo.Cover
-import AlgebraicLifting.CharTwo.CramerChart
-import AlgebraicLifting.CharTwo.Diagonal
-import AlgebraicLifting.CharTwo.EvenQDeterminant
-import AlgebraicLifting.CharTwo.EvenQIdentity
-import AlgebraicLifting.CharTwo.EvenQMaximum
-import AlgebraicLifting.CharTwo.EvenQTransfer
-import AlgebraicLifting.CharTwo.Fibers
-import AlgebraicLifting.CharTwo.FourierBlock
-import AlgebraicLifting.CharTwo.FourierProof
-import AlgebraicLifting.CharTwo.FourierTrace
-import AlgebraicLifting.CharTwo.FrequencyChart
-import AlgebraicLifting.CharTwo.Generic
-import AlgebraicLifting.CharTwo.Graph
-import AlgebraicLifting.CharTwo.GraphAlgebra
-import AlgebraicLifting.CharTwo.GraphCopy
-import AlgebraicLifting.CharTwo.GraphLift
-import AlgebraicLifting.CharTwo.GraphReduce
-import AlgebraicLifting.CharTwo.GraphSchur
-import AlgebraicLifting.CharTwo.Isotropic
-import AlgebraicLifting.CharTwo.Local
-import AlgebraicLifting.CharTwo.Net
-import AlgebraicLifting.CharTwo.Peel
-import AlgebraicLifting.CharTwo.Phase
-import AlgebraicLifting.CharTwo.Pivot
-import AlgebraicLifting.CharTwo.PointCount
-import AlgebraicLifting.CharTwo.PointCountProof
-import AlgebraicLifting.CharTwo.Principal
-import AlgebraicLifting.CharTwo.Rigidity
-import AlgebraicLifting.CharTwo.RowChoice
-import AlgebraicLifting.CharTwo.Schur
-import AlgebraicLifting.CharTwo.Selection
-import AlgebraicLifting.CharTwo.Shifts
-import AlgebraicLifting.CharTwo.Sieve
-import AlgebraicLifting.CharTwo.Support
-import AlgebraicLifting.Core.Block
-import AlgebraicLifting.Core.CoordinateField
-import AlgebraicLifting.Core.CosetBounds
-import AlgebraicLifting.Core.CosetSpectrum
-import AlgebraicLifting.Core.EqualityBound
-import AlgebraicLifting.Core.EqualityExistence
-import AlgebraicLifting.Core.EqualityFamily
-import AlgebraicLifting.Core.EqualityFrobenius
-import AlgebraicLifting.Core.EqualityInterpolation
-import AlgebraicLifting.Core.EqualityTower
-import AlgebraicLifting.Core.Exact
-import AlgebraicLifting.Core.F64Area
-import AlgebraicLifting.Core.F64Coefficients
-import AlgebraicLifting.Core.F64Field
-import AlgebraicLifting.Core.F64Fourier
-import AlgebraicLifting.Core.F64Hull
-import AlgebraicLifting.Core.F64Polynomial
-import AlgebraicLifting.Core.F64Quotient
-import AlgebraicLifting.Core.F64Rigidity
-import AlgebraicLifting.Core.F64Spectrum
-import AlgebraicLifting.Core.F64System
-import AlgebraicLifting.Core.F64Table
-import AlgebraicLifting.Core.F64Torus
-import AlgebraicLifting.Core.Frobenius
-import AlgebraicLifting.Core.GenericSlice
-import AlgebraicLifting.Core.GenericSystem
-import AlgebraicLifting.Core.GridDegree
-import AlgebraicLifting.Core.Height
-import AlgebraicLifting.Core.HenselLift
-import AlgebraicLifting.Core.IsolatedBound
-import AlgebraicLifting.Core.Isolation
-import AlgebraicLifting.Core.JetIndependence
-import AlgebraicLifting.Core.LatticeSimplex
-import AlgebraicLifting.Core.MonomialBound
-import AlgebraicLifting.Core.ParameterGrowth
-import AlgebraicLifting.Core.PencilLift
-import AlgebraicLifting.Core.Selection
-import AlgebraicLifting.Core.SmoothFiberBound
-import AlgebraicLifting.Core.SpectralCover
-import AlgebraicLifting.Core.Torus
-import AlgebraicLifting.Core.Transfer
-import AlgebraicLifting.Core.UnroundedWeighted
-import AlgebraicLifting.Core.WeightedGrowth
-import AlgebraicLifting.Intersection.BernsteinEquality
-import AlgebraicLifting.Intersection.BinaryPencil
-import AlgebraicLifting.Intersection.DegenerateArea
-import AlgebraicLifting.Intersection.EdgeArea
-import AlgebraicLifting.Intersection.EdgeBonnesen
-import AlgebraicLifting.Intersection.EdgeChords
-import AlgebraicLifting.Intersection.EdgeComplete
-import AlgebraicLifting.Intersection.EdgeCriterion
-import AlgebraicLifting.Intersection.EdgeExamples
-import AlgebraicLifting.Intersection.EdgeFormula
-import AlgebraicLifting.Intersection.EdgeGcd
-import AlgebraicLifting.Intersection.EdgeGeometry
-import AlgebraicLifting.Intersection.EdgeIntegral
-import AlgebraicLifting.Intersection.EdgeLength
-import AlgebraicLifting.Intersection.EdgeMinkowski
-import AlgebraicLifting.Intersection.EdgeNormal
-import AlgebraicLifting.Intersection.EdgeSections
-import AlgebraicLifting.Intersection.EdgeSlopes
-import AlgebraicLifting.Intersection.EdgeSupport
-import AlgebraicLifting.Intersection.EdgeTransverse
-import AlgebraicLifting.Intersection.EdgeVolume
-import AlgebraicLifting.Intersection.EdgeWeights
-import AlgebraicLifting.Intersection.FaceBasic
-import AlgebraicLifting.Intersection.FaceCharacter
-import AlgebraicLifting.Intersection.FaceDescent
+import AlgebraicLifting.CharTwo.AllGraphs import AlgebraicLifting.EffectiveNS.AffineCertificate
+import AlgebraicLifting.CharTwo.Assembly import AlgebraicLifting.EffectiveNS.AffineChart
+import AlgebraicLifting.CharTwo.Binary import AlgebraicLifting.EffectiveNS.AffineCount
+import AlgebraicLifting.CharTwo.BorderedRank import AlgebraicLifting.EffectiveNS.BiBoundary
+import AlgebraicLifting.CharTwo.Budget import AlgebraicLifting.EffectiveNS.BiForms
+import AlgebraicLifting.CharTwo.ChartJacobian import AlgebraicLifting.EffectiveNS.BiGenerator
+import AlgebraicLifting.CharTwo.Closed import AlgebraicLifting.EffectiveNS.BiIncidence
+import AlgebraicLifting.CharTwo.Compression import AlgebraicLifting.EffectiveNS.BiMacaulay
+import AlgebraicLifting.CharTwo.Costs import AlgebraicLifting.EffectiveNS.BiPrime
+import AlgebraicLifting.CharTwo.Count import AlgebraicLifting.EffectiveNS.BiPrincipal
+import AlgebraicLifting.CharTwo.Cover import AlgebraicLifting.EffectiveNS.BiResultant
+import AlgebraicLifting.CharTwo.CramerChart import AlgebraicLifting.EffectiveNS.BiSpecialize
+import AlgebraicLifting.CharTwo.Diagonal import AlgebraicLifting.EffectiveNS.BiTransfer
+import AlgebraicLifting.CharTwo.EvenQDeterminant import AlgebraicLifting.EffectiveNS.Homogeneous
+import AlgebraicLifting.CharTwo.EvenQIdentity import AlgebraicLifting.EffectiveNS.Reduction
+import AlgebraicLifting.CharTwo.EvenQMaximum import AlgebraicLifting.EffectiveNS.SharpAffine
+import AlgebraicLifting.CharTwo.EvenQTransfer import AlgebraicLifting.EffectiveNS.Sharpness
+import AlgebraicLifting.CharTwo.Fibers import AlgebraicLifting.HStar.Boundary
+import AlgebraicLifting.CharTwo.FourierBlock import AlgebraicLifting.HStar.CapBounds
+import AlgebraicLifting.CharTwo.FourierProof import AlgebraicLifting.HStar.CapConstruction
+import AlgebraicLifting.CharTwo.FourierTrace import AlgebraicLifting.HStar.CapGeneric
+import AlgebraicLifting.CharTwo.FrequencyChart import AlgebraicLifting.HStar.CapGlue
+import AlgebraicLifting.CharTwo.Generic import AlgebraicLifting.HStar.CapInterior
+import AlgebraicLifting.CharTwo.Graph import AlgebraicLifting.HStar.CapLowering
+import AlgebraicLifting.CharTwo.GraphAlgebra import AlgebraicLifting.HStar.CapPerturb
+import AlgebraicLifting.CharTwo.GraphCopy import AlgebraicLifting.HStar.CapRows
+import AlgebraicLifting.CharTwo.GraphLift import AlgebraicLifting.HStar.Central
+import AlgebraicLifting.CharTwo.GraphReduce import AlgebraicLifting.HStar.Config
+import AlgebraicLifting.CharTwo.GraphSchur import AlgebraicLifting.HStar.Degree
+import AlgebraicLifting.CharTwo.Isotropic import AlgebraicLifting.HStar.Dilation
+import AlgebraicLifting.CharTwo.Local import AlgebraicLifting.HStar.EdgeGrowth
+import AlgebraicLifting.CharTwo.Net import AlgebraicLifting.HStar.Elimination
+import AlgebraicLifting.CharTwo.Peel import AlgebraicLifting.HStar.Entries
+import AlgebraicLifting.CharTwo.Phase import AlgebraicLifting.HStar.ExampleCross
+import AlgebraicLifting.CharTwo.Pivot import AlgebraicLifting.HStar.ExampleCrossCount
+import AlgebraicLifting.CharTwo.PointCount import AlgebraicLifting.HStar.ExampleCube
+import AlgebraicLifting.CharTwo.PointCountProof import AlgebraicLifting.HStar.ExampleEulerian
+import AlgebraicLifting.CharTwo.Principal import AlgebraicLifting.HStar.ExampleSimplex
+import AlgebraicLifting.CharTwo.Rigidity import AlgebraicLifting.HStar.Faces
+import AlgebraicLifting.CharTwo.RowChoice import AlgebraicLifting.HStar.HessianTest
+import AlgebraicLifting.CharTwo.Schur import AlgebraicLifting.HStar.Hibi
+import AlgebraicLifting.CharTwo.Selection import AlgebraicLifting.HStar.InteriorCounts
+import AlgebraicLifting.CharTwo.Shifts import AlgebraicLifting.HStar.Lower
+import AlgebraicLifting.CharTwo.Sieve import AlgebraicLifting.HStar.Monotonicity
+import AlgebraicLifting.CharTwo.Support import AlgebraicLifting.HStar.Numerator
+import AlgebraicLifting.Core.Block import AlgebraicLifting.HStar.Reeve
+import AlgebraicLifting.Core.CoordinateField import AlgebraicLifting.HStar.ReeveFrame
+import AlgebraicLifting.Core.CosetBounds import AlgebraicLifting.HStar.Reflexive
+import AlgebraicLifting.Core.CosetSpectrum import AlgebraicLifting.HStar.Restriction
+import AlgebraicLifting.Core.EqualityBound import AlgebraicLifting.HStar.Roof
+import AlgebraicLifting.Core.EqualityExistence import AlgebraicLifting.HStar.StandardRows
+import AlgebraicLifting.Core.EqualityFamily import AlgebraicLifting.HStar.Stanley
+import AlgebraicLifting.Core.EqualityFrobenius import AlgebraicLifting.HStar.Stellar
+import AlgebraicLifting.Core.EqualityInterpolation import AlgebraicLifting.HStar.TestRank
+import AlgebraicLifting.Core.EqualityTower import AlgebraicLifting.HStar.TileBound
+import AlgebraicLifting.Core.Exact import AlgebraicLifting.HStar.TileChart
+import AlgebraicLifting.Core.F64Area import AlgebraicLifting.HStar.TileDual
+import AlgebraicLifting.Core.F64Coefficients import AlgebraicLifting.HStar.TileFrame
+import AlgebraicLifting.Core.F64Field import AlgebraicLifting.HStar.TileNormal
+import AlgebraicLifting.Core.F64Fourier import AlgebraicLifting.HStar.TilePartition
+import AlgebraicLifting.Core.F64Hull import AlgebraicLifting.HStar.TileRows
+import AlgebraicLifting.Core.F64Polynomial import AlgebraicLifting.HStar.Uniform
+import AlgebraicLifting.Core.F64Quotient import AlgebraicLifting.HStar.Windows
+import AlgebraicLifting.Core.F64Rigidity import AlgebraicLifting.LogConcave.Alexandrov
+import AlgebraicLifting.Core.F64Spectrum import AlgebraicLifting.LogConcave.AllDimensions
+import AlgebraicLifting.Core.F64System import AlgebraicLifting.LogConcave.Chamber
+import AlgebraicLifting.Core.F64Table import AlgebraicLifting.LogConcave.ChamberIndex
+import AlgebraicLifting.Core.F64Torus import AlgebraicLifting.LogConcave.Coercivity
+import AlgebraicLifting.Core.Frobenius import AlgebraicLifting.LogConcave.Diagonal
+import AlgebraicLifting.Core.GenericSlice import AlgebraicLifting.LogConcave.FacetCoordinates
+import AlgebraicLifting.Core.GenericSystem import AlgebraicLifting.LogConcave.FacetDerivative
+import AlgebraicLifting.Core.GridDegree import AlgebraicLifting.LogConcave.FacetFormula
+import AlgebraicLifting.Core.Height import AlgebraicLifting.LogConcave.FacetGeometry
+import AlgebraicLifting.Core.HenselLift import AlgebraicLifting.LogConcave.FacetPolarization
+import AlgebraicLifting.Core.IsolatedBound import AlgebraicLifting.LogConcave.FacetPrisms
+import AlgebraicLifting.Core.Isolation import AlgebraicLifting.LogConcave.Families
+import AlgebraicLifting.Core.JetIndependence import AlgebraicLifting.LogConcave.FanArea
+import AlgebraicLifting.Core.LatticeSimplex import AlgebraicLifting.LogConcave.FanCone
+import AlgebraicLifting.Core.MonomialBound import AlgebraicLifting.LogConcave.FanEdges
+import AlgebraicLifting.Core.ParameterGrowth import AlgebraicLifting.LogConcave.FanGeneric
+import AlgebraicLifting.Core.PencilLift import AlgebraicLifting.LogConcave.FanMatrix
+import AlgebraicLifting.Core.Selection import AlgebraicLifting.LogConcave.FanPolar
+import AlgebraicLifting.Core.SmoothFiberBound import AlgebraicLifting.LogConcave.FanRegularization
+import AlgebraicLifting.Core.SpectralCover import AlgebraicLifting.LogConcave.FanSignature
+import AlgebraicLifting.Core.Torus import AlgebraicLifting.LogConcave.FanSimple
+import AlgebraicLifting.Core.Transfer import AlgebraicLifting.LogConcave.FanSpectrum
+import AlgebraicLifting.Core.UnroundedWeighted import AlgebraicLifting.LogConcave.FanSummand
+import AlgebraicLifting.Core.WeightedGrowth import AlgebraicLifting.LogConcave.FanVertex
+import AlgebraicLifting.Intersection.BernsteinEquality import AlgebraicLifting.LogConcave.GridExtension
+import AlgebraicLifting.Intersection.BinaryPencil import AlgebraicLifting.LogConcave.GridLimit
+import AlgebraicLifting.Intersection.DegenerateArea import AlgebraicLifting.LogConcave.GridPoly
+import AlgebraicLifting.Intersection.EdgeArea import AlgebraicLifting.LogConcave.Index
+import AlgebraicLifting.Intersection.EdgeBonnesen import AlgebraicLifting.LogConcave.Isoperimetry
+import AlgebraicLifting.Intersection.EdgeChords import AlgebraicLifting.LogConcave.KernelPair
+import AlgebraicLifting.Intersection.EdgeComplete import AlgebraicLifting.LogConcave.KernelPropagation
+import AlgebraicLifting.Intersection.EdgeCriterion import AlgebraicLifting.LogConcave.LogConcavity
+import AlgebraicLifting.Intersection.EdgeExamples import AlgebraicLifting.LogConcave.Pair
+import AlgebraicLifting.Intersection.EdgeFormula import AlgebraicLifting.LogConcave.Pencil
+import AlgebraicLifting.Intersection.EdgeGcd import AlgebraicLifting.LogConcave.Polar
+import AlgebraicLifting.Intersection.EdgeGeometry import AlgebraicLifting.LogConcave.PolarAssembly
+import AlgebraicLifting.Intersection.EdgeIntegral import AlgebraicLifting.LogConcave.PolarCorner
+import AlgebraicLifting.Intersection.EdgeLength import AlgebraicLifting.LogConcave.PolarDifference
+import AlgebraicLifting.Intersection.EdgeMinkowski import AlgebraicLifting.LogConcave.PolarFacet
+import AlgebraicLifting.Intersection.EdgeNormal import AlgebraicLifting.LogConcave.PolarLinear
+import AlgebraicLifting.Intersection.EdgeSections import AlgebraicLifting.LogConcave.PolarRigidity
+import AlgebraicLifting.Intersection.EdgeSlopes import AlgebraicLifting.LogConcave.PolarSupport
+import AlgebraicLifting.Intersection.EdgeSupport import AlgebraicLifting.LogConcave.Propagation
+import AlgebraicLifting.Intersection.EdgeTransverse import AlgebraicLifting.LogConcave.Replace
+import AlgebraicLifting.Intersection.EdgeVolume import AlgebraicLifting.LogConcave.Restriction
+import AlgebraicLifting.Intersection.EdgeWeights import AlgebraicLifting.LogConcave.Sequence
+import AlgebraicLifting.Intersection.FaceBasic import AlgebraicLifting.LogConcave.Slots
+import AlgebraicLifting.Intersection.FaceCharacter import AlgebraicLifting.LogConcave.Tangent
+import AlgebraicLifting.Intersection.FaceDescent import AlgebraicLifting.LogConcave.Variation
 import AlgebraicLifting.Intersection.FaceDoubleRoot
 import AlgebraicLifting.Intersection.FaceEscape
 import AlgebraicLifting.Intersection.FaceFinite
