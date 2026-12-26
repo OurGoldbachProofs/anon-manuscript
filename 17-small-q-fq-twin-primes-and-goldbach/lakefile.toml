@@ -1,6 +1,6 @@
 name = "small_q_fq_twin_primes_and_goldbach"
 version = "0.1.0"
-defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion"]
+defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion", "JointResults"]
 allowNonModules = true
 
 [[require]]
@@ -19,5 +19,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "TernarySignedDeletion"
 srcDir = "lean"
 roots = ["SpectralWindow", "PathEnergy", "LocalDepth", "TraceBounds", "JointMasks", "Walk", "PrimeMoments", "ConvolutionTest", "TopDigits", "StationarySystem", "TangentPencil", "QuadraticWindow", "CartierWindow", "EulerWindow", "QuarticDepth", "TernarySignedDeletion", "Quarter", "SharpWalk", "MixedIncidence", "GrowingEuler", "ExactDual", "CriticalEuler", "DualAudit", "FiberGain", "FiberWalk", "MixedStrip", "MonicExample", "SecondAxis", "CollisionWindow", "DepthRefinement", "Saturation", "ThirdStep", "FourthRestriction", "PhasePrefix", "StrictDepth", "VariableWeight", "CenteredProjection", "GradientSlice", "SmoothEuler", "AngularNoise", "PrefixGain", "TrimBounds", "WiderDual", "ExtraResults", "SignedFrontier"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "JointResults"
+srcDir = "lean"
+roots = ["DoubleDrop", "DoubleDropTail", "CheckDrop", "CheckTail", "RecordSavings", "MixedRecords", "NormalMap", "FoldBounds", "JointResults"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
