@@ -339,6 +339,7 @@ import AlgebraicLifting.Resultants.Sparse import AlgebraicLifting.ProjectiveEq.P
 import AlgebraicLifting.Resultants.Sylvester import AlgebraicLifting.ProjectiveEq.Saturation
 import AlgebraicLifting.Resultants.Torsion import AlgebraicLifting.ProjectiveEq.Shift
 import AlgebraicLifting.Resultants.Universal import AlgebraicLifting.ProjectiveEq.TranslatedBernstein
+import AlgebraicLifting.FrontierV7
 
 /-! # Algebraic lifting and intersection multiplicities
 

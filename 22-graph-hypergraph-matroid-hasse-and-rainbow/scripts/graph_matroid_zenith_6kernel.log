@@ -1,0 +1,110 @@
+GraphMatroidFrontier source audit PASS
+GraphMatroidApex source audit PASS
+GraphMatroidUltimate source audit PASS
+GraphMatroidZenith.lean: OK
+GraphMatroidZenithCore/AuditFirst.lean: OK
+GraphMatroidZenithCore/CliqueBlocks.lean: OK
+GraphMatroidZenithCore/CliqueCycle.lean: OK
+GraphMatroidZenithCore/CliqueField.lean: OK
+GraphMatroidZenithCore/CliqueInstance.lean: OK
+GraphMatroidZenithCore/CliquePath.lean: OK
+GraphMatroidZenithCore/CliqueReduction.lean: OK
+GraphMatroidZenithCore/CliqueTests.lean: OK
+GraphMatroidZenithCore/FourAction.lean: OK
+GraphMatroidZenithCore/FourAssemble.lean: OK
+GraphMatroidZenithCore/FourBase.lean: OK
+GraphMatroidZenithCore/FourBits.lean: OK
+GraphMatroidZenithCore/FourChart0.lean: OK
+GraphMatroidZenithCore/FourChart1.lean: OK
+GraphMatroidZenithCore/FourChart2.lean: OK
+GraphMatroidZenithCore/FourChart3.lean: OK
+GraphMatroidZenithCore/FourChart4.lean: OK
+GraphMatroidZenithCore/FourChart5.lean: OK
+GraphMatroidZenithCore/FourChart6.lean: OK
+GraphMatroidZenithCore/FourChart7.lean: OK
+GraphMatroidZenithCore/FourChart8.lean: OK
+GraphMatroidZenithCore/FourCorner.lean: OK
+GraphMatroidZenithCore/FourDense.lean: OK
+GraphMatroidZenithCore/FourDenseLine.lean: OK
+GraphMatroidZenithCore/FourDenseSum.lean: OK
+GraphMatroidZenithCore/FourDenseTape.lean: OK
+GraphMatroidZenithCore/FourFamily.lean: OK
+GraphMatroidZenithCore/FourMatrix.lean: OK
+GraphMatroidZenithCore/FourNormal.lean: OK
+GraphMatroidZenithCore/FourTape.lean: OK
+GraphMatroidZenithCore/GeneralOrbit.lean: OK
+GraphMatroidZenithCore/LatinAffine.lean: OK
+GraphMatroidZenithCore/LatinBlocks.lean: OK
+GraphMatroidZenithCore/LatinBoard.lean: OK
+GraphMatroidZenithCore/LatinClosed.lean: OK
+GraphMatroidZenithCore/LatinCofactor.lean: OK
+GraphMatroidZenithCore/LatinCollision.lean: OK
+GraphMatroidZenithCore/LatinConclude.lean: OK
+GraphMatroidZenithCore/LatinDelta.lean: OK
+GraphMatroidZenithCore/LatinDuo.lean: OK
+GraphMatroidZenithCore/LatinEdges.lean: OK
+GraphMatroidZenithCore/LatinExpansion.lean: OK
+GraphMatroidZenithCore/LatinExtreme.lean: OK
+GraphMatroidZenithCore/LatinFixed.lean: OK
+GraphMatroidZenithCore/LatinGlobal.lean: OK
+GraphMatroidZenithCore/LatinHoles.lean: OK
+GraphMatroidZenithCore/LatinMatch.lean: OK
+GraphMatroidZenithCore/LatinMultiple.lean: OK
+GraphMatroidZenithCore/LatinNormalize.lean: OK
+GraphMatroidZenithCore/LatinOrbit.lean: OK
+GraphMatroidZenithCore/LatinOrbitTotal.lean: OK
+GraphMatroidZenithCore/LatinPaint.lean: OK
+GraphMatroidZenithCore/LatinRename.lean: OK
+GraphMatroidZenithCore/LatinReplace.lean: OK
+GraphMatroidZenithCore/LatinRotate.lean: OK
+GraphMatroidZenithCore/LatinRows.lean: OK
+GraphMatroidZenithCore/LatinSelect.lean: OK
+GraphMatroidZenithCore/LatinSeries.lean: OK
+GraphMatroidZenithCore/LatinShears.lean: OK
+GraphMatroidZenithCore/LatinSigns.lean: OK
+GraphMatroidZenithCore/LatinSimple.lean: OK
+GraphMatroidZenithCore/LatinSingle.lean: OK
+GraphMatroidZenithCore/LatinSingleton.lean: OK
+GraphMatroidZenithCore/LatinSlice.lean: OK
+GraphMatroidZenithCore/LatinSliceCost.lean: OK
+GraphMatroidZenithCore/LatinSliceSum.lean: OK
+GraphMatroidZenithCore/LatinSwitched.lean: OK
+GraphMatroidZenithCore/LatinTransfer.lean: OK
+GraphMatroidZenithCore/Reduced.lean: OK
+GraphMatroidZenithCore/TopForm.lean: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+d8151824cccc321699f3473d106db64b63b5952d466a29fa7c58aeccb7e8b311  project.ndjson
+Export contains all 410 audited theorems.
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl GraphMatroidZenith.fECode_eval._proof_5: lean4lean took 3758
+[anonymous]:thmDecl GraphMatroidZenith.fChart4Check._proof_1: lean4lean took 19033
+[anonymous]:thmDecl GraphMatroidZenith.fChart8Check._proof_1: lean4lean took 23718
+[anonymous]:thmDecl GraphMatroidZenith.fChart7Check._proof_1: lean4lean took 23362
+[anonymous]:thmDecl GraphMatroidZenith.fChart1Check._proof_1: lean4lean took 21167
+[anonymous]:thmDecl GraphMatroidZenith.fChart6Check._proof_1: lean4lean took 10025
+[anonymous]:thmDecl GraphMatroidZenith.fChart0Check._proof_1: lean4lean took 6897
+[anonymous]:thmDecl GraphMatroidZenith.fChart2Check._proof_1: lean4lean took 12675
+[anonymous]:thmDecl GraphMatroidZenith.fChart3Check._proof_1: lean4lean took 9792
+[anonymous]:thmDecl GraphMatroidZenith.fChart5Check._proof_1: lean4lean took 13154
+[anonymous]:thmDecl GraphMatroidZenith.fDenseLine_check._proof_1: lean4lean took 8283
+[anonymous]:thmDecl GraphMatroidZenith.fDenseSum_check._proof_1: lean4lean took 1394
+checked 41890 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 41889 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 41889 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
