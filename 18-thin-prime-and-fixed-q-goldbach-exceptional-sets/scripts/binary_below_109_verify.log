@@ -1,0 +1,227 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+HighLayer.lean: OK
+LayerCells.lean: OK
+NestedProjection.lean: OK
+PrimeStopping.lean: OK
+SlopePaths.lean: OK
+SurvivalProfile.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+'HighLayer.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighLayer.held_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighLayer.two_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighLayer.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighLayer.denominator_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean HighLayer passed
+replaying HighLayer
+leanchecker HighLayer passed
+Export target HighLayer.rank_cost
+Export target HighLayer.held_moment
+Export target HighLayer.two_vectors
+Export target HighLayer.support_bound
+Export target HighLayer.denominator_layer
+6bf9ba87962e936d64fa69e9918f604f470248362921cb303e9af6d6c88725ca  ../HighLayer.ndjson
+Checked complete axiom lists 5 HighLayer
+Confirmed exported theorem bodies 5 HighLayer
+lake check --paranoid --from-export ../HighLayer.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10619 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10618 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10618 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid HighLayer passed
+'PrimeStopping.rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeStopping.refund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeStopping.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeStopping.group_or_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeStopping.rank_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeStopping.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean PrimeStopping passed
+replaying PrimeStopping
+leanchecker PrimeStopping passed
+Export target PrimeStopping.rejection
+Export target PrimeStopping.refund
+Export target PrimeStopping.regroup
+Export target PrimeStopping.group_or_flat
+Export target PrimeStopping.rank_gap
+Export target PrimeStopping.exponents
+c69a97d0646edf7a3b8d329d8929bd154e5d626931212e275e0618bc37db6d68  ../PrimeStopping.ndjson
+Checked complete axiom lists 6 PrimeStopping
+Confirmed exported theorem bodies 6 PrimeStopping
+lake check --paranoid --from-export ../PrimeStopping.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10683 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10682 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10682 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid PrimeStopping passed
+'NestedProjection.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedProjection.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedProjection.recurse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedProjection.square_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NestedProjection.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean NestedProjection passed
+replaying NestedProjection
+leanchecker NestedProjection passed
+Export target NestedProjection.two_sided
+Export target NestedProjection.triple
+Export target NestedProjection.recurse
+Export target NestedProjection.square_gain
+Export target NestedProjection.balance
+e42f17e68c2a0dda9a924687ea1062f2a0fa5d3c9bddf34cc55dcc978088d06a  ../NestedProjection.ndjson
+Checked complete axiom lists 5 NestedProjection
+Confirmed exported theorem bodies 5 NestedProjection
+lake check --paranoid --from-export ../NestedProjection.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7048 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7047 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7047 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid NestedProjection passed
+'LayerCells.dual_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCells.dual_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCells.unit_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCells.cell_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCells.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean LayerCells passed
+replaying LayerCells
+leanchecker LayerCells passed
+Export target LayerCells.dual_row
+Export target LayerCells.dual_columns
+Export target LayerCells.unit_exchange
+Export target LayerCells.cell_average
+Export target LayerCells.overlap
+90643ae7e3746c336872408bb42fd9bc79a268901a22cffd25905b87bb1abf0d  ../LayerCells.ndjson
+Checked complete axiom lists 5 LayerCells
+Confirmed exported theorem bodies 5 LayerCells
+lake check --paranoid --from-export ../LayerCells.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 11153 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 11152 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 11152 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid LayerCells passed
+'SlopePaths.wedge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePaths.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePaths.reduced_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePaths.path_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePaths.fourth_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean SlopePaths passed
+replaying SlopePaths
+leanchecker SlopePaths passed
+Export target SlopePaths.wedge_bound
+Export target SlopePaths.compose
+Export target SlopePaths.reduced_width
+Export target SlopePaths.path_balance
+Export target SlopePaths.fourth_layer
+626e357a7190139c8795af6ec28582ddff54f62f3ef1befe6e494e3fa200469d  ../SlopePaths.ndjson
+Checked complete axiom lists 5 SlopePaths
+Confirmed exported theorem bodies 5 SlopePaths
+lake check --paranoid --from-export ../SlopePaths.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10740 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10739 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10739 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid SlopePaths passed
+'SurvivalProfile.chord_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurvivalProfile.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurvivalProfile.reciprocal_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SurvivalProfile.use_signed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean SurvivalProfile passed
+replaying SurvivalProfile
+leanchecker SurvivalProfile passed
+Export target SurvivalProfile.chord_step
+Export target SurvivalProfile.interpolation
+Export target SurvivalProfile.reciprocal_squares
+Export target SurvivalProfile.use_signed_budget
+3a2e0917a5ab012c9303d0a4a9112a992e2072967c8f4021e0844f9d6179035e  ../SurvivalProfile.ndjson
+Checked complete axiom lists 4 SurvivalProfile
+Confirmed exported theorem bodies 4 SurvivalProfile
+lake check --paranoid --from-export ../SurvivalProfile.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10779 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10778 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10778 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid SurvivalProfile passed
