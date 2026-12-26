@@ -1,0 +1,172 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+GridIncidence.lean: OK
+PrimeFactorLayers.lean: OK
+RoughComparison.lean: OK
+SamplingLimits.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+source audit passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o GridIncidence.olean GridIncidence.lean
+'GridIncidence.tensorStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridIncidence.rankSelection' depends on axioms: [propext, Quot.sound]
+'GridIncidence.arcIntersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridIncidence.diagonalLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridIncidence.sparseDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridIncidence.completionMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridIncidence.fourthMomentGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GridIncidence
+GridIncidence checker passed
+timeout 180 leanexport GridIncidence -- GridIncidence.tensorStep
+GridIncidence.rankSelection
+GridIncidence.arcIntersection
+GridIncidence.diagonalLower
+GridIncidence.sparseDeletion
+GridIncidence.completionMargin
+GridIncidence.fourthMomentGap
+f490ab98f17f9627eadf2533e63d621ca7fa20a7cad122b8df1396ad11b2acc0  GridIncidence.ndjson
+GridIncidence 7 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export GridIncidence.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 13974 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 13973 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 13973 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+GridIncidence all checks passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o RoughComparison.olean RoughComparison.lean
+'RoughComparison.fiveShort' depends on axioms: [propext, Quot.sound]
+'RoughComparison.sixBalanced' depends on axioms: [propext, Quot.sound]
+'RoughComparison.sevenShort' depends on axioms: [propext, Quot.sound]
+'RoughComparison.eightShort' depends on axioms: [propext, Quot.sound]
+'RoughComparison.intersectingTriples' depends on axioms: [propext]
+'RoughComparison.largeComplement' depends on axioms: [propext]
+'RoughComparison.windowIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughComparison.afterClipping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughComparison.positiveMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RoughComparison
+RoughComparison checker passed
+timeout 180 leanexport RoughComparison -- RoughComparison.fiveShort
+RoughComparison.sixBalanced
+RoughComparison.sevenShort
+RoughComparison.eightShort
+RoughComparison.intersectingTriples
+RoughComparison.largeComplement
+RoughComparison.windowIdentity
+RoughComparison.afterClipping
+RoughComparison.positiveMargin
+389b4430b2f37e4d264075f3dd0cb2e8e3acc0ffe846831ca351e36c38328882  RoughComparison.ndjson
+RoughComparison 9 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export RoughComparison.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 6980 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 6979 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 6979 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+RoughComparison all checks passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o SamplingLimits.olean SamplingLimits.lean
+'SamplingLimits.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.sampleBudget' depends on axioms: [propext, Quot.sound]
+'SamplingLimits.spacingThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.sixthPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.blockGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.blockDecay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.mellinBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.irrationalBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplingLimits.residualPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SamplingLimits
+SamplingLimits checker passed
+timeout 180 leanexport SamplingLimits -- SamplingLimits.bins
+SamplingLimits.sampleBudget
+SamplingLimits.spacingThreshold
+SamplingLimits.sixthPower
+SamplingLimits.blockGrid
+SamplingLimits.blockDecay
+SamplingLimits.mellinBudget
+SamplingLimits.irrationalBarrier
+SamplingLimits.residualPower
+8f90d09a10e56ffd55f67457f608ba9a4f9204a25da9cfa667438e52d3f19ac7  SamplingLimits.ndjson
+SamplingLimits 9 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export SamplingLimits.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10960 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10959 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10959 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+SamplingLimits all checks passed
+timeout 180 lean -j 12 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -o PrimeFactorLayers.olean PrimeFactorLayers.lean
+'PrimeFactorLayers.forbiddenSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFactorLayers.fourGroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFactorLayers.fourPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFactorLayers.smallestSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFactorLayers.lastRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeFactorLayers.spectralCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrimeFactorLayers
+PrimeFactorLayers checker passed
+timeout 180 leanexport PrimeFactorLayers -- PrimeFactorLayers.forbiddenSum
+PrimeFactorLayers.fourGroups
+PrimeFactorLayers.fourPrimes
+PrimeFactorLayers.smallestSlot
+PrimeFactorLayers.lastRotation
+PrimeFactorLayers.spectralCost
+32d8bf22d5c604fe7567ba6da871cffe79c0c7547c156b142cb724efad94ebe3  PrimeFactorLayers.ndjson
+PrimeFactorLayers 6 theorems checked in source, axiom list and export
+timeout 180 lake check --paranoid --from-export PrimeFactorLayers.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 6984 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 6983 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 6983 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+PrimeFactorLayers all checks passed
