@@ -1,0 +1,882 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+Built-in library only; pinned checkout verified
+CartierWindow.lean: OK
+CollisionWindow.lean: OK
+ConvolutionTest.lean: OK
+CriticalEuler.lean: OK
+DepthRefinement.lean: OK
+DualAudit.lean: OK
+EulerWindow.lean: OK
+ExactDual.lean: OK
+FiberGain.lean: OK
+FiberWalk.lean: OK
+GrowingEuler.lean: OK
+JointMasks.lean: OK
+LocalDepth.lean: OK
+MixedIncidence.lean: OK
+MixedStrip.lean: OK
+MonicExample.lean: OK
+PathEnergy.lean: OK
+PrimeMoments.lean: OK
+QuadraticWindow.lean: OK
+Quarter.lean: OK
+QuarticDepth.lean: OK
+Saturation.lean: OK
+SecondAxis.lean: OK
+SharpWalk.lean: OK
+SignedFrontier.lean: OK
+SpectralWindow.lean: OK
+StationarySystem.lean: OK
+TangentPencil.lean: OK
+TernarySignedDeletion.lean: OK
+ThirdStep.lean: OK
+TopDigits.lean: OK
+TraceBounds.lean: OK
+Walk.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lean -DwarningAsError=true -o SpectralWindow.olean SpectralWindow.lean
+lake env leanchecker -v SpectralWindow
+replaying SpectralWindow
+lean -DwarningAsError=true -o PathEnergy.olean PathEnergy.lean
+lake env leanchecker -v PathEnergy
+replaying PathEnergy
+lean -DwarningAsError=true -o LocalDepth.olean LocalDepth.lean
+lake env leanchecker -v LocalDepth
+replaying LocalDepth
+lean -DwarningAsError=true -o TraceBounds.olean TraceBounds.lean
+lake env leanchecker -v TraceBounds
+replaying TraceBounds
+lean -DwarningAsError=true -o JointMasks.olean JointMasks.lean
+lake env leanchecker -v JointMasks
+replaying JointMasks
+lean -DwarningAsError=true -o Walk.olean Walk.lean
+lake env leanchecker -v Walk
+replaying Walk
+lean -DwarningAsError=true -o PrimeMoments.olean PrimeMoments.lean
+lake env leanchecker -v PrimeMoments
+replaying PrimeMoments
+lean -DwarningAsError=true -o ConvolutionTest.olean ConvolutionTest.lean
+lake env leanchecker -v ConvolutionTest
+replaying ConvolutionTest
+lean -DwarningAsError=true -o TopDigits.olean TopDigits.lean
+lake env leanchecker -v TopDigits
+replaying TopDigits
+lean -DwarningAsError=true -o StationarySystem.olean StationarySystem.lean
+lake env leanchecker -v StationarySystem
+replaying StationarySystem
+lean -DwarningAsError=true -o TangentPencil.olean TangentPencil.lean
+lake env leanchecker -v TangentPencil
+replaying TangentPencil
+lean -DwarningAsError=true -o QuadraticWindow.olean QuadraticWindow.lean
+lake env leanchecker -v QuadraticWindow
+replaying QuadraticWindow
+lean -DwarningAsError=true -o CartierWindow.olean CartierWindow.lean
+lake env leanchecker -v CartierWindow
+replaying CartierWindow
+lean -DwarningAsError=true -o EulerWindow.olean EulerWindow.lean
+lake env leanchecker -v EulerWindow
+replaying EulerWindow
+lean -DwarningAsError=true -o QuarticDepth.olean QuarticDepth.lean
+lake env leanchecker -v QuarticDepth
+replaying QuarticDepth
+lean -DwarningAsError=true -o TernarySignedDeletion.olean TernarySignedDeletion.lean
+lake env leanchecker -v TernarySignedDeletion
+replaying TernarySignedDeletion
+lean -DwarningAsError=true -o Quarter.olean Quarter.lean
+lake env leanchecker -v Quarter
+replaying Quarter
+lean -DwarningAsError=true -o SharpWalk.olean SharpWalk.lean
+lake env leanchecker -v SharpWalk
+replaying SharpWalk
+lean -DwarningAsError=true -o MixedIncidence.olean MixedIncidence.lean
+lake env leanchecker -v MixedIncidence
+replaying MixedIncidence
+lean -DwarningAsError=true -o GrowingEuler.olean GrowingEuler.lean
+lake env leanchecker -v GrowingEuler
+replaying GrowingEuler
+lean -DwarningAsError=true -o FiberGain.olean FiberGain.lean
+lake env leanchecker -v FiberGain
+replaying FiberGain
+lean -DwarningAsError=true -o FiberWalk.olean FiberWalk.lean
+lake env leanchecker -v FiberWalk
+replaying FiberWalk
+lean -DwarningAsError=true -o MixedStrip.olean MixedStrip.lean
+lake env leanchecker -v MixedStrip
+replaying MixedStrip
+lean -DwarningAsError=true -o SecondAxis.olean SecondAxis.lean
+lake env leanchecker -v SecondAxis
+replaying SecondAxis
+lean -DwarningAsError=true -o CriticalEuler.olean CriticalEuler.lean
+lake env leanchecker -v CriticalEuler
+replaying CriticalEuler
+lean -DwarningAsError=true -o MonicExample.olean MonicExample.lean
+lake env leanchecker -v MonicExample
+replaying MonicExample
+lean -DwarningAsError=true -o DepthRefinement.olean DepthRefinement.lean
+lake env leanchecker -v DepthRefinement
+replaying DepthRefinement
+lean -DwarningAsError=true -o ThirdStep.olean ThirdStep.lean
+lake env leanchecker -v ThirdStep
+replaying ThirdStep
+lean -DwarningAsError=true -o CollisionWindow.olean CollisionWindow.lean
+lake env leanchecker -v CollisionWindow
+replaying CollisionWindow
+lean -DwarningAsError=true -o Saturation.olean Saturation.lean
+lake env leanchecker -v Saturation
+replaying Saturation
+lean -DwarningAsError=true -o ExactDual.olean ExactDual.lean
+lake env leanchecker -v ExactDual
+replaying ExactDual
+lean -DwarningAsError=true -o DualAudit.olean DualAudit.lean
+'ExactDual.base_0D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_0multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.base_1multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_0D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_0D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_0largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_0largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_0deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_0deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_00multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_01multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_1D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_1D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_1largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_1largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_1deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_1deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_10multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.new_11multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.mix_zeroProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.mix_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.mix_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.mix_oscillatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_0D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_0D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_0largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_0largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_0deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_0deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00original2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00translated2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_00multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01original2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01translated2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_01multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_1D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_1D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_1largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_1largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_1deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_1deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10original2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10translated2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_10multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11original2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11translated2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_11multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_2D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_2D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_2largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_2largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_2deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_2deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20original2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20translated2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_20multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21original0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21original1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21original2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21translated0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21translated1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21translated2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.fiber_21multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_zeroProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_midzeroProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_midstop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_midconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_oscillatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_midoscillatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.strip_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_0D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_0D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_0largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_0largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_0deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_0deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00original22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00short0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00short1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00translated22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_00short2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01original22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01short0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01short1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01translated22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_01short2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_1D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_1D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_1largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_1largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_1deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_1deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10original22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10short0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10short1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10translated22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_10short2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11original22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11short0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11short1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11translated22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_11short2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_2D00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_2D01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_2largeK0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_2largeK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_2deep0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_2deep1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20original22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20short0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20short1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20translated22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_20short2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21original22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21short0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21short1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21translated22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactDual.third_21short2' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env leanchecker -v DualAudit
+replaying DualAudit
+lean -DwarningAsError=true -o SignedFrontier.olean SignedFrontier.lean
+'SpectralWindow.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.norm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.phase_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralWindow.fejer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.square_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.path_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathEnergy.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.overlap' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.common_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.common_difference' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.union_depth' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.half_cost' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.square_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.odd_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.active_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.high_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.two_sides' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.depth_refund' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.dual_orientation' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.mask_cost' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.top_digits' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.mask_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.stationary_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.singular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.residue_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.eliminate_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.exceptional_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.quotient_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.projection_place' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.lost_divisor' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.common_place' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.screening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.common_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.coarse_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.coarse_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.square_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.simple_or_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.paired_refund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.projection_kernel' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.conditional_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.lifted_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.projected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.edge_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.final_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.mixed_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.collision_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.stop_or_continue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.second_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.opposite_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.joint_kernel' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.zero_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.active_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.exceptional_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.assemble_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.joint_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.first_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.both_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.multiple_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.diagonal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.phase_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.change_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.redistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.bilinear_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.square_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.positive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.shift_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.shift_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.fourth_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.necessary_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.vaughan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.squared_vaughan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.short_cut' depends on axioms: [propext, Quot.sound]
+'PrimeMoments.two_long_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.wrap_budget' depends on axioms: [propext, Quot.sound]
+'PrimeMoments.alias_exponent' depends on axioms: [propext, Quot.sound]
+'PrimeMoments.alias_factor' depends on axioms: [propext, Quot.sound]
+'PrimeMoments.multiplicity_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeMoments.cutoff_empty' does not depend on any axioms
+'TernarySignedDeletion.high_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.high_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.prefix_count' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.split_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.high_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.gradient_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.triangular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.top_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.top_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.pure_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.normalized_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.tangent_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.cubic_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.determinant_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.nonzero_slope' does not depend on any axioms
+'TernarySignedDeletion.square_fiber' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.fiber_cost' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.normal_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.free_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.lost_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.joint_cost' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.long_prefix' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.stationary_count' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.high_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.high_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.top_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentPencil.lines' does not depend on any axioms
+'TangentPencil.planes_first' does not depend on any axioms
+'TangentPencil.planes_rest' does not depend on any axioms
+'TangentPencil.hyperplanes' does not depend on any axioms
+'TangentPencil.ambient' does not depend on any axioms
+'TangentPencil.isotropic_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.radical' depends on axioms: [propext, Quot.sound]
+'QuadraticWindow.same_stage' depends on axioms: [propext, Quot.sound]
+'QuadraticWindow.drop_stage' depends on axioms: [propext, Quot.sound]
+'QuadraticWindow.smith_telescope' depends on axioms: [propext, Quot.sound]
+'QuadraticWindow.high_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.rank_bound' depends on axioms: [propext, Quot.sound]
+'QuadraticWindow.long_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.short_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.all_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticWindow.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.fibre00' does not depend on any axioms
+'CartierWindow.fibre01' does not depend on any axioms
+'CartierWindow.fibre02' does not depend on any axioms
+'CartierWindow.fibre10' does not depend on any axioms
+'CartierWindow.fibre11' does not depend on any axioms
+'CartierWindow.fibre12' does not depend on any axioms
+'CartierWindow.fibre20' does not depend on any axioms
+'CartierWindow.fibre21' does not depend on any axioms
+'CartierWindow.fibre22' does not depend on any axioms
+'CartierWindow.residue_sum' depends on axioms: [propext]
+'CartierWindow.survivor' depends on axioms: [propext, Quot.sound]
+'CartierWindow.capped_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.small_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.log_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CartierWindow.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerWindow.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerWindow.signed_wrap' depends on axioms: [propext, Quot.sound]
+'EulerWindow.weighted_alias' depends on axioms: [propext, Quot.sound]
+'EulerWindow.crossing' depends on axioms: [propext, Quot.sound]
+'EulerWindow.moves' depends on axioms: [propext, Quot.sound]
+'EulerWindow.large_slots' depends on axioms: [propext, Quot.sound]
+'EulerWindow.prime_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerWindow.new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerWindow.two_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerWindow.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.invariant_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.pair_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.bilinear_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.shift_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.forced_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.sixth_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.fifth_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.capped_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.two_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.total_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.shared_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.two_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.length_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.balanced' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.balanced_window' depends on axioms: [propext, Quot.sound]
+'TernarySignedDeletion.large_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.early_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.removed_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernarySignedDeletion.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.derivative_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.lifted_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.product_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.half_precision' depends on axioms: [propext, Quot.sound]
+'DepthGain.quarter' depends on axioms: [propext, Quot.sound]
+'DepthGain.closest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.all_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.fourth_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.capped_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.keep_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.screening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthGain.remainder_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.first_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.both_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.multiple_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.balanced' depends on axioms: [propext, Quot.sound]
+'SharpWalk.balanced_window' depends on axioms: [propext, Quot.sound]
+'SharpWalk.large_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.early_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.prior_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpWalk.higher' depends on axioms: [propext, Quot.sound]
+'MixedIncidence.orthogonal_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.centered_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.low_support' depends on axioms: [propext, Quot.sound]
+'MixedIncidence.twist_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.zero_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.nonzero_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.top_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.switchpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.map_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.norm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.small_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.raw_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.edge_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedIncidence.parity_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.shift_balance' depends on axioms: [propext, Quot.sound]
+'GrowingEuler.one_sided_alias' depends on axioms: [propext, Quot.sound]
+'GrowingEuler.shift_ratio' depends on axioms: [propext, Quot.sound]
+'GrowingEuler.weighted_entry' depends on axioms: [propext, Quot.sound]
+'GrowingEuler.denominator_series' depends on axioms: [propext, Quot.sound]
+'GrowingEuler.nonnegative_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.scalar_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.fourth_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.character_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.bandwidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.true_bandwidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.fourth_absorbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.powers_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrowingEuler.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.incidence_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.forbidden_tail' depends on axioms: [propext, Quot.sound]
+'FiberGain.consecutive_cost' depends on axioms: [propext, Quot.sound]
+'FiberGain.pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.local_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.all_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.zero_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.screening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.short_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.remainder_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberGain.higher' depends on axioms: [propext, Quot.sound]
+'FiberGain.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.first_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.both_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.multiple_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.large_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.early_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberWalk.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.local_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.gradient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.opposite_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.digit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.delay' depends on axioms: [propext, Quot.sound]
+'MixedStrip.overlap' depends on axioms: [propext, Quot.sound]
+'MixedStrip.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.delayed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.coupon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.lower_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.upper_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.central_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedStrip.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.divided_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.prefix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.continuation' depends on axioms: [propext, Quot.sound]
+'SecondAxis.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondAxis.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.block_construction' depends on axioms: [propext, Quot.sound]
+'CriticalEuler.rounding' depends on axioms: [propext, Quot.sound]
+'CriticalEuler.block_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.alias_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.crossing' depends on axioms: [propext, Quot.sound]
+'CriticalEuler.degree_width' depends on axioms: [propext, Quot.sound]
+'CriticalEuler.right_boundary' depends on axioms: [propext, Quot.sound]
+'CriticalEuler.reverse_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.box_position' depends on axioms: [propext, Quot.sound]
+'CriticalEuler.matched_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.upper_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.near_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.sign_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.value_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalEuler.fourth_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonicExample.smallDivisors' does not depend on any axioms
+'MonicExample.evaluations' does not depend on any axioms
+'MonicExample.fourth_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.residue' depends on axioms: [propext, Quot.sound]
+'DepthRefinement.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepthRefinement.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.zero_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.nonzero_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.short_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThirdStep.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.both_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.one_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.same_prefix' depends on axioms: [propext, Quot.sound]
+'CollisionWindow.equal_prefix' depends on axioms: [propext, Quot.sound]
+'CollisionWindow.weighted_pairs' depends on axioms: [propext, Quot.sound]
+'CollisionWindow.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWindow.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedFrontier.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env leanchecker -v SignedFrontier
+replaying SignedFrontier
+leanexport SignedFrontier -- 705 named theorems
+ 1042212 53145644 proof.ndjson
+d21b568b10a9ae3e6c239e77f5f0590e36ed98a49e825637cd078dddb2a91404  proof.ndjson
+lake check --from-export proof.ndjson
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Classical.choice, Quot.sound
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl SecondAxis.coverage._proof_1: lean4lean took 1514
+[anonymous]:thmDecl SharpWalk.multiple_lifts._proof_1: lean4lean took 1111
+[anonymous]:thmDecl CollisionWindow.coverage._proof_1: lean4lean took 1832
+[anonymous]:thmDecl MixedStrip.coverage._proof_1: lean4lean took 1026
+[anonymous]:thmDecl ThirdStep.both._proof_1: lean4lean took 1229
+[anonymous]:thmDecl FiberWalk.ranges._proof_1: lean4lean took 1068
+[anonymous]:thmDecl FiberWalk.first_long._proof_1: lean4lean took 1451
+[anonymous]:thmDecl FiberWalk.multiple_lifts._proof_1: lean4lean took 1358
+[anonymous]:thmDecl FiberWalk.both_short._proof_1: lean4lean took 1064
+[anonymous]:thmDecl ThirdStep.terminal._proof_1: lean4lean took 3341
+checked 5621 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 5620 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 5620 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Classical.choice, Quot.sound
+CHECKS PASS

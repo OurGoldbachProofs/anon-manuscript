@@ -8,7 +8,7 @@ namespace Poisson.EvenGram
 open Poisson.EvenKernel
 
 abbrev Slot := ℕ × ℕ × ℕ × ℤ
-def radix : ℤ := 2^384
+def radix : ℤ := 2^400
 def pivot : ℤ := radix^288
 
 /-- Coefficients in reversed unit coordinates. -/
@@ -18,19 +18,19 @@ def basis (i : ℕ) : Tape :=
 def deriv (f : Tape) : Tape :=
   f.tail.zipIdx.map fun (c,i) => c*(i+1:ℕ)
 def test (rows : List Slot) : Bool :=
-  rows.length == 80 &&
-    decide ((rows.map (fun z => z.2.2.2.natAbs)).sum < 10^15) &&
-    rows.all (fun (i,j,r,_) => decide (j < i ∧ i ≤ 7 ∧ i+j+2 ≤ r ∧ r ≤ 13))
+  rows.length == 96 &&
+    decide ((rows.map (fun z => z.2.2.2.natAbs)).sum < 10^16) &&
+    rows.all (fun (i,j,r,_) => decide (j < i ∧ i ≤ 7 ∧ i+j+2 ≤ r ∧ r ≤ 14))
 
 def factors (rows : List Slot) (dv : Bool) : Tape :=
   let a := (List.range 8).map (fun i => ev radix (basis i))
   let b := (List.range 8).map (fun i =>
     ev (radix^17) (if dv then deriv (basis i) else basis i))
-  (List.range 14).map fun r =>
+  (List.range 15).map fun r =>
     (rows.map fun (i,j,k,w) =>
       if r == k then w*(a[i]!*b[j]!-a[j]!*b[i]!) else 0).sum
 def gram (xs : Tape) : Tape :=
-  (List.range 27).map fun r =>
+  (List.range 29).map fun r =>
     (xs.zipIdx.map fun (z,i) => if i ≤ r then z*xs[r-i]?.getD 0 else 0).sum
 
 /-- Direct simplex moments, and the trace on U + V = 1 divided by U. -/
@@ -52,11 +52,11 @@ def agree (rows : List Slot) (d v t : Tape) :=
   test rows && contract gp false == d && contract g false == v && contract g true == t
 
 def radius (k a : ℚ) (b : ℕ) : List ℚ :=
-  if b == 0 then [k*(1+a)/9,k^2/9]
-  else if b == 1 then [k*(1-a),-k^2] else
+  if b == 0 then [2*k*(1-a),-2*k^2] else
     let r := [k,-k]
-    Integrals.mul (k/2) (prod r (Integrals.plus [1/9]
-      (Integrals.plus (Integrals.mul (1/3) r) (Integrals.mul (1/6) (prod r r)))))
+    let c : ℚ := if b == 1 then 11/48 else 5/48
+    Integrals.mul (k/4) (prod r (Integrals.plus [1/9]
+      (Integrals.plus (Integrals.mul (1/3) r) (Integrals.mul c (prod r r)))))
 def charge (r : List ℚ) (f : Tape) (m : ℕ) :=
   (r.zipIdx.map fun (x,i) =>
     x*(f.zipIdx.map fun (y,j) => (y:ℚ)/(1+i+j+m:ℕ)).sum).sum /
@@ -68,22 +68,31 @@ def realBox (k : ℕ) := (k:ℚ)/10^64
 
 theorem sizes :
     (List.range 8).all (fun i => decide (size (basis i) < 2^16)) = true ∧
-    (2:ℕ)*8*10^15*2^16*2^16 < 2^87 ∧
-    (2:ℕ)^174*289*Nat.factorial 40 < 2^380 ∧
+    (2:ℕ)*8*10^16*2^16*2^16 < 2^90 ∧
+    (2:ℕ)^180*289*Nat.factorial 40 < 2^396 ∧
     (List.range 17).all (fun i => (List.range 17).all (fun j =>
       decide (simplex i j false ≤ Nat.factorial 40 ∧ simplex i j true ≤ Nat.factorial 40))) =
       true := by decide +kernel
 
-theorem small (a y : ℝ) (ha : 1/4 < a) (hy : (1+a)/3 < y) (hm : y ≤ 1/2) :
-    a ≤ 1+a-2*y ∧ 1+a-2*y < y ∧ 2*y ≤ 1 ∧ y < (1+a)/2 := by
+theorem overlap (a y s : ℝ) (ha : a < 1/3) (hy : 2/3-a < y)
+    (hs : s ≤ 1-y) :
+    1/3 < y ∧ s-y < a ∧ s < (1+a)/2 ∧ s+y ≤ 1 := by
   refine ⟨?_,?_,?_,?_⟩ <;> linarith
-theorem large (a y : ℝ) (ha : 1/4 < a) (hy : 1/2 ≤ y) (hm : y < 1-a) :
-    a < 1-y ∧ 1-y ≤ y ∧ 1-y < (1+a)/2 := by
-  refine ⟨?_,?_,?_⟩ <;> linarith
-theorem twice (a y z : ℝ) (ha : 1/4 < a) (hy : 1/3 < y) (hz : 1/3 < z)
+
+theorem multiplicity (x y z : ℝ) (hx : 1/3 < x) (hy : 1/3 < y)
+    (hz : 1/3 < z) : 1 < x+y+z := by linarith
+
+theorem doubleCost (x y : ℝ) : (x+y)^2 ≤ 2*(x^2+y^2) := by
+  nlinarith only [sq_nonneg (x-y)]
+
+theorem twice (a y z : ℝ) (hy : 1/3 < y) (hz : 1/3 < z)
     (hm : y+z < 1-a) :
-    a < 1-(y+z) ∧ 1-(y+z) < 1/3 ∧ y < (1+a)/3 ∧ z < (1+a)/3 := by
+    a < 1-(y+z) ∧ 1-(y+z) < 1/3 ∧ y < 2/3-a ∧ z < 2/3-a := by
   refine ⟨?_,?_,?_,?_⟩ <;> linarith
+
+theorem splitAverages :
+    4*((3/4:ℚ)^2/2-(3/4:ℚ)^3/3-(1/2:ℚ)^2/2+(1/2:ℚ)^3/3) = 11/48 ∧
+    4*((1/6:ℚ)-(3/4:ℚ)^2/2+(3/4:ℚ)^3/3) = 5/48 := by decide +kernel
 
 theorem extension (u v x t : ℝ) (hu : 0 < u) (hv : 0 < v) :
     t^2/(u+v) ≤ x^2/u + (t-x)^2/v := by
@@ -96,8 +105,10 @@ theorem derivativeBound (u v : ℝ) :
   nlinarith only [sq_nonneg (u-5*v)]
 
 #print axioms sizes
-#print axioms small
-#print axioms large
+#print axioms overlap
+#print axioms multiplicity
+#print axioms doubleCost
+#print axioms splitAverages
 #print axioms twice
 #print axioms extension
 #print axioms derivativeBound

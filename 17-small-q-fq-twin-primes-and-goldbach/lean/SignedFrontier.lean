@@ -6,6 +6,9 @@ import MixedStrip
 import SecondAxis
 import CriticalEuler
 import MonicExample
+import ThirdStep
+import CollisionWindow
+import Saturation
 import DualAudit
 
 set_option autoImplicit false
@@ -16,7 +19,9 @@ namespace SignedFrontier
 
 theorem witnesses :
     (8:Rat)/51 < 3/19 ∧ (3:Rat)/19 < 1/6 ∧ (118:Rat)/51 < 44/19 ∧
-    (3:Rat)/8 < 2/5 ∧ (2:Rat)/5 < 1/2 ∧ (121:Rat)/204 < 49/76 := by
+    (3:Rat)/8 < 2/5 ∧ (2:Rat)/5 < 1/2 ∧ (121:Rat)/204 < 49/76 ∧
+    (49:Rat)/76 < 2/3 ∧ (2:Rat)/3 < 11/16 ∧ (7:Rat)/17 < 4/9 ∧
+    (7:Rat)/3-44/19=1/57 ∧ (1:Rat)/6-3/19=1/114 := by
   decide +kernel
 
 end SignedFrontier
@@ -364,4 +369,46 @@ end SignedFrontier
 #print axioms MonicExample.smallDivisors
 #print axioms MonicExample.evaluations
 #print axioms MonicExample.fourth_power
+#print axioms DepthRefinement.extra
+#print axioms DepthRefinement.shift
+#print axioms DepthRefinement.residue
+#print axioms DepthRefinement.fraction
+#print axioms DepthRefinement.expansion
+#print axioms DepthRefinement.digit
+#print axioms DepthRefinement.screen
+#print axioms DepthRefinement.lengths
+#print axioms DepthRefinement.balanced
+#print axioms DepthRefinement.low
+#print axioms ThirdStep.lifts
+#print axioms ThirdStep.zero_mode
+#print axioms ThirdStep.nonzero_mode
+#print axioms ThirdStep.short_mode
+#print axioms ThirdStep.early
+#print axioms ThirdStep.terminal
+#print axioms ThirdStep.both
+#print axioms ThirdStep.lp
+#print axioms ThirdStep.boundary
+#print axioms CollisionWindow.both_squares
+#print axioms CollisionWindow.divided
+#print axioms CollisionWindow.one_reading
+#print axioms CollisionWindow.same_prefix
+#print axioms CollisionWindow.equal_prefix
+#print axioms CollisionWindow.weighted_pairs
+#print axioms CollisionWindow.diagonal
+#print axioms CollisionWindow.five
+#print axioms CollisionWindow.inactive
+#print axioms CollisionWindow.six
+#print axioms CollisionWindow.middle
+#print axioms CollisionWindow.lower
+#print axioms CollisionWindow.upper
+#print axioms CollisionWindow.coverage
+#print axioms CollisionWindow.endpoint
+#print axioms Saturation.numerator
+#print axioms Saturation.sign
+#print axioms Saturation.scaled
+#print axioms Saturation.orbit
+#print axioms Saturation.extremal
+#print axioms Saturation.obstruction
+#print axioms Saturation.scale
+#print axioms Saturation.margin
 #print axioms SignedFrontier.witnesses

@@ -1,0 +1,49 @@
+import Poisson.FifthProductsMap
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 120000000
+set_option maxRecDepth 60000
+noncomputable section
+namespace Poisson.Events.Fifth
+
+def combineWord (n : ℕ) (a b : ℤ) : ℤ := a+b*((1 <<< n:ℕ):ℤ)
+def word (x j : ℕ) : ℤ := ((((x >>> (48*j)) % 2^48:ℕ):ℤ)-2^47)
+def part0 (a : ℕ) : ℤ := (combineWord 432 (combineWord 144 (word a 0) (combineWord 144 (word a 1) (word a 2))) (combineWord 720 (combineWord 576 (word a 3) (word a 4)) (combineWord 144 (word a 5) (word a 6))))
+def part7 (a : ℕ) : ℤ := (combineWord 6336 (combineWord 2304 (combineWord 2160 (word a 7) (word a 8)) (combineWord 864 (word a 9) (word a 10))) (combineWord 2592 (combineWord 2448 (word a 11) (word a 12)) (combineWord 144 (word a 13) (word a 14))))
+def part15 (a : ℕ) : ℤ := (combineWord 25632 (combineWord 9792 (combineWord 3168 (word a 15) (word a 16)) (combineWord 144 (word a 17) (word a 18))) (combineWord 288 (combineWord 144 (word a 19) (word a 20)) (combineWord 720 (word a 21) (word a 22))))
+def part23 (a : ℕ) : ℤ := (combineWord 9792 (combineWord 3168 (combineWord 3024 (word a 23) (word a 24)) (combineWord 6480 (word a 25) (word a 26))) (combineWord 10656 (combineWord 864 (word a 27) (word a 28)) (combineWord 15840 (word a 29) (word a 30))))
+def part31 (a : ℕ) : ℤ := (combineWord 10656 (combineWord 864 (combineWord 144 (word a 31) (word a 32)) (combineWord 3168 (word a 33) (word a 34))) (combineWord 26784 (combineWord 26640 (word a 35) (word a 36)) (combineWord 10656 (word a 37) (word a 38))))
+def part39 (a : ℕ) : ℤ := (combineWord 24624 (combineWord 24336 (combineWord 24192 (word a 39) (word a 40)) (combineWord 144 (word a 41) (word a 42))) (combineWord 720 (combineWord 576 (word a 43) (word a 44)) (combineWord 864 (word a 45) (word a 46))))
+def part47 (a : ℕ) : ℤ := (combineWord 7632 (combineWord 6624 (combineWord 144 (word a 47) (word a 48)) (combineWord 144 (word a 49) (word a 50))) (combineWord 9792 (combineWord 3168 (word a 51) (word a 52)) (combineWord 15840 (word a 53) (word a 54))))
+def part55 (a : ℕ) : ℤ := (combineWord 10656 (combineWord 864 (combineWord 144 (word a 55) (word a 56)) (combineWord 3168 (word a 57) (word a 58))) (combineWord 26640 (combineWord 144 (word a 59) (word a 60)) (combineWord 144 (word a 61) (word a 62))))
+def part63 (a : ℕ) : ℤ := (combineWord 98064 (combineWord 36432 (combineWord 9792 (word a 63) (word a 64)) (combineWord 37440 (word a 65) (word a 66))) (combineWord 288 (combineWord 144 (word a 67) (word a 68)) (combineWord 720 (word a 69) (word a 70))))
+def part71 (a : ℕ) : ℤ := (combineWord 20448 (combineWord 9648 (combineWord 3024 (word a 71) (word a 72)) (combineWord 144 (word a 73) (word a 74))) (combineWord 15984 (combineWord 15840 (word a 75) (word a 76)) (combineWord 864 (word a 77) (word a 78))))
+def part79 (a : ℕ) : ℤ := (combineWord 33408 (combineWord 15264 (combineWord 6624 (word a 79) (word a 80)) (combineWord 18000 (word a 81) (word a 82))) (combineWord 98928 (combineWord 37296 (word a 83) (word a 84)) (combineWord 144 (word a 85) (word a 86))))
+def part87 (a : ℕ) : ℤ := (combineWord 37152 (combineWord 3888 (combineWord 720 (word a 87) (word a 88)) (combineWord 6624 (word a 89) (word a 90))) (combineWord 10800 (combineWord 144 (word a 91) (word a 92)) (combineWord 26640 (word a 93) (word a 94))))
+def part95 (a : ℕ) : ℤ := (combineWord 37440 (combineWord 1008 (combineWord 144 (word a 95) (word a 96)) (combineWord 9792 (word a 97) (word a 98))) (combineWord 502128 (combineWord 136512 (word a 99) (word a 100)) (combineWord 144 (word a 101) (word a 102))))
+def part103 (a : ℕ) : ℤ := (combineWord 1728 (combineWord 720 (combineWord 144 (word a 103) (word a 104)) (combineWord 144 (word a 105) (word a 106))) (combineWord 2304 (combineWord 2160 (word a 107) (word a 108)) (combineWord 864 (word a 109) (word a 110))))
+def part111 (a : ℕ) : ℤ := (combineWord 4176 (combineWord 288 (combineWord 144 (word a 111) (word a 112)) (combineWord 720 (word a 113) (word a 114))) (combineWord 22464 (combineWord 6624 (word a 115) (word a 116)) (combineWord 144 (word a 117) (word a 118))))
+def part119 (a : ℕ) : ℤ := (combineWord 10512 (combineWord 864 (combineWord 720 (word a 119) (word a 120)) (combineWord 3024 (word a 121) (word a 122))) (combineWord 10800 (combineWord 144 (word a 123) (word a 124)) (combineWord 15840 (word a 125) (word a 126))))
+def part127 (a : ℕ) : ℤ := (combineWord 10656 (combineWord 864 (word a 127) (combineWord 3168 (word a 128) (word a 129))) (combineWord 26784 (combineWord 26640 (word a 130) (word a 131)) (combineWord 37296 (word a 132) (word a 133))))
+def part134 (a : ℕ) : ℤ := (combineWord 1152 (combineWord 288 (combineWord 144 (word a 134) (word a 135)) (combineWord 720 (word a 136) (word a 137))) (combineWord 3168 (combineWord 3024 (word a 138) (word a 139)) (combineWord 6480 (word a 140) (word a 141))))
+def part142 (a : ℕ) : ℤ := (combineWord 26640 (combineWord 10656 (combineWord 864 (word a 142) (word a 143)) (combineWord 15840 (word a 144) (word a 145))) (combineWord 864 (combineWord 144 (word a 146) (word a 147)) (combineWord 3168 (word a 148) (word a 149))))
+def part150 (a : ℕ) : ℤ := (combineWord 64080 (combineWord 26784 (combineWord 26640 (word a 150) (word a 151)) (combineWord 10656 (word a 152) (word a 153))) (combineWord 61776 (combineWord 61632 (word a 154) (word a 155)) (combineWord 144 (word a 156) (word a 157))))
+def part158 (a : ℕ) : ℤ := (combineWord 36432 (combineWord 9792 (combineWord 3168 (word a 158) (word a 159)) (combineWord 144 (word a 160) (word a 161))) (combineWord 1008 (combineWord 144 (word a 162) (word a 163)) (combineWord 9792 (word a 164) (word a 165))))
+def part166 (a : ℕ) : ℤ := (combineWord 103248 (combineWord 99216 (combineWord 99072 (word a 166) (word a 167)) (combineWord 864 (word a 168) (word a 169))) (combineWord 33264 (combineWord 6624 (word a 170) (word a 171)) (combineWord 136512 (word a 172) (word a 173))))
+def part174 (a : ℕ) : ℤ := (combineWord 1008 (combineWord 288 (combineWord 144 (word a 174) (word a 175)) (combineWord 144 (word a 176) (word a 177))) (combineWord 1008 (combineWord 144 (word a 178) (word a 179)) (combineWord 2160 (word a 180) (word a 181))))
+def part182 (a : ℕ) : ℤ := (combineWord 10656 (combineWord 6624 (combineWord 6480 (word a 182) (word a 183)) (combineWord 864 (word a 184) (word a 185))) (combineWord 22464 (combineWord 6624 (word a 186) (word a 187)) (combineWord 144 (word a 188) (word a 189))))
+def part190 (a : ℕ) : ℤ := (combineWord 10656 (combineWord 3888 (combineWord 720 (word a 190) (word a 191)) (combineWord 6624 (word a 192) (word a 193))) (combineWord 26640 (combineWord 26496 (word a 194) (word a 195)) (combineWord 864 (word a 196) (word a 197))))
+def part198 (a : ℕ) : ℤ := (combineWord 88560 (combineWord 88272 (combineWord 26640 (word a 198) (word a 199)) (combineWord 144 (word a 200) (word a 201))) (combineWord 864 (combineWord 720 (word a 202) (word a 203)) (combineWord 3024 (word a 204) (word a 205))))
+def part206 (a : ℕ) : ℤ := (combineWord 26784 (combineWord 10800 (combineWord 144 (word a 206) (word a 207)) (combineWord 15840 (word a 208) (word a 209))) (combineWord 4032 (combineWord 864 (word a 210) (word a 211)) (combineWord 6624 (word a 212) (word a 213))))
+def part214 (a : ℕ) : ℤ := (combineWord 103248 (combineWord 99216 (combineWord 99072 (word a 214) (word a 215)) (combineWord 864 (word a 216) (word a 217))) (combineWord 33264 (combineWord 6624 (word a 218) (word a 219)) (combineWord 136512 (word a 220) (word a 221))))
+def part222 (a : ℕ) : ℤ := (combineWord 1152 (combineWord 288 (combineWord 144 (word a 222) (word a 223)) (combineWord 720 (word a 224) (word a 225))) (combineWord 3168 (combineWord 3024 (word a 226) (word a 227)) (combineWord 6480 (word a 228) (word a 229))))
+def part230 (a : ℕ) : ℤ := (combineWord 26640 (combineWord 10656 (combineWord 864 (word a 230) (word a 231)) (combineWord 15840 (word a 232) (word a 233))) (combineWord 4032 (combineWord 864 (word a 234) (word a 235)) (combineWord 6624 (word a 236) (word a 237))))
+def part238 (a : ℕ) : ℤ := (combineWord 103248 (combineWord 99216 (combineWord 99072 (word a 238) (word a 239)) (combineWord 864 (word a 240) (word a 241))) (combineWord 33264 (combineWord 6624 (word a 242) (word a 243)) (combineWord 136512 (word a 244) (word a 245))))
+def part246 (a : ℕ) : ℤ := (combineWord 10800 (combineWord 1008 (combineWord 144 (word a 246) (word a 247)) (combineWord 3168 (word a 248) (word a 249))) (combineWord 163152 (combineWord 26640 (word a 250) (word a 251)) (combineWord 1061424 (word a 252) (word a 253))))
+def scatter (a : ℕ) : ℤ := (combineWord 1310400 (combineWord 249840 (combineWord 75024 (combineWord 11808 (combineWord 2016 (part0 a) (part7 a)) (combineWord 26784 (part15 a) (part23 a))) (combineWord 103104 (combineWord 74736 (part31 a) (part39 a)) (combineWord 33408 (part47 a) (part55 a)))) (combineWord 445968 (combineWord 139680 (combineWord 99216 (part63 a) (part71 a)) (combineWord 132624 (part79 a) (part87 a))) (combineWord 550368 (combineWord 539856 (part95 a) (part103 a)) (combineWord 26928 (part111 a) (part119 a))))) (combineWord 1198080 (combineWord 273888 (combineWord 109872 (combineWord 98928 (part127 a) (part134 a)) (combineWord 37296 (part142 a) (part150 a))) (combineWord 886464 (combineWord 73872 (part158 a) (part166 a)) (combineWord 4320 (part174 a) (part182 a)))) (combineWord 1197648 (combineWord 147024 (combineWord 47952 (part190 a) (part198 a)) (combineWord 64080 (part206 a) (part214 a))) (combineWord 74880 (combineWord 10944 (part222 a) (part230 a)) (combineWord 1160496 (part238 a) (part246 a))))))
+def checkPage (rs cs : List ℕ) (n : ℕ) : Bool :=
+  decide (rs.length = n ∧ cs.length = 179 ∧
+    (rs.map fun a => (scatter a)^2).sum = packed 144 digits cs)
+
+end Poisson.Events.Fifth

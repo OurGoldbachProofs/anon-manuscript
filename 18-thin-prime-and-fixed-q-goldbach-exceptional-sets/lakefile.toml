@@ -1,6 +1,6 @@
 name = "thin_prime_fixed_q_goldbach"
 version = "0.1.0"
-defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve", "DigitProjection", "LayerMinorant", "OrdinaryMinorant", "PeriodicDensity", "ThinIncidence", "HighLayer", "LayerCells", "NestedProjection", "PrimeStopping", "SlopePaths", "SurvivalProfile"]
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve", "DigitProjection", "LayerMinorant", "OrdinaryMinorant", "PeriodicDensity", "ThinIncidence", "HighLayer", "LayerCells", "NestedProjection", "PrimeStopping", "SlopePaths", "SurvivalProfile", "AnchoredPaths", "CellMeans", "DigitObstruction", "LayerRanks", "RampMoments", "SurvivalVariance"]
 allowNonModules = true
 
 [[require]]
@@ -204,5 +204,47 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SurvivalProfile"
 srcDir = "lean"
 roots = ["SurvivalProfile"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "AnchoredPaths"
+srcDir = "lean"
+roots = ["AnchoredPaths"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CellMeans"
+srcDir = "lean"
+roots = ["CellMeans"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DigitObstruction"
+srcDir = "lean"
+roots = ["DigitObstruction"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LayerRanks"
+srcDir = "lean"
+roots = ["LayerRanks"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "RampMoments"
+srcDir = "lean"
+roots = ["RampMoments"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SurvivalVariance"
+srcDir = "lean"
+roots = ["SurvivalVariance"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

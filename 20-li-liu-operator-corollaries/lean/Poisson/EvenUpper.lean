@@ -13,31 +13,29 @@ def joinBits (step : ℕ) (f : Tape) :=
   let neg := f.foldr (fun x (n : ℕ) => (-x).toNat + (n <<< step)) 0
   (pos:ℤ) - neg
 def difference (n : ℕ) (row : Tape × Tape) : ℤ :=
-  joinBits 72 row.1*joinBits (72*n) row.2 - joinBits 72 row.2*joinBits (72*n) row.1
+  joinBits 96 row.1*joinBits (96*n) row.2 - joinBits 96 row.2*joinBits (96*n) row.1
 
 /-- Simultaneous nonnegativity of the two shifted antisymmetric matrices. -/
 def testBound (n m : ℕ) (fs : Factors) :=
   let total := (fs.map (difference n)).sum
-  let copies := ((1 <<< (72*n*n))-1:ℕ)/((1 <<< 72)-1)
-  let mask := copies <<< 71
+  let copies := ((1 <<< (96*n*n))-1:ℕ)/((1 <<< 96)-1)
+  let mask := copies <<< 95
   let test := fun z : ℤ => decide (0 ≤ z) && (z.toNat &&& mask) == 0
   let valid := fun t : Tape =>
-    t.length == n && t.all (fun x => decide (x.natAbs < 4*10^9))
-  decide (0 < n ∧ n ≤ 140 ∧ m < 10^18 ∧ fs.length ≤ 16) &&
+    t.length == n && t.all (fun x => decide (x.natAbs < 64*10^11))
+  decide (0 < n ∧ n ≤ 180 ∧ m < 10^25 ∧ fs.length ≤ 32) &&
     fs.all (fun p => valid p.1 && valid p.2) &&
     test (((m*copies:ℕ):ℤ)+total) && test (((m*copies:ℕ):ℤ)-total)
 
 def upperBound (a : ℚ) (m : ℕ) :=
-  (8/5:ℚ)*((m:ℚ)/10^18+288/10^9+512*(1-2*a)^18/(2*a))
-def single (a t : ℚ) :=
-  (1/2-a)^3*t^2/12*(1/(3*(1+a)*(3/1250))+2/(3*(51/2500)))
-def double (a t : ℚ) := 9*(1/3-a)^4*t^2/(12*24*(51/2500))
+  (8/5:ℚ)*((m:ℚ)/10^22+84/10^9+1048576*(1-2*a)^34/(2*a))
+def single (a t m : ℚ) := (1/3)^3*t^2/(12*3*2*(2/3-a)*m)
+def double (a t m : ℚ) := 9*(1/3-a)^4*t^2/(12*24*m)
 
 theorem limits :
-    (32:ℕ)*(4*10^9)^2+10^18 < 2^71 ∧
-    (32:ℕ)*(8*10^9+1) < 288*10^9 ∧
-    (8/5:ℚ)^3 > 4 ∧ (3/1250:ℚ)+3/50*(3/10) = 51/2500 ∧
-    (2/3:ℚ)*(3/10)^2*(2/5)^2/4 = 3/1250 := by decide +kernel
+    (64:ℕ)*(64*10^11)^2+10^25 < 2^95 ∧
+    (64:ℕ)*(128*10^11+1) < 84*10^13 ∧
+    (8/5:ℚ)^3 > 4 ∧ 4*32*(64:ℕ)^2*2 = 1048576 := by decide +kernel
 
 theorem dual (w z d t : ℝ) (hw : 0 < w) (hd : 0 < d) :
     z*t - d*t^2/(2*w) ≤ w*z^2/(2*d) := by

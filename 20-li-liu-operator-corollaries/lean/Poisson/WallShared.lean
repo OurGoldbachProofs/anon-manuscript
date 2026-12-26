@@ -2,7 +2,7 @@ import Poisson.Gaussian
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false
-set_option maxHeartbeats 20000000
+set_option maxHeartbeats 90000000
 set_option maxRecDepth 40000
 namespace Poisson.WallShared
 
@@ -30,4 +30,58 @@ theorem budget :
 
 #print axioms common
 #print axioms budget
+
+/-- Descending by i+j, then by i.  The scale of the high widths is 10^15. -/
+def pairs (a : ℚ) (stop : ℕ) : List (ℕ × ℕ) :=
+  (List.range (2*stop)).reverse.flatMap fun (n : ℕ) =>
+    if (n:ℚ)/100-a-1/10^6 > 15/1000 then
+      (List.range stop).reverse.filterMap fun (i : ℕ) =>
+        if i < n ∧ 8 ≤ n-i ∧ n-i < i then some (i,n-i) else none
+    else []
+
+def bands (h : ℚ) (stop cnt lower : ℕ) : Bool :=
+  let a := h-1
+  let ps := pairs a stop
+  let step := fun (s : ℚ × ℚ × Bool) (ij : ℕ × ℕ) =>
+    let i : ℚ := ij.1
+    let j : ℚ := ij.2
+    let z := (i+j)/100-1/10^6
+    let w := 6*z*10^15/(100*(i+1)*(j+1))
+    let R := min s.1 (z-a)
+    let L := R - ((w.num.natAbs / w.den : ℕ) : ℚ)/10^15
+    (L, s.2.1 + 1/((i+1)*(j+1)), s.2.2 && decide
+      (8 ≤ j ∧ j < i ∧ (i+1)/100 ≤ a ∧
+       0 < L ∧ L < R ∧ R < 1/3 ∧ 1-R+(i+j)/100 > h ∧
+       1-R+j/100 > 1+1/10^6 ∧ 3*(1-R)>2*(1+1/10^6) ∧
+       (i+j+2)/100 ≤ 1-R))
+  let res := ps.foldl step (1/3,0,true)
+  res.2.2 && decide (cnt = ps.length ∧ stop < cnt ∧
+    7/500 < (lower:ℚ)/1000 ∧ (lower:ℚ)/1000 < res.2.1)
+
+def hostile (x h : ℚ) (g u f l r : ℕ) : Bool :=
+  let B := 2*x/(1+2*x)
+  let b := B-1/10^10
+  let fee := (f:ℚ)-l+r
+  decide (0 < b ∧ (2-1/x)*B < h*b ∧ B < (1+1/10^6)*b ∧
+    (u:ℚ) > fee ∧ b*(u-fee)-g < -(8*10^9:ℚ))
+
+theorem placement :
+    (1398/1000:ℚ) < 139801/100000 ∧
+    (131523/100000:ℚ) < 32881/25000 ∧
+    bands (179602139801/139801000000) 28 141 391 = true ∧
+    bands (40762032881/32881000000) 23 80 297 = true := by decide +kernel
+
+theorem evenSmall : hostile (139801/100000) (179602139801/139801000000) 698390606257849 952966546519619 4792348016667 53361782700 102471628115 = true := by decide +kernel
+
+theorem evenLarge : hostile (139801/100000) (179602139801/139801000000) 1151428568266336 1571130066127044 7855018479628 86921770933 161266173357 = true := by decide +kernel
+
+theorem dualSmall : hostile (32881/25000) (40762032881/32881000000) 689440490778343 957827519590380 6285846247673 32274891361 56409813204 = true := by decide +kernel
+
+theorem dualLarge : hostile (32881/25000) (40762032881/32881000000) 927439932346137 1288457060849213 8424317700724 43715083892 74407385733 = true := by decide +kernel
+
+#print axioms placement
+#print axioms evenSmall
+#print axioms evenLarge
+#print axioms dualSmall
+#print axioms dualLarge
 end Poisson.WallShared

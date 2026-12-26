@@ -31,12 +31,46 @@ theorem interpolate (f₀ f₁ u : ℝ) (h₀ : 0 ≤ f₀) (h₁ : 0 ≤ f₁)
     (hu : 0 ≤ u) (hv : u ≤ 1) : 0 ≤ (1-u)*f₀+u*f₁ :=
   add_nonneg (mul_nonneg (sub_nonneg.mpr hv) h₀) (mul_nonneg hu h₁)
 
+/-- Ground state on the half interval and the cleared square identity. -/
+theorem ground (t U V : ℝ) :
+    let w := t*(1-t)
+    let f := w*(1-2*t)
+    let d := 1-6*t+6*t^2
+    let dd := -6+12*t
+    w*(V*f-U*d)^2 + w*(2*U*V*d*f+U^2*(dd*f-d^2)) =
+      (w*V^2-6*U^2)*f^2 := by
+  dsimp
+  ring
+
+theorem projectionCost (v m l p : ℝ) (hm : m ≤ v/12) (hp : 1/l ≤ p) :
+    m*p + (v/4-m)*(1/l) ≤ v*(2/l+p)/12 := by
+  rw [show 2/l = 2*(1/l) by ring]
+  linarith only [mul_nonneg (sub_nonneg.mpr hm) (sub_nonneg.mpr hp)]
+
+def improved (L low τ d k : ℚ) (dual : Bool) (lam x h : ℚ)
+    (prices bands cells : List Cell) : Bool :=
+  let A := h-1
+  let z : ℚ := if k = 2 then 9/4 else 1367/1000
+  let ρ := 1/(low-1/2)
+  let fee := (1+1/d)*ρ
+  let reserve := L-τ-(2/L+(1+d)*ρ)/12
+  let charge := fun b => (h-b)*L ≤ 4*τ*(L-z*b)*(L-z*A)
+  decide (1/2 < low ∧ low ≤ L ∧ 0 < d ∧ 0 ≤ τ ∧ 0 < reserve ∧ 0 < fee ∧
+    1/L ≤ (1+d)*ρ ∧ 1 < L ∧ L+2/10^9 < lam ∧ x = 1/(2*(lam-1)) ∧
+    h = max 1 (2-1/x) ∧ 1 ≤ h ∧ h < 3/2 ∧ z*h/2 < L ∧
+    (if k = 2 then h = 1 ∧ dual = false ∧ charge A ∧ charge (h/2) else
+      k = 1 ∧ (if dual then charge A ∧ charge (h/2) else True))) &&
+  cover 0 1 prices && cover A (h/2) bands && cover 0 1 cells &&
+  prices.all above && bands.all above && cells.all (budget fee reserve)
+
 def angular (L low τ d k : ℚ) (dual : Bool) (lam x h : ℚ)
     (p₀ p₁ p₂ p₃ bands cells full : List Cell) : Bool :=
-  check L low τ d k dual lam x h p₀ bands cells &&
+  improved L low τ d k dual lam x h p₀ bands cells &&
     [p₁,p₂,p₃].all (fun ps => cover 0 1 ps && ps.all above) &&
-    check L low τ d k dual lam x h p₀ bands full
+    improved L low τ d k dual lam x h p₀ bands full
 
+#print axioms ground
+#print axioms projectionCost
 #print axioms vertex
 #print axioms deletion
 #print axioms interpolate

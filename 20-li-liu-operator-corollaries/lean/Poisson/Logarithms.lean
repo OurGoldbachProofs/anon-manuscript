@@ -36,16 +36,17 @@ theorem enclosure (x : ℚ) (hn : 0 ≤ (x:ℝ)) (hl : (x:ℝ) < 1) :
     rw [mul_div_assoc]
     linarith only [b]
 
-def arg (j : ℕ) : ℚ := j/(24-(j:ℚ))
-theorem logBounds (j : ℕ) (hj : j < 12) :
-    Real.log (12/(12-(j:ℝ))) ∈ Set.Icc
-      (series (arg j) 160 : ℝ) (upper (arg j) : ℝ) := by
-  have h : (j:ℝ) < 12 := by exact_mod_cast hj
-  have ha : ((arg j):ℝ) = (j:ℝ)/(24-(j:ℝ)) := by unfold arg; push_cast; rfl
-  have hz : 0 < 24-(j:ℝ) := by linarith
-  have m : (arg j:ℝ) < 1 := by rw [ha,div_lt_iff₀ hz]; linarith
-  have e := enclosure (arg j) (by rw [ha]; positivity) m
-  have z : (1+(arg j:ℝ))/(1-(arg j:ℝ)) = 12/(12-(j:ℝ)) := by
+def arg (m j : ℕ) : ℚ := j/(2*(m:ℚ)-(j:ℚ))
+theorem logBounds (m j : ℕ) (hj : j < m) :
+    Real.log ((m:ℝ)/((m:ℝ)-(j:ℝ))) ∈ Set.Icc
+      (series (arg m j) 160 : ℝ) (upper (arg m j) : ℝ) := by
+  have h : (j:ℝ) < (m:ℝ) := by exact_mod_cast hj
+  have ha : ((arg m j):ℝ) = (j:ℝ)/(2*(m:ℝ)-(j:ℝ)) := by unfold arg; push_cast; rfl
+  have hj0 : 0 ≤ (j:ℝ) := by positivity
+  have hz : 0 < 2*(m:ℝ)-(j:ℝ) := by linarith
+  have hm : (arg m j:ℝ) < 1 := by rw [ha,div_lt_iff₀ hz]; linarith
+  have e := enclosure (arg m j) (by rw [ha]; positivity) hm
+  have z : (1+(arg m j:ℝ))/(1-(arg m j:ℝ)) = (m:ℝ)/((m:ℝ)-(j:ℝ)) := by
     rw [div_eq_div_iff (by linarith) (by linarith),ha]
     field_simp
     ring

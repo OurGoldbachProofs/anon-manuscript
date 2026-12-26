@@ -1,3 +1,4 @@
+import Poisson.WallRich
 import Poisson.Limits
 import Poisson.Gaussian
 set_option autoImplicit false
@@ -117,20 +118,20 @@ theorem threeNeeded (h t : ℝ) (ht : 0 < t) (ha : 1 ≤ h) :
   refine ⟨?_,?_,?_⟩ <;> linarith
 
 theorem mixedLimit (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (h : F ≤ (176153/80000)*G) (win : G < (2*x/(1+2*x))*F) : 40000/96153 < x := by
-  have a := Reflection.necessity (176153/80000) x G F (by norm_num) hx hg h win
+    (h : F ≤ (5504777/2500000)*G) (win : G < (2*x/(1+2*x))*F) : 1250000/3004777 < x := by
+  have a := Reflection.necessity (5504777/2500000) x G F (by norm_num) hx hg h win
   norm_num at a ⊢
   exact a
 
 theorem evenLimit (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (h : F ≤ (339441/250000)*G) (win : G < (2*x/(1+2*x))*F) : 125000/89441 < x := by
-  have a := Reflection.necessity (339441/250000) x G F (by norm_num) hx hg h win
+    (h : F ≤ (2715507/2000000)*G) (win : G < (2*x/(1+2*x))*F) : 1000000/715507 < x := by
+  have a := Reflection.necessity (2715507/2000000) x G F (by norm_num) hx hg h win
   norm_num at a ⊢
   exact a
 
 theorem dualLimit (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (h : F ≤ (276057/200000)*G) (win : G < (2*x/(1+2*x))*F) : 100000/76057 < x := by
-  have a := Reflection.necessity (276057/200000) x G F (by norm_num) hx hg h win
+    (h : F ≤ (276051/200000)*G) (win : G < (2*x/(1+2*x))*F) : 100000/76051 < x := by
+  have a := Reflection.necessity (276051/200000) x G F (by norm_num) hx hg h win
   norm_num at a ⊢
   exact a
 
@@ -148,12 +149,12 @@ theorem constants :
     (32*(19/40:ℚ)^2*(1/128))^4*6^2*(9/2) < 1 ∧
     (28:ℚ)^2 < 32^2*(49/50)^3 ∧ (3/2:ℚ)^2/128 < 1/50 ∧
     (32*(3/4:ℚ)/(3*(16/25)))^2*3/512^2 < 7/2500 ∧
-    (3125/7512:ℚ) < 40000/96153 ∧ (40000/96153:ℚ) < 52007/125000 ∧
+    (40000/96153:ℚ) < 1250000/3004777 ∧ (1250000/3004777:ℚ) < 52007/125000 ∧
     (52007/125000:ℚ) < 4161/10000 ∧
-    (100000/71559:ℚ) < 125000/89441 ∧ (125000/89441:ℚ) < 1398/1000 ∧
+    (125000/89441:ℚ) < 1000000/715507 ∧ (1000000/715507:ℚ) < 1398/1000 ∧
     (1398/1000:ℚ) < 139823/100000 ∧ (139823/100000:ℚ) < 13985/10000 ∧
     (139917/100000:ℚ) < 13998/10000 ∧
-    (50000/38031:ℚ) < 100000/76057 ∧ (100000/76057:ℚ) < 131523/100000 ∧
+    (100000/76057:ℚ) < 100000/76051 ∧ (100000/76051:ℚ) < 131523/100000 ∧
     (131523/100000:ℚ) < 263079/200000 ∧ (263079/200000:ℚ) < 13155/10000 ∧
     (131607/100000:ℚ) < 13172/10000 := by decide +kernel
 
