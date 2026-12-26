@@ -28,6 +28,12 @@ import SelmerDescent.Spectrum
 import SelmerDescent.Surplus
 import SelmerDescent.Switching
 import SelmerDescent.Weil
+import SelmerDescent.SeventhBit
+import SelmerDescent.BooleanSlice
+import SelmerDescent.ClusterRank
+import SelmerDescent.CubicCentre
+import SelmerDescent.ParityFibre
+import SelmerDescent.RayFilter
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false

@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation"]
 allowNonModules = true
 
 [[require]]
@@ -299,5 +299,75 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SparseSpectrum"
 srcDir = "lean"
 roots = ["SparseSpectrum"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ArcBlocks"
+srcDir = "lean"
+roots = ["ArcBlocks"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CriticalGrid"
+srcDir = "lean"
+roots = ["CriticalGrid"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DegreeTransfer"
+srcDir = "lean"
+roots = ["DegreeTransfer"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MarginalPacking"
+srcDir = "lean"
+roots = ["MarginalPacking"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MarkerShift"
+srcDir = "lean"
+roots = ["MarkerShift"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MonotoneCharges"
+srcDir = "lean"
+roots = ["MonotoneCharges"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "RefundGeometry"
+srcDir = "lean"
+roots = ["RefundGeometry"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TripleCancellation"
+srcDir = "lean"
+roots = ["TripleCancellation"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TwistedFamily"
+srcDir = "lean"
+roots = ["TwistedFamily"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "WindowOscillation"
+srcDir = "lean"
+roots = ["WindowOscillation"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
