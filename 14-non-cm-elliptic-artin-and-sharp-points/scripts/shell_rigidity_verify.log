@@ -1,0 +1,117 @@
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+AffineGap.lean 82 lines 3 theorems. Static scan PASS
+AxialPoisson.lean 62 lines 6 theorems. Static scan PASS
+DeterminantWindow.lean 121 lines 5 theorems. Static scan PASS
+FourthSupport.lean 58 lines 4 theorems. Static scan PASS
+RootWindow.lean 55 lines 5 theorems. Static scan PASS
+SexticEnvelope.lean 61 lines 4 theorems. Static scan PASS
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU limit PASS
+AffineGap.lean: OK
+AxialPoisson.lean: OK
+DeterminantWindow.lean: OK
+FourthSupport.lean: OK
+RootWindow.lean: OK
+SexticEnvelope.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/RootWindow.olean RootWindow.lean
+'RootWindow.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootWindow.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootWindow.traceCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootWindow.indexCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootWindow.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 5
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/SexticEnvelope.olean SexticEnvelope.lean
+'SexticEnvelope.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticEnvelope.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticEnvelope.rootThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticEnvelope.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 4
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/DeterminantWindow.olean DeterminantWindow.lean
+'DeterminantWindow.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeterminantWindow.logLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeterminantWindow.smallExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeterminantWindow.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeterminantWindow.logSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 5
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/AxialPoisson.olean AxialPoisson.lean
+'AxialPoisson.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialPoisson.levy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialPoisson.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialPoisson.stieltjes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialPoisson.dualUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialPoisson.shellCount' depends on axioms: [propext, Quot.sound]
+Axiom whitelist PASS 6
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/FourthSupport.olean FourthSupport.lean
+'FourthSupport.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthSupport.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthSupport.highCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthSupport.pivotCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 4
+timeout 180 lake env lean -j 3 -DwarningAsError=true -o .lake/build/lib/lean/AffineGap.olean AffineGap.lean
+'AffineGap.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineGap.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineGap.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS 3
+timeout 180 lake env leanchecker -v RootWindow
+replaying RootWindow
+kernel replay RootWindow PASS
+timeout 180 lake env leanchecker -v SexticEnvelope
+replaying SexticEnvelope
+kernel replay SexticEnvelope PASS
+timeout 180 lake env leanchecker -v DeterminantWindow
+replaying DeterminantWindow
+kernel replay DeterminantWindow PASS
+timeout 180 lake env leanchecker -v AxialPoisson
+replaying AxialPoisson
+kernel replay AxialPoisson PASS
+timeout 180 lake env leanchecker -v FourthSupport
+replaying FourthSupport
+kernel replay FourthSupport PASS
+timeout 180 lake env leanchecker -v AffineGap
+replaying AffineGap
+kernel replay AffineGap PASS
+All individual modules verified. Checking the complete theorem list.
+27 project.names
+Batch 0
+Exporting 27 project theorems
+63f0e61c3d6a6b8821f4e273129d3a9a43593bf2333658c42f709d767caee757  part0.ndjson
+  2985583 160230029 part0.ndjson
+Batch export coverage PASS 27 ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export part0.ndjson 180 s per kernel
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+elapsed per kernel (s) 23
+Running lean4lean kernel on solution
+checked 27139 declarations
+lean4lean kernel accepts the solution
+elapsed per kernel (s) 23
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+elapsed per kernel (s) 4
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 27138 declarations (--verified)
+con-leche kernel accepts the solution
+elapsed per kernel (s) 6
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 27138 declarations (--verified)
+con-ron kernel accepts the solution
+elapsed per kernel (s) 8
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+elapsed per kernel (s) 24
+Uses axioms: propext, Quot.sound, Classical.choice
+Batch 0 verification 6/6 PASS
+Full theorem coverage 6/6 PASS
