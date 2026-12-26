@@ -1,6 +1,6 @@
 name = "algebraic-lifting-pe-tensors-and-exact-bezout"
 version = "0.1.0"
-defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting", "NumberFieldTwoTorsionV2", "AuditIndex", "AuditIndexV2", "AuditIndexV3", "NumberFieldTwoTorsionV3", "NumberFieldTwoTorsionV4", "NumberFieldTwoTorsionV5", "SupportTraceAudit"]
+defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting", "NumberFieldTwoTorsionV2", "AuditIndex", "AuditIndexV2", "AuditIndexV3", "NumberFieldTwoTorsionV3", "NumberFieldTwoTorsionV4", "NumberFieldTwoTorsionV5", "SupportTraceAudit", "NumberFieldTwoTorsionV6"]
 allowNonModules = true
 
 [[require]]
@@ -103,5 +103,12 @@ leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = f
 name = "NumberFieldTwoTorsionV5"
 srcDir = "lean"
 globs = ["NumberFieldTwoTorsionV5.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "NumberFieldTwoTorsionV6"
+srcDir = "lean"
+globs = ["NumberFieldTwoTorsionV6.+"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}

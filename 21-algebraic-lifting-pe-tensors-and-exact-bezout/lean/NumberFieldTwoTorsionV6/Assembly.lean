@@ -1,0 +1,14 @@
+import NumberFieldTwoTorsionV6.Quartets
+import NumberFieldTwoTorsionV6.PrimeChecks
+import NumberFieldTwoTorsionV6.ScalarPlane
+import NumberFieldTwoTorsionV6.RootFactors
+import NumberFieldTwoTorsionV6.SplitPairs
+import NumberFieldTwoTorsionV6.LocalSextic
+import NumberFieldTwoTorsionV6.GlobalSextic
+import NumberFieldTwoTorsionV6.SplitGeometry
+import NumberFieldTwoTorsionV6.SplitReal
+import NumberFieldTwoTorsionV6.RealTriple
+import NumberFieldTwoTorsionV6.RankTwo
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false

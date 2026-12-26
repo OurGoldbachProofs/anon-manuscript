@@ -1,0 +1,295 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+ClippedSurvival.lean: OK
+DigitFrame.lean: OK
+PressureEnvelope.lean: OK
+RankThresholds.lean: OK
+ReciprocalSlice.lean: OK
+SlopePacking.lean: OK
+SubsetWindow.lean: OK
+WeightedReversal.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+'ClippedSurvival.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedSurvival.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedSurvival.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedSurvival.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClippedSurvival.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean ClippedSurvival passed
+replaying ClippedSurvival
+leanchecker ClippedSurvival passed
+Export target ClippedSurvival.reflection
+Export target ClippedSurvival.interior
+Export target ClippedSurvival.endpoint
+Export target ClippedSurvival.tangent
+Export target ClippedSurvival.interpolate
+b7a6380504b29d39b38a2b7aed2117522a3ef2759af85c0b873c72c6d1ab7b83  ClippedSurvival.ndjson
+Checked complete axiom lists 5 ClippedSurvival
+Confirmed exported theorem bodies 5 ClippedSurvival
+lake check --paranoid --from-export ClippedSurvival.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10782 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10781 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10781 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid ClippedSurvival passed
+'DigitFrame.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitFrame.gram_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitFrame.balance_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitFrame.unequal_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitFrame.end_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean DigitFrame passed
+replaying DigitFrame
+leanchecker DigitFrame passed
+Export target DigitFrame.cross_bound
+Export target DigitFrame.gram_two
+Export target DigitFrame.balance_loss
+Export target DigitFrame.unequal_window
+Export target DigitFrame.end_gate
+cbe2b20fdf103f82b08dec500213f05f08851c0dce0d90504a044ac7d5e3bdc9  DigitFrame.ndjson
+Checked complete axiom lists 5 DigitFrame
+Confirmed exported theorem bodies 5 DigitFrame
+lake check --paranoid --from-export DigitFrame.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 13268 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 13267 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 13267 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid DigitFrame passed
+'PressureEnvelope.local_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PressureEnvelope.global_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean PressureEnvelope passed
+replaying PressureEnvelope
+leanchecker PressureEnvelope passed
+Export target PressureEnvelope.local_cap
+Export target PressureEnvelope.global_cap
+3b6305527442dcd44c64f704f6868d3d7296d394ec45de07e49c6292b8dea4d3  PressureEnvelope.ndjson
+Checked complete axiom lists 2 PressureEnvelope
+Confirmed exported theorem bodies 2 PressureEnvelope
+lake check --paranoid --from-export PressureEnvelope.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 6911 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 6910 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 6910 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid PressureEnvelope passed
+'RankThresholds.full_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankThresholds.above_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankThresholds.high_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankThresholds.cost_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankThresholds.both_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankThresholds.carry_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean RankThresholds passed
+replaying RankThresholds
+leanchecker RankThresholds passed
+Export target RankThresholds.full_circle
+Export target RankThresholds.above_level
+Export target RankThresholds.high_window
+Export target RankThresholds.cost_balance
+Export target RankThresholds.both_costs
+Export target RankThresholds.carry_two
+2bfc76f58f07106f6082c7cb5eef8aa25271cce8ee6dc3440b05406921562da2  RankThresholds.ndjson
+Checked complete axiom lists 6 RankThresholds
+Confirmed exported theorem bodies 6 RankThresholds
+lake check --paranoid --from-export RankThresholds.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 6994 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 6993 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 6993 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid RankThresholds passed
+'ReciprocalSlice.second_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalSlice.second_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalSlice.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalSlice.cross_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean ReciprocalSlice passed
+replaying ReciprocalSlice
+leanchecker ReciprocalSlice passed
+Export target ReciprocalSlice.second_cons
+Export target ReciprocalSlice.second_bounds
+Export target ReciprocalSlice.bracket
+Export target ReciprocalSlice.cross_moment
+1e35dafd7d50dcb0dc20cd10d4b4c070b2ef2fdd1ae62be028ef5822b33d0fd4  ReciprocalSlice.ndjson
+Checked complete axiom lists 4 ReciprocalSlice
+Confirmed exported theorem bodies 4 ReciprocalSlice
+lake check --paranoid --from-export ReciprocalSlice.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10632 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10631 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10631 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid ReciprocalSlice passed
+'SlopePacking.determinant_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePacking.projective_line' depends on axioms: [propext, Quot.sound]
+'SlopePacking.sector_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePacking.width_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopePacking.root_count' depends on axioms: [propext]
+'SlopePacking.fractions_unique' depends on axioms: [propext, Quot.sound]
+lean SlopePacking passed
+replaying SlopePacking
+leanchecker SlopePacking passed
+Export target SlopePacking.determinant_dvd
+Export target SlopePacking.projective_line
+Export target SlopePacking.sector_cost
+Export target SlopePacking.width_from_counts
+Export target SlopePacking.root_count
+Export target SlopePacking.fractions_unique
+1ce47d43e88be3afb7564e37d1a67f039145f1a85969f8449670a1fa7d5f6cc7  SlopePacking.ndjson
+Checked complete axiom lists 6 SlopePacking
+Confirmed exported theorem bodies 6 SlopePacking
+lake check --paranoid --from-export SlopePacking.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7252 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7251 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7251 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid SlopePacking passed
+'SubsetWindow.choose_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubsetWindow.gap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubsetWindow.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean SubsetWindow passed
+replaying SubsetWindow
+leanchecker SubsetWindow passed
+Export target SubsetWindow.choose_large
+Export target SubsetWindow.gap_cost
+Export target SubsetWindow.window
+3679ff6e932f44e70410055aaa4972d352576b7f03dbbff3559413af958f1c47  SubsetWindow.ndjson
+Checked complete axiom lists 3 SubsetWindow
+Confirmed exported theorem bodies 3 SubsetWindow
+lake check --paranoid --from-export SubsetWindow.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8731 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8730 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8730 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid SubsetWindow passed
+'WeightedReversal.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedReversal.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedReversal.pay_one_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedReversal.merge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedReversal.fourth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedReversal.main_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean WeightedReversal passed
+replaying WeightedReversal
+leanchecker WeightedReversal passed
+Export target WeightedReversal.normalize
+Export target WeightedReversal.orientation
+Export target WeightedReversal.pay_one_degree
+Export target WeightedReversal.merge_cost
+Export target WeightedReversal.fourth_bound
+Export target WeightedReversal.main_budget
+cdf3e525b0eadc8878559e6eb368123ca41861411f1e3d2ebf5b7851e0edf900  WeightedReversal.ndjson
+Checked complete axiom lists 6 WeightedReversal
+Confirmed exported theorem bodies 6 WeightedReversal
+lake check --paranoid --from-export WeightedReversal.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8017 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8016 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8016 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+paranoid WeightedReversal passed
