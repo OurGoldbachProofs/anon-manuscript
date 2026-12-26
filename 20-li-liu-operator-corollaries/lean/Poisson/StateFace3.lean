@@ -1,0 +1,10 @@
+import Poisson.Faces
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 120000000
+set_option maxRecDepth 60000
+namespace Poisson.Faces
+theorem block3 : region 3 = true := by decide +kernel
+#print axioms block3
+end Poisson.Faces

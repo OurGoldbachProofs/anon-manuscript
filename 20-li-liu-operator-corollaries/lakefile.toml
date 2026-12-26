@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite"]
 allowNonModules = true
 
 [[require]]
@@ -231,5 +231,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SpectralBudget"
 srcDir = "lean"
 roots = ["SpectralBudget"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "GRHApexSuite"
+srcDir = "lean"
+globs = ["GRHApexSuite", "GRHApex.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

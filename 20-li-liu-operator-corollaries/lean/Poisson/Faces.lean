@@ -30,8 +30,10 @@ def face (logs : List (ℚ × ℚ)) (js : List ℕ) (up : Bool) : ℚ :=
       c*u*r^n*(-log-harm n)/Nat.factorial n).sum).sum
 def logs : List (ℚ × ℚ) :=
   (List.range 12).map fun k => (series (arg k) 160, upper (arg k))
-theorem boxes : (indices.zip ((av 0 0).zip (av 0 1))).all (fun (js,l,u) =>
-    js.isEmpty || js == [7] ||
-    decide (l < face logs js false ∧ face logs js true < u)) = true := by decide +kernel
-#print axioms boxes
+def region (n : ℕ) : Bool :=
+  ((((indices.zip ((av 0 0).zip (av 0 1))).drop (n * 37)).take 37).all fun (js,l,u) =>
+    js.isEmpty || js == [11] ||
+    decide (l < face logs js false ∧ face logs js true < u))
+theorem first : region 0 = true := by decide +kernel
+#print axioms first
 end Poisson.Faces

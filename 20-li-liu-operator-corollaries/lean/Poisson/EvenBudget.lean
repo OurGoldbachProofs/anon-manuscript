@@ -1,5 +1,6 @@
-import Poisson.EvenLarge
 import Poisson.EvenMoments
+import Poisson.EvenLarge
+import Poisson.EvenNorm
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false
@@ -7,25 +8,26 @@ set_option maxHeartbeats 90000000
 set_option maxRecDepth 60000
 namespace Poisson.Even
 open Poisson.EvenKernel
-open Poisson.Integrals
-def x : ℚ := 1457046943/1000000000
-def width := 2*x/(1+2*x)-1/10^10
-def saving := gain1+gain2
-def costCap := cap1+cap2
+open Poisson.EvenGram
+def x : ℚ := 2914092831/2000000000
+def width := 2*x/(1+2*x)-1/10^11
+def saving := Middle.gain+Large.gain+Pair.gain
+def costCap := Middle.cap+Large.cap+Pair.cap
 def gV : ℚ := 0
 def bV : ℚ := 0
 def centreLink : ℚ := 0
 def value (v : ℚ) : ℚ :=
   width*(B-(allFee-saving)/2+v*(removed/2+cut^2*bV+cut*centreLink))-(G+v*cut*gV)-err
-def margin := min (value (val rootFloor)) (value (val (rootFloor+1)))
+def margin := min (value (realBox rootFloor)) (value (realBox (rootFloor+1)))
 theorem supports : 0 < cut ∧ cut < 1/2 ∧ 2*cut < h ∧
     0 < width ∧ width < 2*x/(1+2*x) ∧ h*width < 2*(2*x-1)/(1+2*x) ∧
-    x = 1457046943/10^9 ∧ x < 1457052/10^6 ∧
-    (583444 : ℚ) ≤ margin*10^16 ∧ margin*10^16 < 583445 ∧ 0 < margin := by decide +kernel
+    x = 14570464155/10^10 ∧ x < 1457046943/10^9 ∧
+    (9544597 : ℚ) ≤ margin*10^16 ∧ margin*10^16 < 9544598 ∧ 0 < margin := by decide +kernel
 theorem packetEffect :
-    d = d2 ∧ d < 0 ∧
-    0 < gain1 ∧ gain1 < gain2 ∧
-    margin-width*saving/2+2*err < 0 := by decide +kernel
+    d = d2 ∧ 
+    0 < Pair.gain ∧ Pair.gain < Middle.gain ∧ Middle.gain < Large.gain ∧
+    max (value (realBox rootFloor)) (value (realBox (rootFloor+1)))-width*saving/2+2*err < 0 :=
+  by decide +kernel
 #print axioms supports
 #print axioms packetEffect
 end Poisson.Even

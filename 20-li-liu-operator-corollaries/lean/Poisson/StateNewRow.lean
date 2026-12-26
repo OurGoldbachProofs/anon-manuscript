@@ -14,29 +14,34 @@ def unmatched (r s : List ℕ) : List ℕ → Bool
   | t::ts => (r.contains t && unmatched (r.erase t) s ts) ||
              (s.contains t && unmatched r (s.erase t) ts)
 
-def restricted := indices.zipIdx.filter fun (_,i) => i != 45
+def restricted := indices.zipIdx.filter fun (_,i) => i != 139 && i != 135 && i != 133
 def chargedPairs (js : List ℕ) :=
   restricted.flatMap fun (r,i) =>
     (restricted.filter fun (s,j) => decide (i ≤ j) && unmatched r s js).map fun (_,j) => (i,j)
 
 theorem labelChecks :
-    restricted.length = 64 ∧ indices[45]! = [1,5] ∧
-    costs = [2,3,4,5,6,8,10,12] ∧
-    (8+3:ℕ) ≤ 12 ∧ 6+3+3 ≤ 12 ∧ 6+6 ≤ 12 ∧
-    12 < 8+3+6 ∧ 12 < 6+12 ∧
-    chargedPairs [1,4,5] = [(18,25),(31,42)] ∧
-    chargedPairs [4,7] = [(9,58)] ∧
-    ([18,25,31,42,9,58,63].map fun i => indices[i]!) =
-      [[5],[1,4],[0,5],[0,1,4],[4],[7],[1,1,4]] := by decide +kernel
+    restricted.length = 145 ∧ indices[139]! = [1,9] ∧ indices[135]! = [2,8] ∧
+    indices[133]! = [3,7] ∧ costs = [1,2,3,4,5,6,7,8,9,10,11,12] ∧
+    (10+2:ℕ) ≤ 12 ∧ 9+3 ≤ 12 ∧ 5+3+3 ≤ 12 ∧ 5+5 ≤ 12 ∧
+    12 < 10+2+5 ∧ 12 < 9+3+5 ∧ 12 < 5+12 ∧
+    chargedPairs [1,4,9] = [(36,82),(44,96),(56,118)] ∧
+    chargedPairs [2,4,8] = [(48,63),(59,75),(73,93),(89,111),(103,127)] ∧
+    chargedPairs [4,11] = [(16,130)] := by decide +kernel
 
-/-- The remaining diagonal entries have no correlations. -/
-theorem restrictedPSD (a b c d e f w : ℝ) (hw : w^2 = 1) :
-    0 ≤ a^2 + b^2 + c^2 + d^2 + e^2 + f^2 + 2*w*(a*b+c*d+e*f) := by
-  have h : a^2 + b^2 + c^2 + d^2 + e^2 + f^2 + 2*w*(a*b+c*d+e*f) =
-      (a+w*b)^2 + (c+w*d)^2 + (e+w*f)^2 := by
-    linear_combination -(b^2+d^2+f^2)*hw
+/-- A chain of four packets has this triangular inverse. -/
+theorem undoChain (a b c d w : ℝ) (h : w^2 = 1) :
+    (d-w*c)+w*(c-w*b)+(b-w*a)+w*a = d := by
+  linear_combination -b * h
+
+/-- Each nonzero off-diagonal pair forms a separate square. -/
+theorem restrictedPSD (a b w : ℝ) (hw : w^2 = 1) :
+    0 ≤ a^2 + b^2 + 2*w*(a*b) := by
+  have h : a^2 + b^2 + 2*w*(a*b) = (a+w*b)^2 := by
+    linear_combination -(b^2)*hw
   rw [h]
   positivity
+
+#print axioms undoChain
 
 /-- The extra coordinate x*a enters through a*v. -/
 theorem extraSquare (a x z d w : ℝ) (hw : w^2 = 1) :

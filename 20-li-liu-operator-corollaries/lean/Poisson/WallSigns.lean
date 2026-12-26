@@ -97,15 +97,65 @@ theorem pairedTail (j a : ℝ) (hj : 1 ≤ j) (ht : j = 1 ∨ 3 ≤ j) (ha : a^2
     linarith
   · nlinarith only [v,h,sq_nonneg (j-3)]
 
-def B : ℚ := (2/3)*(18/17)^2
+/-- Correct charge for an L2-normalized high vector. -/
+theorem localCharge (a b t c : ℝ) (ht : t^2 ≤ a*b) (ha : 0 ≤ a)
+    (hb : 0 ≤ b) :
+    c*t ≤ a/2+c^2*b/2 := by
+  have h : (c*t)^2 ≤ a*(c^2*b) := by
+    nlinarith only [mul_le_mul_of_nonneg_left ht (sq_nonneg c)]
+  linarith only [Gaussian.rowBound a (c^2*b) (c*t) h ha (mul_nonneg (sq_nonneg c) hb)]
+
+/-- On a band of length 1/16 with unit weight, the normalized
+    indicator has integral 1/4, exceeding the length. -/
+theorem narrowBand :
+    (4:ℚ)^2*(1/16) = 1 ∧ ((4:ℚ)*(1/16))^2 > (1/16)*(1/16) := by decide +kernel
+
+theorem threeNeeded (h t : ℝ) (ht : 0 < t) (ha : 1 ≤ h) :
+    1-49*t/100+2*((h-1)/3+19001*t/100000) < h ∧
+    h < 1-t/2+(h-1)+54*t/100 ∧
+    (h-1)/3+17001*t/100000 < (513/512)*((h-1)/3+17*t/100) := by
+  refine ⟨?_,?_,?_⟩ <;> linarith
+
+theorem mixedLimit (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
+    (h : F ≤ (176153/80000)*G) (win : G < (2*x/(1+2*x))*F) : 40000/96153 < x := by
+  have a := Reflection.necessity (176153/80000) x G F (by norm_num) hx hg h win
+  norm_num at a ⊢
+  exact a
+
+theorem evenLimit (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
+    (h : F ≤ (339441/250000)*G) (win : G < (2*x/(1+2*x))*F) : 125000/89441 < x := by
+  have a := Reflection.necessity (339441/250000) x G F (by norm_num) hx hg h win
+  norm_num at a ⊢
+  exact a
+
+theorem dualLimit (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
+    (h : F ≤ (276057/200000)*G) (win : G < (2*x/(1+2*x))*F) : 100000/76057 < x := by
+  have a := Reflection.necessity (276057/200000) x G F (by norm_num) hx hg h win
+  norm_num at a ⊢
+  exact a
+
+def arc (x : ℚ) : ℚ := x-x^3/3+x^5/5-x^7/7
+def M (t : ℚ) : ℚ := (1-t)*(1+t/2)*(1+4*t/9)*(1+2*t/3)
+def E (t : ℚ) : ℚ := (1-t^2)*(1+4*t/9)*(1+t)
 
 theorem constants :
-    (1/10^18:ℚ) < 23938/10^5 ∧ (23938/10^5:ℚ) < 28441/10^5 ∧
-    (12/5:ℚ)^4 > 2^5 ∧ (8/5:ℚ)^2/8 < 1/3 ∧ (1/3:ℚ)*(18/17)^4 < 1 ∧
-    (3/2*B)^4*3^3 < 8^2 ∧ (1/3:ℚ)*(3*(4/5)*B/8)^2 < 1/50 ∧
-    (1:ℚ)-1/3+1/5-1/7+1/9-1/11+1/13-1/15 > 3/4 ∧
-    (41619/100000:ℚ) < 4163/10000 ∧ (6999/5000:ℚ) < 14/10 ∧
-    (3293/2500:ℚ) < 132/100 := by decide +kernel
+    (12/5:ℚ)^4 > 2^5 ∧ (4:ℚ)^4 > 3^5 ∧ (8/5:ℚ)^2/8 < 1/3 ∧
+    arc (1/2) + arc (1/3) > 25/32 ∧
+    (1/8:ℚ)-1/128+1/1536 < 59/500 ∧ (59/500:ℚ)^2 < 7/500 ∧
+    1+17/180+2*M (1/2) < 13/4 ∧ 2*E (17/20) < 3/2 ∧
+    (7/10:ℚ)*(4/9)*(500/318) < 1/2 ∧
+    ((13/4:ℚ)*(19/40)*(16/25)*2)^4*3*(59/500)^2 < 1 ∧
+    (32*(19/40:ℚ)^2*(1/128))^4*6^2*(9/2) < 1 ∧
+    (28:ℚ)^2 < 32^2*(49/50)^3 ∧ (3/2:ℚ)^2/128 < 1/50 ∧
+    (32*(3/4:ℚ)/(3*(16/25)))^2*3/512^2 < 7/2500 ∧
+    (3125/7512:ℚ) < 40000/96153 ∧ (40000/96153:ℚ) < 52007/125000 ∧
+    (52007/125000:ℚ) < 4161/10000 ∧
+    (100000/71559:ℚ) < 125000/89441 ∧ (125000/89441:ℚ) < 1398/1000 ∧
+    (1398/1000:ℚ) < 139823/100000 ∧ (139823/100000:ℚ) < 13985/10000 ∧
+    (139917/100000:ℚ) < 13998/10000 ∧
+    (50000/38031:ℚ) < 100000/76057 ∧ (100000/76057:ℚ) < 131523/100000 ∧
+    (131523/100000:ℚ) < 263079/200000 ∧ (263079/200000:ℚ) < 13155/10000 ∧
+    (131607/100000:ℚ) < 13172/10000 := by decide +kernel
 
 theorem perturb (G L F P : ℝ) (hG : 0 ≤ G) (hF : F ≤ L*G)
     (hP : P-F ≤ (2/10^9)*G) :
@@ -125,6 +175,12 @@ theorem perturb (G L F P : ℝ) (hG : 0 ≤ G) (hF : F ≤ L*G)
 #print axioms sharedEven
 #print axioms alternates
 #print axioms pairedTail
+#print axioms localCharge
+#print axioms narrowBand
+#print axioms threeNeeded
+#print axioms mixedLimit
+#print axioms evenLimit
+#print axioms dualLimit
 #print axioms constants
 #print axioms perturb
 end Poisson.WallSigns

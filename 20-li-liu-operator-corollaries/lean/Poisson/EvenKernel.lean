@@ -12,8 +12,8 @@ abbrev Tape := List ℤ
 abbrev Tag := ℕ × ℕ × ℕ
 abbrev Shape := Tag × ℕ × Tape
 abbrev Mark := Tag × Tape
-def X : ℤ := (2^4096:ℕ)
-def Z : ℤ := (2^2048:ℕ)
+def X : ℤ := (2^6144:ℕ)
+def Z : ℤ := (2^3584:ℕ)
 def ev (x : ℤ) (f : Tape) := f.foldr (fun y r => y+x*r) 0
 def size (f : Tape) := (f.map Int.natAbs).sum
 def rat (f : Tape) (d : ℕ) := f.map fun x => (x:ℚ)/d
@@ -30,31 +30,36 @@ def cf (u v : Tag) : ℕ :=
   Nat.choose u.1 v.1 * Nat.choose u.2.1 v.2.1 * Nat.choose u.2.2 v.2.2
 def findMark (ms : List Mark) (u : Tag) :=
   ((ms.find? fun m => m.1 == u).map Prod.snd).getD []
-def markTest (ms : List Mark) (e f g : ℤ) (den base : ℕ) (m : Mark) : Bool :=
+def dose (q : Tape) (t : ℕ) :=
+  ev Z (q.zipIdx.map fun (x,j) =>
+    x*(if t == 0 then (Nat.factorial j:ℤ) else (Nat.factorial (t+j-1):ℤ)))
+def markTest (ms : List Mark) (q : Tape) (den base : ℕ) (m : Mark) : Bool :=
   let (u,row) := m
   let v := smaller u
-  findMark ms u == row && row.length == 11 && decide (size row < 2^1500 ∧ wgt u ≤ 10) &&
-    (subs u).all (fun k => (findMark ms k).length == 11) &&
+  findMark ms u == row && row.length == 56 && decide (size row < 2^3000 ∧ wgt u ≤ 10) &&
+    (subs u).all (fun k => (findMark ms k).length == 56) &&
     (if wgt u == 0 then
-        row[0]! == (base:ℤ) && (List.range 10).all fun r =>
-          (den:ℤ)*(r+1:ℕ)*row[r+1]! ==
-            f*6*row[r]! + (if r == 0 then 0 else g*10080*row[r-1]!)
+        row[0]! == (base:ℤ) &&
+          let lhs := ev Z (row.zipIdx.map fun (x,j) => x*(j:ℤ))
+          ((den:ℤ)*lhs-dose (0::q.tail) 0*ev Z row)%Z^56 == 0
      else
        let sum0 := ((subs v).map fun k =>
-         let t := wgt u-wgt k
-         let t0 := e*(Nat.factorial (t-1):ℤ) + f*(Nat.factorial (t+3):ℤ)*Z +
-              g*(Nat.factorial (t+7):ℤ)*Z^2
-         (cf v k:ℤ)*t0*ev Z (findMark ms k)).sum
-       ((den:ℤ)*ev Z row-sum0)%Z^11 == 0)
+         (cf v k:ℤ)*dose q (wgt u-wgt k)*ev Z (findMark ms k)).sum
+       ((den:ℤ)*ev Z row-sum0)%Z^56 == 0)
+def active (p : ℚ) (a b : List ℚ) (q : Tape) (d : ℕ) : Bool :=
+  a.length == 5 && b.length == 5 && a.head? == some 1 && b.head? == some 1 &&
+  [a,b].all (fun xs => xs.zipIdx.all fun (u,i) => decide (|u| * Nat.factorial i ≤ 1)) &&
+  q.length == 9 && decide (0 < d ∧ d < 2^166 ∧ size q < 2^170) &&
+  rat q d == Integrals.mul p (Poisson.prod a b)
 def rise (m n l : ℕ) := ((List.range l).map fun i => m+n*i).prod
 def evalMoment (m n : ℕ) (u : Mark) : Tag × ℤ :=
   let h := wgt u.1
-  (u.1, X^h * ev (X^4) (u.2.zipIdx.map fun (v,i) =>
-    v*(n^(h+4*i)*(rise m n 50/rise m n (h+4*i)) : ℕ)))
+  (u.1, X^h * ev X (u.2.zipIdx.map fun (v,i) =>
+    v*(n^(h+i)*(rise m n 65/rise m n (h+i)) : ℕ)))
 def readMoment (ms : List (Tag × ℤ)) (u : Tag) :=
   ((ms.find? fun x => x.1 == u).map Prod.snd).getD 0
 def covers (ms : List Mark) (L R : List Shape) :=
-  L.all fun u => R.all fun v => (findMark ms (join u.1 v.1)).length == 11
+  L.all fun u => R.all fun v => (findMark ms (join u.1 v.1)).length == 56
 def square (ms : List (Tag × ℤ)) (L : List Shape) (mass : Bool) :=
   (L.map fun (u,t,f) => (L.map fun (v,w,g) =>
     let n := 2*(t+w)
@@ -90,28 +95,27 @@ def edge (ms : List (Tag × ℤ)) (rows inners : List Shape) :=
     p * ev (1-X) r).sum
 
 def bindPoly (r : Tape) (d : ℕ) (v : ℤ) (b : ℕ) :=
-  decide (0 < d ∧ d ≤ b ∧ b < 2^3328 ∧ b%d = 0 ∧
-    size r < d*2^384 ∧ ev X r * (b/d:ℕ) = v)
+  decide (0 < d ∧ d ≤ b ∧ b < 2^5580 ∧ b%d = 0 ∧
+    size r < d*2^400 ∧ ev X r * (b/d:ℕ) = v)
 def integrate (r : Tape) (d m n a b z : ℕ) (ans : ℚ) : Bool :=
   let ys := r.zipIdx.map fun (x,i) => (x*(a^i : ℕ),(m+n*i)*b^i)
   0 < d && 0 < z && 0 < b && ys.all (fun (_,v) => 0 < v && z%v == 0) &&
     decide ((n:ℚ) * ((ys.map fun (x,v) => x*(z/v:ℕ)).sum : ℤ) / (z*d:ℕ) = ans)
 def coherent (L : List Shape) :=
   L.length ≤ 10 && L.all fun (k,t,v) =>
-    decide (t ≤ 2 ∧ wgt k ≤ 5 ∧ v.length ≤ 16 ∧ size v < 10^21)
+    decide (t ≤ 2 ∧ wgt k ≤ 5 ∧ v.length ≤ 21 ∧ wgt k+v.length ≤ 25 ∧ size v < 10^26)
 
 theorem magnitude :
-    (2:ℕ)^1500*(2^166+64*128*3*2^166*Nat.factorial 17)<2^2048 ∧
-    (10:ℕ)*3*128*315*2^120*Nat.factorial 24*Nat.factorial 13+2^500 < 2^2048 ∧
-    (2:ℕ)^1500*2^1024*4*18*10*10^21*2^500*Nat.factorial 40*2^40 + 2^3712 < 2^4096 ∧
-    (2:ℕ)^1500*2^1024*4*100*10^42*2^9*315*2^900 + 2^3712 < 2^4096 := by
+    (2:ℕ)^3000*(56*2^166+64*128*2^170*Nat.factorial 17) < 2^3584 ∧
+    (10:ℕ)*3*128*315*2^120*Nat.factorial 29*Nat.factorial 13+2^500 < 2^3584 ∧
+    (2:ℕ)^3000*2^1100*4*18*10*10^26*2^500*Nat.factorial 40*2^40 + 2^5980 < 2^6144 ∧
+    (2:ℕ)^3000*2^1100*4*100*10^52*2^9*315*2^1000 + 2^5980 < 2^6144 := by
   decide +kernel
 
 theorem tail :
-    2*(3/25:ℚ)^11*(2/11)^33 < Nat.factorial 11/(10:ℚ)^40 ∧
-    (10:ℚ)^18*(1/10^40)*10000 < 1/10^17 ∧
-    (10:ℚ)^18*(1/10^40)*2 < 1/10^20 ∧ (19/10:ℚ)+1/10^17 < 2 ∧
-    (1/2:ℚ)-1/10^17 > 2/5 := by decide +kernel
+    (11/112:ℚ)^56 < 1/(10:ℚ)^56 ∧
+    (10:ℚ)^28*(1/10^56)*10^10 < 1/10^17 ∧
+    (2:ℚ)*10^15/10^12=2000 := by decide +kernel
 
 theorem splitCharge (L M t : ℝ) (h : 0 < M) :
     2*t*L-t^2*M ≤ L^2/M := by

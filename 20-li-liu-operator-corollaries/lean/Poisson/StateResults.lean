@@ -1,5 +1,8 @@
-import Poisson.StateSeparation
-import Poisson.Faces
+import Poisson.StateFace1
+import Poisson.StateFace2
+import Poisson.StateFace3
+import Poisson.StateNewRow
+import Poisson.StateProducts
 import Poisson.SoHalf
 import Poisson.UspHalf
 import Poisson.SoTwo
@@ -15,19 +18,20 @@ namespace Poisson.Events
 
 
 theorem proportions :
-    (2679672:ℕ) > 2670419 ∧
-    (2588928:ℕ) > 2578641 ∧
-    (12665229:ℕ) > 12663775 ∧
-    (12662173:ℕ) > 12660454 ∧
-    (16695172:ℕ) > 16694550 ∧
-    (16694780:ℕ) > 16694021 := by decide +kernel
+    (2700131:ℕ) > 2679672 ∧
+    (2607750:ℕ) > 2588928 ∧
+    (12670646:ℕ) > 12665229 ∧
+    (12666587:ℕ) > 12662173 ∧
+    (16699278:ℕ) > 16695172 ∧
+    (16698380:ℕ) > 16694780 := by decide +kernel
 #print axioms proportions
 
 theorem digitBudget :
     indices.all (fun js =>
-      decide (js.length ≤ 5 ∧
-        ((List.range 8).map fun j => ([1,1,2,4,10,26]:List ℕ)[js.count j]!).prod ≤ 26)) = true ∧
-    65*(65*2^47*5*(26*scale.natAbs))^2 < radix/4 := by decide +kernel
+      decide (js.length ≤ 4 ∧
+        ((List.range 12).map fun j => ([1,1,2,4,10]:List ℕ)[js.count j]!).prod ≤ 10)) = true ∧
+    148*(148*2^47*12*(10*scale.natAbs))^2 < radix/4 ∧ digits.length = 99 * 36 ∧
+    flags.length = 208 ∧ indices.length = 4 * 37 := by decide +kernel
 #print axioms digitBudget
 
 end Poisson.Events

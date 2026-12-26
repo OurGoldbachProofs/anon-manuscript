@@ -7,7 +7,7 @@ set_option Elab.async false
 namespace Poisson.Mixed
 
 abbrev Tape := List ℤ
-def p : ℚ := 49/256
+def p : ℚ := 121/625
 def eps : ℚ := 1/10^15
 def rat (t : Tape) (q : ℕ) := t.map fun x => (x:ℚ)/q
 def upper (k : ℕ) (a : ℚ) (lo hi : ℚ) := a*(if a < 0 then lo else hi)^k
@@ -17,28 +17,40 @@ instance (x : ℚ) (a : ℤ) : Decidable (bracket x a) := by unfold bracket; inf
 /-- Evaluate an antiderivative after removing the fractional power of its endpoint.
 All divisions inside the integer loop have a separate divisibility check. -/
 def integrate (a : Tape) (d m t z : ℕ) (ans : ℚ) : Bool :=
-  let ds := a.zipIdx.map fun (x,i) => (x,(49+256*(t+i))*m^(t+i))
+  let ds := a.zipIdx.map fun (x,i) => (x,(121+625*(t+i))*m^(t+i))
   0 < d && 0 < z && 0 < m &&
     ds.all (fun (_,v) => z%v == 0) &&
-    decide ((256:ℚ) * ((ds.map fun (x,v) => x*(z/v : ℕ)).sum : ℤ) / (z*d:ℕ) = ans)
+    decide ((625:ℚ) * ((ds.map fun (x,v) => x*(z/v : ℕ)).sum : ℤ) / (z*d:ℕ) = ans)
+
+def unpack (v : List (ℕ × ℕ)) : Tape :=
+  v.flatMap fun (n,r) => (List.range n).map fun i =>
+    ((r >>> (128*i)) % (2^128:ℕ) : ℕ) - (2^127:ℤ)
 
 def dot (x y : Tape) := (List.zipWith (· * ·) x y).sum
 def cost (a : Tape) := (a.map Int.natAbs).sum
 def projected (w v : Tape) (r : ℚ) : Prop :=
-  v.length = 735 ∧
+  v.length = w.length ∧
   -(10^18) < r * 10^41 - (dot w v : ℚ) ∧
   r * 10^41 - (dot w v : ℚ) < 10^18
 instance (w v : Tape) (r : ℚ) : Decidable (projected w v r) := by
   unfold projected; infer_instance
 
 def rootTest (k n : ℕ) := decide
-  (n^256 * (2*k)^49 ≤ (10^28:ℕ)^256 ∧ (10^28:ℕ)^256 < (n+1)^256 * (2*k)^49)
+  (n^625 * (2*k)^121 ≤ (10^28:ℕ)^625 ∧ (10^28:ℕ)^625 < (n+1)^625 * (2*k)^121)
+
+theorem partitions :
+    (1:ℚ)/2 < 3/4 ∧ (3:ℚ)/4 < 1 ∧
+    (1:ℚ)/4 < (1-1/6)/3 ∧ (1:ℚ)/3 < (1-1/4)/2 ∧
+    (1:ℚ)/2 * (1/8) / 2 = 1/32 ∧
+    (1/6:ℚ)^3/(6*2) = 1/2592 ∧ (1/8:ℚ)^4/(24*6) = 1/589824 ∧
+    2*((32:ℚ)/16+32^2/512+32^3/16384+32^4/1048576) = 14 := by decide +kernel
+#print axioms partitions
 
 theorem tails :
-    p = (7/16)^2 ∧ 1/p < 6 ∧ p < 1/4 ∧
-    2*10^48 < (512:ℕ)^14 * Nat.factorial 14 ∧
-    (10:ℚ)^18 * 4 /10^48 < 1/10^28 ∧
-    6*256^2*64*(10:ℚ)^18/10^48 < eps/10 ∧
+    p = (11/25)^2 ∧ 1/p < 6 ∧ p < 1/4 ∧
+    (3:ℕ)^14*10^61 < 32^45 ∧
+    (10:ℚ)^28 * 4 /10^61 < 1/10^28 ∧
+    6*256^2*64*(10:ℚ)^28/10^61 < eps/10 ∧
     2*(10:ℚ)^9/10^28 < 1/10^14 ∧
     1/10^28 + (20000:ℚ)/10^26 < 1/10^21 := by decide +kernel
 

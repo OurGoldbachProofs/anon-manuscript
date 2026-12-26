@@ -8,10 +8,10 @@ namespace Poisson.Events
 def ints (f : Vec) : ℚ :=
   (f.zipIdx.map fun (x,n) => if n%2 == 0 then 2*x/(n+1:ℕ) else 0).sum
 def height (f : Vec) : ℕ → ℚ
-  | 0 => ints (prod [11/144,1/144] f)
-  | n+1 => height (prod [11/12,1/12] f) n
+  | 0 => ints (prod [23/576,1/576] f)
+  | n+1 => height (prod [23/24,1/24] f) n
 def mu (f : Vec) (j n : ℕ) : ℚ :=
-  if j = 7 then height f n else (lowMu[j]!)[n]!
+  if j = 11 then height f n else (lowMu[j]!)[n]!
 def power : List ℕ → ℕ → ℚ
   | [],_ => 1
   | j::js,n => ((List.range (n+1)).map fun i =>
@@ -38,21 +38,12 @@ def extraE (N f : Vec) (coeffs o : Row) : ℚ :=
       (((0,coeffs[i]!)::tilts o i).map fun (z,w) => moved f r j t z * ((v:ℤ):ℚ) * ((w:ℤ):ℚ)).sum).sum).sum
 def qform (N : Vec) (u : Row) : ℚ :=
   (List.zipWith (fun x y => x*((y:ℤ):ℚ)^2) N u).sum
-def normSum (N : Vec) (ms : List MatrixRows) : ℚ :=
-  let rows := (ms.flatten.map fun u => u.map (fun z => z*z))
-  let sums := rows.foldl (List.zipWith (·+·)) (List.replicate 65 (0:ℤ))
-  (List.zipWith (fun x y => x*((y:ℤ):ℚ)) N sums).sum
-def unpack (ms : List (List ℕ)) : List (ℤ × List ℕ) :=
-  match ms with
-  | [a,b,c,d] => [(1,a),(-1,b),(1,c),(-1,d)]
-  | [a,b] => [(0,a),(0,b)]
-  | _ => []
 def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
     (D : ℚ) (minGain maxFee : ℕ) : Bool :=
   let q := shape.map (·/100)
   let f := prod [1,-1] q
   let z := height (prod f f) 0
-  let v := 12*height (prod f q) 0/z
+  let v := 24*height (prod f q) 0/z
   let N := norm z
   let lo := av v 0
   let hi := av v 1
@@ -63,16 +54,29 @@ def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
     min (t * lo[r]!) (t * hi[r]!)).sum
   let fee := (maxFee:ℚ)*10^14
   let gain : ℚ := b*(k*V+2*E-D-fee-(d:ℚ)*(unit:ℚ)*(p:ℚ)/100000000)-G
-  decide (coeffs.length = 65 ∧ coeffs[0]! = unit ∧ o.length = 69 ∧ 0 < d ∧
-    (k = 2 → coeffs[45]! = 0) ∧ 0 < z ∧ z < 1 ∧ 0 < p ∧ p < 100000000 ∧ 0 < minGain ∧ (minGain:ℚ)*10^14 < gain)
-def massTest (k : ℚ) (shape : Vec) (coeffs : Row) (code : ℕ) (tapes : List (List ℕ)) (D : ℚ) : Bool :=
-  let ms := unpack tapes
+  decide (coeffs.length = 148 ∧ coeffs[0]! = unit ∧ o.length = 208 ∧ 0 < d ∧
+    (k = 2 → coeffs[139]! = 0 ∧ coeffs[135]! = 0 ∧ coeffs[133]! = 0) ∧ 0 < z ∧ z < 1 ∧ 0 < p ∧ p < 100000000 ∧ 0 < minGain ∧ (minGain:ℚ)*10^14 < gain)
+
+def evenLabel (n : ℕ) : Bool := (n &&& 0x111111111111) == 0
+def diagonal : List ℕ := [0, 1, 2, 4, 7, 3, 5, 8, 12, 11, 15, 20, 26, 33, 52, 6, 9, 13, 18, 17, 22, 29, 37, 45, 70, 24, 31, 40, 50, 61, 91, 66, 78, 114, 138, 10, 14, 19, 27, 25, 32, 41, 51, 62, 92, 35, 43, 55, 68, 80, 116, 86, 100, 143, 47, 58, 72, 88, 102, 145, 109, 125, 134, 16, 21, 28, 38, 36, 44, 56, 69, 81, 117, 48, 59, 73, 89, 103, 146, 110, 126, 64, 76, 94, 112, 128, 136, 83, 97, 119, 140, 23, 30, 39, 53, 49, 60, 74, 90, 104, 147, 65, 77, 95, 113, 129, 137, 84, 98, 120, 141, 106, 122, 34, 42, 54, 67, 79, 115, 85, 99, 142, 107, 123, 132, 131, 130, 46, 57, 71, 87, 101, 144, 108, 124, 133, 63, 75, 93, 111, 127, 135, 82, 96, 118, 139, 105, 121]
+theorem evenCheck :
+    (labels.filter evenLabel) = (diagonal.map fun i =>
+      ((indices[i]!).map fun j => 2*16^j).sum) := by decide +kernel
+#print axioms evenCheck
+def badMean (z : ℚ) (cs : List ℕ) : ℚ :=
+  let js := ((labels.zip (coeff cs)).filter fun u => evenLabel u.1).map Prod.snd
+  ((diagonal.zip js).map fun (i,x) =>
+    let low := indices[i]!
+    (x:ℚ) * (if low == [11] then z else productMoment low false)).sum / (scale:ℚ)^2
+def massTest (k : ℚ) (shape : Vec) (c : Row) (code : ℕ) (sq : List ℕ)
+    (grams : List (List ℕ)) (D : ℚ) : Bool :=
   let f := prod [1,-1] (shape.map (·/100))
-  let N := norm (height (prod f f) 0)
-  let bad := ms.take (if k = 2 then 2 else 1)
-  let cost := normSum N (bad.map fun (w,m) => m.map (packet w))/(bad.length:ℚ)
-  (List.range 65).map (word code) == coeffs && tapes.all (fun g => g.length == 65) &&
-    decide (ms.length = (if k = 2 then 4 else 2) ∧ cost = D)
-def gramTest (code : ℕ) (d : ℤ) (tapes : List (List ℕ)) (maxFee : ℕ) : Bool :=
-  decide (bill code d (unpack tapes) < (maxFee:ℚ)*10^14)
+  let z := height (prod f f) 0
+  let count := if k = 2 then 2 else 1
+  let cost := ((grams.take count).map (badMean z)).sum/(count:ℚ)
+  (List.range 148).map (word code) == c &&
+    decide (sq.length = 99 ∧ (encode 0 code)^2 = packed sq ∧
+      grams.length = 2*count ∧ cost = D)
+def gramTest (sq : List ℕ) (d : ℤ) (grams : List (List ℕ)) (maxFee : ℕ) : Bool :=
+  decide (bill sq d grams < (maxFee:ℚ)*10^14)
 end Poisson.Events
