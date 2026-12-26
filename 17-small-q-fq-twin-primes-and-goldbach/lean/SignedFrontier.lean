@@ -9,6 +9,10 @@ import MonicExample
 import ThirdStep
 import CollisionWindow
 import Saturation
+import PhasePrefix
+import VariableWeight
+import StrictDepth
+import FourthRestriction
 import DualAudit
 
 set_option autoImplicit false
@@ -411,4 +415,46 @@ end SignedFrontier
 #print axioms Saturation.obstruction
 #print axioms Saturation.scale
 #print axioms Saturation.margin
+#print axioms PhasePrefix.separation
+#print axioms PhasePrefix.difference
+#print axioms PhasePrefix.leading
+#print axioms PhasePrefix.triangular
+#print axioms PhasePrefix.slice
+#print axioms PhasePrefix.cost
+#print axioms PhasePrefix.zero
+#print axioms PhasePrefix.active
+#print axioms PhasePrefix.early
+#print axioms PhasePrefix.mid
+#print axioms PhasePrefix.late
+#print axioms PhasePrefix.high
+#print axioms PhasePrefix.coverage
+#print axioms PhasePrefix.endpoint
+#print axioms VariableWeight.absorb
+#print axioms VariableWeight.longWord
+#print axioms VariableWeight.polynomial
+#print axioms VariableWeight.window
+#print axioms VariableWeight.independence
+#print axioms VariableWeight.characterSieve
+#print axioms VariableWeight.cutoff
+#print axioms StrictDepth.strong
+#print axioms StrictDepth.leading
+#print axioms StrictDepth.internal
+#print axioms StrictDepth.internalHigh
+#print axioms StrictDepth.safe
+#print axioms StrictDepth.forcedTwist
+#print axioms StrictDepth.cap
+#print axioms StrictDepth.both
+#print axioms StrictDepth.slot
+#print axioms StrictDepth.mask
+#print axioms StrictDepth.boundary
+#print axioms FourthRestriction.pole
+#print axioms FourthRestriction.resonance
+#print axioms FourthRestriction.critical
+#print axioms FourthRestriction.growth
+#print axioms FourthRestriction.stop
+#print axioms FourthRestriction.gain
+#print axioms FourthRestriction.lastPair
+#print axioms FourthRestriction.heavy
+#print axioms FourthRestriction.reduce
+#print axioms FourthRestriction.discard
 #print axioms SignedFrontier.witnesses
