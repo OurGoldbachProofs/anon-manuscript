@@ -1,5 +1,5 @@
 import Char2Symplectic.Observation
-import Char2Symplectic.Transfer
+import Char2Symplectic.ColumnStep
 
 set_option autoImplicit false
 set_option relaxedAutoImplicit false

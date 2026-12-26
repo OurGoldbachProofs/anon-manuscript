@@ -8,8 +8,8 @@ namespace Poisson.EvenGram
 open Poisson.EvenKernel
 
 abbrev Slot := ℕ × ℕ × ℕ × ℤ
-def radix : ℤ := 2^400
-def pivot : ℤ := radix^288
+def radix : ℤ := 2^420
+def pivot : ℤ := radix^360
 
 /-- Coefficients in reversed unit coordinates. -/
 def basis (i : ℕ) : Tape :=
@@ -18,19 +18,19 @@ def basis (i : ℕ) : Tape :=
 def deriv (f : Tape) : Tape :=
   f.tail.zipIdx.map fun (c,i) => c*(i+1:ℕ)
 def test (rows : List Slot) : Bool :=
-  rows.length == 96 &&
-    decide ((rows.map (fun z => z.2.2.2.natAbs)).sum < 10^16) &&
-    rows.all (fun (i,j,r,_) => decide (j < i ∧ i ≤ 7 ∧ i+j+2 ≤ r ∧ r ≤ 14))
+  rows.length == 120 &&
+    decide ((rows.map (fun z => z.2.2.2.natAbs)).sum < 10^17) &&
+    rows.all (fun (i,j,r,_) => decide (j < i ∧ i ≤ 8 ∧ i+j ≤ 8 ∧ i+j+2 ≤ r ∧ r ≤ 15))
 
 def factors (rows : List Slot) (dv : Bool) : Tape :=
-  let a := (List.range 8).map (fun i => ev radix (basis i))
-  let b := (List.range 8).map (fun i =>
-    ev (radix^17) (if dv then deriv (basis i) else basis i))
-  (List.range 15).map fun r =>
+  let a := (List.range 9).map (fun i => ev radix (basis i))
+  let b := (List.range 9).map (fun i =>
+    ev (radix^19) (if dv then deriv (basis i) else basis i))
+  (List.range 16).map fun r =>
     (rows.map fun (i,j,k,w) =>
       if r == k then w*(a[i]!*b[j]!-a[j]!*b[i]!) else 0).sum
 def gram (xs : Tape) : Tape :=
-  (List.range 29).map fun r =>
+  (List.range 31).map fun r =>
     (xs.zipIdx.map fun (z,i) => if i ≤ r then z*xs[r-i]?.getD 0 else 0).sum
 
 /-- Direct simplex moments, and the trace on U + V = 1 divided by U. -/
@@ -39,24 +39,29 @@ def simplex (i j : ℕ) (tr : Bool) : ℕ :=
     let a := if tr then i-1 else i
     let d := if tr then i+j else i+j+2
     Nat.factorial a*Nat.factorial j*(Nat.factorial 40/Nat.factorial d)
-def dual (tr : Bool) : ℤ :=
-  let t := (List.range 17).flatMap fun j =>
-    (List.range 17).map fun i => (simplex i j tr : ℤ)
+def weight (i j : ℕ) (tr tilt : Bool) : ℕ :=
+  let a := simplex i j tr
+  if tilt then a-simplex i (j+1) false else a
+def dual (tr tilt : Bool) : ℤ :=
+  let t := (List.range 19).flatMap fun j =>
+    (List.range 19).map fun i => (weight i j tr tilt : ℤ)
   ev radix t.reverse
-def contract (xs : Tape) (tr : Bool) :=
-  let y := dual tr
+def contract (xs : Tape) (tr tilt : Bool) :=
+  let y := dual tr tilt
   xs.map fun x => (((x*y+pivot/2)/pivot+radix/2)%radix-radix/2)
-def agree (rows : List Slot) (d v t : Tape) :=
+def agree (rows : List Slot) (d v t b : Tape) :=
   let g := gram (factors rows false)
   let gp := gram (factors rows true)
-  test rows && contract gp false == d && contract g false == v && contract g true == t
+  test rows && contract gp false false == d && contract g false false == v &&
+    contract g true false == t && contract gp false true == b
 
 def radius (k a : ℚ) (b : ℕ) : List ℚ :=
   if b == 0 then [2*k*(1-a),-2*k^2] else
     let r := [k,-k]
+    let u := (1-a)/2-1/256
     let c : ℚ := if b == 1 then 11/48 else 5/48
-    Integrals.mul (k/4) (prod r (Integrals.plus [1/9]
-      (Integrals.plus (Integrals.mul (1/3) r) (Integrals.mul c (prod r r)))))
+    Integrals.mul (k/4) (prod r (Integrals.plus [u^2]
+      (Integrals.plus (Integrals.mul u r) (Integrals.mul c (prod r r)))))
 def charge (r : List ℚ) (f : Tape) (m : ℕ) :=
   (r.zipIdx.map fun (x,i) =>
     x*(f.zipIdx.map fun (y,j) => (y:ℚ)/(1+i+j+m:ℕ)).sum).sum /
@@ -67,15 +72,16 @@ def rootBox (m n a b k : ℕ) := decide
 def realBox (k : ℕ) := (k:ℚ)/10^64
 
 theorem sizes :
-    (List.range 8).all (fun i => decide (size (basis i) < 2^16)) = true ∧
-    (2:ℕ)*8*10^16*2^16*2^16 < 2^90 ∧
-    (2:ℕ)^180*289*Nat.factorial 40 < 2^396 ∧
-    (List.range 17).all (fun i => (List.range 17).all (fun j =>
-      decide (simplex i j false ≤ Nat.factorial 40 ∧ simplex i j true ≤ Nat.factorial 40))) =
+    (List.range 9).all (fun i => decide (size (basis i) < 2^19)) = true ∧
+    (2:ℕ)*9*10^17*2^19*2^19 < 2^100 ∧
+    (2:ℕ)^200*361*Nat.factorial 40 < 2^415 ∧
+    (List.range 19).all (fun i => (List.range 19).all (fun j =>
+      decide (simplex i (j+1) false ≤ simplex i j false ∧
+        simplex i j false ≤ Nat.factorial 40 ∧ simplex i j true ≤ Nat.factorial 40))) =
       true := by decide +kernel
 
-theorem overlap (a y s : ℝ) (ha : a < 1/3) (hy : 2/3-a < y)
-    (hs : s ≤ 1-y) :
+theorem overlap (a r y s : ℝ) (ha : 1/3 < r) (hr : r < (1-a)/2)
+    (hy : 1-a-r < y) (hs : s ≤ 1-y) :
     1/3 < y ∧ s-y < a ∧ s < (1+a)/2 ∧ s+y ≤ 1 := by
   refine ⟨?_,?_,?_,?_⟩ <;> linarith
 
@@ -85,9 +91,9 @@ theorem multiplicity (x y z : ℝ) (hx : 1/3 < x) (hy : 1/3 < y)
 theorem doubleCost (x y : ℝ) : (x+y)^2 ≤ 2*(x^2+y^2) := by
   nlinarith only [sq_nonneg (x-y)]
 
-theorem twice (a y z : ℝ) (hy : 1/3 < y) (hz : 1/3 < z)
+theorem twice (a r y z : ℝ) (hr : 1/3 < r) (hy : r < y) (hz : r < z)
     (hm : y+z < 1-a) :
-    a < 1-(y+z) ∧ 1-(y+z) < 1/3 ∧ y < 2/3-a ∧ z < 2/3-a := by
+    a < 1-(y+z) ∧ 1-(y+z) < 1/3 ∧ y < 1-a-r ∧ z < 1-a-r := by
   refine ⟨?_,?_,?_,?_⟩ <;> linarith
 
 theorem splitAverages :
@@ -100,9 +106,24 @@ theorem extension (u v x t : ℝ) (hu : 0 < u) (hv : 0 < v) :
   field_simp
   nlinarith only [sq_nonneg ((u+v)*x-u*t)]
 
-theorem derivativeBound (u v : ℝ) :
-    (u+v)^2 ≤ 6/5*u^2+6*v^2 := by
-  nlinarith only [sq_nonneg (u-5*v)]
+theorem psd (a b c u v : ℝ) (h : 0 < a) (d : b^2 ≤ a*c) :
+    0 ≤ a*u^2+2*b*u*v+c*v^2 := by
+  apply nonneg_of_mul_nonneg_right _ h
+  nlinarith only [sq_nonneg (a*u+b*v), mul_nonneg (sub_nonneg.mpr d) (sq_nonneg v)]
+
+theorem derivativeBound (U V B q y p u v : ℝ) (hp : 0 < p)
+    (ha : 0 < p*U-q^2) (hd : V*q^2-2*B*q*y+U*y^2 ≤ p*(U*V-B^2)) :
+    (q*u+y*v)^2/p ≤ U*u^2+2*B*u*v+V*v^2 := by
+  have h : (p*B-q*y)^2 ≤ (p*U-q^2)*(p*V-y^2) := by
+    nlinarith only [mul_le_mul_of_nonneg_left hd hp.le]
+  apply (div_le_iff₀ hp).mpr
+  nlinarith only [psd _ _ _ u v ha h]
+
+theorem angularAverage :
+    (3/5:ℚ)*(1/5)*2 = 6/25 ∧ (3/7:ℚ)*(3/35) = 9/245 := by decide +kernel
+
+#print axioms psd
+#print axioms angularAverage
 
 #print axioms sizes
 #print axioms overlap

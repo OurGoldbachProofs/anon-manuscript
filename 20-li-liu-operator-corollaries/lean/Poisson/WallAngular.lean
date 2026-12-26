@@ -47,19 +47,36 @@ theorem projectionCost (v m l p : ℝ) (hm : m ≤ v/12) (hp : 1/l ≤ p) :
   rw [show 2/l = 2*(1/l) by ring]
   linarith only [mul_nonneg (sub_nonneg.mpr hm) (sub_nonneg.mpr hp)]
 
+/-- Square left after charging only the centered true solution. -/
+theorem centeredSquare (r R e c u : ℝ) :
+    R*r*(u-e*c)^2 = R*r*u^2-2*R*r*c*u*e+R*r*(c*e)^2 := by ring
+
+/-- Difference numerator for two nested narrow windows. -/
+theorem narrowDifference (s a b z m L : ℝ) :
+    (b-s)*(L-z*a-(m-z)*s)-(a-s)*(L-z*b-(m-z)*s) = (b-a)*(L-m*s) := by ring
+
+#print axioms centeredSquare
+#print axioms narrowDifference
+
 def improved (L low τ d k : ℚ) (dual : Bool) (lam x h : ℚ)
     (prices bands cells : List Cell) : Bool :=
   let A := h-1
-  let z : ℚ := if k = 2 then 9/4 else 1367/1000
+  let m : ℚ := 77/50
+  let z : ℚ := if k = 2 then 9/4 else if dual then 1+1/(2*m) else 1367/1000
   let ρ := 1/(low-1/2)
   let fee := (1+1/d)*ρ
-  let reserve := L-τ-(2/L+(1+d)*ρ)/12
+  let reserve := L-(2/L+(1+d)*ρ)/12
+  let R := L-(2/L+ρ)/12
+  let cap : ℚ := if k = 2 then 9/2 else 9/4
+  let width := low-1/(4*low)
+  let credit := 1/2 < R ∧ R*τ < (R-1/2)^2 ∧ max 1 (cap/(2*low)) ≤ width
   let charge := fun b => (h-b)*L ≤ 4*τ*(L-z*b)*(L-z*A)
   decide (1/2 < low ∧ low ≤ L ∧ 0 < d ∧ 0 ≤ τ ∧ 0 < reserve ∧ 0 < fee ∧
     1/L ≤ (1+d)*ρ ∧ 1 < L ∧ L+2/10^9 < lam ∧ x = 1/(2*(lam-1)) ∧
     h = max 1 (2-1/x) ∧ 1 ≤ h ∧ h < 3/2 ∧ z*h/2 < L ∧
-    (if k = 2 then h = 1 ∧ dual = false ∧ charge A ∧ charge (h/2) else
-      k = 1 ∧ (if dual then charge A ∧ charge (h/2) else True))) &&
+    (if k = 2 then h = 1 ∧ dual = false ∧ credit ∧ charge A ∧ charge (h/2) else
+      k = 1 ∧ (if dual then credit ∧ m > z ∧ L > m*h/2 ∧
+        2*(m-z)*L < m*(L-z*h/2-(m-z)*A) ∧ charge A ∧ charge (h/2) else True))) &&
   cover 0 1 prices && cover A (h/2) bands && cover 0 1 cells &&
   prices.all above && bands.all above && cells.all (budget fee reserve)
 

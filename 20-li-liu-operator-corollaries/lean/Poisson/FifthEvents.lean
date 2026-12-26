@@ -10,10 +10,10 @@ namespace Poisson.Events.Fifth
 def ints (f : Vec) : ℚ :=
   (f.zipIdx.map fun (x,n) => if n%2 == 0 then 2*x/(n+1:ℕ) else 0).sum
 def height (f : Vec) : ℕ → ℚ
-  | 0 => ints (prod [147/784,49/784] f)
-  | n+1 => height (prod [21/28,7/28] f) n
+  | 0 => ints (prod [192/1024,64/1024] f)
+  | n+1 => height (prod [24/32,8/32] f) n
 def mu (f : Vec) (j n : ℕ) : ℚ :=
-  if j = 7 then height f n else (lowMu[j]!)[n]!
+  if j = 8 then height f n else (lowMu[j]!)[n]!
 def power : List ℕ → ℕ → ℚ
   | [],_ => 1
   | j::js,n => ((List.range (n+1)).map fun i =>
@@ -41,11 +41,11 @@ def extraE (N f : Vec) (coeffs o : Row) : ℚ :=
 def qform (N : Vec) (u : Row) : ℚ :=
   (List.zipWith (fun x y => x*((y:ℤ):ℚ)^2) N u).sum
 def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
-    (D : ℚ) (minGain maxFee : ℕ) : Bool :=
+    (D : ℚ) (minGain maxFee goal shortfall : ℕ) : Bool :=
   let q := shape.map (·/100)
   let f := prod [1,-1] q
   let z := height (prod f f) 0
-  let v := (28/7)*height (prod f q) 0/z
+  let v := (32/8)*height (prod f q) 0/z
   let N := norm z
   let lo := av v 0
   let hi := av v 1
@@ -56,10 +56,16 @@ def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
     min (t * lo[r]!) (t * hi[r]!)).sum
   let fee := (maxFee:ℚ)*10^14
   let gain : ℚ := b*(k*V+2*E-D-fee-(d:ℚ)*(unit:ℚ)*(p:ℚ)/100000000)-G
-  decide (coeffs.length = 254 ∧ coeffs[0]! = unit ∧ o.length = 222 ∧ 0 < d ∧
+  let spread := qform (List.zipWith (·*·) N (List.zipWith (· - ·) hi lo)) coeffs +
+    2*b*(edges.map fun (i,r,j,n) =>
+      let t : ℚ := N[r]! * (n:ℕ)*mu f j 0 * (coeffs[i]!:ℚ) * (coeffs[r]!:ℚ)
+      (max t (-t))*(hi[r]! - lo[r]!)).sum
+  let gap := b*(d:ℚ)*(unit:ℚ)*((goal:ℚ)-(p:ℚ))/100000000-gain-b*fee-spread
+  decide ((goal ≤ p ∨ (0 < shortfall ∧ (shortfall:ℚ)*10^14 < gap)) ∧
+    coeffs.length = 265 ∧ coeffs[0]! = unit ∧ o.length = 319 ∧ 0 < d ∧
     (coeffs.all fun t => decide (t.natAbs < 2^47)) = true ∧ 0 < z ∧ z < 1 ∧ 0 < p ∧ p < 100000000 ∧ 0 < minGain ∧ (minGain:ℚ)*10^14 < gain)
 
-def evenLabel (n : ℕ) : Bool := (n &&& 0x11111111) == 0
+def evenLabel (n : ℕ) : Bool := (n &&& 0x111111111) == 0
 theorem evenCheck :
     (labels.filter evenLabel) = (ordering.map fun i =>
       ((indices[i]!).map fun j => 2*16^j).sum) := by decide +kernel
@@ -68,14 +74,14 @@ def badMean (z : ℚ) (cs : List ℕ) : ℚ :=
   let js := ((labels.zip (coeff 144 cs)).filter fun u => evenLabel u.1).map Prod.snd
   ((ordering.zip js).map fun (i,x) =>
     let low := indices[i]!
-    (x:ℚ) * (if low == [7] then z else productMoment low false)).sum
+    (x:ℚ) * (if low == [8] then z else productMoment low false)).sum
 def massTest (k : ℚ) (shape : Vec) (c : Row) (sq : List ℕ)
     (grams : List (List ℕ)) (D : ℚ) : Bool :=
   let f := prod [1,-1] (shape.map (·/100))
   let z := height (prod f f) 0
   let count := if k = 2 then 2 else 1
   let cost := ((grams.take count).map (badMean z)).sum/(count:ℚ)
-  decide (sq.length = 179 ∧ (pack 256 shifts (ordinary c))^2 = packed 256 digits sq ∧
+  decide (sq.length = 228 ∧ (pack 256 shifts (ordinary c))^2 = packed 256 digits sq ∧
       grams.length = 2*count ∧ cost = D)
 def gramTest (sq : List ℕ) (d : ℤ) (grams : List (List ℕ)) (maxFee : ℕ) : Bool :=
   decide (bill scale labels large sq d grams < (maxFee:ℚ)*10^14)

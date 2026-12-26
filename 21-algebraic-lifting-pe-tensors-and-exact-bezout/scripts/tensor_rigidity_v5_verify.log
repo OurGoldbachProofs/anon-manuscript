@@ -1,0 +1,305 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+BoundarySwitchAudit.lean: OK
+ModularTorus/CycleColumns.lean: OK
+ModularTorus/EqualityPencil.lean: OK
+TensorRigidity/AxisRatios.lean: OK
+TensorRigidity/ComplementaryPlanes.lean: OK
+TensorRigidity/DifferencePairs.lean: OK
+TensorRigidity/GridSections.lean: OK
+TensorRigidity/IndependentSlices.lean: OK
+TensorRigidity/ParallelFibres.lean: OK
+TensorRigidity/ParameterColumn.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Source audit passed for 50 theorems and 10 modules
+Build completed successfully (3400 jobs).
+ModularTorus.CycleColumns.collision propext Quot.sound
+ModularTorus.CycleColumns.cycle propext Classical.choice Quot.sound
+ModularTorus.CycleColumns.constant_cols propext Quot.sound
+ModularTorus.CycleColumns.clause propext Quot.sound
+ModularTorus.CycleColumns.nae propext Quot.sound
+ModularTorus.CycleColumns.precise_cap propext Classical.choice Quot.sound
+ModularTorus.EqualityPencil.small_det propext Quot.sound
+ModularTorus.EqualityPencil.small_adjugate propext Quot.sound
+ModularTorus.EqualityPencil.reduced_det propext Quot.sound
+ModularTorus.EqualityPencil.clear_factors propext Quot.sound
+ModularTorus.EqualityPencil.hyperbolic_extension propext Quot.sound
+ModularTorus.EqualityPencil.equality_test propext Classical.choice Quot.sound
+ModularTorus.EqualityPencil.join_test propext Quot.sound
+ModularTorus.EqualityPencil.chain_arity propext Quot.sound
+TensorRigidity.AxisRatios.square_axis propext Classical.choice Quot.sound
+TensorRigidity.AxisRatios.distinct_ratio propext Classical.choice Quot.sound
+TensorRigidity.AxisRatios.ratio_zero propext Classical.choice Quot.sound
+TensorRigidity.ComplementaryPlanes.idempotent propext Classical.choice Quot.sound
+TensorRigidity.ComplementaryPlanes.transfer propext Classical.choice Quot.sound
+TensorRigidity.ComplementaryPlanes.five_count propext Quot.sound
+TensorRigidity.ComplementaryPlanes.six_count propext Quot.sound
+TensorRigidity.DifferencePairs.pair_budget propext Classical.choice Quot.sound
+TensorRigidity.DifferencePairs.strict_table propext Quot.sound
+TensorRigidity.DifferencePairs.binary_endpoint propext Classical.choice Quot.sound
+TensorRigidity.DifferencePairs.compressed_cost propext Quot.sound
+TensorRigidity.DifferencePairs.cubic_intersection closed
+TensorRigidity.GridSections.one_new_column propext
+TensorRigidity.GridSections.two_new_columns propext
+TensorRigidity.GridSections.ternary_three propext
+TensorRigidity.GridSections.all_large propext
+TensorRigidity.GridSections.codimension propext Quot.sound
+TensorRigidity.GridSections.proper_splits propext Quot.sound
+TensorRigidity.IndependentSlices.second_image propext Classical.choice Quot.sound
+TensorRigidity.IndependentSlices.slice_bound propext Classical.choice Quot.sound
+TensorRigidity.IndependentSlices.fibre_dimension propext Classical.choice Quot.sound
+TensorRigidity.IndependentSlices.graph_dimension propext Quot.sound
+TensorRigidity.IndependentSlices.vanishing_derivative propext Classical.choice Quot.sound
+TensorRigidity.ParallelFibres.count_lines propext Classical.choice Quot.sound
+TensorRigidity.ParallelFibres.too_many propext Quot.sound
+TensorRigidity.ParallelFibres.three_values propext Quot.sound
+TensorRigidity.ParallelFibres.two_axis_budget propext Quot.sound
+TensorRigidity.ParallelFibres.three_dimensional_kernel propext Quot.sound
+TensorRigidity.ParallelFibres.two_dimensional_kernel propext Quot.sound
+TensorRigidity.ParallelFibres.one_dimensional_kernel propext Quot.sound
+TensorRigidity.ParallelFibres.moving_support propext Quot.sound
+TensorRigidity.ParallelFibres.incidence_bound propext Quot.sound
+TensorRigidity.ParameterColumn.one_extra propext Classical.choice Quot.sound
+TensorRigidity.ParameterColumn.intersection propext Classical.choice Quot.sound
+TensorRigidity.ParameterColumn.descent propext Classical.choice Quot.sound
+TensorRigidity.ParameterColumn.high_rank propext Classical.choice Quot.sound
+replaying ModularTorus.CycleColumns
+replaying ModularTorus.EqualityPencil
+replaying TensorRigidity.AxisRatios
+replaying TensorRigidity.ComplementaryPlanes
+replaying TensorRigidity.DifferencePairs
+replaying TensorRigidity.GridSections
+replaying TensorRigidity.IndependentSlices
+replaying TensorRigidity.ParallelFibres
+replaying TensorRigidity.ParameterColumn
+replaying BoundarySwitchAudit
+BoundarySwitchAudit.lean: OK
+ModularTorus/CycleColumns.lean: OK
+ModularTorus/EqualityPencil.lean: OK
+TensorRigidity/AxisRatios.lean: OK
+TensorRigidity/ComplementaryPlanes.lean: OK
+TensorRigidity/DifferencePairs.lean: OK
+TensorRigidity/GridSections.lean: OK
+TensorRigidity/IndependentSlices.lean: OK
+TensorRigidity/ParallelFibres.lean: OK
+TensorRigidity/ParameterColumn.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking CycleColumns
+5603169 CycleColumns.ndjson
+7dfdb1b238d23569621d35897fd9bab19638088003a7a1dd434bab6d6803dfdc  CycleColumns.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1821 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1820 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1820 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+CycleColumns.ndjson: OK
+Checking EqualityPencil
+11945149 EqualityPencil.ndjson
+6337ba63df8d8fe1c469f36b7f648c75125fefb067d1aa9d8ccee8a32e8ee5a0  EqualityPencil.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2587 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2586 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2586 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+EqualityPencil.ndjson: OK
+Checking AxisRatios
+5009855 AxisRatios.ndjson
+2ac548935a5a243cd68fc53bf211cd462b6e5925ff91df628458457d3bd1362f  AxisRatios.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1759 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1758 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1758 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+AxisRatios.ndjson: OK
+Checking ComplementaryPlanes
+76560205 ComplementaryPlanes.ndjson
+0a5194214080f9f928d22f7e94505e85e181860303f14879d78075da1de56df8  ComplementaryPlanes.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 14959 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 14958 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 14958 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ComplementaryPlanes.ndjson: OK
+Checking DifferencePairs
+7827795 DifferencePairs.ndjson
+2cd4423361bd29cf6353cec97b1b482c6fa38d3dc0049e1c0ca8de077252f08a  DifferencePairs.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2351 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2350 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2350 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+DifferencePairs.ndjson: OK
+Checking GridSections
+6034968 GridSections.ndjson
+76da89fa0f0a7a1fecd07a792b3c6297f5052f2ac5f3ff7110717d77bd108d12  GridSections.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1700 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1699 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1699 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound
+GridSections.ndjson: OK
+Checking IndependentSlices
+74172843 IndependentSlices.ndjson
+124db61c42f812a951c64e2d967ed1a56907bd7252c610f427877103e6e6890e  IndependentSlices.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 14672 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 14671 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 14671 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+IndependentSlices.ndjson: OK
+Checking ParallelFibres
+7445219 ParallelFibres.ndjson
+96a07876266ec9fb9269560e0a37155bc28f8c38d3e1e5b4ff93577af7d5f92b  ParallelFibres.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2048 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2047 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2047 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ParallelFibres.ndjson: OK
+Checking ParameterColumn
+57470018 ParameterColumn.ndjson
+66284361e8d162354d2b611d1bb7f18a8fe890fcef0157fb036482a0a7aaca4a  ParameterColumn.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 12016 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 12015 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 12015 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ParameterColumn.ndjson: OK
+BoundarySwitchAudit.lean: OK
+ModularTorus/CycleColumns.lean: OK
+ModularTorus/EqualityPencil.lean: OK
+TensorRigidity/AxisRatios.lean: OK
+TensorRigidity/ComplementaryPlanes.lean: OK
+TensorRigidity/DifferencePairs.lean: OK
+TensorRigidity/GridSections.lean: OK
+TensorRigidity/IndependentSlices.lean: OK
+TensorRigidity/ParallelFibres.lean: OK
+TensorRigidity/ParameterColumn.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+All theorem closures accepted by all six kernels.

@@ -1,0 +1,24 @@
+ef3a53bff02f01c4a802ec4274c21afe5a5f9fc949adf311c7c86f4cd7d0f676  sources.sha256
+e0307f3325ac898d2e22b87f23d9a2f47afe6f22f3acecda10a86cc78f0f2f75  
+
+[2026-12-26T11:48:48,578825276+08:00] timeout 300 lean -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true --stdin 
+GRHDeep.theta_character {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) (hg : GRHPillars.PrimitiveGRH) (x : ℝ)
+  (hx : 4 ≤ x) :
+  ‖∑ p ∈ ⌊x⌋₊.primesLE, χ ↑p * ↑(Real.log ↑p) - (if χ = 1 then 1 else 0) * ↑x‖ ≤
+    (10 ^ 17 + 2) * √x * Real.log (3 * ↑q * x) ^ 2
+'GRHDeep.theta_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCompatibility.Elliptic.Analytic.grh_of_theta_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+fun hg =>
+  grh_of_theta_character
+    (le_of_lt
+      (add_pos'
+        (pow_pos
+          (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 10))
+            (Eq.refl (Nat.ble 1 10)))
+          17)
+        (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+          (Eq.refl (Nat.ble 1 2)))))
+    fun x x_1 χ =>
+    GRHDeep.theta_character χ hg : GRHPillars.PrimitiveGRH → DirichletCharSumGRH (16 * (10 ^ 17 + 2 + 10))
+real=3.01s user=2.01s sys=1.00s maxrss=6918320KiB
+exit=0 at 2026-12-26T11:48:51,595220689+08:00

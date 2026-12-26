@@ -11,7 +11,7 @@ noncomputable section
 namespace Poisson.Coupled
 open Poisson.EvenKernel
 open Poisson.EvenGram
-def x : ℚ := 675471281/500000000
+def x : ℚ := 1350941797/1000000000
 def width := 2*x/(1+2*x)-1/10^11
 def saving := Middle.gain+Large.gain+Pair.gain
 def costCap := Middle.cap+Large.cap+Pair.cap
@@ -23,8 +23,8 @@ def value (v : ℚ) : ℚ :=
 def margin := min (value (realBox rootFloor)) (value (realBox (rootFloor+1)))
 theorem supports : 0 < cut ∧ cut < 1/2 ∧ 2*cut < h ∧
     0 < width ∧ width < 2*x/(1+2*x) ∧ h*width < 2*(2*x-1)/(1+2*x) ∧
-    x = 13509425620/10^10 ∧ x < 13509427838/10^10 ∧
-    (36464729 : ℚ) ≤ margin*10^16 ∧ margin*10^16 < 36464730 ∧ 0 < margin := by decide +kernel
+    x = 13509417970/10^10 ∧ x < 13509425620/10^10 ∧
+    (266551646 : ℚ) ≤ margin*10^16 ∧ margin*10^16 < 266551647 ∧ 0 < margin := by decide +kernel
 theorem packetEffect :
     d = d2 ∧ cut = CoupledCross.a ∧ CoupledSide.d = CoupledSide.d2 ∧ c = CoupledSide.c ∧
     0 < Pair.gain ∧ Pair.gain < Middle.gain ∧ Large.gain < Middle.gain ∧

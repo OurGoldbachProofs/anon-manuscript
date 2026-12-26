@@ -41,7 +41,7 @@ def extraE (N f : Vec) (coeffs o : Row) : ℚ :=
 def qform (N : Vec) (u : Row) : ℚ :=
   (List.zipWith (fun x y => x*((y:ℤ):ℚ)^2) N u).sum
 def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
-    (D : ℚ) (minGain maxFee : ℕ) : Bool :=
+    (D : ℚ) (minGain maxFee goal shortfall : ℕ) : Bool :=
   let q := shape.map (·/100)
   let f := prod [1,-1] q
   let z := height (prod f f) 0
@@ -56,7 +56,13 @@ def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
     min (t * lo[r]!) (t * hi[r]!)).sum
   let fee := (maxFee:ℚ)*10^14
   let gain : ℚ := b*(k*V+2*E-D-fee-(d:ℚ)*(unit:ℚ)*(p:ℚ)/100000000)-G
-  decide (coeffs.length = 178 ∧ coeffs[0]! = unit ∧ o.length = 222 ∧ 0 < d ∧
+  let spread := qform (List.zipWith (·*·) N (List.zipWith (· - ·) hi lo)) coeffs +
+    2*b*(edges.map fun (i,r,j,n) =>
+      let t : ℚ := N[r]! * (n:ℕ)*mu f j 0 * (coeffs[i]!:ℚ) * (coeffs[r]!:ℚ)
+      (max t (-t))*(hi[r]! - lo[r]!)).sum
+  let gap := b*(d:ℚ)*(unit:ℚ)*((goal:ℚ)-(p:ℚ))/100000000-gain-b*fee-spread
+  decide ((goal ≤ p ∨ (0 < shortfall ∧ (shortfall:ℚ)*10^14 < gap)) ∧
+    coeffs.length = 254 ∧ coeffs[0]! = unit ∧ o.length = 222 ∧ 0 < d ∧
     (coeffs.all fun t => decide (t.natAbs < 2^47)) = true ∧ 0 < z ∧ z < 1 ∧ 0 < p ∧ p < 100000000 ∧ 0 < minGain ∧ (minGain:ℚ)*10^14 < gain)
 
 def evenLabel (n : ℕ) : Bool := (n &&& 0x11111111) == 0
@@ -75,7 +81,7 @@ def massTest (k : ℚ) (shape : Vec) (c : Row) (sq : List ℕ)
   let z := height (prod f f) 0
   let count := if k = 2 then 2 else 1
   let cost := ((grams.take count).map (badMean z)).sum/(count:ℚ)
-  decide (sq.length = 116 ∧ (pack 256 shifts (ordinary c))^2 = packed 256 digits sq ∧
+  decide (sq.length = 179 ∧ (pack 256 shifts (ordinary c))^2 = packed 256 digits sq ∧
       grams.length = 2*count ∧ cost = D)
 def gramTest (sq : List ℕ) (d : ℤ) (grams : List (List ℕ)) (maxFee : ℕ) : Bool :=
   decide (bill scale labels large sq d grams < (maxFee:ℚ)*10^14)

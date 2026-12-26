@@ -1,0 +1,10 @@
+import Char2Symplectic.SixSites
+import Char2Symplectic.Singleton
+import Char2Symplectic.Gram
+import Char2Symplectic.Independent
+import Char2Symplectic.OddActivation
+import Char2Symplectic.FiveSites
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false

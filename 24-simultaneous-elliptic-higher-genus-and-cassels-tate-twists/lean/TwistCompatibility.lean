@@ -348,3 +348,4 @@ import TwistCompatibility.Genus2.Minors.CombinedBasis
 import TwistCompatibility.Genus2.Minors.CombinedCriterion
 import TwistCompatibility.Genus2.Minors.CombinedLocal
 import TwistCompatibility.Genus2.Minors.CombinedProjection
+import TwistCompatibility.Frontier

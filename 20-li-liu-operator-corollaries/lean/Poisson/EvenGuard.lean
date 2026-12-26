@@ -19,20 +19,24 @@ def diffScore (v : ℚ) : ℚ :=
 def deficit := min (diffScore (realBox rootFloor)) (diffScore (realBox (rootFloor+1)))
 theorem fixed :
     0 < target ∧ target < x ∧ 2-1/target < h ∧ 0 < deficit ∧ saving < costCap ∧
-    (990710 : ℚ) ≤ costCap*10^12 ∧ costCap*10^12 < 990711 ∧
-    (316459660 : ℚ) ≤ deficit*10^12 ∧ deficit*10^12 < 316459661 := by decide +kernel
-def envelope0 := upperBound cut 208671743726869517121
-def envelope1 := upperBound cut 47579278490861241270
-def envelope2 := upperBound cut 154989872790713193305
-def envelope3 := upperBound cut 1377730741578930570302
-def envelope4 := upperBound cut 13082520852410517454279
-def radiusSq := (1/3-cut)^2/4
-def singleBound := envelope0+err
+    (1187204 : ℚ) ≤ costCap*10^12 ∧ costCap*10^12 < 1187205 ∧
+    (316390819 : ℚ) ≤ deficit*10^12 ∧ deficit*10^12 < 316390820 := by decide +kernel
+def envelope0 := upperBound cut 125071583199704912513
+def envelope1 := upperBound cut 24121508241111015781
+def envelope2 := upperBound cut 26197996437357811708
+def envelope3 := upperBound cut 920911771007211917492
+def envelope4 := upperBound cut 4776598469922294124211
+def radiusSq := second^2/4
+def scale : ℚ := (8/5)*11219659433397680/10^22
+def degree : ℚ := 161
+def singleBound := envelope0+err+degree*scale/2
+def quadratic := scale*degree^2
 def doubleBound := envelope1+radiusSq*envelope2+radiusSq^2*envelope3+radiusSq^3*envelope4+err
-def traceWeight := (2/5:ℚ)*densityMax
-def unrestricted := EvenUpper.single cut singleBound traceWeight +
-  EvenUpper.double cut doubleBound traceWeight
-def rigid : ℚ := 1457/1000
+def traceWeight := (alpha+4/25)*densityMax
+def traceOne := (alpha+4/25)*jointMax/2
+def unrestricted := EvenUpper.single cut first singleBound quadratic traceOne +
+  EvenUpper.double second doubleBound traceWeight
+def rigid : ℚ := 145703/100000
 def hardScore (v : ℚ) : ℚ :=
   (1+1/(2*rigid))*(G+cut*v*gV)-
     (B+v*(cut^2*bV+cut*centreLink)-(allFee-v*removed)/2*(10000000/10000001)+unrestricted/2)-10*err
@@ -40,10 +44,10 @@ def hardDeficit := min (hardScore (realBox rootFloor)) (hardScore (realBox (root
 theorem arbitraryDegrees :
     c*(d.map (fun x => |x|)).sum < 1 ∧
     0 < target ∧ target < rigid ∧ rigid < x ∧ 2-1/rigid < h ∧ 0 < hardDeficit ∧
-    (33387620493 : ℚ) ≤ singleBound*10^12 ∧ singleBound*10^12 < 33387620494 ∧
-    (7615222850 : ℚ) ≤ doubleBound*10^12 ∧ doubleBound*10^12 < 7615222851 ∧
-    (20306071 : ℚ) ≤ unrestricted*10^12 ∧ unrestricted*10^12 < 20306072 ∧
-    (3769372 : ℚ) ≤ hardDeficit*10^12 ∧ hardDeficit*10^12 < 3769373 := by decide +kernel
+    (20156604085 : ℚ) ≤ singleBound*10^12 ∧ singleBound*10^12 < 20156604086 ∧
+    (3860146882 : ℚ) ≤ doubleBound*10^12 ∧ doubleBound*10^12 < 3860146883 ∧
+    (7261222 : ℚ) ≤ unrestricted*10^12 ∧ unrestricted*10^12 < 7261223 ∧
+    (1253060 : ℚ) ≤ hardDeficit*10^12 ∧ hardDeficit*10^12 < 1253061 := by decide +kernel
 #print axioms fixed
 #print axioms arbitraryDegrees
 end Poisson.Even
