@@ -1,0 +1,541 @@
+=== Toolchain ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+=== Combined lake build (ms19, unmodified harvested community files; 12 deprecation warnings logged) ===
+⚠ [18250/18366] Replayed MortonSilverman1D.Community.Harvested.Ms19SegreHeightRamificationAndVojtaProductReduction
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SegreHeightRamificationAndVojtaProductReduction.lean:106:17: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SegreHeightRamificationAndVojtaProductReduction.lean:121:21: This simp argument is unused:
+  max_eq_left h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18252/18366] Replayed HenonLocal
+info: lean/HenonLocal.lean:211:0: 'Henon.radius_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:212:0: 'Henon.leading_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:213:0: 'Henon.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:214:0: 'Henon.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:215:0: 'Henon.finite_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:216:0: 'Henon.arch_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:217:0: 'Henon.arch_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:218:0: 'Henon.arch_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:219:0: 'Henon.scaled_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:220:0: 'Henon.both_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:221:0: 'Henon.escape_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonLocal.lean:222:0: 'Henon.escape_arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18254/18366] Replayed HenonFilter
+info: lean/HenonFilter.lean:67:0: 'Henon.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonFilter.lean:68:0: 'Henon.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonFilter.lean:69:0: 'Henon.binomialDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18256/18366] Replayed HenonEscape
+info: lean/HenonEscape.lean:167:0: 'Henon.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:168:0: 'Henon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:169:0: 'Henon.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:170:0: 'Henon.weightGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:171:0: 'Henon.limitExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:172:0: 'Henon.rayHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:173:0: 'Henon.H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:174:0: 'Henon.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:175:0: 'Henon.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonEscape.lean:176:0: 'Henon.inverseRadii' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18258/18366] Replayed HenonOrbit
+info: lean/HenonOrbit.lean:262:0: 'Henon.normalized_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:263:0: 'Henon.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:264:0: 'Henon.orbit_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:265:0: 'Henon.startRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:266:0: 'Henon.shiftLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:267:0: 'Henon.boundedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:268:0: 'Henon.directedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:269:0: 'Henon.bilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:270:0: 'Henon.log_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:271:0: 'Henon.log_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:272:0: 'Henon.log_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonOrbit.lean:273:0: 'Henon.orbit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18260/18366] Replayed PlaneWeights
+info: lean/PlaneWeights.lean:187:0: 'WeightedGeneration.take_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:188:0: 'WeightedGeneration.weight_pack' depends on axioms: [propext]
+info: lean/PlaneWeights.lean:189:0: 'WeightedGeneration.pack_pos' depends on axioms: [propext]
+info: lean/PlaneWeights.lean:190:0: 'WeightedGeneration.residues_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:191:0: 'WeightedGeneration.total_packs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:192:0: 'WeightedGeneration.pack_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:193:0: 'WeightedGeneration.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:194:0: 'WeightedGeneration.grouped_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:195:0: 'WeightedGeneration.ungroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:196:0: 'WeightedGeneration.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:197:0: 'WeightedGeneration.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlaneWeights.lean:198:0: 'WeightedGeneration.monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18262/18366] Replayed PlanePencil
+info: lean/PlanePencil.lean:224:0: 'PlanePencil.Sync.later' depends on axioms: [propext]
+info: lean/PlanePencil.lean:225:0: 'PlanePencil.Sync.trans' depends on axioms: [propext]
+info: lean/PlanePencil.lean:226:0: 'PlanePencil.Sync.symm' does not depend on any axioms
+info: lean/PlanePencil.lean:227:0: 'PlanePencil.sync_equivalence' depends on axioms: [propext]
+info: lean/PlanePencil.lean:228:0: 'PlanePencil.sync_iff_later' depends on axioms: [propext]
+info: lean/PlanePencil.lean:229:0: 'PlanePencil.sync_shift_iff' depends on axioms: [propext]
+info: lean/PlanePencil.lean:230:0: 'PlanePencil.periodic_sync_iff' depends on axioms: [propext, Quot.sound]
+info: lean/PlanePencil.lean:231:0: 'PlanePencil.unique_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:232:0: 'PlanePencil.preperiodic_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:233:0: 'PlanePencil.iterate_mem' depends on axioms: [propext, Quot.sound]
+info: lean/PlanePencil.lean:234:0: 'PlanePencil.intersection_preperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:235:0: 'PlanePencil.pderiv_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:236:0: 'PlanePencil.numerator_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:237:0: 'PlanePencil.degree_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:238:0: 'PlanePencil.wedge_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:239:0: 'PlanePencil.card_le_product_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PlanePencil.lean:240:0: 'PlanePencil.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18265/18366] Replayed HenonPlaneV2.DigitalColumns
+info: lean/HenonPlaneV2/DigitalColumns.lean:143:0: 'DigitalColumns.bound' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/DigitalColumns.lean:144:0: 'DigitalColumns.injective' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/DigitalColumns.lean:145:0: 'DigitalColumns.highCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/DigitalColumns.lean:146:0: 'DigitalColumns.badCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/DigitalColumns.lean:147:0: 'DigitalColumns.noBoundary' does not depend on any axioms
+info: lean/HenonPlaneV2/DigitalColumns.lean:148:0: 'DigitalColumns.suffixFormula' depends on axioms: [propext]
+info: lean/HenonPlaneV2/DigitalColumns.lean:149:0: 'DigitalColumns.fourZeros' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/DigitalColumns.lean:150:0: 'DigitalColumns.replaceColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18267/18366] Replayed HenonPlaneV2.QuadraticCycles
+info: lean/HenonPlaneV2/QuadraticCycles.lean:71:0: 'QuadraticCycles.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/QuadraticCycles.lean:72:0: 'QuadraticCycles.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/QuadraticCycles.lean:73:0: 'QuadraticCycles.roundOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/QuadraticCycles.lean:74:0: 'QuadraticCycles.remoteBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18269/18366] Replayed HenonPlaneV2.Bilateral
+info: lean/HenonPlaneV2/Bilateral.lean:113:0: 'ShiftDynamics.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/Bilateral.lean:114:0: 'ShiftDynamics.infiniteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/Bilateral.lean:115:0: 'ShiftDynamics.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/Bilateral.lean:116:0: 'ShiftDynamics.lowerTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/Bilateral.lean:117:0: 'ShiftDynamics.bilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/Bilateral.lean:118:0: 'ShiftDynamics.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/Bilateral.lean:119:0: 'ShiftDynamics.boundedOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18271/18366] Replayed HenonPlaneV2.CurveEntry
+info: lean/HenonPlaneV2/CurveEntry.lean:98:0: 'CurveEntry.imageCurve' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:99:0: 'CurveEntry.firstTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:100:0: 'CurveEntry.unequalContact' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:101:0: 'CurveEntry.synchronized' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:102:0: 'CurveEntry.noCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:103:0: 'CurveEntry.smallPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:157:0: 'QuinticBranches.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:158:0: 'QuinticBranches.noFiniteBranchValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:159:0: 'QuinticBranches.degreeMismatch' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV2/CurveEntry.lean:160:0: 'QuinticBranches.signedGraphs' depends on axioms: [propext, Quot.sound]
+ℹ [18274/18366] Replayed HenonPlaneV3.DigitalColumns
+info: lean/HenonPlaneV3/DigitalColumns.lean:165:0: 'DigitalColumns.bound' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:166:0: 'DigitalColumns.injective' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:167:0: 'DigitalColumns.highCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:168:0: 'DigitalColumns.badCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:169:0: 'DigitalColumns.noBoundary' does not depend on any axioms
+info: lean/HenonPlaneV3/DigitalColumns.lean:170:0: 'DigitalColumns.suffixFormula' depends on axioms: [propext]
+info: lean/HenonPlaneV3/DigitalColumns.lean:171:0: 'DigitalColumns.zeroBlock' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:172:0: 'DigitalColumns.previousBin' depends on axioms: [propext]
+info: lean/HenonPlaneV3/DigitalColumns.lean:173:0: 'DigitalColumns.jumpWeight' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:174:0: 'DigitalColumns.nonlinearWeight' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV3/DigitalColumns.lean:175:0: 'DigitalColumns.replaceColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18276/18366] Replayed HenonPlaneV3.Bilateral
+info: lean/HenonPlaneV3/Bilateral.lean:77:0: 'ShiftDynamics.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV3/Bilateral.lean:78:0: 'ShiftDynamics.infiniteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV3/Bilateral.lean:79:0: 'ShiftDynamics.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV3/Bilateral.lean:80:0: 'ShiftDynamics.sumBoundList' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV3/Bilateral.lean:81:0: 'ShiftDynamics.reverseBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18279/18366] Replayed HenonPlaneV4.VanishingBlocks
+info: lean/HenonPlaneV4/VanishingBlocks.lean:40:0: 'SingularShiftBlocks.allLabelsDie' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV4/VanishingBlocks.lean:41:0: 'SingularShiftBlocks.pairImage' depends on axioms: [propext]
+info: lean/HenonPlaneV4/VanishingBlocks.lean:42:0: 'SingularShiftBlocks.pairReduction' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV4/VanishingBlocks.lean:43:0: 'SingularShiftBlocks.evenPairReduction' depends on axioms: [propext, Quot.sound]
+ℹ [18281/18366] Replayed HenonPlaneV4.ShiftMultiBlock
+info: lean/HenonPlaneV4/ShiftMultiBlock.lean:54:0: 'ProjectedDigitColumns.projectedRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/ShiftMultiBlock.lean:55:0: 'ProjectedDigitColumns.unitRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/ShiftMultiBlock.lean:56:0: 'ProjectedDigitColumns.sparseDeterminant' depends on axioms: [propext]
+info: lean/HenonPlaneV4/ShiftMultiBlock.lean:57:0: 'ProjectedDigitColumns.threeStepGain' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV4/ShiftMultiBlock.lean:58:0: 'ProjectedDigitColumns.fourDimGain' depends on axioms: [propext, Quot.sound]
+ℹ [18283/18366] Replayed HenonPlaneV4.InteriorMinors
+info: lean/HenonPlaneV4/InteriorMinors.lean:66:0: 'InteriorMinors.largeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/InteriorMinors.lean:67:0: 'InteriorMinors.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/InteriorMinors.lean:68:0: 'InteriorMinors.signGain' depends on axioms: [propext]
+info: lean/HenonPlaneV4/InteriorMinors.lean:69:0: 'InteriorMinors.forkGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18285/18366] Replayed HenonPlaneV4.PuiseuxComposite
+info: lean/HenonPlaneV4/PuiseuxComposite.lean:89:0: 'PuiseuxGaps.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/PuiseuxComposite.lean:90:0: 'PuiseuxGaps.gapBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/PuiseuxComposite.lean:91:0: 'PuiseuxGaps.gridLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/PuiseuxComposite.lean:92:0: 'PuiseuxGaps.gridStay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/PuiseuxComposite.lean:93:0: 'PuiseuxGaps.lastSexticSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18287/18366] Replayed HenonPlaneV4.ExchangeFive
+info: lean/HenonPlaneV4/ExchangeFive.lean:55:0: 'FiveWayExchange.threeBlocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/ExchangeFive.lean:56:0: 'FiveWayExchange.exactlyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/ExchangeFive.lean:57:0: 'FiveWayExchange.translation' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV4/ExchangeFive.lean:58:0: 'FiveWayExchange.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV4/ExchangeFive.lean:59:0: 'FiveWayExchange.countLoss' depends on axioms: [propext, Quot.sound]
+ℹ [18290/18366] Replayed HenonPlaneV5.GlobalExchange
+info: lean/HenonPlaneV5/GlobalExchange.lean:72:0: 'LabelledIntersections.commonSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/GlobalExchange.lean:73:0: 'LabelledIntersections.triangleExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/GlobalExchange.lean:74:0: 'LabelledIntersections.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/GlobalExchange.lean:75:0: 'LabelledIntersections.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/GlobalExchange.lean:76:0: 'LabelledIntersections.samePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/GlobalExchange.lean:77:0: 'LabelledIntersections.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/GlobalExchange.lean:78:0: 'LabelledIntersections.cannotCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18292/18366] Replayed HenonPlaneV5.QuadraticShift4D
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:77:0: 'ShiftDiskBranches.oneForbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:78:0: 'ShiftDiskBranches.forcedUpdate' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:79:0: 'ShiftDiskBranches.nextRootFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:80:0: 'ShiftDiskBranches.simplePreimage' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:81:0: 'ShiftDiskBranches.balancedCount' depends on axioms: [propext]
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:82:0: 'ShiftDiskBranches.localMinorGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/QuadraticShift4D.lean:83:0: 'ShiftDiskBranches.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18294/18366] Replayed HenonPlaneV5.SharpPuiseux
+info: lean/HenonPlaneV5/SharpPuiseux.lean:84:0: 'CriticalDiscBudget.rotationCutoff' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV5/SharpPuiseux.lean:85:0: 'CriticalDiscBudget.collapseTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/SharpPuiseux.lean:86:0: 'CriticalDiscBudget.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/SharpPuiseux.lean:87:0: 'CriticalDiscBudget.sexticBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/SharpPuiseux.lean:88:0: 'CriticalDiscBudget.crossingGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/SharpPuiseux.lean:89:0: 'CriticalDiscBudget.finalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/SharpPuiseux.lean:90:0: 'CriticalDiscBudget.sexticEndpoint' depends on axioms: [propext]
+ℹ [18296/18366] Replayed HenonPlaneV5.TurnaroundThree
+info: lean/HenonPlaneV5/TurnaroundThree.lean:82:0: 'SexticCriticalCycle.directionTriple' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:83:0: 'SexticCriticalCycle.collisionSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:84:0: 'SexticCriticalCycle.firstEighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:85:0: 'SexticCriticalCycle.forcedPortrait' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:86:0: 'SexticCriticalCycle.quarticOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:87:0: 'SexticCriticalCycle.noSquareRemainder' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:88:0: 'SexticCriticalCycle.cubicRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV5/TurnaroundThree.lean:89:0: 'SexticCriticalCycle.mixedTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18299/18366] Replayed HenonPlaneV6.TurnaroundFinal
+info: lean/HenonPlaneV6/TurnaroundFinal.lean:49:0: 'ParabolaJets.terminal' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV6/TurnaroundFinal.lean:50:0: 'ParabolaJets.jetsToNumerators' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV6/TurnaroundFinal.lean:51:0: 'ParabolaJets.bezoutColumn' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV6/TurnaroundFinal.lean:52:0: 'ParabolaJets.returnObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18301/18366] Replayed HenonPlaneV6.NonlinearShift3D
+info: lean/HenonPlaneV6/NonlinearShift3D.lean:46:0: 'DelayedPowers.alternating' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV6/NonlinearShift3D.lean:47:0: 'DelayedPowers.degreeLoss' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV6/NonlinearShift3D.lean:48:0: 'DelayedPowers.quadraticChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV6/NonlinearShift3D.lean:49:0: 'DelayedPowers.distinctLayers' depends on axioms: [propext, Quot.sound]
+ℹ [18303/18366] Replayed HenonPlaneV6.ThreeLines
+info: lean/HenonPlaneV6/ThreeLines.lean:45:0: 'BoundaryTriple.eulerExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV6/ThreeLines.lean:46:0: 'BoundaryTriple.threeCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV6/ThreeLines.lean:47:0: 'BoundaryTriple.boundaryBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV6/ThreeLines.lean:48:0: 'BoundaryTriple.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV6/ThreeLines.lean:49:0: 'BoundaryTriple.constantImage' depends on axioms: [propext]
+ℹ [18306/18366] Replayed HenonPlaneV7.NonlinearShift3Step
+info: lean/HenonPlaneV7/NonlinearShift3Step.lean:58:0: 'ThreePhaseWindows.twoResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/NonlinearShift3Step.lean:59:0: 'ThreePhaseWindows.shortCycle' depends on axioms: [propext]
+info: lean/HenonPlaneV7/NonlinearShift3Step.lean:60:0: 'ThreePhaseWindows.longCycle' depends on axioms: [propext]
+info: lean/HenonPlaneV7/NonlinearShift3Step.lean:61:0: 'ThreePhaseWindows.reverseCycle' depends on axioms: [propext]
+info: lean/HenonPlaneV7/NonlinearShift3Step.lean:62:0: 'ThreePhaseWindows.expandedCycle' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/NonlinearShift3Step.lean:63:0: 'ThreePhaseWindows.mixedExample' depends on axioms: [propext]
+ℹ [18308/18366] Replayed HenonPlaneV7.TurnaroundPeriods
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:60:0: 'DirectionReturns.transverse' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:61:0: 'DirectionReturns.eliminate' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:62:0: 'DirectionReturns.polar' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:63:0: 'DirectionReturns.doubleZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:64:0: 'DirectionReturns.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:65:0: 'DirectionReturns.twoCosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:66:0: 'DirectionReturns.productScale' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:67:0: 'DirectionReturns.homogeneous' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/TurnaroundPeriods.lean:68:0: 'DirectionReturns.gridBound' depends on axioms: [propext]
+ℹ [18310/18366] Replayed HenonPlaneV7.InvariantCubic
+info: lean/HenonPlaneV7/InvariantCubic.lean:62:0: 'CubicIntersection.restrictedDegree' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:63:0: 'CubicIntersection.eulerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:64:0: 'CubicIntersection.residualDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:65:0: 'CubicIntersection.tangentRetraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:66:0: 'CubicIntersection.branchExcess' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:67:0: 'CubicIntersection.periodicBranch' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:68:0: 'CubicIntersection.unitContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV7/InvariantCubic.lean:69:0: 'CubicIntersection.intersectionBudget' depends on axioms: [propext]
+info: lean/HenonPlaneV7/InvariantCubic.lean:70:0: 'CubicIntersection.returnGenus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18313/18366] Replayed HenonPlaneV8.PhaseRatioSix
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:133:0: 'SexticPhaseRatio.fourfold' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:134:0: 'SexticPhaseRatio.oneOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:135:0: 'SexticPhaseRatio.twoOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:136:0: 'SexticPhaseRatio.shrink_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:137:0: 'SexticPhaseRatio.escape_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:138:0: 'SexticPhaseRatio.rootPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:139:0: 'SexticPhaseRatio.outerPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:140:0: 'SexticPhaseRatio.affineIteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:141:0: 'SexticPhaseRatio.ordinaryEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:142:0: 'SexticPhaseRatio.fiveVisits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:143:0: 'SexticPhaseRatio.highFifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:144:0: 'SexticPhaseRatio.levelGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:145:0: 'SexticPhaseRatio.levelProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:146:0: 'SexticPhaseRatio.unequalPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:147:0: 'SexticPhaseRatio.mixedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:148:0: 'SexticPhaseRatio.crossingGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:149:0: 'SexticPhaseRatio.chargedBits' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/PhaseRatioSix.lean:150:0: 'SexticPhaseRatio.phaseBound' depends on axioms: [propext]
+ℹ [18315/18366] Replayed HenonPlaneV8.CubicPeriodic
+info: lean/HenonPlaneV8/CubicPeriodic.lean:195:0: 'EllipticQuotient.invariant' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:196:0: 'EllipticQuotient.derivativeIdentity' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:197:0: 'EllipticQuotient.lineImage' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:198:0: 'EllipticQuotient.noCommonRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:199:0: 'EllipticQuotient.noBasePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:200:0: 'EllipticQuotient.zeroSum' depends on axioms: [propext]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:201:0: 'EllipticQuotient.cyclicLabel' depends on axioms: [propext]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:202:0: 'EllipticQuotient.thirdPower' depends on axioms: [propext]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:203:0: 'EllipticQuotient.distinctLabels' depends on axioms: [propext]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:204:0: 'EllipticQuotient.minusDoubleGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:205:0: 'EllipticQuotient.torsionTangent' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:206:0: 'EllipticQuotient.reversedSlope' does not depend on any axioms
+info: lean/HenonPlaneV8/CubicPeriodic.lean:207:0: 'EllipticQuotient.fiveDeterminants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:208:0: 'EllipticQuotient.degreeFormula' depends on axioms: [propext]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:209:0: 'EllipticQuotient.unbounded' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:210:0: 'EllipticQuotient.noDelta' depends on axioms: [propext, Quot.sound]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:211:0: 'EllipticQuotient.orderGain' depends on axioms: [propext]
+info: lean/HenonPlaneV8/CubicPeriodic.lean:212:0: 'EllipticQuotient.punctureBudget' depends on axioms: [propext, Quot.sound]
+ℹ [18317/18366] Replayed HenonPlaneV8.ShiftAllSteps
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:136:0: 'PeriodicWindows.walkBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:137:0: 'PeriodicWindows.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:138:0: 'PeriodicWindows.weightsOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:139:0: 'PeriodicWindows.balancedIffCycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:140:0: 'PeriodicWindows.repeatWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:141:0: 'PeriodicWindows.failureWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:142:0: 'PeriodicWindows.liftThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HenonPlaneV8/ShiftAllSteps.lean:143:0: 'PeriodicWindows.strictGain' depends on axioms: [propext]
+⚠ [18340/18366] Replayed MortonSilverman1D.Community.Harvested.Ms19QuadraticHalfHeightHornerLatticeAndDynatomic
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19QuadraticHalfHeightHornerLatticeAndDynatomic.lean:118:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19QuadraticHalfHeightHornerLatticeAndDynatomic.lean:124:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19QuadraticHalfHeightHornerLatticeAndDynatomic.lean:128:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19QuadraticHalfHeightHornerLatticeAndDynatomic.lean:239:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19QuadraticHalfHeightHornerLatticeAndDynatomic.lean:242:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18342/18366] Replayed MortonSilverman1D.Community.Harvested.Ms19SylvesterResultantBezoutAndCanonicalHeight
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SylvesterResultantBezoutAndCanonicalHeight.lean:242:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SylvesterResultantBezoutAndCanonicalHeight.lean:249:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SylvesterResultantBezoutAndCanonicalHeight.lean:252:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SylvesterResultantBezoutAndCanonicalHeight.lean:260:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/MortonSilverman1D/Community/Harvested/Ms19SylvesterResultantBezoutAndCanonicalHeight.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ℹ [18350/18366] Replayed MortonSilverman1D.Community.VerifyCommunityGlue
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:7:0: 'Conjectures.Erdos.Ms19SegreHeightRamificationAndVojtaProductReduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:8:0: 'Conjectures.Erdos.Ms19SylvesterResultantBezoutAndCanonicalHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:9:0: 'Conjectures.Erdos.Ms19MahlerVandermondeDiscriminantAndNorthcottCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:10:0: 'Conjectures.Erdos.Ms19BakerHomogeneousIterateBasisAndCollisionDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:11:0: 'Conjectures.Erdos.Ms19RationalFrameMinorInterpolationHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:12:0: 'Conjectures.Erdos.Ms19QuadraticHalfHeightHornerLatticeAndDynatomic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:14:0: 'MortonSilverman1D.Community.CommunityHarvestBundle.ofTasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:15:0: 'MortonSilverman1D.Community.harvestedCommunityBundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:16:0: 'MortonSilverman1D.Community.glue_vojta_product_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:17:0: 'MortonSilverman1D.Community.glue_sylvester_bad_prime_and_height_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:18:0: 'MortonSilverman1D.Community.glue_non_growing_field_discriminant_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:19:0: 'MortonSilverman1D.Community.glue_baker_iteration_determinant_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:20:0: 'MortonSilverman1D.Community.glue_minor_height_interpolation_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:21:0: 'MortonSilverman1D.Community.glue_quadratic_half_height_and_dynatomic_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:22:0: 'MortonSilverman1D.Community.harvest_full_morton_silverman_and_dynamical_lang' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:23:0: 'MortonSilverman1D.Community.harvest_quadratic_period_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:24:0: 'MortonSilverman1D.Community.harvest_flag_tower_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:25:0: 'MortonSilverman1D.Community.harvest_finite_factor_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:26:0: 'MortonSilverman1D.Community.harvested_full_morton_silverman_and_dynamical_lang' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:27:0: 'MortonSilverman1D.Community.harvested_quadratic_period_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:28:0: 'MortonSilverman1D.Community.harvested_flag_tower_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/Community/VerifyCommunityGlue.lean:29:0: 'MortonSilverman1D.Community.harvested_finite_factor_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18351/18366] Replayed MortonSilverman1D.VerifyAll
+info: lean/MortonSilverman1D/VerifyAll.lean:7:0: 'twice_choose_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:8:0: 'powerset_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:9:0: 'log_factorial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:10:0: 'lemma4_pair_collision_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:11:0: 'mvPolynomial_grid_zero_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:12:0: 'gridVandermonde_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:13:0: 'vandermonde_avoidance_card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:14:0: 'lemma5_high_point_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:15:0: 'high_pool_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:16:0: 'rational_grid_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:17:0: 'markCost_eq_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:18:0: 'injective_mark_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:19:0: 'goodMarks_card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:20:0: 'lemma6_markov_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:21:0: 'markJ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:22:0: 'iterationError_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:23:0: 'choose_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:24:0: 'section4_parameter_choice_and_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:25:0: 'bmNu_moebius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:26:0: 'bm_exponential_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:27:0: 'bm_large_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:28:0: 'bmNu_lower_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:29:0: 'bm_small_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:30:0: 'bousch_morton_sigma_gt_half_sub_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:31:0: 'quadratic_range_implies_sigma_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:32:0: 'theorem11_quadratic_effective_finiteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:33:0: 'theorem8_projection_tower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:34:0: 'corollary9_finite_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:35:0: 'preper_from_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:36:0: 'gap_from_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:37:0: 'quadratic_from_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:38:0: 'LineFamily.pairAvg_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:39:0: 'theorem1_small_points_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:40:0: 'theorem1_morton_silverman_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:41:0: 'theorem1_dynamical_lang_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:42:0: 'theorem11_quadratic_period_finiteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:43:0: 'theorem8_flag_tower_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/MortonSilverman1D/VerifyAll.lean:44:0: 'corollary9_finite_factor_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18353/18366] Replayed HigherDimSmallPoints.Cartesian
+info: lean/HigherDimSmallPoints/Cartesian.lean:76:0: 'HigherDimSmallPoints.replaceSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/Cartesian.lean:77:0: 'HigherDimSmallPoints.productDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/Cartesian.lean:78:0: 'HigherDimSmallPoints.heightDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/Cartesian.lean:79:0: 'HigherDimSmallPoints.lineObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18355/18366] Replayed HigherDimSmallPoints.SmallPoints
+info: lean/HigherDimSmallPoints/SmallPoints.lean:147:0: 'HigherDimSmallPoints.universalWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/SmallPoints.lean:148:0: 'HigherDimSmallPoints.heightIterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/SmallPoints.lean:149:0: 'HigherDimSmallPoints.invariantGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/SmallPoints.lean:150:0: 'HigherDimSmallPoints.denseEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/SmallPoints.lean:151:0: 'HigherDimSmallPoints.commonRepeat' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimSmallPoints/SmallPoints.lean:152:0: 'HigherDimSmallPoints.factorHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimSmallPoints/SmallPoints.lean:153:0: 'HigherDimSmallPoints.noPoles' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18360/18366] Replayed HigherDimDynamics.MacaulayHeight
+info: lean/HigherDimDynamics/MacaulayHeight.lean:117:0: 'HigherDimDynamics.Height.stepOfMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:118:0: 'HigherDimDynamics.Height.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:119:0: 'HigherDimDynamics.Height.macaulay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:120:0: 'HigherDimDynamics.Height.sectionDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:121:0: 'HigherDimDynamics.Height.degreeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:122:0: 'HigherDimDynamics.Height.cycleIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:123:0: 'HigherDimDynamics.Height.maxDegreeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:124:0: 'HigherDimDynamics.Height.commonRepeat' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:125:0: 'HigherDimDynamics.Height.countOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18366 jobs).
+LAKE_BUILD_EXIT=0
+=== Per-module leanchecker -v (ms19) ===
++ leanchecker -v MortonSilverman1D.Community.VerifyCommunityGlue
+replaying MortonSilverman1D.Community.VerifyCommunityGlue
+[exit 0] leanchecker -v MortonSilverman1D.Community.VerifyCommunityGlue
++ leanchecker -v MortonSilverman1D.Community.HarvestedBundle
+replaying MortonSilverman1D.Community.HarvestedBundle
+[exit 0] leanchecker -v MortonSilverman1D.Community.HarvestedBundle
++ leanchecker -v MortonSilverman1D.Community.GlueAssembly
+replaying MortonSilverman1D.Community.GlueAssembly
+[exit 0] leanchecker -v MortonSilverman1D.Community.GlueAssembly
++ leanchecker -v MortonSilverman1D.Community.HarvestStatements
+replaying MortonSilverman1D.Community.HarvestStatements
+[exit 0] leanchecker -v MortonSilverman1D.Community.HarvestStatements
++ leanchecker -v MortonSilverman1D.Community.Harvested.Ms19SegreHeightRamificationAndVojtaProductReduction
+replaying MortonSilverman1D.Community.Harvested.Ms19SegreHeightRamificationAndVojtaProductReduction
+[exit 0] leanchecker -v MortonSilverman1D.Community.Harvested.Ms19SegreHeightRamificationAndVojtaProductReduction
++ leanchecker -v MortonSilverman1D.Community.Harvested.Ms19SylvesterResultantBezoutAndCanonicalHeight
+replaying MortonSilverman1D.Community.Harvested.Ms19SylvesterResultantBezoutAndCanonicalHeight
+[exit 0] leanchecker -v MortonSilverman1D.Community.Harvested.Ms19SylvesterResultantBezoutAndCanonicalHeight
++ leanchecker -v MortonSilverman1D.Community.Harvested.Ms19MahlerVandermondeDiscriminantAndNorthcottCount
+replaying MortonSilverman1D.Community.Harvested.Ms19MahlerVandermondeDiscriminantAndNorthcottCount
+[exit 0] leanchecker -v MortonSilverman1D.Community.Harvested.Ms19MahlerVandermondeDiscriminantAndNorthcottCount
++ leanchecker -v MortonSilverman1D.Community.Harvested.Ms19BakerHomogeneousIterateBasisAndCollisionDet
+replaying MortonSilverman1D.Community.Harvested.Ms19BakerHomogeneousIterateBasisAndCollisionDet
+[exit 0] leanchecker -v MortonSilverman1D.Community.Harvested.Ms19BakerHomogeneousIterateBasisAndCollisionDet
++ leanchecker -v MortonSilverman1D.Community.Harvested.Ms19RationalFrameMinorInterpolationHeight
+replaying MortonSilverman1D.Community.Harvested.Ms19RationalFrameMinorInterpolationHeight
+[exit 0] leanchecker -v MortonSilverman1D.Community.Harvested.Ms19RationalFrameMinorInterpolationHeight
++ leanchecker -v MortonSilverman1D.Community.Harvested.Ms19QuadraticHalfHeightHornerLatticeAndDynatomic
+replaying MortonSilverman1D.Community.Harvested.Ms19QuadraticHalfHeightHornerLatticeAndDynatomic
+[exit 0] leanchecker -v MortonSilverman1D.Community.Harvested.Ms19QuadraticHalfHeightHornerLatticeAndDynatomic
++ leanchecker -v MortonSilverman1D.MainAssembly
+replaying MortonSilverman1D.MainAssembly
+[exit 0] leanchecker -v MortonSilverman1D.MainAssembly
++ leanchecker -v MortonSilverman1D.VerifyAll
+replaying MortonSilverman1D.VerifyAll
+[exit 0] leanchecker -v MortonSilverman1D.VerifyAll
+=== Standalone axiom check VerifyCommunityGlue.lean ===
+'Conjectures.Erdos.Ms19SegreHeightRamificationAndVojtaProductReduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms19SylvesterResultantBezoutAndCanonicalHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms19MahlerVandermondeDiscriminantAndNorthcottCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms19BakerHomogeneousIterateBasisAndCollisionDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms19RationalFrameMinorInterpolationHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.Ms19QuadraticHalfHeightHornerLatticeAndDynatomic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.CommunityHarvestBundle.ofTasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MortonSilverman1D.Community.harvestedCommunityBundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MortonSilverman1D.Community.glue_vojta_product_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MortonSilverman1D.Community.glue_sylvester_bad_prime_and_height_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.glue_non_growing_field_discriminant_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.glue_baker_iteration_determinant_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.glue_minor_height_interpolation_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.glue_quadratic_half_height_and_dynatomic_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.harvest_full_morton_silverman_and_dynamical_lang' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.harvest_quadratic_period_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.harvest_flag_tower_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MortonSilverman1D.Community.harvest_finite_factor_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MortonSilverman1D.Community.harvested_full_morton_silverman_and_dynamical_lang' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.harvested_quadratic_period_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MortonSilverman1D.Community.harvested_flag_tower_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MortonSilverman1D.Community.harvested_finite_factor_preper' depends on axioms: [propext, Classical.choice, Quot.sound]
+AXIOM_CHECK_EXIT=0
+=== Root check MortonSilverman1D via leanchecker (no -v or --fresh) ===
+[exit 139] leanchecker MortonSilverman1D

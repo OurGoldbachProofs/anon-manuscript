@@ -1,0 +1,1373 @@
+=== Toolchain ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+=== Combined lake build (ms16, unmodified harvested/vendored files; linter/deprecation warnings summarized) ===
+ℹ [18266/18522] Replayed BealWave14A.VerifyAll
+info: lean/BealWave14A/VerifyAll.lean:11:0: 'BealWave14A.CarryInterpolation.cauchy_beta_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:12:0: 'BealWave14A.CarryInterpolation.carryBasisPoly_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:13:0: 'BealWave14A.CarryInterpolation.carryBasisPoly_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:14:0: 'BealWave14A.CarryInterpolation.carryBasisPoly_sum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:15:0: 'BealWave14A.CarryInterpolation.carryBasisEvalMatrix_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:16:0: 'BealWave14A.CarryInterpolation.cauchyBetaMatrix_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:17:0: 'BealWave14A.CarryInterpolation.carryCongruenceMap_surjective_and_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:18:0: 'BealWave14A.CarryInterpolation.carry_interpolation_eval_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:19:0: 'BealWave14A.CarryInterpolation.carry_interpolation_basepoint_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:20:0: 'BealWave14A.CarryInterpolation.carry_contact_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:23:0: 'BealWave14A.TowerCollapse.log_bound_implies_lt_tow2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:24:0: 'BealWave14A.TowerCollapse.exp_1001_lt_tow1_1445' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:25:0: 'BealWave14A.TowerCollapse.beal_tower_collapse_all_regimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:26:0: 'BealWave14A.TowerCollapse.large_exp_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:27:0: 'BealWave14A.TowerCollapse.target_net_savings_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:28:0: 'BealWave14A.TowerCollapse.simulation_window_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:29:0: 'BealWave14A.TowerCollapse.single_target_acth_countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:32:0: 'BealWave14A.PastenNonIterative.pasten_sigma_gt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:33:0: 'BealWave14A.PastenNonIterative.pasten_master_arithmetic_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:34:0: 'BealWave14A.PastenNonIterative.pasten_zero_tower_master_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:35:0: 'BealWave14A.PastenNonIterative.pasten_two_base_unknown_C_zero_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:36:0: 'BealWave14A.PastenNonIterative.bugeaud_laurent_self_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:37:0: 'BealWave14A.PastenNonIterative.erh_jnt_exponent_lock_two_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:38:0: 'BealWave14A.PastenNonIterative.erh_jnt_effective_divisor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:39:0: 'BealWave14A.PastenNonIterative.a5_char_p_rank_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:42:0: 'BealWave14A.CMKummerQuotient.cm_local_depth_floor_eq_p_ge_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:43:0: 'BealWave14A.CMKummerQuotient.cm_global_log_M_exact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:44:0: 'BealWave14A.CMKummerQuotient.central_neg_id_H1_vanishing' depends on axioms: [propext]
+info: lean/BealWave14A/VerifyAll.lean:45:0: 'BealWave14A.CMKummerQuotient.cm_frobenius_disc5_gcd_cert' depends on axioms: [propext]
+info: lean/BealWave14A/VerifyAll.lean:46:0: 'BealWave14A.CMKummerQuotient.cm_frobenius_prime_not_dvd_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:47:0: 'BealWave14A.CMKummerQuotient.cm_p11_fifth_powers_and_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:48:0: 'BealWave14A.CMKummerQuotient.cm_jacobian_4d_kummer_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:51:0: 'BealWave14A.main_carry_interpolation_basepoint_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:52:0: 'BealWave14A.main_beal_tower_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:53:0: 'BealWave14A.main_pasten_zero_tower_two_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:54:0: 'BealWave14A.main_erh_repaired_jnt_and_exponent_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/VerifyAll.lean:55:0: 'BealWave14A.main_cm_jacobian_4d_kummer_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18268/18522] Replayed GfeReciprocity.DescentCore
+info: lean/GfeReciprocity/DescentCore.lean:189:0: 'GfeReciprocity.Descent.squareDiv' depends on axioms: [propext]
+info: lean/GfeReciprocity/DescentCore.lean:190:0: 'GfeReciprocity.Descent.noCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/DescentCore.lean:191:0: 'GfeReciprocity.Descent.avoidsZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/DescentCore.lean:192:0: 'GfeReciprocity.Descent.reciprocityPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/DescentCore.lean:193:0: 'GfeReciprocity.Descent.excludesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/DescentCore.lean:194:0: 'GfeReciprocity.Descent.extractSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/DescentCore.lean:195:0: 'GfeReciprocity.Descent.primeCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/DescentCore.lean:196:0: 'GfeReciprocity.Descent.integerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18270/18522] Replayed GfeReciprocity.QuarticDescent
+info: lean/GfeReciprocity/QuarticDescent.lean:156:0: 'GfeReciprocity.Descent.numeratorPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:157:0: 'GfeReciprocity.Descent.integralPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:158:0: 'GfeReciprocity.Descent.rationalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:159:0: 'GfeReciprocity.Descent.allMultipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:160:0: 'GfeReciprocity.Descent.quarticDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:161:0: 'GfeReciprocity.Descent.quarticCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:162:0: 'GfeReciprocity.Descent.quarticSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:163:0: 'GfeReciprocity.Descent.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:164:0: 'GfeReciprocity.Descent.weightedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticDescent.lean:165:0: 'GfeReciprocity.Descent.monomialRoot' depends on axioms: [propext]
+info: lean/GfeReciprocity/QuarticDescent.lean:166:0: 'GfeReciprocity.Descent.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18272/18522] Replayed GfeReciprocity.HigherReciprocity
+info: lean/GfeReciprocity/HigherReciprocity.lean:92:0: 'GfeReciprocity.Descent.twoPowerDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:93:0: 'GfeReciprocity.Descent.octicCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:94:0: 'GfeReciprocity.Descent.octicSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:95:0: 'GfeReciprocity.Descent.sixteenthCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:96:0: 'GfeReciprocity.Descent.sixteenthSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:97:0: 'GfeReciprocity.Descent.lowerProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:98:0: 'GfeReciprocity.Descent.powerSignCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/HigherReciprocity.lean:99:0: 'GfeReciprocity.Descent.extendCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18274/18522] Replayed GfeReciprocity.SplittingExtension
+info: lean/GfeReciprocity/SplittingExtension.lean:112:0: 'GfeReciprocity.Descent.largePrimeWithRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/SplittingExtension.lean:113:0: 'GfeReciprocity.Descent.recurringClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/SplittingExtension.lean:114:0: 'GfeReciprocity.Descent.productClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/SplittingExtension.lean:115:0: 'GfeReciprocity.Descent.splittingProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/SplittingExtension.lean:116:0: 'GfeReciprocity.Descent.unboundedCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18276/18522] Replayed GfeReciprocity.PowerSumCert
+info: lean/GfeReciprocity/PowerSumCert.lean:88:0: 'PowerSumCert.ln_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerSumCert.lean:89:0: 'PowerSumCert.height_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerSumCert.lean:90:0: 'PowerSumCert.high_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerSumCert.lean:91:0: 'PowerSumCert.cap_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18278/18522] Replayed GfeReciprocity.PowerCaps
+info: lean/GfeReciprocity/PowerCaps.lean:157:0: 'PowerSumCert.check_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:158:0: 'PowerSumCert.binary_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:159:0: 'PowerSumCert.log_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:160:0: 'PowerSumCert.certified_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:161:0: 'PowerSumCert.log_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:162:0: 'PowerSumCert.log_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:163:0: 'PowerSumCert.log_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerCaps.lean:164:0: 'PowerSumCert.log_ell' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18280/18522] Replayed GfeReciprocity.PowerRates
+info: lean/GfeReciprocity/PowerRates.lean:160:0: 'PowerSumCert.dCert_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerRates.lean:161:0: 'PowerSumCert.xCert_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerRates.lean:162:0: 'PowerSumCert.d_breakpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerRates.lean:163:0: 'PowerSumCert.d_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerRates.lean:164:0: 'PowerSumCert.x_breakpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerRates.lean:165:0: 'PowerSumCert.x_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerRates.lean:166:0: 'PowerSumCert.rate_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18282/18522] Replayed GfeReciprocity.PowerLift
+info: lean/GfeReciprocity/PowerLift.lean:244:0: 'PowerSumCert.assemble_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:245:0: 'PowerSumCert.mixed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:246:0: 'PowerSumCert.mixed_h_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:247:0: 'PowerSumCert.normalized_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:248:0: 'PowerSumCert.mixed_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:249:0: 'PowerSumCert.coprime_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:250:0: 'PowerSumCert.Valid.candidate' depends on axioms: [propext]
+info: lean/GfeReciprocity/PowerLift.lean:251:0: 'PowerSumCert.Valid.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:252:0: 'PowerSumCert.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:253:0: 'PowerSumCert.lift_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:254:0: 'PowerSumCert.normalized_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/PowerLift.lean:255:0: 'PowerSumCert.h_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18284/18522] Replayed GfeReciprocity.QuarticGaussian
+info: lean/GfeReciprocity/QuarticGaussian.lean:319:0: 'PowerSumCert.split_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:320:0: 'PowerSumCert.quartic_diagonal_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:322:0: 'PowerSumCert.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:323:0: 'PowerSumCert.Rotation.pow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:324:0: 'PowerSumCert.Rotation.norm' depends on axioms: [propext, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:325:0: 'PowerSumCert.Rotation.primitive' depends on axioms: [propext]
+info: lean/GfeReciprocity/QuarticGaussian.lean:326:0: 'PowerSumCert.Rotation.mul_right' depends on axioms: [propext]
+info: lean/GfeReciprocity/QuarticGaussian.lean:327:0: 'PowerSumCert.Rotation.coords' depends on axioms: [propext]
+info: lean/GfeReciprocity/QuarticGaussian.lean:328:0: 'PowerSumCert.root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:329:0: 'PowerSumCert.quartic_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:330:0: 'PowerSumCert.split_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:331:0: 'PowerSumCert.odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:332:0: 'PowerSumCert.norm_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:333:0: 'PowerSumCert.gaussian_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:334:0: 'PowerSumCert.general_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticGaussian.lean:335:0: 'PowerSumCert.quartic_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18286/18522] Replayed GfeReciprocity.GaussianSearch
+info: lean/GfeReciprocity/GaussianSearch.lean:232:0: 'PowerSumCert.fourth_mod_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:233:0: 'PowerSumCert.fourth_mod_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:234:0: 'PowerSumCert.separated_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:235:0: 'PowerSumCert.separated_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:236:0: 'PowerSumCert.split_examples' depends on axioms: [propext]
+info: lean/GfeReciprocity/GaussianSearch.lean:237:0: 'PowerSumCert.small_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:238:0: 'PowerSumCert.Rotation.trans' depends on axioms: [propext]
+info: lean/GfeReciprocity/GaussianSearch.lean:239:0: 'PowerSumCert.Rotation.mul' depends on axioms: [propext]
+info: lean/GfeReciprocity/GaussianSearch.lean:240:0: 'PowerSumCert.Rotation.pow' depends on axioms: [propext]
+info: lean/GfeReciprocity/GaussianSearch.lean:241:0: 'PowerSumCert.list_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:242:0: 'PowerSumCert.gauss_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:243:0: 'PowerSumCert.exclude_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:244:0: 'PowerSumCert.exclude_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:245:0: 'PowerSumCert.inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:246:0: 'PowerSumCert.prime_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/GaussianSearch.lean:247:0: 'PowerSumCert.primitive_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18288/18522] Replayed GfeReciprocity.QuarticFractions
+info: lean/GfeReciprocity/QuarticFractions.lean:150:0: 'PowerSumCert.fraction_found' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:151:0: 'PowerSumCert.small_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:152:0: 'PowerSumCert.large_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:153:0: 'PowerSumCert.large_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:154:0: 'PowerSumCert.fourth_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:155:0: 'PowerSumCert.close_fourths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:156:0: 'PowerSumCert.root_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:157:0: 'PowerSumCert.small_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/GfeReciprocity/QuarticFractions.lean:158:0: 'PowerSumCert.positive_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18293/18522] Replayed DescentCore
+info: lean/PowerReciprocity/DescentCore.lean:189:0: 'PowerReciprocity.squareDiv' depends on axioms: [propext]
+info: lean/PowerReciprocity/DescentCore.lean:190:0: 'PowerReciprocity.noCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/DescentCore.lean:191:0: 'PowerReciprocity.avoidsZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/DescentCore.lean:192:0: 'PowerReciprocity.reciprocityPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/DescentCore.lean:193:0: 'PowerReciprocity.excludesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/DescentCore.lean:194:0: 'PowerReciprocity.extractSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/DescentCore.lean:195:0: 'PowerReciprocity.primeCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/DescentCore.lean:196:0: 'PowerReciprocity.integerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18295/18522] Replayed QuarticDescent
+info: lean/PowerReciprocity/QuarticDescent.lean:156:0: 'PowerReciprocity.numeratorPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:157:0: 'PowerReciprocity.integralPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:158:0: 'PowerReciprocity.rationalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:159:0: 'PowerReciprocity.allMultipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:160:0: 'PowerReciprocity.quarticDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:161:0: 'PowerReciprocity.quarticCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:162:0: 'PowerReciprocity.quarticSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:163:0: 'PowerReciprocity.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:164:0: 'PowerReciprocity.weightedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/QuarticDescent.lean:165:0: 'PowerReciprocity.monomialRoot' depends on axioms: [propext]
+info: lean/PowerReciprocity/QuarticDescent.lean:166:0: 'PowerReciprocity.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18297/18522] Replayed OddCircuit
+info: lean/PowerReciprocity/OddCircuit.lean:62:0: 'OddHilbert.cubicAtTwo' depends on axioms: [propext]
+ℹ [18299/18522] Replayed OddTapes
+info: lean/PowerReciprocity/OddTapes.lean:95:0: 'OddHilbert.table3' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddTapes.lean:96:0: 'OddHilbert.table5' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddTapes.lean:97:0: 'OddHilbert.table7' depends on axioms: [propext]
+ℹ [18301/18522] Replayed OddConvolution
+info: lean/PowerReciprocity/OddConvolution.lean:167:0: 'OddHilbert.table_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:168:0: 'OddHilbert.table_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:169:0: 'OddHilbert.monomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:170:0: 'OddHilbert.reduceCoeff' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:171:0: 'OddHilbert.factor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:172:0: 'OddHilbert.reduceIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:173:0: 'OddHilbert.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:174:0: 'OddHilbert.convolution_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:175:0: 'OddHilbert.squarePower_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:176:0: 'OddHilbert.indexBound' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:177:0: 'OddHilbert.residue_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:178:0: 'OddHilbert.weighted_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddConvolution.lean:179:0: 'OddHilbert.exponent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18303/18522] Replayed OddLogs
+info: lean/PowerReciprocity/OddLogs.lean:125:0: 'OddHilbert.indexPositive' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:126:0: 'OddHilbert.indexCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:127:0: 'OddHilbert.factorNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:128:0: 'OddHilbert.orderDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:129:0: 'OddHilbert.existsRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:130:0: 'OddHilbert.existsLogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:131:0: 'OddHilbert.logarithm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:132:0: 'OddHilbert.fieldLog_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddLogs.lean:133:0: 'OddHilbert.fieldWeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18305/18522] Replayed OddWild
+info: lean/PowerReciprocity/OddWild.lean:86:0: 'OddHilbert.guard3' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddWild.lean:87:0: 'OddHilbert.guard5' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddWild.lean:88:0: 'OddHilbert.guard7' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddWild.lean:89:0: 'OddHilbert.guard11' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddWild.lean:90:0: 'OddHilbert.modular_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddWild.lean:91:0: 'OddHilbert.scale' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/OddWild.lean:92:0: 'OddHilbert.chartUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddWild.lean:93:0: 'OddHilbert.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddWild.lean:94:0: 'OddHilbert.integral_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18307/18522] Replayed OddHilbert
+info: lean/PowerReciprocity/OddHilbert.lean:219:0: 'OddHilbert.integral_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:220:0: 'OddHilbert.wildRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:221:0: 'OddHilbert.cubicObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:222:0: 'OddHilbert.quinticObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:223:0: 'OddHilbert.septicObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:224:0: 'OddHilbert.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:225:0: 'OddHilbert.homogeneousCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:226:0: 'OddHilbert.monomialRoot' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddHilbert.lean:227:0: 'OddHilbert.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:228:0: 'OddHilbert.primes3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:229:0: 'OddHilbert.primes5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:230:0: 'OddHilbert.primes7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:231:0: 'OddHilbert.fieldPowerInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:232:0: 'OddHilbert.leftRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:233:0: 'OddHilbert.exclusion_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:234:0: 'OddHilbert.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:235:0: 'OddHilbert.quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddHilbert.lean:236:0: 'OddHilbert.septic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18309/18522] Replayed CubicFamily
+info: lean/PowerReciprocity/CubicFamily.lean:23:0: 'OddHilbert.guard34' depends on axioms: [propext]
+info: lean/PowerReciprocity/CubicFamily.lean:24:0: 'OddHilbert.primes34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/CubicFamily.lean:25:0: 'OddHilbert.table34' depends on axioms: [propext]
+info: lean/PowerReciprocity/CubicFamily.lean:26:0: 'OddHilbert.cubic34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/CubicFamily.lean:27:0: 'OddHilbert.cubic34Obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18311/18522] Replayed EisensteinInt
+info: lean/PowerReciprocity/EisensteinInt.lean:200:0: 'Eisenstein.norm_formula' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:201:0: 'Eisenstein.coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:202:0: 'Eisenstein.norm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:203:0: 'Eisenstein.norm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:204:0: 'Eisenstein.norm_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:205:0: 'Eisenstein.norm_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:206:0: 'Eisenstein.balanced_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:207:0: 'Eisenstein.quotient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:208:0: 'Eisenstein.remainder_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:209:0: 'Eisenstein.unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:210:0: 'Eisenstein.norm_of_associated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:211:0: 'Eisenstein.six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:212:0: 'Eisenstein.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:213:0: 'Eisenstein.primitive_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinInt.lean:214:0: 'Eisenstein.power_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18313/18522] Replayed EisensteinDescent
+info: lean/PowerReciprocity/EisensteinDescent.lean:218:0: 'Eisenstein.norm_linear' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:219:0: 'Eisenstein.trace_linear' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:220:0: 'Eisenstein.linear_ne_zero' depends on axioms: [propext]
+info: lean/PowerReciprocity/EisensteinDescent.lean:221:0: 'Eisenstein.ramification' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:222:0: 'Eisenstein.three_dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:223:0: 'Eisenstein.rho_dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:224:0: 'Eisenstein.quad_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:225:0: 'Eisenstein.remove_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:226:0: 'Eisenstein.coprime_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:227:0: 'Eisenstein.split_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:228:0: 'Eisenstein.split_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:229:0: 'Eisenstein.extract_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:230:0: 'Eisenstein.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinDescent.lean:231:0: 'Eisenstein.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18315/18522] Replayed EisensteinSearch
+info: lean/PowerReciprocity/EisensteinSearch.lean:215:0: 'Eisenstein.inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:216:0: 'Eisenstein.prime_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:217:0: 'Eisenstein.split_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:218:0: 'Eisenstein.split_examples' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:219:0: 'Eisenstein.norm_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:220:0: 'Eisenstein.exact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:221:0: 'Eisenstein.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:222:0: 'Eisenstein.matches_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/EisensteinSearch.lean:223:0: 'Eisenstein.search_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18317/18522] Replayed OddElevenFirst
+info: lean/PowerReciprocity/OddElevenFirst.lean:26:0: 'OddHilbert.good5' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenFirst.lean:29:0: 'OddHilbert.good16' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenFirst.lean:32:0: 'OddHilbert.good27' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenFirst.lean:35:0: 'OddHilbert.good38' depends on axioms: [propext]
+ℹ [18319/18522] Replayed OddElevenNext
+info: lean/PowerReciprocity/OddElevenNext.lean:24:0: 'OddHilbert.good49' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenNext.lean:27:0: 'OddHilbert.good60' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenNext.lean:30:0: 'OddHilbert.good71' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenNext.lean:33:0: 'OddHilbert.good82' depends on axioms: [propext]
+ℹ [18321/18522] Replayed OddElevenFinal
+info: lean/PowerReciprocity/OddElevenFinal.lean:22:0: 'OddHilbert.good93' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenFinal.lean:25:0: 'OddHilbert.good104' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenFinal.lean:28:0: 'OddHilbert.good115' depends on axioms: [propext]
+info: lean/PowerReciprocity/OddElevenFinal.lean:47:0: 'OddHilbert.table11' depends on axioms: [propext, Quot.sound]
+ℹ [18323/18522] Replayed OddEleven
+info: lean/PowerReciprocity/OddEleven.lean:22:0: 'OddHilbert.eleventhObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddEleven.lean:23:0: 'OddHilbert.primes11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/OddEleven.lean:24:0: 'OddHilbert.eleventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18325/18522] Replayed PowerSeed
+info: lean/PowerReciprocity/PowerSeed.lean:66:0: 'PowerReciprocity.thirtySecondCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/PowerSeed.lean:67:0: 'PowerReciprocity.lowerLevel' depends on axioms: [propext]
+info: lean/PowerReciprocity/PowerSeed.lean:68:0: 'PowerReciprocity.thirtySecondSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/PowerSeed.lean:69:0: 'PowerReciprocity.oddResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/PowerSeed.lean:70:0: 'PowerReciprocity.oddSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18327/18522] Replayed SpectralInputs
+info: lean/PowerReciprocity/SpectralInputs.lean:88:0: 'SpectralInputs.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/SpectralInputs.lean:89:0: 'SpectralInputs.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/SpectralInputs.lean:90:0: 'SpectralInputs.infinityBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/SpectralInputs.lean:91:0: 'SpectralInputs.infinityRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocity/SpectralInputs.lean:92:0: 'SpectralInputs.fourthPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18330/18522] Replayed PowerReciprocityV2.OddCircuit
+info: lean/PowerReciprocityV2/OddCircuit.lean:83:0: 'OddHilbert.residue5' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/OddCircuit.lean:89:0: 'OddHilbert.residue13' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/OddCircuit.lean:95:0: 'OddHilbert.residue17' depends on axioms: [propext]
+ℹ [18332/18522] Replayed PowerReciprocityV2.OddTapes
+info: lean/PowerReciprocityV2/OddTapes.lean:34:0: 'OddHilbert.valid5' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/OddTapes.lean:39:0: 'OddHilbert.valid13' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/OddTapes.lean:44:0: 'OddHilbert.valid17' depends on axioms: [propext]
+ℹ [18334/18522] Replayed PowerReciprocityV2.OddPacking
+info: lean/PowerReciprocityV2/OddPacking.lean:145:0: 'OddHilbert.packAux_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:146:0: 'OddHilbert.table_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:147:0: 'OddHilbert.cyclic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:148:0: 'OddHilbert.below_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:149:0: 'OddHilbert.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:150:0: 'OddHilbert.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:151:0: 'OddHilbert.packed_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddPacking.lean:152:0: 'OddHilbert.convolution_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18336/18522] Replayed PowerReciprocityV2.OddConvolution
+info: lean/PowerReciprocityV2/OddConvolution.lean:168:0: 'OddHilbert.table_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:169:0: 'OddHilbert.table_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:170:0: 'OddHilbert.monomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:171:0: 'OddHilbert.reduceCoeff' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:172:0: 'OddHilbert.factor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:173:0: 'OddHilbert.reduceIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:174:0: 'OddHilbert.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:175:0: 'OddHilbert.convolution_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:176:0: 'OddHilbert.squarePower_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:177:0: 'OddHilbert.indexBound' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:178:0: 'OddHilbert.residue_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:179:0: 'OddHilbert.weighted_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddConvolution.lean:180:0: 'OddHilbert.exponent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18338/18522] Replayed PowerReciprocityV2.OddLogs
+info: lean/PowerReciprocityV2/OddLogs.lean:125:0: 'OddHilbert.indexPositive' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:126:0: 'OddHilbert.indexCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:127:0: 'OddHilbert.factorNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:128:0: 'OddHilbert.orderDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:129:0: 'OddHilbert.existsRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:130:0: 'OddHilbert.existsLogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:131:0: 'OddHilbert.logarithm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:132:0: 'OddHilbert.fieldLog_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddLogs.lean:133:0: 'OddHilbert.fieldWeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18340/18522] Replayed PowerReciprocityV2.OddWild
+info: lean/PowerReciprocityV2/OddWild.lean:81:0: 'OddHilbert.modular_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddWild.lean:82:0: 'OddHilbert.scale' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV2/OddWild.lean:83:0: 'OddHilbert.chartUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddWild.lean:84:0: 'OddHilbert.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddWild.lean:85:0: 'OddHilbert.integral_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18342/18522] Replayed PowerReciprocityV2.OddHilbert
+info: lean/PowerReciprocityV2/OddHilbert.lean:104:0: 'OddHilbert.fieldPowerInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddHilbert.lean:105:0: 'OddHilbert.leftRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddHilbert.lean:106:0: 'OddHilbert.transferGuard' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/OddHilbert.lean:107:0: 'OddHilbert.forceZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddHilbert.lean:108:0: 'OddHilbert.direct_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18344/18522] Replayed PowerReciprocityV2.OddSymbols
+info: lean/PowerReciprocityV2/OddSymbols.lean:58:0: 'OddHilbert.comparison' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV2/OddSymbols.lean:59:0: 'OddHilbert.steinberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddSymbols.lean:60:0: 'OddHilbert.auxiliary5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddSymbols.lean:61:0: 'OddHilbert.auxiliary13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddSymbols.lean:62:0: 'OddHilbert.auxiliary17' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18346/18522] Replayed PowerReciprocityV2.ElementarySigns
+info: lean/PowerReciprocityV2/ElementarySigns.lean:73:0: 'PowerReciprocity.twoSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ElementarySigns.lean:74:0: 'PowerReciprocity.squareTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ElementarySigns.lean:75:0: 'PowerReciprocity.squareMinusTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ElementarySigns.lean:76:0: 'PowerReciprocity.primeSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18348/18522] Replayed PowerReciprocityV2.OddDirect
+info: lean/PowerReciprocityV2/OddDirect.lean:24:0: 'OddHilbert.single5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddDirect.lean:25:0: 'OddHilbert.single13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddDirect.lean:26:0: 'OddHilbert.single17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddDirect.lean:27:0: 'OddHilbert.quintic277' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddDirect.lean:28:0: 'OddHilbert.thirteenth167' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/OddDirect.lean:29:0: 'OddHilbert.seventeenth2153' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18350/18522] Replayed PowerReciprocityV2.SplitNorms
+info: lean/PowerReciprocityV2/SplitNorms.lean:119:0: 'BinaryNorm.cancelConstant' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV2/SplitNorms.lean:120:0: 'BinaryNorm.dividesOfReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/SplitNorms.lean:121:0: 'BinaryNorm.eitherFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/SplitNorms.lean:122:0: 'BinaryNorm.powerSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/SplitNorms.lean:123:0: 'BinaryNorm.splitPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/SplitNorms.lean:124:0: 'BinaryNorm.gaussian29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/SplitNorms.lean:125:0: 'BinaryNorm.eisenstein31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18352/18522] Replayed PowerReciprocityV2.ResidueGuards
+info: lean/PowerReciprocityV2/ResidueGuards.lean:81:0: 'BinaryNorm.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ResidueGuards.lean:82:0: 'BinaryNorm.minusOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ResidueGuards.lean:83:0: 'BinaryNorm.gaussianInert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ResidueGuards.lean:84:0: 'BinaryNorm.eisensteinInert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ResidueGuards.lean:85:0: 'BinaryNorm.quarticGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/ResidueGuards.lean:86:0: 'BinaryNorm.quarticException' depends on axioms: [propext, Quot.sound]
+ℹ [18354/18522] Replayed PowerReciprocityV2.DescentCore
+info: lean/PowerReciprocityV2/DescentCore.lean:205:0: 'PowerReciprocity.squareDiv' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/DescentCore.lean:206:0: 'PowerReciprocity.noCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/DescentCore.lean:207:0: 'PowerReciprocity.avoidsZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/DescentCore.lean:208:0: 'PowerReciprocity.reciprocityPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/DescentCore.lean:209:0: 'PowerReciprocity.excludesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/DescentCore.lean:210:0: 'PowerReciprocity.extractSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/DescentCore.lean:211:0: 'PowerReciprocity.primeCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/DescentCore.lean:212:0: 'PowerReciprocity.integerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18356/18522] Replayed PowerReciprocityV2.QuarticDescent
+info: lean/PowerReciprocityV2/QuarticDescent.lean:131:0: 'PowerReciprocity.numeratorPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:132:0: 'PowerReciprocity.integralPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:133:0: 'PowerReciprocity.rationalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:134:0: 'PowerReciprocity.allMultipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:135:0: 'PowerReciprocity.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:136:0: 'PowerReciprocity.weightedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:137:0: 'PowerReciprocity.monomialRoot' depends on axioms: [propext]
+info: lean/PowerReciprocityV2/QuarticDescent.lean:138:0: 'PowerReciprocity.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18358/18522] Replayed PowerReciprocityV2.PowerSeed64
+info: lean/PowerReciprocityV2/PowerSeed64.lean:90:0: 'PowerReciprocity.residueStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/PowerSeed64.lean:91:0: 'PowerReciprocity.seedSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/PowerSeed64.lean:92:0: 'PowerReciprocity.sixtyFourthCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/PowerSeed64.lean:93:0: 'PowerReciprocity.lowerLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/PowerSeed64.lean:94:0: 'PowerReciprocity.sixtyFourthSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/PowerSeed64.lean:95:0: 'PowerReciprocity.oddResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV2/PowerSeed64.lean:96:0: 'PowerReciprocity.oddSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18361/18522] Replayed PowerReciprocityV3.OddCircuit
+info: lean/PowerReciprocityV3/OddCircuit.lean:83:0: 'OddHilbert.residue7' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/OddCircuit.lean:89:0: 'OddHilbert.residue19' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/OddCircuit.lean:95:0: 'OddHilbert.residue23' depends on axioms: [propext]
+ℹ [18363/18522] Replayed PowerReciprocityV3.OddTapes
+info: lean/PowerReciprocityV3/OddTapes.lean:34:0: 'OddHilbert.valid7' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/OddTapes.lean:39:0: 'OddHilbert.valid19' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/OddTapes.lean:44:0: 'OddHilbert.valid23' depends on axioms: [propext]
+ℹ [18365/18522] Replayed PowerReciprocityV3.OddPacking
+info: lean/PowerReciprocityV3/OddPacking.lean:145:0: 'OddHilbert.packAux_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:146:0: 'OddHilbert.table_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:147:0: 'OddHilbert.cyclic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:148:0: 'OddHilbert.below_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:149:0: 'OddHilbert.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:150:0: 'OddHilbert.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:151:0: 'OddHilbert.packed_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddPacking.lean:152:0: 'OddHilbert.convolution_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18367/18522] Replayed PowerReciprocityV3.OddConvolution
+info: lean/PowerReciprocityV3/OddConvolution.lean:168:0: 'OddHilbert.table_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:169:0: 'OddHilbert.table_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:170:0: 'OddHilbert.monomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:171:0: 'OddHilbert.reduceCoeff' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:172:0: 'OddHilbert.factor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:173:0: 'OddHilbert.reduceIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:174:0: 'OddHilbert.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:175:0: 'OddHilbert.convolution_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:176:0: 'OddHilbert.squarePower_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:177:0: 'OddHilbert.indexBound' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:178:0: 'OddHilbert.residue_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:179:0: 'OddHilbert.weighted_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddConvolution.lean:180:0: 'OddHilbert.exponent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18369/18522] Replayed PowerReciprocityV3.OddLogs
+info: lean/PowerReciprocityV3/OddLogs.lean:125:0: 'OddHilbert.indexPositive' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:126:0: 'OddHilbert.indexCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:127:0: 'OddHilbert.factorNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:128:0: 'OddHilbert.orderDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:129:0: 'OddHilbert.existsRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:130:0: 'OddHilbert.existsLogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:131:0: 'OddHilbert.logarithm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:132:0: 'OddHilbert.fieldLog_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddLogs.lean:133:0: 'OddHilbert.fieldWeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18371/18522] Replayed PowerReciprocityV3.OddWild
+info: lean/PowerReciprocityV3/OddWild.lean:81:0: 'OddHilbert.modular_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddWild.lean:82:0: 'OddHilbert.scale' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/OddWild.lean:83:0: 'OddHilbert.chartUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddWild.lean:84:0: 'OddHilbert.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddWild.lean:85:0: 'OddHilbert.integral_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18373/18522] Replayed PowerReciprocityV3.OddHilbert
+info: lean/PowerReciprocityV3/OddHilbert.lean:104:0: 'OddHilbert.fieldPowerInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddHilbert.lean:105:0: 'OddHilbert.leftRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddHilbert.lean:106:0: 'OddHilbert.transferGuard' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/OddHilbert.lean:107:0: 'OddHilbert.forceZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddHilbert.lean:108:0: 'OddHilbert.direct_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18375/18522] Replayed PowerReciprocityV3.OddSymbols
+info: lean/PowerReciprocityV3/OddSymbols.lean:46:0: 'OddHilbert.comparison' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/OddSymbols.lean:47:0: 'OddHilbert.steinberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddSymbols.lean:53:0: 'OddHilbert.auxiliary7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddSymbols.lean:59:0: 'OddHilbert.auxiliary19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddSymbols.lean:65:0: 'OddHilbert.auxiliary23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18377/18522] Replayed PowerReciprocityV3.ElementarySigns
+info: lean/PowerReciprocityV3/ElementarySigns.lean:73:0: 'PowerReciprocity.twoSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ElementarySigns.lean:74:0: 'PowerReciprocity.squareTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ElementarySigns.lean:75:0: 'PowerReciprocity.squareMinusTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ElementarySigns.lean:76:0: 'PowerReciprocity.primeSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18379/18522] Replayed PowerReciprocityV3.DescentCore
+info: lean/PowerReciprocityV3/DescentCore.lean:205:0: 'PowerReciprocity.squareDiv' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/DescentCore.lean:206:0: 'PowerReciprocity.noCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/DescentCore.lean:207:0: 'PowerReciprocity.avoidsZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/DescentCore.lean:208:0: 'PowerReciprocity.reciprocityPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/DescentCore.lean:209:0: 'PowerReciprocity.excludesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/DescentCore.lean:210:0: 'PowerReciprocity.extractSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/DescentCore.lean:211:0: 'PowerReciprocity.primeCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/DescentCore.lean:212:0: 'PowerReciprocity.integerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18381/18522] Replayed PowerReciprocityV3.QuarticDescent
+info: lean/PowerReciprocityV3/QuarticDescent.lean:131:0: 'PowerReciprocity.numeratorPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:132:0: 'PowerReciprocity.integralPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:133:0: 'PowerReciprocity.rationalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:134:0: 'PowerReciprocity.allMultipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:135:0: 'PowerReciprocity.crtExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:136:0: 'PowerReciprocity.weightedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:137:0: 'PowerReciprocity.monomialRoot' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/QuarticDescent.lean:138:0: 'PowerReciprocity.localAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18383/18522] Replayed PowerReciprocityV3.PowerTools
+info: lean/PowerReciprocityV3/PowerTools.lean:83:0: 'PowerReciprocity.eighthRootAtOddPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerTools.lean:84:0: 'PowerReciprocity.allTwoPowerOddResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerTools.lean:85:0: 'PowerReciprocity.fourthPowerCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerTools.lean:86:0: 'PowerReciprocity.residueStep_correct' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/PowerTools.lean:87:0: 'PowerReciprocity.toField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerTools.lean:88:0: 'PowerReciprocity.toPowerSign' depends on axioms: [propext, Quot.sound]
+ℹ [18385/18522] Replayed PowerReciprocityV3.PowerSeed256
+info: lean/PowerReciprocityV3/PowerSeed256.lean:67:0: 'PowerReciprocity.prime256' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed256.lean:68:0: 'PowerReciprocity.sign256' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed256.lean:69:0: 'PowerReciprocity.certificate256' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed256.lean:70:0: 'PowerReciprocity.powerSeed256' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed256.lean:71:0: 'PowerReciprocity.oddSeed256' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18387/18522] Replayed PowerReciprocityV3.OddDirect
+info: lean/PowerReciprocityV3/OddDirect.lean:85:0: 'OddHilbert.single7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddDirect.lean:86:0: 'OddHilbert.seventh541' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddDirect.lean:87:0: 'OddHilbert.collisions' does not depend on any axioms
+info: lean/PowerReciprocityV3/OddDirect.lean:88:0: 'OddHilbert.unitCharts_of_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddDirect.lean:89:0: 'OddHilbert.unitDirect_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddDirect.lean:90:0: 'OddHilbert.nineteenth389' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/OddDirect.lean:91:0: 'OddHilbert.twentyThird81967' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18389/18522] Replayed PowerReciprocityV3.SplitNorms
+info: lean/PowerReciprocityV3/SplitNorms.lean:112:0: 'BinaryNorm.cancelConstant' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:113:0: 'BinaryNorm.dividesOfReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:114:0: 'BinaryNorm.eitherFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:115:0: 'BinaryNorm.powerSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:116:0: 'BinaryNorm.splitPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:117:0: 'BinaryNorm.eisenstein31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:126:0: 'BinaryNorm.gaussian37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:135:0: 'BinaryNorm.gaussian41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:144:0: 'BinaryNorm.eisenstein37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:153:0: 'BinaryNorm.eisenstein43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:162:0: 'BinaryNorm.eisenstein7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/SplitNorms.lean:171:0: 'BinaryNorm.gaussian17' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18391/18522] Replayed PowerReciprocityV3.PowerSeed128
+info: lean/PowerReciprocityV3/PowerSeed128.lean:67:0: 'PowerReciprocity.prime128' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed128.lean:68:0: 'PowerReciprocity.sign128' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed128.lean:69:0: 'PowerReciprocity.certificate128' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed128.lean:70:0: 'PowerReciprocity.powerSeed128' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/PowerSeed128.lean:71:0: 'PowerReciprocity.oddSeed128' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18393/18522] Replayed PowerReciprocityV3.ResidueGuards
+info: lean/PowerReciprocityV3/ResidueGuards.lean:95:0: 'BinaryNorm.quarticRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:96:0: 'BinaryNorm.sameSign41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:97:0: 'BinaryNorm.primitive41' depends on axioms: [propext]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:99:0: 'BinaryNorm.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:100:0: 'BinaryNorm.minusOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:101:0: 'BinaryNorm.gaussianInert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:102:0: 'BinaryNorm.eisensteinInert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:103:0: 'BinaryNorm.quarticGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:104:0: 'BinaryNorm.quarticException' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:117:0: 'BinaryNorm.oddCoefficient41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV3/ResidueGuards.lean:118:0: 'BinaryNorm.squareCoefficient41' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18396/18522] Replayed PowerReciprocityV4.OddDirect29
+info: lean/PowerReciprocityV4/OddDirect29.lean:47:0: 'NegativeUnitComparison.ofChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddDirect29.lean:48:0: 'NegativeUnitComparison.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddDirect29.lean:62:0: 'NegativeUnitComparison.tapeLeft29' depends on axioms: [propext]
+info: lean/PowerReciprocityV4/OddDirect29.lean:63:0: 'NegativeUnitComparison.tapeRight29' depends on axioms: [propext]
+info: lean/PowerReciprocityV4/OddDirect29.lean:64:0: 'NegativeUnitComparison.direct29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddDirect29.lean:78:0: 'NegativeUnitComparison.tapeLeft31' depends on axioms: [propext]
+info: lean/PowerReciprocityV4/OddDirect29.lean:79:0: 'NegativeUnitComparison.tapeRight31' depends on axioms: [propext]
+info: lean/PowerReciprocityV4/OddDirect29.lean:80:0: 'NegativeUnitComparison.direct31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18398/18522] Replayed PowerReciprocityV4.OddSubfamilies
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:30:0: 'DiagonalPrimeClasses.twist11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:36:0: 'DiagonalPrimeClasses.twist13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:42:0: 'DiagonalPrimeClasses.twist17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:48:0: 'DiagonalPrimeClasses.twist29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:54:0: 'DiagonalPrimeClasses.twist31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:59:0: 'DiagonalPrimeClasses.congruence11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:68:0: 'DiagonalPrimeClasses.localSets11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:73:0: 'DiagonalPrimeClasses.congruence13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:83:0: 'DiagonalPrimeClasses.localSets13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:88:0: 'DiagonalPrimeClasses.congruence17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/OddSubfamilies.lean:102:0: 'DiagonalPrimeClasses.localSets17' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18400/18522] Replayed PowerReciprocityV4.GfeGuardsNext
+info: lean/PowerReciprocityV4/GfeGuardsNext.lean:38:0: 'FifthPowerPartitions.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/GfeGuardsNext.lean:39:0: 'FifthPowerPartitions.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/GfeGuardsNext.lean:40:0: 'FifthPowerPartitions.supportPartitions' does not depend on any axioms
+info: lean/PowerReciprocityV4/GfeGuardsNext.lean:41:0: 'FifthPowerPartitions.sameSign' does not depend on any axioms
+ℹ [18402/18522] Replayed PowerReciprocityV4.PowerSeed512
+info: lean/PowerReciprocityV4/PowerSeed512.lean:89:0: 'DyadicObstruction.lucasFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/PowerSeed512.lean:90:0: 'DyadicObstruction.topCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV4/PowerSeed512.lean:91:0: 'DyadicObstruction.previousCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV4/PowerSeed512.lean:92:0: 'DyadicObstruction.descentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/PowerSeed512.lean:93:0: 'DyadicObstruction.rationalExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/PowerSeed512.lean:94:0: 'DyadicObstruction.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/PowerSeed512.lean:95:0: 'DyadicObstruction.strongLiftInput' depends on axioms: [propext]
+ℹ [18404/18522] Replayed PowerReciprocityV4.SeedCompletions
+info: lean/PowerReciprocityV4/SeedCompletions.lean:100:0: 'DyadicObstruction.everywhereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/SeedCompletions.lean:101:0: 'DyadicObstruction.lift512' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/SeedCompletions.lean:102:0: 'DyadicObstruction.oddInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/SeedCompletions.lean:103:0: 'DyadicObstruction.dyadicInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/SeedCompletions.lean:104:0: 'DyadicObstruction.allFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV4/SeedCompletions.lean:105:0: 'DyadicObstruction.atInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18407/18522] Replayed PowerReciprocityV5.GfeGuardsWide
+info: lean/PowerReciprocityV5/GfeGuardsWide.lean:94:0: 'MixedDegreeSieve.residue_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GfeGuardsWide.lean:95:0: 'MixedDegreeSieve.unit_sixth' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV5/GfeGuardsWide.lean:96:0: 'MixedDegreeSieve.first_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GfeGuardsWide.lean:97:0: 'MixedDegreeSieve.double_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GfeGuardsWide.lean:98:0: 'MixedDegreeSieve.quartic_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GfeGuardsWide.lean:99:0: 'MixedDegreeSieve.surviving_sign' does not depend on any axioms
+ℹ [18409/18522] Replayed PowerReciprocityV5.OddSubfam1923
+info: lean/PowerReciprocityV5/OddSubfam1923.lean:66:0: 'TripleRepresentative.liftChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddSubfam1923.lean:67:0: 'TripleRepresentative.nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddSubfam1923.lean:68:0: 'TripleRepresentative.twentyThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddSubfam1923.lean:69:0: 'TripleRepresentative.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddSubfam1923.lean:70:0: 'TripleRepresentative.atNineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddSubfam1923.lean:71:0: 'TripleRepresentative.atTwentyThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18411/18522] Replayed PowerReciprocityV5.PowerSeed1024
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:90:0: 'LargePowerDescent.lucasEleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:91:0: 'LargePowerDescent.topCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:92:0: 'LargePowerDescent.previousCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:93:0: 'LargePowerDescent.descentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:94:0: 'LargePowerDescent.rationalExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:95:0: 'LargePowerDescent.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/PowerSeed1024.lean:96:0: 'LargePowerDescent.strongLiftInput' depends on axioms: [propext]
+ℹ [18413/18522] Replayed PowerReciprocityV5.SeedCompletions1024
+info: lean/PowerReciprocityV5/SeedCompletions1024.lean:99:0: 'LargePowerDescent.everywhereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/SeedCompletions1024.lean:100:0: 'LargePowerDescent.liftPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/SeedCompletions1024.lean:101:0: 'LargePowerDescent.oddInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/SeedCompletions1024.lean:102:0: 'LargePowerDescent.dyadicInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/SeedCompletions1024.lean:103:0: 'LargePowerDescent.allFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/SeedCompletions1024.lean:104:0: 'LargePowerDescent.atInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18415/18522] Replayed PowerReciprocityV5.GeneralBaseSymbols
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:122:0: 'NonunitNorm.chartFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:123:0: 'NonunitNorm.chartSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:124:0: 'NonunitNorm.splitWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:125:0: 'NonunitNorm.normalizeDifference' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:126:0: 'NonunitNorm.inverseCorrection' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:127:0: 'NonunitNorm.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:128:0: 'NonunitNorm.base3degree5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:129:0: 'NonunitNorm.base3degree7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:130:0: 'NonunitNorm.base3degree11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:131:0: 'NonunitNorm.base5degree5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:132:0: 'NonunitNorm.base5degree7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:133:0: 'NonunitNorm.base5degree11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/GeneralBaseSymbols.lean:134:0: 'NonunitNorm.exceptionalChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18417/18522] Replayed PowerReciprocityV5.OddDirect37
+info: lean/PowerReciprocityV5/OddDirect37.lean:30:0: 'DiagonalThirtySeven.zeroClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddDirect37.lean:31:0: 'DiagonalThirtySeven.rootAndCharacter' depends on axioms: [propext]
+info: lean/PowerReciprocityV5/OddDirect37.lean:32:0: 'DiagonalThirtySeven.excludeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV5/OddDirect37.lean:33:0: 'DiagonalThirtySeven.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18420/18522] Replayed PowerReciprocityV6.OddDirect4143
+info: lean/PowerReciprocityV6/OddDirect4143.lean:45:0: 'HighPrimeObstruction.unique41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:46:0: 'HighPrimeObstruction.sign41' depends on axioms: [propext]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:47:0: 'HighPrimeObstruction.obstruction41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:48:0: 'HighPrimeObstruction.translate41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:49:0: 'HighPrimeObstruction.unique43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:50:0: 'HighPrimeObstruction.sign43' depends on axioms: [propext]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:51:0: 'HighPrimeObstruction.obstruction43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddDirect4143.lean:52:0: 'HighPrimeObstruction.translate43' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18422/18522] Replayed PowerReciprocityV6.OddBaseSeven
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:76:0: 'SignedNormTest.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:77:0: 'SignedNormTest.quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:78:0: 'SignedNormTest.septic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:79:0: 'SignedNormTest.eleventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:80:0: 'SignedNormTest.thirteenThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:81:0: 'SignedNormTest.thirteenFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:82:0: 'SignedNormTest.splitNorms' depends on axioms: [propext]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:83:0: 'SignedNormTest.splitLogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddBaseSeven.lean:84:0: 'SignedNormTest.splitInterpolation' depends on axioms: [propext, Quot.sound]
+ℹ [18424/18522] Replayed PowerReciprocityV6.PowerSeed2048
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:85:0: 'DyadicAltitude.lucasThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:86:0: 'DyadicAltitude.topCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:87:0: 'DyadicAltitude.previousCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:88:0: 'DyadicAltitude.descentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:89:0: 'DyadicAltitude.rationalExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:90:0: 'DyadicAltitude.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/PowerSeed2048.lean:91:0: 'DyadicAltitude.strongLiftInput' depends on axioms: [propext]
+ℹ [18426/18522] Replayed PowerReciprocityV6.SeedCompletions2048
+info: lean/PowerReciprocityV6/SeedCompletions2048.lean:100:0: 'DyadicAltitude.everywhereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/SeedCompletions2048.lean:101:0: 'DyadicAltitude.liftPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/SeedCompletions2048.lean:102:0: 'DyadicAltitude.oddInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/SeedCompletions2048.lean:103:0: 'DyadicAltitude.dyadicInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/SeedCompletions2048.lean:104:0: 'DyadicAltitude.allFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/SeedCompletions2048.lean:105:0: 'DyadicAltitude.atInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18428/18522] Replayed PowerReciprocityV6.OddSubfam2931
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:53:0: 'CongruenceObstruction.unique29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:54:0: 'CongruenceObstruction.sign29' depends on axioms: [propext]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:55:0: 'CongruenceObstruction.obstruction29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:56:0: 'CongruenceObstruction.family29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:57:0: 'CongruenceObstruction.unique31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:58:0: 'CongruenceObstruction.sign31' depends on axioms: [propext]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:59:0: 'CongruenceObstruction.obstruction31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/OddSubfam2931.lean:60:0: 'CongruenceObstruction.family31' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18430/18522] Replayed PowerReciprocityV6.GfeGuardsDeep
+info: lean/PowerReciprocityV6/GfeGuardsDeep.lean:38:0: 'MixedDiagonalGuard.cubeClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/GfeGuardsDeep.lean:39:0: 'MixedDiagonalGuard.sixthClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/GfeGuardsDeep.lean:40:0: 'MixedDiagonalGuard.sixSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV6/GfeGuardsDeep.lean:41:0: 'MixedDiagonalGuard.largerExponent' depends on axioms: [propext]
+info: lean/PowerReciprocityV6/GfeGuardsDeep.lean:42:0: 'MixedDiagonalGuard.positiveQuartics' depends on axioms: [propext]
+ℹ [18433/18522] Replayed PowerReciprocityV7.OddSubfam37
+info: lean/PowerReciprocityV7/OddSubfam37.lean:39:0: 'CongruenceAtThirtySeven.unique37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSubfam37.lean:40:0: 'CongruenceAtThirtySeven.sign37' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/OddSubfam37.lean:41:0: 'CongruenceAtThirtySeven.obstruction37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSubfam37.lean:42:0: 'CongruenceAtThirtySeven.family37' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18435/18522] Replayed PowerReciprocityV7.OddSignedBases
+info: lean/PowerReciprocityV7/OddSignedBases.lean:136:0: 'SignedCoefficientGaps.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:137:0: 'SignedCoefficientGaps.correction5_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:138:0: 'SignedCoefficientGaps.correction5_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:139:0: 'SignedCoefficientGaps.correction7_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:140:0: 'SignedCoefficientGaps.correction7_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:141:0: 'SignedCoefficientGaps.correction11_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:142:0: 'SignedCoefficientGaps.correction11_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:143:0: 'SignedCoefficientGaps.correction11_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:144:0: 'SignedCoefficientGaps.correction11_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:145:0: 'SignedCoefficientGaps.correction11_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:146:0: 'SignedCoefficientGaps.correction11_5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:147:0: 'SignedCoefficientGaps.correction11_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:148:0: 'SignedCoefficientGaps.correction11_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:149:0: 'SignedCoefficientGaps.correction11_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:150:0: 'SignedCoefficientGaps.correction11_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:151:0: 'SignedCoefficientGaps.gap5Minus3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:152:0: 'SignedCoefficientGaps.gap7Minus3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:153:0: 'SignedCoefficientGaps.gap5Plus17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:154:0: 'SignedCoefficientGaps.gap7Plus17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:155:0: 'SignedCoefficientGaps.gap11Plus17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:156:0: 'SignedCoefficientGaps.gap5Minus31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:157:0: 'SignedCoefficientGaps.gap11Minus31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:158:0: 'SignedCoefficientGaps.gap5Minus15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:159:0: 'SignedCoefficientGaps.gap7Minus15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:160:0: 'SignedCoefficientGaps.gap11Minus15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:161:0: 'SignedCoefficientGaps.gap11Minus5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:162:0: 'SignedCoefficientGaps.gap11Plus11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddSignedBases.lean:163:0: 'SignedCoefficientGaps.gap11Plus13' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18437/18522] Replayed PowerReciprocityV7.PowerSeed4096
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:84:0: 'DyadicAltitude4096.oddSign' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:85:0: 'DyadicAltitude4096.blocks_correct' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:86:0: 'DyadicAltitude4096.commonBase' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:87:0: 'DyadicAltitude4096.factorCharacter' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:132:0: 'DyadicAltitude4096.lucasThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:133:0: 'DyadicAltitude4096.topCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:134:0: 'DyadicAltitude4096.previousCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:135:0: 'DyadicAltitude4096.descentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:136:0: 'DyadicAltitude4096.rationalExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:137:0: 'DyadicAltitude4096.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/PowerSeed4096.lean:138:0: 'DyadicAltitude4096.strongLiftInput' depends on axioms: [propext]
+ℹ [18439/18522] Replayed PowerReciprocityV7.SeedCompletions4096
+info: lean/PowerReciprocityV7/SeedCompletions4096.lean:100:0: 'DyadicAltitude4096.everywhereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/SeedCompletions4096.lean:101:0: 'DyadicAltitude4096.liftPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/SeedCompletions4096.lean:102:0: 'DyadicAltitude4096.oddInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/SeedCompletions4096.lean:103:0: 'DyadicAltitude4096.dyadicInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/SeedCompletions4096.lean:104:0: 'DyadicAltitude4096.allFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/SeedCompletions4096.lean:105:0: 'DyadicAltitude4096.atInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18441/18522] Replayed PowerReciprocityV7.OddDirect4753
+info: lean/PowerReciprocityV7/OddDirect4753.lean:46:0: 'TwoLargeExponents.sign47' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/OddDirect4753.lean:47:0: 'TwoLargeExponents.sign53' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/OddDirect4753.lean:48:0: 'TwoLargeExponents.chart47' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/OddDirect4753.lean:49:0: 'TwoLargeExponents.chart53' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddDirect4753.lean:50:0: 'TwoLargeExponents.obstruction47' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/OddDirect4753.lean:51:0: 'TwoLargeExponents.obstruction53' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18443/18522] Replayed PowerReciprocityV7.GfeSexticGuards
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:104:0: 'MixedResidueObstructions.classes27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:105:0: 'MixedResidueObstructions.classes7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:106:0: 'MixedResidueObstructions.classes13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:107:0: 'MixedResidueObstructions.guard0' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:108:0: 'MixedResidueObstructions.guard1' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:109:0: 'MixedResidueObstructions.guard2' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:110:0: 'MixedResidueObstructions.guard3' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:111:0: 'MixedResidueObstructions.guard4' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:112:0: 'MixedResidueObstructions.guard5' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:113:0: 'MixedResidueObstructions.mixedWitness' depends on axioms: [propext]
+info: lean/PowerReciprocityV7/GfeSexticGuards.lean:114:0: 'MixedResidueObstructions.fourthWitnesses' depends on axioms: [propext]
+ℹ [18446/18522] Replayed PowerReciprocityV8.PowerSeed8192
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:29:0: 'DyadicAltitude8192.multiplierPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:88:0: 'DyadicAltitude8192.oddSign' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:89:0: 'DyadicAltitude8192.blocks_correct' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:90:0: 'DyadicAltitude8192.commonBase' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:91:0: 'DyadicAltitude8192.factorCharacter' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:135:0: 'DyadicAltitude8192.lucasThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:136:0: 'DyadicAltitude8192.topCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:137:0: 'DyadicAltitude8192.previousCharacter' depends on axioms: [propext, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:138:0: 'DyadicAltitude8192.descentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:139:0: 'DyadicAltitude8192.rationalExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:140:0: 'DyadicAltitude8192.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/PowerSeed8192.lean:141:0: 'DyadicAltitude8192.strongLiftInput' depends on axioms: [propext]
+ℹ [18448/18522] Replayed PowerReciprocityV8.GfeQuartetBounds
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:103:0: 'FourPrimePowerSums.reduceOrder' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:104:0: 'FourPrimePowerSums.strictLower' does not depend on any axioms
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:105:0: 'FourPrimePowerSums.descriptorCount' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:106:0: 'FourPrimePowerSums.machineBounds' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:107:0: 'FourPrimePowerSums.fifthClass25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:108:0: 'FourPrimePowerSums.fifthClass11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:109:0: 'FourPrimePowerSums.blockedAt25' does not depend on any axioms
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:110:0: 'FourPrimePowerSums.blockedAt11' does not depend on any axioms
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:111:0: 'FourPrimePowerSums.mixedWitness' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:112:0: 'FourPrimePowerSums.verify210' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/GfeQuartetBounds.lean:113:0: 'FourPrimePowerSums.verify330' depends on axioms: [propext]
+ℹ [18450/18522] Replayed PowerReciprocityV8.OddSubfam41
+info: lean/PowerReciprocityV8/OddSubfam41.lean:92:0: 'FortyOneFamily.chart41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSubfam41.lean:93:0: 'FortyOneFamily.family41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSubfam41.lean:94:0: 'FortyOneFamily.split41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSubfam41.lean:95:0: 'FortyOneFamily.sign41' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSubfam41.lean:96:0: 'FortyOneFamily.exponent41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSubfam41.lean:97:0: 'FortyOneFamily.log41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSubfam41.lean:98:0: 'FortyOneFamily.obstruction41' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18452/18522] Replayed PowerReciprocityV8.OddDirect5961
+info: lean/PowerReciprocityV8/OddDirect5961.lean:52:0: 'TwoPrimeObstructions.prime59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:86:0: 'TwoPrimeObstructions.prime61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:96:0: 'TwoPrimeObstructions.sign59' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:97:0: 'TwoPrimeObstructions.sign61' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:98:0: 'TwoPrimeObstructions.chart59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:99:0: 'TwoPrimeObstructions.chart61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:100:0: 'TwoPrimeObstructions.obstruction59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddDirect5961.lean:101:0: 'TwoPrimeObstructions.obstruction61' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18454/18522] Replayed PowerReciprocityV8.OddSignedNext
+info: lean/PowerReciprocityV8/OddSignedNext.lean:105:0: 'TwoPrimeCorrections.infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:106:0: 'TwoPrimeCorrections.correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:107:0: 'TwoPrimeCorrections.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:114:0: 'TwoPrimeCorrections.cover13_2' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:121:0: 'TwoPrimeCorrections.cover13_3' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:128:0: 'TwoPrimeCorrections.cover13_7' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:135:0: 'TwoPrimeCorrections.cover17_2' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:142:0: 'TwoPrimeCorrections.cover17_3' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:149:0: 'TwoPrimeCorrections.cover17_7' depends on axioms: [propext]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:156:0: 'TwoPrimeCorrections.gap13minus11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:163:0: 'TwoPrimeCorrections.gap13minus13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:170:0: 'TwoPrimeCorrections.gap17minus11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/OddSignedNext.lean:177:0: 'TwoPrimeCorrections.gap17minus13' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18456/18522] Replayed PowerReciprocityV8.SeedCompletions8192
+info: lean/PowerReciprocityV8/SeedCompletions8192.lean:100:0: 'DyadicAltitude8192.everywhereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/SeedCompletions8192.lean:101:0: 'DyadicAltitude8192.liftPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/SeedCompletions8192.lean:102:0: 'DyadicAltitude8192.oddInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/SeedCompletions8192.lean:103:0: 'DyadicAltitude8192.dyadicInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/SeedCompletions8192.lean:104:0: 'DyadicAltitude8192.allFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/PowerReciprocityV8/SeedCompletions8192.lean:105:0: 'DyadicAltitude8192.atInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18461/18522] Replayed Conjectures.Goldbach.CentralSieveUpper
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2139:28: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2139:45: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2144:28: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2144:45: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2144:28: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hh, hd, h2, true_and, if_false, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2308:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2328:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2308:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2328:48: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2352:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2352:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2352:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18463/18522] Replayed Conjectures.Erdos.Beal16SelbergPrimeFourthMoment
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:179:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:500:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:503:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:588:60: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:595:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:600:60: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18467/18522] Replayed Conjectures.Goldbach.Mahler1933SUnitEquationFiniteness.SlabInjectivity
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:558:46: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1326:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1371:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1392:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1570:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18469/18522] Replayed Conjectures.Goldbach.Mahler1933SUnitEquationFiniteness.SlabHeight
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:649:4: Unused tactic linter: `change ∑ x ∈ Finset.univ, f x = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:689:5: Variable name `hB_nn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB_nn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:714:5: Variable name `ht_nn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht_nn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1014:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1022:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1030:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1033:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1485:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1485:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1550:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1575:16: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1601:18: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1302:21: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E_red]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1303:36: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E_red, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1330:23: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E_red]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1331:38: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E_red, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18471/18522] Replayed Conjectures.Goldbach.Mahler1933SUnitEquationFiniteness.RadicalFactors
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/RadicalFactors.lean:102:12: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod_of_subset_of_one_le'̵
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/RadicalFactors.lean:415:43: Variable name `hd0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/RadicalFactors.lean:415:57: Variable name `hd_le` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd_le
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18473/18522] Replayed Conjectures.Goldbach.Mahler1933SUnitEquationFiniteness.SlabEstimates
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabEstimates.lean:76:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabEstimates.lean:170:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabEstimates.lean:58:25: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18495/18522] Replayed Conjectures.Erdos.Beal16PastenManinGraphPropagationAndCyclicDivisorAvg
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:94:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:97:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:222:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:222:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:268:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:268:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:274:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:274:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:225:33: This simp argument is unused:
+  ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, hx, hz, e, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:227:22: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, hx, hz, ne, e, e0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:235:19: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, hr, e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:288:12: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:336:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:343:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:344:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:356:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:357:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ℹ [18499/18522] Replayed BealWave14A.Community.VerifyCommunityGlue
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:7:0: 'Conjectures.Erdos.Beal16SelbergPrimeFourthMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:8:0: 'Conjectures.Erdos.Beal16PastenSimplexDeterminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:9:0: 'Conjectures.Erdos.Beal16EvDiscrepancySplitAndJetTranslationCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:10:0: 'Conjectures.Erdos.Beal16DarmonCartanLagrangiansAndLocalDenominatorExclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:11:0: 'Conjectures.Erdos.Beal16RigidUnipotentPairDicksonCoverAnd2adicQ8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:12:0: 'Conjectures.Erdos.Beal16PastenManinGraphPropagationAndCyclicDivisorAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:14:0: 'BealWave14A.harvested_selberg_prime_fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:15:0: 'BealWave14A.harvested_pasten_simplex_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:16:0: 'BealWave14A.pasten_zero_tower_master_bound_harvested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:17:0: 'BealWave14A.main_pasten_zero_tower_two_base_harvested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:18:0: 'BealWave14A.Community.CommunityHarvestBundle.ofTasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:19:0: 'BealWave14A.Community.harvestedCommunityBundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:20:0: 'BealWave14A.Community.glue_selberg_prime_fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14A/Community/VerifyCommunityGlue.lean:21:0: 'BealWave14A.Community.glue_pasten_simplex_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18516/18522] Replayed BealWave14B.VerifyAll
+info: lean/BealWave14B/VerifyAll.lean:6:0: 'BealWave14B.orbifold_euler_margin_ge_two_sevenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:7:0: 'BealWave14B.equal_v2_order_simultaneous_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:8:0: 'BealWave14B.ord_three_mod_four_gives_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:9:0: 'BealWave14B.ord_two_even_gives_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:10:0: 'BealWave14B.gp62_counterexample_t_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:11:0: 'BealWave14B.beal_57_local_countermodel_congruences' depends on axioms: [propext, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:12:0: 'BealWave14B.betti_rank_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:13:0: 'BealWave14B.fourCusp_eq71_poly_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:14:0: 'BealWave14B.fourCusp_eq71_rat_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:15:0: 'BealWave14B.fourCusp_pole_remainders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:16:0: 'BealWave14B.fourCusp_bezout_resultant_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:17:0: 'BealWave14B.fourCusp_mod5_cross_ratio_forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:18:0: 'BealWave14B.beal_25p_reducible_branch_finite_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:19:0: 'BealWave14B.exists_p_bound_of_finite_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:20:0: 'BealWave14B.theorem_C_cofinite_modularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:21:0: 'BealWave14B.theorem_A_3qp_asymptotic_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:22:0: 'BealWave14B.theorem_B_25p_complete_asymptotic_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:23:0: 'BealWave14B.asymptotic_beal_closure_4qp_of_2qp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:24:0: 'BealWave14B.theorem_C_rqp_asymptotic_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:25:0: 'BealWave14B.theorem_C_57p_forced_2divy_and_coprime70' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:26:0: 'BealWave14B.evenTwoValCount_mod_two_eq_popcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:27:0: 'BealWave14B.thue_morse_odd_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:28:0: 'BealWave14B.thm2_f2_column_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:29:0: 'BealWave14B.beal_55p_thue_morse_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:30:0: 'BealWave14B.telescoping_artin_tail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:31:0: 'BealWave14B.beal_55p_prescreen_density_ge_one_twelfth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:32:0: 'BealWave14B.cert_55_p79_f2_full_rank_and_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:33:0: 'BealWave14B.cert_55_p83_103_107_113_f2_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:34:0: 'BealWave14B.bernstein2D_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:35:0: 'BealWave14B.monotone_left_endpoint_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:36:0: 'BealWave14B.bernGrid_all_six_primes_certified' depends on axioms: [propext]
+info: lean/BealWave14B/VerifyAll.lean:37:0: 'BealWave14B.genusXnsPlus_six_primes' depends on axioms: [propext]
+info: lean/BealWave14B/VerifyAll.lean:38:0: 'BealWave14B.proposition_4_jns_plus_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:39:0: 'BealWave14B.wave14b_unconditional_core_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BealWave14B/VerifyAll.lean:40:0: 'BealWave14B.wave14b_master_theorem_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18522 jobs).
+LAKE_BUILD_EXIT=0
+=== Warning summary from --wfail run ===
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:94:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:97:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:222:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:222:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:268:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:268:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:274:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:274:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:225:33: This simp argument is unused:
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:227:22: This simp argument is unused:
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:235:19: This simp argument is unused:
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:288:12: This simp argument is unused:
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:336:2: Try this: 
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:343:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:344:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:356:2: Try this: 
+warning: lean/Harvested/Conjectures/Erdos/Beal16PastenManinGraphPropagationAndCyclicDivisorAvg.lean:357:2: Try this: 
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2139:28: `if_true` has been deprecated: Use `ite_true` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2139:45: `if_false` has been deprecated: Use `ite_false` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2144:28: `if_true` has been deprecated: Use `ite_true` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2144:45: `if_false` has been deprecated: Use `ite_false` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2144:28: This simp argument is unused:
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2308:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2328:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2308:25: Unused tactic linter: `<;>` can be replaced with `;`.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2328:48: Unused tactic linter: `<;>` can be replaced with `;`.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2352:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2352:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/CentralSieveUpper.lean:2352:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:558:46: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1326:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1371:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1392:2: Try this: 
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabInjectivity.lean:1570:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:179:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:500:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:503:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:588:60: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:595:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: lean/Harvested/Conjectures/Erdos/Beal16SelbergPrimeFourthMoment.lean:600:60: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:649:4: Unused tactic linter: `change ∑ x ∈ Finset.univ, f x = _` does not change the goal.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:689:5: Variable name `hB_nn` is not explicitly referenced.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:714:5: Variable name `ht_nn` is not explicitly referenced.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1014:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1022:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1030:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1033:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1485:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1485:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1550:6: `simp` already closes the goal
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1575:16: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1601:18: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1302:21: This simp argument is unused:
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1303:36: This simp argument is unused:
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1330:23: This simp argument is unused:
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabHeight.lean:1331:38: This simp argument is unused:
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/RadicalFactors.lean:102:12: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/RadicalFactors.lean:415:43: Variable name `hd0` is not explicitly referenced.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/RadicalFactors.lean:415:57: Variable name `hd_le` is not explicitly referenced.
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabEstimates.lean:76:2: Try this: 
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabEstimates.lean:170:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: lean/Vendor/GoldbachProofs/Conjectures/Goldbach/Mahler1933SUnitEquationFiniteness/SlabEstimates.lean:58:25: Variable name `hA` is not explicitly referenced.
+TOTAL_HARVEST_VENDOR_WARNINGS=62
+=== Per-module leanchecker -v (ms16) ===
++ leanchecker -v BealWave14A.HarvestGlue
+replaying BealWave14A.HarvestGlue
+[exit 0] leanchecker -v BealWave14A.HarvestGlue
++ leanchecker -v BealWave14A.Community.VerifyCommunityGlue
+replaying BealWave14A.Community.VerifyCommunityGlue
+[exit 0] leanchecker -v BealWave14A.Community.VerifyCommunityGlue
++ leanchecker -v BealWave14A.Community.HarvestedBundle
+replaying BealWave14A.Community.HarvestedBundle
+[exit 0] leanchecker -v BealWave14A.Community.HarvestedBundle
++ leanchecker -v BealWave14A.Community.HarvestStatements
+replaying BealWave14A.Community.HarvestStatements
+[exit 0] leanchecker -v BealWave14A.Community.HarvestStatements
++ leanchecker -v BealWave14A.MainAssembly
+replaying BealWave14A.MainAssembly
+[exit 0] leanchecker -v BealWave14A.MainAssembly
++ leanchecker -v BealWave14A.PastenNonIterative
+replaying BealWave14A.PastenNonIterative
+[exit 0] leanchecker -v BealWave14A.PastenNonIterative
++ leanchecker -v BealWave14B.MainAssembly
+replaying BealWave14B.MainAssembly
+[exit 0] leanchecker -v BealWave14B.MainAssembly
++ leanchecker -v Conjectures.Erdos.Beal16SelbergPrimeFourthMoment
+replaying Conjectures.Erdos.Beal16SelbergPrimeFourthMoment
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16SelbergPrimeFourthMoment
++ leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant
+[exit 139] leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant
++ leanchecker -v Conjectures.Erdos.Beal16EvDiscrepancySplitAndJetTranslationCore
+replaying Conjectures.Erdos.Beal16EvDiscrepancySplitAndJetTranslationCore
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16EvDiscrepancySplitAndJetTranslationCore
++ leanchecker -v Conjectures.Erdos.Beal16DarmonCartanLagrangiansAndLocalDenominatorExclusion
+replaying Conjectures.Erdos.Beal16DarmonCartanLagrangiansAndLocalDenominatorExclusion
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16DarmonCartanLagrangiansAndLocalDenominatorExclusion
++ leanchecker -v Conjectures.Erdos.Beal16RigidUnipotentPairDicksonCoverAnd2adicQ8
+replaying Conjectures.Erdos.Beal16RigidUnipotentPairDicksonCoverAnd2adicQ8
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16RigidUnipotentPairDicksonCoverAnd2adicQ8
++ leanchecker -v Conjectures.Erdos.Beal16PastenManinGraphPropagationAndCyclicDivisorAvg
+replaying Conjectures.Erdos.Beal16PastenManinGraphPropagationAndCyclicDivisorAvg
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16PastenManinGraphPropagationAndCyclicDivisorAvg
+=== Root non-v leanchecker check ===
+[exit 139] leanchecker BealWave14A
+[exit 139] leanchecker BealWave14B
+=== Standalone axiom audit: HarvestGlue & VerifyCommunityGlue ===
+'Conjectures.Erdos.Beal16SelbergPrimeFourthMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.Beal16PastenSimplexDeterminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.Beal16EvDiscrepancySplitAndJetTranslationCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Beal16DarmonCartanLagrangiansAndLocalDenominatorExclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Beal16RigidUnipotentPairDicksonCoverAnd2adicQ8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Beal16PastenManinGraphPropagationAndCyclicDivisorAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BealWave14A.harvested_selberg_prime_fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.harvested_pasten_simplex_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.pasten_zero_tower_master_bound_harvested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.main_pasten_zero_tower_two_base_harvested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.Community.CommunityHarvestBundle.ofTasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.Community.harvestedCommunityBundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.Community.glue_selberg_prime_fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealWave14A.Community.glue_pasten_simplex_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+AXIOM_CHECK_EXIT=0
+MS16_COMBINED_ALL_DONE
+
+=== Additional PastenSimplexDeterminant submodule leanchecker -v ===
+=== PastenSimplexDeterminant submodules ===
++ leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.Boxes
+replaying Conjectures.Erdos.Beal16PastenSimplexDeterminant.Boxes
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.Boxes
++ leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.Height
+replaying Conjectures.Erdos.Beal16PastenSimplexDeterminant.Height
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.Height
++ leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.PrimeSelect
+replaying Conjectures.Erdos.Beal16PastenSimplexDeterminant.PrimeSelect
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.PrimeSelect
+replaying Conjectures.Erdos.Beal16PastenSimplexDeterminant.Determinant
+[exit 0] leanchecker -v Conjectures.Erdos.Beal16PastenSimplexDeterminant.Determinant

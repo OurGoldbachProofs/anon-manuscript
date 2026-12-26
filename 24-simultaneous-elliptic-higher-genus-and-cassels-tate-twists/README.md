@@ -1,6 +1,6 @@
 # 联立椭圆曲线、高亏格超椭圆曲线与 Cassels–Tate 短素数扭 / Simultaneous Elliptic, Higher-Genus Hyperelliptic, and Cassels–Tate Short Prime Twists
 
-**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 三库形式化（`CasselsTateHyperelliptic` + `TwistCompatibility` v3 + `SelmerDescent` v3）：344 文件 / 36,532 行 / 2,356 条命名定理与引理 / Three-library Lean 4.36.0 formalization (`CasselsTateHyperelliptic` + `TwistCompatibility` v3 + `SelmerDescent` v3): 344 files, 36,532 lines, 2,356 named theorems and lemmas**
+**OurGoldbachProofs · 2026 年 12 月 / December 2026 · 轻量化 Lean 工具（L）/ Lightweight Lean Tool (L) · Lean 4.36.0 四库形式化（`CasselsTateHyperelliptic` + `TwistCompatibility` v6 + `SelmerDescent` v8 + `AllGenusPrimeTwist`）：653 文件 / 70,130 行 / 4,505 条命名定理与引理 / Four-library Lean 4.36.0 formalization (`CasselsTateHyperelliptic` + `TwistCompatibility` v6 + `SelmerDescent` v8 + `AllGenusPrimeTwist`): 653 files, 70,130 lines, 4,505 named theorems and lemmas**
 
 [CasselsTateHyperelliptic 入口](lean/CasselsTateHyperelliptic.lean) · [TwistCompatibility 入口](lean/TwistCompatibility.lean) · [DescentAudit 入口](lean/DescentAudit.lean) · [CasselsTate 日志](scripts/lean_verify.log) · [TwistCompatibility 构建日志](scripts/twist_compatibility_verify.log) · [TwistCompatibility 内核日志](scripts/twist_compatibility_6kernel.log) · [SelmerDescent v1 日志](scripts/selmer_descent_verify.log) · [SelmerDescent v2 日志](scripts/selmer_descent_v2_verify.log) · [SelmerDescent v3 日志](scripts/selmer_descent_v3_verify.log) · [工程配置 / Lakefile](lakefile.toml)
 

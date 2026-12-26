@@ -1401,7 +1401,9 @@ The six harvested proofs and four community glue files pass static trust-base hy
 against \texttt{CommunityInterfaces.lean} and \texttt{MainAssembly.lean}. A fresh
 combined build replay of
 \texttt{MortonSilverman1D.\allowbreak Community.\allowbreak VerifyCommunityGlue}
-has not yet been re-run on the integrated tree. Constructing actual number fields, global
+together with all integrated libraries passed (18{,}366 jobs, zero errors,
+342/342 standard axiom checks, and 12/12 \texttt{leanchecker -v} passes; see
+\texttt{scripts/community\_glue\_verify.log}). Constructing actual number fields, global
 heights, Vojta exceptional loci, and dynatomic curves in Mathlib remains an external
 model realization; the mathematical proofs above invoke the cited geometric results
 directly.
