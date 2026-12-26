@@ -1,0 +1,476 @@
+Checking pinned read-only imports
+ElementarySigns.olean: OK
+DescentCore.olean: OK
+QuarticDescent.olean: OK
+PowerTools.olean: OK
+OddCircuit.olean: OK
+OddPacking.olean: OK
+OddTapes.olean: OK
+OddWild.olean: OK
+OddConvolution.olean: OK
+OddLogs.olean: OK
+OddHilbert.olean: OK
+OddSymbols.olean: OK
+OddCircuit.lean: OK
+OddPacking.lean: OK
+OddTapes.lean: OK
+OddWild.lean: OK
+OddConvolution.lean: OK
+OddLogs.lean: OK
+OddHilbert.lean: OK
+OddSymbols.lean: OK
+ElementarySigns.lean: OK
+DescentCore.lean: OK
+QuarticDescent.lean: OK
+PowerTools.lean: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU quota 5, serial -j 5, timeout 180, -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Checking PowerSeed4096
+Compiled PowerSeed4096 in 6 seconds
+'DyadicAltitude4096.oddSign' depends on axioms: [propext]
+'DyadicAltitude4096.blocks_correct' depends on axioms: [propext]
+'DyadicAltitude4096.commonBase' depends on axioms: [propext, Quot.sound]
+'DyadicAltitude4096.factorCharacter' depends on axioms: [propext]
+'DyadicAltitude4096.lucasThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.topCharacter' depends on axioms: [propext, Quot.sound]
+'DyadicAltitude4096.previousCharacter' depends on axioms: [propext, Quot.sound]
+'DyadicAltitude4096.descentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.rationalExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.strongLiftInput' depends on axioms: [propext]
+PowerSeed4096 139 lines 11 declarations PASS
+replaying PowerSeed4096
+leanchecker -v PowerSeed4096 PASS
+Checking SeedCompletions4096
+Compiled SeedCompletions4096 in 3 seconds
+'DyadicAltitude4096.everywhereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.liftPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.oddInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.dyadicInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.allFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicAltitude4096.atInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+SeedCompletions4096 106 lines 6 declarations PASS
+replaying SeedCompletions4096
+leanchecker -v SeedCompletions4096 PASS
+Export Seed: PowerSeed4096 SeedCompletions4096
+Named theorems present 17 of 17
+9cdd135b5cf1be748bd83e6d3ba08f4f4f5f420f4c3052392c51b963bc6f9382  stage/Seed.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl DyadicAltitude4096.lucasThree: lean4lean took 3893
+checked 24202 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 24201 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 24201 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 PASS Seed in 107 seconds
+Completed Seed
+Checking pinned read-only imports
+ElementarySigns.olean: OK
+DescentCore.olean: OK
+QuarticDescent.olean: OK
+PowerTools.olean: OK
+OddCircuit.olean: OK
+OddPacking.olean: OK
+OddTapes.olean: OK
+OddWild.olean: OK
+OddConvolution.olean: OK
+OddLogs.olean: OK
+OddHilbert.olean: OK
+OddSymbols.olean: OK
+OddCircuit.lean: OK
+OddPacking.lean: OK
+OddTapes.lean: OK
+OddWild.lean: OK
+OddConvolution.lean: OK
+OddLogs.lean: OK
+OddHilbert.lean: OK
+OddSymbols.lean: OK
+ElementarySigns.lean: OK
+DescentCore.lean: OK
+QuarticDescent.lean: OK
+PowerTools.lean: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU quota 5, serial -j 5, timeout 180, -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Checking OddDirect4753
+Compiled OddDirect4753 in 13 seconds
+'TwoLargeExponents.sign47' depends on axioms: [propext]
+'TwoLargeExponents.sign53' depends on axioms: [propext]
+'TwoLargeExponents.chart47' depends on axioms: [propext]
+'TwoLargeExponents.chart53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLargeExponents.obstruction47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLargeExponents.obstruction53' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddDirect4753 52 lines 6 declarations PASS
+replaying OddDirect4753
+leanchecker -v OddDirect4753 PASS
+Export Prime47: OddDirect4753
+Named theorems present 3 of 3
+c812c3c53fb9cc022b3bc080f033aa951191b6bcc1aef516c8f8e518068d271c  stage/Prime47.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl TwoLargeExponents.chart47._proof_1: lean4lean took 1911
+[anonymous]:thmDecl TwoLargeExponents.sign47._proof_1: lean4lean took 3507
+checked 22016 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 22015 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 22015 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 PASS Prime47 in 109 seconds
+Export Prime53: OddDirect4753
+Named theorems present 3 of 3
+3c4557ff88d55a6c94df8aeba5e71044ed87d2ecd62b2b532b77bf9a8e4e72e1  stage/Prime53.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl TwoLargeExponents.chart53._proof_1: lean4lean took 2293
+[anonymous]:thmDecl TwoLargeExponents.sign53._proof_1: lean4lean took 5044
+checked 22010 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 22009 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 22009 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 PASS Prime53 in 130 seconds
+Complete direct export partition PASS
+Completed Direct
+Checking pinned read-only imports
+ElementarySigns.olean: OK
+DescentCore.olean: OK
+QuarticDescent.olean: OK
+PowerTools.olean: OK
+OddCircuit.olean: OK
+OddPacking.olean: OK
+OddTapes.olean: OK
+OddWild.olean: OK
+OddConvolution.olean: OK
+OddLogs.olean: OK
+OddHilbert.olean: OK
+OddSymbols.olean: OK
+OddCircuit.lean: OK
+OddPacking.lean: OK
+OddTapes.lean: OK
+OddWild.lean: OK
+OddConvolution.lean: OK
+OddLogs.lean: OK
+OddHilbert.lean: OK
+OddSymbols.lean: OK
+ElementarySigns.lean: OK
+DescentCore.lean: OK
+QuarticDescent.lean: OK
+PowerTools.lean: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU quota 5, serial -j 5, timeout 180, -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Checking OddSubfam37
+Compiled OddSubfam37 in 9 seconds
+'CongruenceAtThirtySeven.unique37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CongruenceAtThirtySeven.sign37' depends on axioms: [propext]
+'CongruenceAtThirtySeven.obstruction37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CongruenceAtThirtySeven.family37' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddSubfam37 43 lines 4 declarations PASS
+replaying OddSubfam37
+leanchecker -v OddSubfam37 PASS
+Export Congruence: OddSubfam37
+Named theorems present 4 of 4
+b37e0069f5b4644b64a09ba722f47e5caac97d3b876395e509eeab1c5c70b955  stage/Congruence.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl CongruenceAtThirtySeven.unique37._proof_1: lean4lean took 1298
+[anonymous]:thmDecl CongruenceAtThirtySeven.sign37._proof_1: lean4lean took 7787
+checked 11180 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 11179 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 11179 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 PASS Congruence in 114 seconds
+Completed Congruence
+Checking pinned read-only imports
+ElementarySigns.olean: OK
+DescentCore.olean: OK
+QuarticDescent.olean: OK
+PowerTools.olean: OK
+OddCircuit.olean: OK
+OddPacking.olean: OK
+OddTapes.olean: OK
+OddWild.olean: OK
+OddConvolution.olean: OK
+OddLogs.olean: OK
+OddHilbert.olean: OK
+OddSymbols.olean: OK
+OddCircuit.lean: OK
+OddPacking.lean: OK
+OddTapes.lean: OK
+OddWild.lean: OK
+OddConvolution.lean: OK
+OddLogs.lean: OK
+OddHilbert.lean: OK
+OddSymbols.lean: OK
+ElementarySigns.lean: OK
+DescentCore.lean: OK
+QuarticDescent.lean: OK
+PowerTools.lean: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU quota 5, serial -j 5, timeout 180, -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Checking OddSignedBases
+Compiled OddSignedBases in 4 seconds
+'SignedCoefficientGaps.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction5_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction5_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction7_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction7_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.correction11_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap5Minus3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap7Minus3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap5Plus17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap7Plus17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap11Plus17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap5Minus31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap11Minus31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap5Minus15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap7Minus15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap11Minus15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap11Minus5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap11Plus11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedCoefficientGaps.gap11Plus13' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddSignedBases 164 lines 28 declarations PASS
+replaying OddSignedBases
+leanchecker -v OddSignedBases PASS
+Export Nonunit: OddSignedBases
+Named theorems present 28 of 28
+464708c5df8dc1d8faf030cd095b8d48d38dbcb46db119dac9917fe5196b9555  stage/Nonunit.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 21961 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 21960 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 21960 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 PASS Nonunit in 87 seconds
+Completed Nonunit
+Checking pinned read-only imports
+ElementarySigns.olean: OK
+DescentCore.olean: OK
+QuarticDescent.olean: OK
+PowerTools.olean: OK
+OddCircuit.olean: OK
+OddPacking.olean: OK
+OddTapes.olean: OK
+OddWild.olean: OK
+OddConvolution.olean: OK
+OddLogs.olean: OK
+OddHilbert.olean: OK
+OddSymbols.olean: OK
+OddCircuit.lean: OK
+OddPacking.lean: OK
+OddTapes.lean: OK
+OddWild.lean: OK
+OddConvolution.lean: OK
+OddLogs.lean: OK
+OddHilbert.lean: OK
+OddSymbols.lean: OK
+ElementarySigns.lean: OK
+DescentCore.lean: OK
+QuarticDescent.lean: OK
+PowerTools.lean: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CPU quota 5, serial -j 5, timeout 180, -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Checking TurnaroundPeriods
+Compiled TurnaroundPeriods in 3 seconds
+'DirectionReturns.transverse' depends on axioms: [propext, Quot.sound]
+'DirectionReturns.eliminate' depends on axioms: [propext, Quot.sound]
+'DirectionReturns.polar' depends on axioms: [propext, Quot.sound]
+'DirectionReturns.doubleZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectionReturns.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectionReturns.twoCosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectionReturns.productScale' depends on axioms: [propext, Quot.sound]
+'DirectionReturns.homogeneous' depends on axioms: [propext, Quot.sound]
+'DirectionReturns.gridBound' depends on axioms: [propext]
+TurnaroundPeriods 69 lines 9 declarations PASS
+replaying TurnaroundPeriods
+leanchecker -v TurnaroundPeriods PASS
+Checking InvariantCubic
+Compiled InvariantCubic in 2 seconds
+'CubicIntersection.restrictedDegree' depends on axioms: [propext, Quot.sound]
+'CubicIntersection.eulerObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicIntersection.residualDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicIntersection.tangentRetraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicIntersection.branchExcess' depends on axioms: [propext, Quot.sound]
+'CubicIntersection.periodicBranch' depends on axioms: [propext, Quot.sound]
+'CubicIntersection.unitContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicIntersection.intersectionBudget' depends on axioms: [propext]
+'CubicIntersection.returnGenus' depends on axioms: [propext, Classical.choice, Quot.sound]
+InvariantCubic 71 lines 9 declarations PASS
+replaying InvariantCubic
+leanchecker -v InvariantCubic PASS
+Checking NonlinearShift3Step
+Compiled NonlinearShift3Step in 3 seconds
+'ThreePhaseWindows.twoResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePhaseWindows.shortCycle' depends on axioms: [propext]
+'ThreePhaseWindows.longCycle' depends on axioms: [propext]
+'ThreePhaseWindows.reverseCycle' depends on axioms: [propext]
+'ThreePhaseWindows.expandedCycle' depends on axioms: [propext, Quot.sound]
+'ThreePhaseWindows.mixedExample' depends on axioms: [propext]
+NonlinearShift3Step 64 lines 6 declarations PASS
+replaying NonlinearShift3Step
+leanchecker -v NonlinearShift3Step PASS
+Checking GfeSexticGuards
+Compiled GfeSexticGuards in 4 seconds
+'MixedResidueObstructions.classes27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedResidueObstructions.classes7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedResidueObstructions.classes13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedResidueObstructions.guard0' depends on axioms: [propext]
+'MixedResidueObstructions.guard1' depends on axioms: [propext]
+'MixedResidueObstructions.guard2' depends on axioms: [propext]
+'MixedResidueObstructions.guard3' depends on axioms: [propext]
+'MixedResidueObstructions.guard4' depends on axioms: [propext]
+'MixedResidueObstructions.guard5' depends on axioms: [propext]
+'MixedResidueObstructions.mixedWitness' depends on axioms: [propext]
+'MixedResidueObstructions.fourthWitnesses' depends on axioms: [propext]
+GfeSexticGuards 115 lines 11 declarations PASS
+replaying GfeSexticGuards
+leanchecker -v GfeSexticGuards PASS
+Export Geometry: TurnaroundPeriods InvariantCubic NonlinearShift3Step GfeSexticGuards
+Named theorems present 35 of 35
+82fcf8001fd02e3f7b6f23be6f2fda664e800d7ab9a286d11d5f74e746631cb5  stage/Geometry.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3264 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3263 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3263 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 PASS Geometry in 22 seconds
+Completed Geometry
+PowerSeed4096.lean: OK
+SeedCompletions4096.lean: OK
+OddDirect4753.lean: OK
+OddSubfam37.lean: OK
+OddSignedBases.lean: OK
+TurnaroundPeriods.lean: OK
+InvariantCubic.lean: OK
+NonlinearShift3Step.lean: OK
+GfeSexticGuards.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+imports.sha256: OK
+compile.sh: OK
+verify.sh: OK
+PASS
