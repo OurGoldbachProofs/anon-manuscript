@@ -1,3 +1,9 @@
+import FixedResidueHughes.ReciprocalRanges
+import FixedResidueHughes.MeshVolumes
+import FixedResidueHughes.EdgeRanges
+import FixedResidueHughes.PlaneRanges
+import FixedResidueHughes.PlaneJunction
+import FixedResidueHughes.PlaneDispersion
 import FixedResidueHughes.AverageLemmas
 import FixedResidueHughes.JoinedDispersion
 import FixedResidueHughes.ShiftFrontier
