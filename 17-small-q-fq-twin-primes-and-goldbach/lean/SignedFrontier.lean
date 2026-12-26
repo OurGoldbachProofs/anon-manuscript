@@ -1,8 +1,12 @@
 import TernarySignedDeletion
 import SharpWalk
 import MixedIncidence
-import GrowingEuler
-import ExactDual
+import FiberWalk
+import MixedStrip
+import SecondAxis
+import CriticalEuler
+import MonicExample
+import DualAudit
 
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
@@ -11,8 +15,8 @@ set_option Elab.async false
 namespace SignedFrontier
 
 theorem witnesses :
-    (9:Rat)/58 < 8/51 ∧ (8:Rat)/51 < 1/6 ∧ (67:Rat)/29 < 118/51 ∧
-    (1:Rat)/3 < 3/8 ∧ (3:Rat)/8 < 1/2 ∧ (61:Rat)/200 < 121/204 := by
+    (8:Rat)/51 < 3/19 ∧ (3:Rat)/19 < 1/6 ∧ (118:Rat)/51 < 44/19 ∧
+    (3:Rat)/8 < 2/5 ∧ (2:Rat)/5 < 1/2 ∧ (121:Rat)/204 < 49/76 := by
   decide +kernel
 
 end SignedFrontier
@@ -281,86 +285,83 @@ end SignedFrontier
 #print axioms GrowingEuler.fourth_absorbs
 #print axioms GrowingEuler.powers_tail
 #print axioms GrowingEuler.resonance
-#print axioms ExactDual.base_0D00
-#print axioms ExactDual.base_0D01
-#print axioms ExactDual.base_0largeK0
-#print axioms ExactDual.base_0largeK1
-#print axioms ExactDual.base_0deep0
-#print axioms ExactDual.base_0deep1
-#print axioms ExactDual.base_0original0
-#print axioms ExactDual.base_0original1
-#print axioms ExactDual.base_0translated0
-#print axioms ExactDual.base_0translated1
-#print axioms ExactDual.base_0divisor
-#print axioms ExactDual.base_0projection
-#print axioms ExactDual.base_0short
-#print axioms ExactDual.base_0unique
-#print axioms ExactDual.base_0multiple
-#print axioms ExactDual.base_1D00
-#print axioms ExactDual.base_1D01
-#print axioms ExactDual.base_1largeK0
-#print axioms ExactDual.base_1largeK1
-#print axioms ExactDual.base_1deep0
-#print axioms ExactDual.base_1deep1
-#print axioms ExactDual.base_1original0
-#print axioms ExactDual.base_1original1
-#print axioms ExactDual.base_1translated0
-#print axioms ExactDual.base_1translated1
-#print axioms ExactDual.base_1divisor
-#print axioms ExactDual.base_1projection
-#print axioms ExactDual.base_1short
-#print axioms ExactDual.base_1unique
-#print axioms ExactDual.base_1multiple
-#print axioms ExactDual.new_0D00
-#print axioms ExactDual.new_0D01
-#print axioms ExactDual.new_0largeK0
-#print axioms ExactDual.new_0largeK1
-#print axioms ExactDual.new_0deep0
-#print axioms ExactDual.new_0deep1
-#print axioms ExactDual.new_00original0
-#print axioms ExactDual.new_00original1
-#print axioms ExactDual.new_00translated0
-#print axioms ExactDual.new_00translated1
-#print axioms ExactDual.new_00divisor
-#print axioms ExactDual.new_00projection
-#print axioms ExactDual.new_00short
-#print axioms ExactDual.new_00unique
-#print axioms ExactDual.new_00multiple
-#print axioms ExactDual.new_01original0
-#print axioms ExactDual.new_01original1
-#print axioms ExactDual.new_01translated0
-#print axioms ExactDual.new_01translated1
-#print axioms ExactDual.new_01divisor
-#print axioms ExactDual.new_01projection
-#print axioms ExactDual.new_01short
-#print axioms ExactDual.new_01unique
-#print axioms ExactDual.new_01multiple
-#print axioms ExactDual.new_1D00
-#print axioms ExactDual.new_1D01
-#print axioms ExactDual.new_1largeK0
-#print axioms ExactDual.new_1largeK1
-#print axioms ExactDual.new_1deep0
-#print axioms ExactDual.new_1deep1
-#print axioms ExactDual.new_10original0
-#print axioms ExactDual.new_10original1
-#print axioms ExactDual.new_10translated0
-#print axioms ExactDual.new_10translated1
-#print axioms ExactDual.new_10divisor
-#print axioms ExactDual.new_10projection
-#print axioms ExactDual.new_10short
-#print axioms ExactDual.new_10unique
-#print axioms ExactDual.new_10multiple
-#print axioms ExactDual.new_11original0
-#print axioms ExactDual.new_11original1
-#print axioms ExactDual.new_11translated0
-#print axioms ExactDual.new_11translated1
-#print axioms ExactDual.new_11divisor
-#print axioms ExactDual.new_11projection
-#print axioms ExactDual.new_11short
-#print axioms ExactDual.new_11unique
-#print axioms ExactDual.new_11multiple
-#print axioms ExactDual.mix_zeroProduct
-#print axioms ExactDual.mix_stop
-#print axioms ExactDual.mix_constant
-#print axioms ExactDual.mix_oscillatory
+#print axioms FiberGain.two_roots
+#print axioms FiberGain.incidence_polynomial
+#print axioms FiberGain.forbidden_tail
+#print axioms FiberGain.consecutive_cost
+#print axioms FiberGain.pivots
+#print axioms FiberGain.local_budget
+#print axioms FiberGain.all_zero
+#print axioms FiberGain.geometry
+#print axioms FiberGain.zero_frequency
+#print axioms FiberGain.screening
+#print axioms FiberGain.short_screen
+#print axioms FiberGain.remainder_range
+#print axioms FiberGain.higher
+#print axioms FiberGain.windows
+#print axioms FiberWalk.extra
+#print axioms FiberWalk.first_long
+#print axioms FiberWalk.ranges
+#print axioms FiberWalk.both_short
+#print axioms FiberWalk.unique_lift
+#print axioms FiberWalk.multiple_lifts
+#print axioms FiberWalk.walk_bound
+#print axioms FiberWalk.large_masks
+#print axioms FiberWalk.early_exit
+#print axioms FiberWalk.lp
+#print axioms FiberWalk.exponent
+#print axioms FiberWalk.previous
+#print axioms FiberWalk.boundary
+#print axioms MixedStrip.local_degree
+#print axioms MixedStrip.gradient_gap
+#print axioms MixedStrip.opposite_coefficient
+#print axioms MixedStrip.digit_count
+#print axioms MixedStrip.delay
+#print axioms MixedStrip.overlap
+#print axioms MixedStrip.lengths
+#print axioms MixedStrip.diagonal
+#print axioms MixedStrip.delayed
+#print axioms MixedStrip.early
+#print axioms MixedStrip.retained
+#print axioms MixedStrip.coupon
+#print axioms MixedStrip.middle
+#print axioms MixedStrip.lower_strip
+#print axioms MixedStrip.upper_strip
+#print axioms MixedStrip.central_strip
+#print axioms MixedStrip.coverage
+#print axioms MixedStrip.crossing
+#print axioms SecondAxis.divided_gap
+#print axioms SecondAxis.elimination
+#print axioms SecondAxis.distinguish
+#print axioms SecondAxis.prefix_budget
+#print axioms SecondAxis.continuation
+#print axioms SecondAxis.singular
+#print axioms SecondAxis.regular
+#print axioms SecondAxis.gain
+#print axioms SecondAxis.lower
+#print axioms SecondAxis.upper
+#print axioms SecondAxis.coverage
+#print axioms SecondAxis.endpoint
+#print axioms CriticalEuler.block_construction
+#print axioms CriticalEuler.rounding
+#print axioms CriticalEuler.block_end
+#print axioms CriticalEuler.alias_cases
+#print axioms CriticalEuler.crossing
+#print axioms CriticalEuler.degree_width
+#print axioms CriticalEuler.right_boundary
+#print axioms CriticalEuler.reverse_count
+#print axioms CriticalEuler.box_position
+#print axioms CriticalEuler.matched_weight
+#print axioms CriticalEuler.upper_product
+#print axioms CriticalEuler.product_error
+#print axioms CriticalEuler.tilt
+#print axioms CriticalEuler.absorb
+#print axioms CriticalEuler.near_count
+#print axioms CriticalEuler.critical
+#print axioms CriticalEuler.sign_change
+#print axioms CriticalEuler.value_transport
+#print axioms CriticalEuler.fourth_obstruction
+#print axioms MonicExample.smallDivisors
+#print axioms MonicExample.evaluations
+#print axioms MonicExample.fourth_power
 #print axioms SignedFrontier.witnesses

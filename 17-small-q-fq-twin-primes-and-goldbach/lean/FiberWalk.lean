@@ -1,0 +1,214 @@
+import FiberGain
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 30000000
+
+namespace FiberWalk
+open FiberGain
+open Std Lean.Grind
+variable {R : Type} [CommRing R] [LE R] [LT R] [LawfulOrderLT R]
+  [IsLinearOrder R] [OrderedRing R]
+
+def Size (x b z r L t g S e : R) : Prop :=
+  S ≤ z-4*b ∧ 2*e ≤ 2*(-3+3*x+b+L-2*t-g)-r+z ∧
+  3*e ≤ 3*(-3+3*x+b+L-g)-L ∧
+  ((L ≤ 4*x ∧ 2*e ≤ 2*(-3+3*x+b+L-g)-L) ∨
+    (4*x ≤ L ∧ e ≤ -3+3*x+b+L-g-2*x))
+
+def Extra (x b p l g L t z S u c : R) : Prop :=
+  let B := b-g-l-p
+  let A := 2*(2*(b-p)+S+2*x-l-2*u)
+  let C := 2*(2*x+z+2*c-2*b-l)
+  (2*B ≤ A ∧ 2*B ≤ C) ∨
+  (1-3*x-B+L-2*t ≤ A ∧ 1-3*x-B+L-2*t ≤ C) ∨
+  (2-4*x-B-2*t ≤ A ∧ 2-4*x-B-2*t ≤ C)
+
+theorem extra (x b p l g L t z S u c y : R)
+    (pair : 2*u ≤ 2*(b-p)+S+y-l)
+    (m : y ≤ 2*x-(b-g-l-p) ∨ 2*y ≤ 7*x-1+(b-g-l-p)-L+2*t ∨
+       2*y ≤ 8*x-2+(b-g-l-p)+2*t)
+    (energy : S ≤ z-4*b) (hp : 0 ≤ p) (large : -c ≤ u) :
+    Extra x b p l g L t z S u c := by
+  unfold Extra
+  grind
+
+/-- Two estimates on one bucket. T is the translated log mass.
+    The unshifted graph is the case a=0 and T=S. -/
+def Edges (r x b p a l k S T d e X Y u : R) : Prop :=
+  S+a ≤ T ∧ d=2*(b-p+S-u)+e ∧ 2*u ≤ 2*(b-p)+S+2*x-l-k ∧
+  X ≤ Y ∧ 2*(T-d-X-Y) ≤ 4*x+4*l+2*a+r
+
+def Regular (x b z r L t l g p k c : R) : Prop :=
+  1 ≤ 7*x ∧ 19*x+1000000*c ≤ 3 ∧ 0 < c ∧
+  0 ≤ z ∧ z ≤ r ∧ r+2*t ≤ L ∧ L ≤ 1+x ∧ 0 ≤ t ∧
+  0 ≤ g ∧ 0 ≤ p ∧ 0 ≤ l ∧ g+l+p ≤ b ∧ z ≤ 2*b ∧ z ≤ 2*(g+l+p) ∧
+  2*b+l+k ≤ 2*x+z+2*c ∧ Cap x L t k
+
+/-- The column exponent is the larger of the two vertex exponents. -/
+theorem first_long (x b z r L t l g p a k S T d e X Y u c : R)
+    (data : Regular x b z r L t l g p k c)
+    (edges : Edges r x b p a l k S T d e X Y u)
+    (sz : (Size x b z r L t g S e))
+    (mask : Extra x b p l g L t z S u c)
+    (long : 2*T ≤ -4*b-2*l+4*x+2*a-Y) : u ≤ -c := by
+  unfold Regular Cap at data
+  unfold Edges at edges
+  unfold Extra at mask
+  unfold Size at sz
+  grind
+
+/-- If a short bucket is potentially large, H is its allowable loss
+    compared with the unrestricted size estimate. D is log column degree. -/
+def Budget (x b z r L t l g p a k S T d e X Y u c H D : R) : Prop :=
+  Regular x b z r L t l g p k c ∧ Edges r x b p a l k S T d e X Y u ∧
+  a=2*b-z ∧ (Size x b z r L t g S e) ∧
+  H=2*(1+x+a)+d-4*b-2*l-3*T ∧ 0 ≤ H ∧ D=T-d-Y ∧ -c ≤ u
+
+theorem ranges (x b z r L t l g p a k S T d e X Y u c H D : R)
+    (h : Budget x b z r L t l g p a k S T d e X Y u c H D) :
+    D+H+2*l < 2 := by
+  unfold Budget Regular Cap Edges Size at h
+  grind
+
+theorem both_short (x b z r L t l g p a k S T d e X Y u c H D : R)
+    (h : Budget x b z r L t l g p a k S T d e X Y u c H D)
+    (orig : 12*u ≤ 15*x-1-2*b-z+2*r-6*k-L-2*l)
+    (walk : 5*T ≤ -6*b-4*l+2*(2*(1+x+a)+d)) : u ≤ -c := by
+  unfold Budget Regular Cap Edges Size at h
+  grind
+
+/-- t' is the intermediate length. f is the largest log multiplicity
+    of a subrecord of length at least the cutoff at a fixed column. -/
+def Continue (r z l p X H D t' f w : R) : Prop :=
+  0 ≤ w ∧ w ≤ H ∧ 0 ≤ f ∧ f ≤ D ∧ t' ≤ f+w ∧ t' ≤ X+r-z+2*l+2*p+w
+
+theorem unique_lift (x b z r L t l g p a k S T d e X Y u c H D t' f w : R)
+    (h : Budget x b z r L t l g p a k S T d e X Y u c H D)
+    (active : Continue r z l p X H D t' f w)
+    (walk : 5*T ≤ -6*b-4*l+2*(1+x+a)+d-w+T-X+t'+(1+x+a)-2+D-f) :
+    u ≤ -c := by
+  unfold Budget Regular Cap Edges Size at h
+  unfold Continue at active
+  grind
+
+theorem multiple_lifts (x b z r L t l g p a k S T d e X Y u c H D t' f w : R)
+    (h : Budget x b z r L t l g p a k S T d e X Y u c H D)
+    (active : Continue r z l p X H D t' f w)
+    (walk : 10*T ≤ 2*(-6*b-4*l+2*(1+x+a)+d-w+T-X+2*(t'+1+x+a)-4+D-f-(1+x+a))+t') :
+    u ≤ -c := by
+  unfold Budget Regular Cap Edges Size at h
+  unfold Continue at active
+  grind
+
+/-- w is the deficit of the first pair estimate, initially using the
+    degree bound. When the range tests pass, it includes both refinements. -/
+def Walk (x b a l r z p T d X Y H D : R) : Prop :=
+  2*T ≤ -4*b-2*l+4*x+2*a-Y ∨
+  (H=2*(1+x+a)+d-4*b-2*l-3*T ∧ 0 ≤ H ∧ D=T-d-Y ∧
+    (D+H+2*l < 2 →
+    ∃ t' f w, 0 ≤ w ∧ (H < w ∨ (w ≤ H ∧ t' ≤ X+r-z+2*l+2*p+w ∧ t' ≤ f+w ∧
+      0 ≤ f ∧ f ≤ D)) ∧
+      ((H < w ∧ 3*T ≤ -4*b-2*l+2*(1+x+a)+d-w) ∨
+       (w ≤ H ∧ (5*T ≤ -6*b-4*l+2*(2*(1+x+a)+d)-w ∨
+        5*T ≤ -6*b-4*l+2*(1+x+a)+d-w+T-X+t'+(1+x+a)-2+D-f ∨
+        10*T ≤ 2*(-6*b-4*l+2*(1+x+a)+d-w+T-X+2*(t'+1+x+a)-4+D-f-(1+x+a))+t')))))
+
+theorem walk_bound (x b z r L t l g p a k S T d e X Y u c H D : R)
+    (data : Regular x b z r L t l g p k c)
+    (edges : Edges r x b p a l k S T d e X Y u)
+    (ha : a=2*b-z) (sz : (Size x b z r L t g S e))
+    (orig : 12*u ≤ 15*x-1-2*b-z+2*r-6*k-L-2*l)
+    (mask : Extra x b p l g L t z S u c)
+    (path : Walk x b a l r z p T d X Y H D) : u ≤ -c := by
+  rcases path with long | ⟨hh,h0,hd,next⟩
+  · exact first_long x b z r L t l g p a k S T d e X Y u c data edges sz mask long
+  by_cases hu : -c ≤ u
+  · have h : Budget x b z r L t l g p a k S T d e X Y u c H D :=
+      ⟨data,edges,ha,sz,hh,h0,hd,hu⟩
+    have hr := ranges x b z r L t l g p a k S T d e X Y u c H D h
+    obtain ⟨v,f,w,hw,active,stop⟩ := next hr
+    rcases stop with ⟨ht,halt⟩ | ⟨ht,walk⟩
+    · grind
+    have cont : Continue r z l p X H D v f w := by unfold Continue; grind
+    rcases walk with short | uni | multi
+    · exact both_short x b z r L t l g p a k S T d e X Y u c H D h orig (by grind)
+    · exact unique_lift x b z r L t l g p a k S T d e X Y u c H D v f w h cont uni
+    · exact multiple_lifts x b z r L t l g p a k S T d e X Y u c H D v f w h cont multi
+  · grind
+
+theorem large_masks (x b c : R) (hx : 19*x+1000000*c ≤ 3) (hc : 0 < c)
+    (hb : 3 ≤ 4*b) : 2+2*x-4*b ≤ -2*c ∧ 2*x-1 ≤ -2*c ∧ 4*x+3 ≤ 4 := by
+  grind
+
+def Coarse (x b z r L l k u : R) : Prop :=
+  6*u ≤ 10*x-1-3*k ∨ 12*u ≤ 15*x-1-2*b-z+2*r-6*k-L-2*l
+
+theorem early_exit (x b z r L t l g p k c u : R)
+    (data : Regular x b z r L t l g p k c)
+    (exit : ((2*x ≤ k) ∧ Coarse x b z r L l k u) ∨
+      (4 ≤ 5*L ∧ 4 ≤ 15*(L-2*t) ∧ Coarse x b z r L l k u) ∨
+      Coarse x b z r L l (2*x) u) :
+    u ≤ -c := by
+  unfold Regular Cap at data
+  unfold Coarse at exit
+  grind
+
+/-- The coarse test is applied to the original graph, independently of
+    the three-step argument on its translates. -/
+def Original (x b z r L l p k S d e u : R) : Prop :=
+  (12*u ≤ 15*x-1-2*b-z+2*r-6*k-L-2*l) ∨
+  (∃ X Y, Edges r x b p 0 l k S S d e X Y u ∧ 2*S ≤ -4*b-2*l+4*x-Y)
+
+/-- This is the full exponent elimination, with the analytic estimates
+    as hypotheses. The actual sums and asymptotic factors are external. -/
+theorem lp (x b z r L t l g p a k S T d e X Y u c H D : R)
+    (hx : 19*x+1000000*c ≤ 3) (hx0 : 1 ≤ 7*x) (hc : 0 < c)
+    (hz : 0 ≤ z) (hr : z ≤ r) (hL : r+2*t ≤ L) (length : L ≤ 1+x)
+    (ht : 0 ≤ t) (hp : 0 ≤ p) (hg : 0 ≤ g) (hl : 0 ≤ l)
+    (ha : a=2*b-z) (mask : g+l+p ≤ b ∧ z ≤ 2*b ∧ z ≤ 2*(g+l+p))
+    (cap : Cap x L t k)
+    (branch :
+      (2*u ≤ 2*x-2*b+z-l-k ∧ 2*x+z+2*c ≤ 2*b+l+k) ∨
+      (2*b+l+k ≤ 2*x+z+2*c ∧
+        (((2*x ≤ k) ∧ Coarse x b z r L l k u) ∨
+         (4 ≤ 5*L ∧ 4 ≤ 15*(L-2*t) ∧ Coarse x b z r L l k u) ∨
+         Coarse x b z r L l (2*x) u ∨
+          ((Size x b z r L t g S e) ∧ Extra x b p l g L t z S u c ∧ Original x b z r L l p k S d e u ∧
+           Edges r x b p a l k S T d e X Y u ∧ Walk x b a l r z p T d X Y H D)))) :
+    u ≤ -c := by
+  rcases branch with drop | ⟨keep,rest⟩
+  · grind
+  have data : Regular x b z r L t l g p k c :=
+    ⟨hx0,hx,hc,hz,hr,hL,length,ht,hg,hp,hl,mask.1,mask.2.1,mask.2.2,keep,cap⟩
+  have easy := early_exit x b z r L t l g p k c u data
+  rcases rest with h | h | h | ⟨sz,joint,orig,edges,path⟩
+  · exact easy (.inl h)
+  · exact easy (.inr (.inl h))
+  · exact easy (.inr (.inr h))
+  rcases orig with short | ⟨i,j,ed,long⟩
+  · exact walk_bound x b z r L t l g p a k S T d e X Y u c H D data edges ha sz short joint path
+  · exact first_long x b z r L t l g p 0 k S S d e i j u c data ed sz joint (by grind)
+
+theorem exponent (x ξ c : R) (hx : x ≤ ξ) (endpt : 19*ξ < 3)
+    (margin : 1000000*c = 3-19*ξ) (low : 1 ≤ 7*x) :
+    0 < c ∧ 19*x+1000000*c ≤ 3 ∧ 7000000*c ≤ 2 ∧
+      19*(2+2*x)+2000000*c ≤ 44 := by grind
+
+theorem previous (x b S : Rat) (h : 51*x=8 ∧ 51*b=7 ∧ S= -4*b) :
+    2*b+S+2*x-b= -5/51 ∧ 2*(2*b+S+2*x)<1-3*x-b := by
+  obtain ⟨hx,hb,hs⟩ := h
+  have hx' : x=8/51 := by grind
+  have hb' : b=7/51 := by grind
+  rw [hs,hx',hb']
+  decide +kernel
+
+theorem boundary : ∃ x b S e d X T : Rat,
+    19*x=3 ∧ b=0 ∧ S+2*b+2*x=0 ∧ S < -4*b ∧
+    e= -3+3*x+b ∧ d=2*(b+S)+e ∧ T=S+2*b ∧
+    S-d=2*X+2*x ∧ T-d=2*X+2*x+2*b ∧
+    2*S= -4*b+4*x-X ∧ 2*T= -4*b+4*x+4*b-X ∧ 2+2*x=44/19 := by
+  exact ⟨3/19,0,-6/19,-48/19,-60/19,24/19,-6/19,by decide +kernel⟩
+
+end FiberWalk
