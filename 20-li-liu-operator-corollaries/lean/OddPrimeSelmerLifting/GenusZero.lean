@@ -1,0 +1,23 @@
+import OddPrimeSelmerLifting.GenusZero.Assembly
+import OddPrimeSelmerLifting.GenusZero.Certificates
+import OddPrimeSelmerLifting.GenusZero.Characters
+import OddPrimeSelmerLifting.GenusZero.Charts
+import OddPrimeSelmerLifting.GenusZero.Collision
+import OddPrimeSelmerLifting.GenusZero.Families
+import OddPrimeSelmerLifting.GenusZero.Fricke
+import OddPrimeSelmerLifting.GenusZero.Frobenius
+import OddPrimeSelmerLifting.GenusZero.Kodaira
+import OddPrimeSelmerLifting.GenusZero.Levels
+import OddPrimeSelmerLifting.GenusZero.LocalPairing
+import OddPrimeSelmerLifting.GenusZero.Models
+import OddPrimeSelmerLifting.GenusZero.MovingWindow
+import OddPrimeSelmerLifting.GenusZero.OddComponents
+import OddPrimeSelmerLifting.GenusZero.OldPlaces
+import OddPrimeSelmerLifting.GenusZero.Radical
+import OddPrimeSelmerLifting.GenusZero.Ratio
+import OddPrimeSelmerLifting.GenusZero.TwoDescent
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
