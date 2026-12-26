@@ -1,3 +1,5 @@
+import PoissonMaster.MultiJump.TransferBridge
+import PoissonMaster.MultiJump.ReflectionBridge
 import PoissonMaster.MultiPacket.Proportions
 import PoissonMaster.JointMargins
 import PoissonMaster.CertifiedTransfer

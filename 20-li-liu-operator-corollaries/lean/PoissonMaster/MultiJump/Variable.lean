@@ -1,0 +1,112 @@
+import PoissonMaster.MultiJump.Integrals
+import PoissonMaster.MultiJump.Matrix
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+namespace PoissonMaster.MultiJump.Mixed
+
+abbrev Tape := List ℤ
+def p : ℚ := 49/256
+def eps : ℚ := 1/10^15
+def rat (t : Tape) (q : ℕ) := t.map fun x => (x:ℚ)/q
+def upper (k : ℕ) (a : ℚ) (lo hi : ℚ) := a*(if a < 0 then lo else hi)^k
+def bracket (x : ℚ) (a : ℤ) : Prop := (a:ℚ) ≤ x*10^15 ∧ x*10^15 < a+1
+instance decBracket (x : ℚ) (a : ℤ) : Decidable (bracket x a) := by unfold bracket; infer_instance
+
+/-- Evaluate an antiderivative after removing the fractional power of its endpoint.
+All divisions inside the integer loop have a separate divisibility check. -/
+def integrate (a : Tape) (d m t z : ℕ) (ans : ℚ) : Bool :=
+  let ds := a.zipIdx.map fun (x,i) => (x,(49+256*(t+i))*m^(t+i))
+  0 < d && 0 < z && 0 < m &&
+    ds.all (fun (_,v) => z%v == 0) &&
+    decide ((256:ℚ) * ((ds.map fun (x,v) => x*(z/v : ℕ)).sum : ℤ) / (z*d:ℕ) = ans)
+
+def dot (x y : Tape) := (List.zipWith (· * ·) x y).sum
+def cost (a : Tape) := (a.map Int.natAbs).sum
+def projected (w v : Tape) (r : ℚ) : Prop :=
+  v.length = 735 ∧
+  -(10^18) < r * 10^41 - (dot w v : ℚ) ∧
+  r * 10^41 - (dot w v : ℚ) < 10^18
+instance decProjected (w v : Tape) (r : ℚ) : Decidable (projected w v r) := by
+  unfold projected; infer_instance
+
+def rootTest (k n : ℕ) := decide
+  (n^256 * (2*k)^49 ≤ (10^28:ℕ)^256 ∧ (10^28:ℕ)^256 < (n+1)^256 * (2*k)^49)
+
+theorem tails :
+    p = (7/16)^2 ∧ 1/p < 6 ∧ p < 1/4 ∧
+    2*10^48 < (512:ℕ)^14 * Nat.factorial 14 ∧
+    (10:ℚ)^18 * 4 /10^48 < 1/10^28 ∧
+    6*256^2*64*(10:ℚ)^18/10^48 < eps/10 ∧
+    2*(10:ℚ)^9/10^28 < 1/10^14 ∧
+    1/10^28 + (20000:ℚ)/10^26 < 1/10^21 := by decide +kernel
+
+theorem endpointMin (u v x t : ℝ) (hu : 0 < u) (hv : 0 < v) :
+    x^2/u + (t-x)^2/v = t^2/(u+v) + ((u+v)*x-u*t)^2/(u*v*(u+v)) := by
+  have hp : 0 < u+v := by positivity
+  field_simp
+  ring
+
+theorem separateKnown (a b x y : ℝ) (h : a+b = 0 ∨ x = 0) :
+    a*x*y + b*x*y = 0 := by
+  rcases h with h | h
+  · linear_combination x*y*h
+  · simp [h]
+
+theorem secondWindow (d : ℝ) (hd : 1/5 ≤ d) (hu : d ≤ 1/2) :
+    0 < 219/100-27/10*(1-d) ∧ 0 < 219/100-9/4*d ∧
+    d*(1-d)/4 < (219/100-27/10*(1-d))*(219/100-9/4*d) := by
+  refine ⟨by linarith, by linarith, ?_⟩
+  nlinarith [mul_nonneg (sub_nonneg.mpr hd) (sub_nonneg.mpr hu)]
+
+theorem windowNumbers :
+    (1:ℚ)+1/2 > 1 ∧ 2*(1/2:ℚ) = 1 ∧
+    (5/2:ℚ)+1/(2*(27/10)) < 27/10 ∧ (2:ℚ)+1/(2*(9/4)) < 9/4 ∧
+    (219/100:ℚ) < 1+1/(2*(41892833/10^8)) := by decide +kernel
+
+theorem traceBound (v c t a : ℝ) (hv : 0 < v) (hc : v*t^2 ≤ c) :
+    2*a*t-c ≤ a^2/v := by
+  apply (le_div_iff₀ hv).mpr
+  nlinarith only [mul_le_mul_of_nonneg_left hc hv.le, sq_nonneg (a-v*t)]
+
+theorem tracePair (a t c d v w : ℝ) (hv : 0 < v) (hw : 0 < w)
+    (hc : v*t^2 ≤ c) (hd : w*t^2 ≤ d) (u : ℝ) :
+    2*a*t-(c+d) ≤ ((1-7*u/5)*a)^2/v + (7*u/5*a)^2/w := by
+  have h := add_le_add (traceBound v c t ((1-7*u/5)*a) hv hc)
+    (traceBound w d t (7*u/5*a) hw hd)
+  convert h using 1
+  ring
+
+theorem endpoints (a b t : ℝ) (ha : 0 < a) (hb : a < b) :
+    t^2/a + t^2/(b-a) = t^2/(a*(1-a/b)) := by
+  have hp := sub_pos.mpr hb
+  have h := ha.trans hb
+  have hn : 0 < 1-a/b := sub_pos.mpr ((div_lt_one h).mpr hb)
+  field_simp
+  ring
+
+theorem outerBounds (t : ℝ) (hh : t ≤ 1/2) :
+    1-t^4 = (1-t)*(1+t+t^2+t^3) ∧
+    1 ≤ (1-t)*(1+t+t^2+t^3+2*t^4) := by
+  constructor
+  · ring
+  · nlinarith [mul_nonneg (show 0 ≤ t^4 by positivity) (sub_nonneg.mpr hh)]
+
+theorem traceError (x e y h : ℝ) (hy : |e| ≤ |y|+|h|) :
+    (x+e)^2 ≤ 101/100*x^2 + 202*(y^2+h^2) := by
+  have z := pow_le_pow_left₀ (abs_nonneg e) hy 2
+  nlinarith [sq_nonneg (x-100*e), sq_nonneg (|y|-|h|), sq_abs e, sq_abs h, sq_abs y]
+
+theorem inverseBound (u : ℝ) (hu : 0 ≤ u) (hh : u ≤ 1/2) :
+    1 ≤ (1-u)*(1+u+2*u^2) ∧ 1 ≤ (1-u)*(1+u/2)^4 := by
+  constructor
+  · nlinarith [mul_nonneg (sq_nonneg u) (sub_nonneg.mpr hh)]
+  · have h1 : 1+2*u+3*u^2/2 ≤ (1+u/2)^4 := by
+      nlinarith [show 0 ≤ u^3 by positivity, show 0 ≤ u^4 by positivity]
+    have h2 : 1 ≤ (1-u)*(1+2*u+3*u^2/2) := by
+      nlinarith [mul_nonneg (sq_nonneg u) (sub_nonneg.mpr hh),
+        mul_nonneg hu (sub_nonneg.mpr hh)]
+    exact h2.trans (mul_le_mul_of_nonneg_left h1 (by linarith))
+
+end PoissonMaster.MultiJump.Mixed

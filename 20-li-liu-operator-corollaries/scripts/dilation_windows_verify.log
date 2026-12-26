@@ -1,0 +1,156 @@
+DilationWindows
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+CircularRows.lean: OK
+DenseLift.lean: OK
+LocalGeometry.lean: OK
+SpectralTests.lean: OK
+ThirdStep.lean: OK
+WindowBudget.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+name = "DilationWindows"
+name = "mathlib"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+name = "DilationWindows"
+globs = ["LocalGeometry", "DenseLift", "WindowBudget", "CircularRows", "SpectralTests", "ThirdStep"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, warningAsError = true, Elab.async = false }
+   91 CircularRows.lean
+   97 DenseLift.lean
+   88 LocalGeometry.lean
+  152 SpectralTests.lean
+   94 ThirdStep.lean
+   99 WindowBudget.lean
+  621 total
+source scan PASS
+lake build
+ℹ [2088/2100] Replayed LocalGeometry
+info: LocalGeometry.lean:75:0: 'DilationWindows.line_residue' depends on axioms: [propext]
+info: LocalGeometry.lean:76:0: 'DilationWindows.thin_determinant' depends on axioms: [propext, Quot.sound]
+info: LocalGeometry.lean:77:0: 'DilationWindows.slope_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:78:0: 'DilationWindows.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:79:0: 'DilationWindows.recover_integer' depends on axioms: [propext, Quot.sound]
+info: LocalGeometry.lean:80:0: 'DilationWindows.recover_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:81:0: 'DilationWindows.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:82:0: 'DilationWindows.anchor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:83:0: 'DilationWindows.divided_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:84:0: 'DilationWindows.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:85:0: 'DilationWindows.sum_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalGeometry.lean:86:0: 'DilationWindows.multiplicity_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2100] Replayed DenseLift
+info: DenseLift.lean:83:0: 'DilationWindows.collision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:84:0: 'DilationWindows.gcd_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:85:0: 'DilationWindows.two_column_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:86:0: 'DilationWindows.block_pruning' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:87:0: 'DilationWindows.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:88:0: 'DilationWindows.error_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:89:0: 'DilationWindows.anchor_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:90:0: 'DilationWindows.short_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:91:0: 'DilationWindows.long_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:92:0: 'DilationWindows.last_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:93:0: 'DilationWindows.first_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:94:0: 'DilationWindows.second_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DenseLift.lean:95:0: 'DilationWindows.third_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2100] Replayed WindowBudget
+info: WindowBudget.lean:82:0: 'DilationWindows.line_model' depends on axioms: [propext, Quot.sound]
+info: WindowBudget.lean:83:0: 'DilationWindows.flat_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:84:0: 'DilationWindows.length_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:85:0: 'DilationWindows.select_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:86:0: 'DilationWindows.combine_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:87:0: 'DilationWindows.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:88:0: 'DilationWindows.middle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:89:0: 'DilationWindows.large_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:90:0: 'DilationWindows.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:91:0: 'DilationWindows.archimedean_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:92:0: 'DilationWindows.fixed_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:93:0: 'DilationWindows.main_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:94:0: 'DilationWindows.exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:95:0: 'DilationWindows.coherent_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:96:0: 'DilationWindows.fourth_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowBudget.lean:97:0: 'DilationWindows.old_new' depends on axioms: [propext]
+ℹ [2094/2100] Replayed CircularRows
+info: CircularRows.lean:82:0: 'DilationWindows.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:83:0: 'DilationWindows.path_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:84:0: 'DilationWindows.mixed_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:85:0: 'DilationWindows.first_slot_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:86:0: 'DilationWindows.target_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:87:0: 'DilationWindows.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:88:0: 'DilationWindows.differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircularRows.lean:89:0: 'DilationWindows.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2100] Replayed ThirdStep
+info: ThirdStep.lean:83:0: 'DilationWindows.triple_congruence' depends on axioms: [propext, Quot.sound]
+info: ThirdStep.lean:84:0: 'DilationWindows.product_determinant' depends on axioms: [propext, Quot.sound]
+info: ThirdStep.lean:85:0: 'DilationWindows.third_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:86:0: 'DilationWindows.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:87:0: 'DilationWindows.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:88:0: 'DilationWindows.critical_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:89:0: 'DilationWindows.critical_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:90:0: 'DilationWindows.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:91:0: 'DilationWindows.few_major' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThirdStep.lean:92:0: 'DilationWindows.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2098/2100] Built SpectralTests (4.0s)
+info: SpectralTests.lean:134:0: 'DilationWindows.step_unique' depends on axioms: [propext, Quot.sound]
+info: SpectralTests.lean:135:0: 'DilationWindows.exact_images' depends on axioms: [propext, Quot.sound]
+info: SpectralTests.lean:136:0: 'DilationWindows.angle_multiplicity' depends on axioms: [propext, Quot.sound]
+info: SpectralTests.lean:137:0: 'DilationWindows.raw_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:138:0: 'DilationWindows.critical_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:139:0: 'DilationWindows.three_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:140:0: 'DilationWindows.spectrum_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:141:0: 'DilationWindows.incidence_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:142:0: 'DilationWindows.common_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:143:0: 'DilationWindows.inverse_pair' depends on axioms: [propext, Quot.sound]
+info: SpectralTests.lean:144:0: 'DilationWindows.early_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:145:0: 'DilationWindows.inverse_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:146:0: 'DilationWindows.early_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:147:0: 'DilationWindows.mixed_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:148:0: 'DilationWindows.last_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:149:0: 'DilationWindows.last_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralTests.lean:150:0: 'DilationWindows.knots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2100 jobs).
+76 axiom checks PASS
+lake env leanchecker -v LocalGeometry
+replaying LocalGeometry
+lake env leanchecker -v DenseLift
+replaying DenseLift
+lake env leanchecker -v WindowBudget
+replaying WindowBudget
+lake env leanchecker -v CircularRows
+replaying CircularRows
+lake env leanchecker -v SpectralTests
+replaying SpectralTests
+lake env leanchecker -v ThirdStep
+replaying ThirdStep
+module verification PASS
+lake env leanexport <modules> -- <printed declarations>
+76 exported theorem records PASS
+e8f3728f1282bc1dfcb5b7621c6be8ef6ddc9c38d70a2e40807fe32f33e89001  proof.ndjson
+lake check --paranoid --from-export proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7432 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7431 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7431 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6 of 6 kernel checks PASS
+CircularRows.lean: OK
+DenseLift.lean: OK
+LocalGeometry.lean: OK
+SpectralTests.lean: OK
+ThirdStep.lean: OK
+WindowBudget.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
