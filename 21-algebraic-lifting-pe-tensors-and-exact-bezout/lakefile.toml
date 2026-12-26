@@ -1,6 +1,6 @@
 name = "algebraic-lifting-pe-tensors-and-exact-bezout"
 version = "0.1.0"
-defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting", "NumberFieldTwoTorsionV2", "AuditIndex"]
+defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting", "NumberFieldTwoTorsionV2", "AuditIndex", "AuditIndexV2"]
 allowNonModules = true
 
 [[require]]
@@ -61,5 +61,12 @@ leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = f
 name = "AuditIndex"
 srcDir = "lean"
 globs = ["AuditIndex", "TensorRigidity.+", "ModularTorus.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "AuditIndexV2"
+srcDir = "lean"
+roots = ["AuditIndexV2"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}

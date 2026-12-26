@@ -1,0 +1,375 @@
+=== headers.log ===
+LEAN_NUM_THREADS=16
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+AuditIndex.lean: OK
+ModularTorus/Cosets.lean: OK
+ModularTorus/Cover.lean: OK
+ModularTorus/FivePoints.lean: OK
+ModularTorus/Fourier.lean: OK
+ModularTorus/Product.lean: OK
+ModularTorus/Remainder.lean: OK
+ModularTorus/Residual.lean: OK
+ModularTorus/Sparse.lean: OK
+TensorRigidity/BinaryBall.lean: OK
+TensorRigidity/BinaryCount.lean: OK
+TensorRigidity/BinaryOrbit.lean: OK
+TensorRigidity/BinarySharp.lean: OK
+TensorRigidity/Elimination.lean: OK
+TensorRigidity/Fifth.lean: OK
+TensorRigidity/Incidence.lean: OK
+TensorRigidity/MinorCard.lean: OK
+TensorRigidity/NormalJet.lean: OK
+TensorRigidity/SwitchAssembly.lean: OK
+TensorRigidity/SwitchCycle.lean: OK
+TensorRigidity/SwitchMatrix.lean: OK
+TensorRigidity/SwitchRank.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+   164 AuditIndex.lean
+    85 ModularTorus/Cosets.lean
+   109 ModularTorus/Cover.lean
+   186 ModularTorus/FivePoints.lean
+   130 ModularTorus/Fourier.lean
+   130 ModularTorus/Product.lean
+    93 ModularTorus/Remainder.lean
+    59 ModularTorus/Residual.lean
+   174 ModularTorus/Sparse.lean
+   118 TensorRigidity/BinaryBall.lean
+    93 TensorRigidity/BinaryCount.lean
+   151 TensorRigidity/BinaryOrbit.lean
+   130 TensorRigidity/BinarySharp.lean
+   103 TensorRigidity/Elimination.lean
+   134 TensorRigidity/Fifth.lean
+    82 TensorRigidity/Incidence.lean
+   108 TensorRigidity/MinorCard.lean
+    69 TensorRigidity/NormalJet.lean
+   164 TensorRigidity/SwitchAssembly.lean
+   108 TensorRigidity/SwitchCycle.lean
+   164 TensorRigidity/SwitchMatrix.lean
+   189 TensorRigidity/SwitchRank.lean
+=== build.log ===
+✔ [18248/18294] Built TensorRigidity.SwitchCycle (1.4s)
+✔ [18252/18294] Built TensorRigidity.SwitchMatrix (2.1s)
+✔ [18254/18294] Built TensorRigidity.Elimination (3.5s)
+✔ [18256/18294] Built TensorRigidity.MinorCard (3.7s)
+✔ [18258/18294] Built TensorRigidity.Incidence (3.7s)
+✔ [18260/18294] Built TensorRigidity.NormalJet (3.8s)
+✔ [18262/18294] Built ModularTorus.Fourier (3.0s)
+✔ [18264/18294] Built TensorRigidity.BinaryOrbit (4.1s)
+✔ [18266/18294] Built TensorRigidity.Fifth (4.7s)
+✔ [18268/18294] Built TensorRigidity.SwitchRank (4.8s)
+✔ [18270/18294] Built ModularTorus.Cosets (3.4s)
+✔ [18272/18294] Built TensorRigidity.BinaryCount (3.4s)
+✔ [18274/18294] Built ModularTorus.Cover (3.6s)
+✔ [18276/18294] Built TensorRigidity.BinaryBall (3.9s)
+✔ [18278/18294] Built TensorRigidity.SwitchAssembly (6.6s)
+✔ [18280/18294] Built ModularTorus.Remainder (3.6s)
+✔ [18282/18294] Built TensorRigidity.BinarySharp (3.7s)
+✔ [18284/18294] Built ModularTorus.Product (3.7s)
+✔ [18286/18294] Built ModularTorus.Sparse (4.0s)
+✔ [18288/18294] Built ModularTorus.Residual (3.2s)
+✔ [18290/18294] Built ModularTorus.FivePoints (4.3s)
+ℹ [18292/18294] Built AuditIndex (3.3s)
+info: AuditIndex.lean:28:0: 'ModularTorus.kernelIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:29:0: 'ModularTorus.indexPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:30:0: 'ModularTorus.hitsIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:31:0: 'ModularTorus.cosetCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:32:0: 'ModularTorus.assembleSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:33:0: 'ModularTorus.liftInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:34:0: 'ModularTorus.liftWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:35:0: 'ModularTorus.bandPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:36:0: 'ModularTorus.bandEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:37:0: 'ModularTorus.fullMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:38:0: 'ModularTorus.coverSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:39:0: 'ModularTorus.covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:40:0: 'ModularTorus.maxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:41:0: 'ModularTorus.FivePoints.independent' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:42:0: 'ModularTorus.FivePoints.capacity_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:43:0: 'ModularTorus.FivePoints.rate_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:44:0: 'ModularTorus.FivePoints.axis_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:45:0: 'ModularTorus.FivePoints.cube_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:46:0: 'ModularTorus.FivePoints.count_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:47:0: 'ModularTorus.FivePoints.axis_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:48:0: 'ModularTorus.FivePoints.spectral_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:49:0: 'ModularTorus.FivePoints.axis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:50:0: 'ModularTorus.FivePoints.spectral_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:51:0: 'ModularTorus.FivePoints.exact_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:52:0: 'ModularTorus.FivePoints.single_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:53:0: 'ModularTorus.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:54:0: 'ModularTorus.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:55:0: 'ModularTorus.orthog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:56:0: 'ModularTorus.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:57:0: 'ModularTorus.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:58:0: 'ModularTorus.exactDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:59:0: 'ModularTorus.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:60:0: 'ModularTorus.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:61:0: 'ModularTorus.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:62:0: 'ModularTorus.zeroWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:63:0: 'ModularTorus.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:64:0: 'ModularTorus.wave_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:65:0: 'ModularTorus.fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:66:0: 'ModularTorus.mul_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:67:0: 'ModularTorus.empty_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:68:0: 'ModularTorus.count_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:69:0: 'ModularTorus.cauchy_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:70:0: 'ModularTorus.cauchy_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:71:0: 'ModularTorus.mem_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:72:0: 'ModularTorus.saturation_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:73:0: 'ModularTorus.saturation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:74:0: 'ModularTorus.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:75:0: 'ModularTorus.load_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:76:0: 'ModularTorus.remainder_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:77:0: 'ModularTorus.corrected_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:78:0: 'ModularTorus.fractional_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:79:0: 'ModularTorus.complete_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:80:0: 'ModularTorus.complete_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:81:0: 'ModularTorus.residual_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:82:0: 'ModularTorus.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:83:0: 'ModularTorus.ternary_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:84:0: 'ModularTorus.floor_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:85:0: 'ModularTorus.fractional_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:86:0: 'ModularTorus.singleton_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:87:0: 'ModularTorus.product_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:88:0: 'ModularTorus.unordered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:89:0: 'ModularTorus.five_force_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:90:0: 'TensorRigidity.Binary.diagonal_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:91:0: 'TensorRigidity.Binary.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:92:0: 'TensorRigidity.Binary.affine_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:93:0: 'TensorRigidity.Binary.stage_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:94:0: 'TensorRigidity.Binary.erase_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:95:0: 'TensorRigidity.Binary.squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:96:0: 'TensorRigidity.Binary.binary_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:97:0: 'TensorRigidity.Binary.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:98:0: 'TensorRigidity.Binary.orbit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:99:0: 'TensorRigidity.Binary.shift_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:100:0: 'TensorRigidity.Binary.shift_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:101:0: 'TensorRigidity.Binary.fixed_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:102:0: 'TensorRigidity.Binary.singular_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:103:0: 'TensorRigidity.Binary.array_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:104:0: 'TensorRigidity.Binary.pureDiagonal_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:105:0: 'TensorRigidity.Binary.pureDiagonal_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:106:0: 'TensorRigidity.Binary.pureDiagonal_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:107:0: 'TensorRigidity.Binary.flat_diagonal_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:108:0: 'TensorRigidity.Binary.pureDiagonal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:109:0: 'TensorRigidity.Binary.pureDiagonal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:110:0: 'TensorRigidity.Binary.affine_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:111:0: 'TensorRigidity.Elimination.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:112:0: 'TensorRigidity.Elimination.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:113:0: 'TensorRigidity.Elimination.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:114:0: 'TensorRigidity.Fifth.last_turn' does not depend on any axioms
+info: AuditIndex.lean:115:0: 'TensorRigidity.Fifth.closed_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:116:0: 'TensorRigidity.Fifth.orbit_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:117:0: 'TensorRigidity.Fifth.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:118:0: 'TensorRigidity.Fifth.cyclic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:119:0: 'TensorRigidity.Fifth.differential_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:120:0: 'TensorRigidity.Fifth.normalized_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:121:0: 'TensorRigidity.Incidence.weighted_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:122:0: 'TensorRigidity.Incidence.residual_curve' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:123:0: 'TensorRigidity.Incidence.ternary_plane' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:124:0: 'TensorRigidity.Incidence.cluster' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:125:0: 'TensorRigidity.Incidence.residual_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:126:0: 'TensorRigidity.Minor.one_stage' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:127:0: 'TensorRigidity.Minor.coord_stage' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:128:0: 'TensorRigidity.Minor.stage_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:129:0: 'TensorRigidity.Minor.stage_stable_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:130:0: 'TensorRigidity.Minor.stage_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:131:0: 'TensorRigidity.Minor.stage_monomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:132:0: 'TensorRigidity.Minor.card_of_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:133:0: 'TensorRigidity.NormalJet.normal_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:134:0: 'TensorRigidity.NormalJet.second_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:135:0: 'TensorRigidity.NormalJet.differential_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:136:0: 'TensorRigidity.NormalJet.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:137:0: 'TensorRigidity.Switch.switch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:138:0: 'TensorRigidity.Switch.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:139:0: 'TensorRigidity.Switch.rank_eq_of_hubs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:140:0: 'TensorRigidity.Switch.reduced_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:141:0: 'TensorRigidity.Switch.switch_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:142:0: 'TensorRigidity.Switch.pencil_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:143:0: 'TensorRigidity.Switch.switch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:144:0: 'TensorRigidity.Switch.select_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:145:0: 'TensorRigidity.Switch.cycles_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:146:0: 'TensorRigidity.Switch.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:147:0: 'TensorRigidity.Switch.decode_eq' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:148:0: 'TensorRigidity.Switch.entry_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:149:0: 'TensorRigidity.Switch.rank_of_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:150:0: 'TensorRigidity.Switch.pure_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:151:0: 'TensorRigidity.Switch.full_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:152:0: 'TensorRigidity.Switch.full_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:153:0: 'TensorRigidity.Switch.full_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:154:0: 'TensorRigidity.Switch.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:155:0: 'TensorRigidity.Switch.assignment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:156:0: 'TensorRigidity.Switch.pivot_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:157:0: 'TensorRigidity.Switch.pivot_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:158:0: 'TensorRigidity.Switch.pivot_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:159:0: 'TensorRigidity.Switch.pivot_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:160:0: 'TensorRigidity.Switch.pivot_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:161:0: 'TensorRigidity.Switch.update_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditIndex.lean:162:0: 'TensorRigidity.Switch.numerator_entry' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:163:0: 'TensorRigidity.Switch.scale_entry' depends on axioms: [propext, Quot.sound]
+info: AuditIndex.lean:164:0: 'TensorRigidity.Switch.update_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18294 jobs).
+Exit 0
+=== checks.log ===
+timeout 180 lake env leanchecker -v AuditIndex
+replaying AuditIndex
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Cosets
+replaying ModularTorus.Cosets
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Cover
+replaying ModularTorus.Cover
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.FivePoints
+replaying ModularTorus.FivePoints
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Fourier
+replaying ModularTorus.Fourier
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Product
+replaying ModularTorus.Product
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Remainder
+replaying ModularTorus.Remainder
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Residual
+replaying ModularTorus.Residual
+Exit 0
+timeout 180 lake env leanchecker -v ModularTorus.Sparse
+replaying ModularTorus.Sparse
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.BinaryBall
+replaying TensorRigidity.BinaryBall
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.BinaryCount
+replaying TensorRigidity.BinaryCount
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.BinaryOrbit
+replaying TensorRigidity.BinaryOrbit
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.BinarySharp
+replaying TensorRigidity.BinarySharp
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.Elimination
+replaying TensorRigidity.Elimination
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.Fifth
+replaying TensorRigidity.Fifth
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.Incidence
+replaying TensorRigidity.Incidence
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.MinorCard
+replaying TensorRigidity.MinorCard
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.NormalJet
+replaying TensorRigidity.NormalJet
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.SwitchAssembly
+replaying TensorRigidity.SwitchAssembly
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.SwitchCycle
+replaying TensorRigidity.SwitchCycle
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.SwitchMatrix
+replaying TensorRigidity.SwitchMatrix
+Exit 0
+timeout 180 lake env leanchecker -v TensorRigidity.SwitchRank
+replaying TensorRigidity.SwitchRank
+Exit 0
+=== export.log ===
+timeout 180 lake env leanexport AuditIndex -- $(cat roots)
+  6351269 338958004 release.ndjson
+c17d12fd59b325a949887d780664e9015bd13d3162a15dfe46b976fe39bdc343  release.ndjson
+Exit 0
+timeout 180 lake env leanexport AuditIndex -- TensorRigidity.NormalJet.stationary TensorRigidity.Incidence.weighted_sections TensorRigidity.Switch.select_injective TensorRigidity.Fifth.cyclic_coefficient
+  675135 35629956 fcore.ndjson
+482c9d286438371dcd33c19f69b7925a34825abcd09e5c8be229af99e26b98c5  fcore.ndjson
+Exit 0
+=== release-serial.log ===
+timeout 180 lake check --paranoid --from-export=release.ndjson
+c17d12fd59b325a949887d780664e9015bd13d3162a15dfe46b976fe39bdc343  release.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1208
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 2444
+checked 45437 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+Exit 124
+=== release.sha256 ===
+c17d12fd59b325a949887d780664e9015bd13d3162a15dfe46b976fe39bdc343  release.ndjson
+=== nanoda-release.json ===
+{"export_file_path":"<work>
+=== kernel-con-leche.log ===
+release.ndjson: OK
+timeout 180 con-leche release.ndjson
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 45436 declarations (--verified)
+Exit 0
+release.ndjson: OK
+=== kernel-con-ron.log ===
+release.ndjson: OK
+timeout 180 con-ron release.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 45436 declarations (--verified)
+Exit 0
+release.ndjson: OK
+=== kernel-lean4lean.log ===
+release.ndjson: OK
+timeout 180 lean4lean --import release.ndjson
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1202
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 2381
+checked 45437 declarations
+Exit 0
+release.ndjson: OK
+=== kernel-leanchecker-paranoid.log ===
+release.ndjson: OK
+timeout 180 leanchecker-paranoid --silent --from-export release.ndjson
+Exit 0
+release.ndjson: OK
+=== kernel-leanchecker.log ===
+release.ndjson: OK
+timeout 180 leanchecker --silent --from-export release.ndjson
+Exit 0
+release.ndjson: OK
+=== kernel-nanoda_bin.log ===
+release.ndjson: OK
+timeout 180 nanoda_bin nanoda-release.json
+Exit 0
+release.ndjson: OK
+timeout 180 lake check --paranoid --from-export=fcore.ndjson
+482c9d286438371dcd33c19f69b7925a34825abcd09e5c8be229af99e26b98c5  fcore.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7764 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7763 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7763 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+Exit 0
+PASS clean build. 22 verbose replays. 137 named proofs within standard axiom allowlist (1 axiom-free). Full serial timeout 124. Identical export 6/6 separate checks. Core serial 6/6.
