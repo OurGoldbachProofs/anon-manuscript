@@ -40,6 +40,12 @@ import SelmerDescent.HigherCube
 import SelmerDescent.ParityTensor
 import SelmerDescent.ThreeCuts
 import SelmerDescent.CentralComparison
+import SelmerDescent.NinthBit
+import SelmerDescent.RayDifference
+import SelmerDescent.TraceObstruction
+import SelmerDescent.EndpointChoice
+import SelmerDescent.FourthRoot
+import SelmerDescent.BlockError
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false

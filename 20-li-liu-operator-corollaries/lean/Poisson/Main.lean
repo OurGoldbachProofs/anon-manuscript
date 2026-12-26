@@ -1,3 +1,5 @@
+import Poisson.AdvanceBands
+import Poisson.AdvanceStates
 import Poisson.MixedOverlap
 import Poisson.VariableEdge
 import Poisson.Variation
@@ -16,6 +18,10 @@ import Poisson.StateBlend
 import Poisson.Transfer
 import Poisson.StateResults
 import Poisson.StateSupplement
+import Poisson.AdvanceMix
+import Poisson.AdvanceEvenBounds
+import Poisson.AdvanceWall
+import Poisson.AdvancePrice
 
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
@@ -81,4 +87,22 @@ theorem reflectionGaps :
 #print axioms uniformBounds
 #print axioms gains
 #print axioms exponents
+
+theorem improvedGains :
+    0 < Mixed.Marked.surplus Mixed.Marked.point ∧
+    0 < EvenWeights.Solo.gain ∧ 0 < EvenWeights.Dual.gain := by
+  exact ⟨Mixed.Marked.bounds.2.2.2.2.2.2.2.2.2.2.1,
+    EvenWeights.both.1, EvenWeights.both.2.1⟩
+
+theorem improvedThresholds :
+    (832019/2000000:ℚ) < 41601/10^5 ∧
+    (1397779/10^6:ℚ) - 25000/17887 < 12/10^5 ∧
+    (82199/62500:ℚ) - 2500000/1901011 < 1/10^4 ∧
+    Mixed.Marked.point < 418865/10^6 ∧
+    Mixed.Marked.point < Mixed.x ∧
+    EvenWeights.Solo.x < Even.x ∧ EvenWeights.Dual.x < Coupled.x := by
+  decide +kernel
+
+#print axioms improvedGains
+#print axioms improvedThresholds
 end Poisson
