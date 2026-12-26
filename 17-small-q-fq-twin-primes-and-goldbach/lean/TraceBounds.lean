@@ -32,7 +32,7 @@ variable {R : Type} [CommRing R] [LE R] [LT R] [LawfulOrderLT R]
 def Cap (x L t k : R) : Prop :=
   (L+5*x ≤ 1 ∧ k=L-t) ∨ (1 ≤ L+5*x ∧ 2*k=L-2*t+1-5*x)
 
-theorem geometry (x L t k v : R) (range : 1 ≤ 7*x ∧ 33*x ≤ 5)
+theorem geometry (x L t k v : R) (range : 1 ≤ 7*x ∧ 58*x ≤ 9)
     (hk : Cap x L t k)
     (h : v ≤ 2*x-L+t ∨ 2*v ≤ 2*x-L+2*t ∨ 2*v ≤ 9*x-1-L+2*t) :
     v ≤ 2*x-k := by
@@ -40,7 +40,7 @@ theorem geometry (x L t k v : R) (range : 1 ≤ 7*x ∧ 33*x ≤ 5)
   grind
 
 theorem screening (x b l z r k L t c : R)
-    (hx : 33*x+10000000*c ≤ 5) (hc : 0 < c)
+    (hx : 58*x+100000000*c ≤ 9) (hc : 0 < c)
     (hx0 : 1 ≤ 7*x) (hl : 0 ≤ l) (hz : 0 ≤ z) (hb : z ≤ 2*b) (hr : z ≤ r)
     (hL : r + 2*t ≤ L) (ht : 0 ≤ t)
     (hk : Cap x L t k) (keep : 2*b+l+k ≤ 2*x+z+2*c) :
@@ -78,36 +78,15 @@ theorem remainder (L t v f higher : R) (h : L=f+2*v+higher)
   grind
 
 theorem square_exception (x L t v w len : R)
-    (hx : 33*x ≤ 5) (hv : 0 ≤ v) (h : L-2*v ≤ 3*(L-2*t))
-    (h' : 50*L ≤ 21 ∨ 50*(L-2*t) ≤ 7)
+    (hx : 58*x ≤ 9) (hv : 0 ≤ v) (h : L-2*v ≤ 3*(L-2*t))
+    (h' : 5*L ≤ 4 ∨ 15*(L-2*t) ≤ 4)
     (hw : w ≤ 1+x) (hl : len=1-L+2*v) :
-    w ≤ 2*len ∧ 0 < len := by
+    w-(L-2*v) ≤ 2*len ∧ 0 < len := by
   grind
 
 theorem simple_or_square (s L t v g : R)
     (h : 2*g ≤ 2*(2*s-L+t)-4*(s-L+2*v)-3*(L-2*v))
     (ht : 2*t ≤ L) (hv : 0 ≤ v) : g ≤ 0 := by
-  grind
-
-/-- The leading derivative coefficient is the linear y twist.
-    In the small-denominator-loss case, h is the number of high shift
-    digits and e the lost depth of that coefficient. -/
-theorem derivative_shift (v u j : Nat) (hv : 2 ≤ v) (hu : u ≤ v)
-    (hj : 9*j < u) :
-    let h := (v-j)/2
-    0 < h ∧ j < v-h ∧ v+j ≤ 2*(v-h) ∧ v ≤ 3*h+j ∧ h+2*j ≤ v := by
-  dsimp
-  omega
-
-/-- Integer rounding is essential when v is odd. G includes the
-    j-digit expense for summation over a singular denominator. -/
-theorem derivative_gain (v u j h e E G : Nat)
-    (hv₂ : 2 ≤ v) (hv : u ≤ v) (hh : h=(v-j)/2) (hj : j ≤ E) (h0 : 9*(E+e) < u)
-    (hg : h+2*j ≤ e+4*G) : 9*j+u ≤ 9*(G+E+e) := by
-  omega
-
-theorem derivative_budget (x U : R) (hx : 1 ≤ 7*x) (hu : U ≤ 1+x) :
-    U ≤ 9*x := by
   grind
 
 /-- Both axes carry the same external zero restrictions; the extra
@@ -116,12 +95,6 @@ theorem paired_refund (x a U V B m n : R) (ha : a ≤ x)
     (hu : 0 ≤ U) (hv : 0 ≤ V) (hb : B ≤ x) (hb' : B ≤ U+V)
     (hm : m=x ∨ m=a+U) (hn : n=x ∨ n=a+V) (ha' : 0 ≤ a) :
     a+B ≤ m+n := by
-  grind
-
-theorem completion (x b L t g w y r z paid B E : R)
-    (hw : 0 ≤ w) (hp : w+y+B ≤ paid)
-    (bound : 9*E ≤ 9*(b-g+6*x-3*(1+x)+L-2*t+w+2*y+2*B-2*paid)-2*r+2*z) :
-    9*E ≤ 9*(-3+3*x+b+L-2*t-g)-2*r+2*z := by
   grind
 
 theorem projection_kernel (D M H : Nat) :
@@ -143,9 +116,9 @@ theorem lifted_difference (x a b z t w M : R)
 
 theorem projected_count (x a b z l r r₀ d m : R)
     (ha : a=2*b-z) (hz : 0 ≤ z)
-    (hl : 0 ≤ l) (hr : r ≤ 2*x) (h₁ : r₀ ≤ d) (h₂ : d ≤ r+a)
+    (hl : 0 ≤ l) (hr0 : 0 ≤ r) (hr : r ≤ 4*x) (h₁ : r₀ ≤ d) (h₂ : d ≤ r+a)
     (bound : m ≤ d ∨ m ≤ d+2*(1+x+a-d)-(2-2*l)-(2*b-r₀)) :
-    m ≤ 2*x+2*l+a := by
+    2*m ≤ 4*x+4*l+2*a+r := by
   grind
 
 theorem translate (b z o N N' : R)

@@ -1,3 +1,6 @@
+import QuarticDepth
+import CartierWindow
+import EulerWindow
 import Walk
 import PathEnergy
 import StationarySystem
@@ -16,13 +19,13 @@ theorem balanced (a r s h t : Nat) (hm : h ≤ r+s) (hl : t ≤ h) :
   omega
 
 theorem balanced_window (r j h : Nat) (hr : 50*r ≤ 61*h)
-    (hj : 33*j ≤ 10*h) (hh : 0 < h) : h + r + 2*j < 4*h := by
+    (hj : 58*j ≤ 18*h) (hh : 0 < h) : h + r + 2*j < 4*h := by
   omega
 
 variable {R : Type} [CommRing R] [LE R] [LT R] [LawfulOrderLT R]
   [IsLinearOrder R] [OrderedRing R]
 
-theorem large_masks (x b c : R) (hx : 33*x+10000000*c ≤ 5) (hc : 0 < c)
+theorem large_masks (x b c : R) (hx : 58*x+100000000*c ≤ 9) (hc : 0 < c)
     (hb : 3 ≤ 4*b) : 2+2*x-4*b ≤ -2*c ∧ 2*x-1 ≤ -2*c ∧ 4*x+3 ≤ 4 := by
   grind
 
@@ -31,8 +34,8 @@ def Coarse (x b z r L l k u : R) : Prop :=
 
 theorem early_exit (x b z r L t l g p k c u : R)
     (data : Regular x b z r L t l g p k c)
-    (exit : ((2*x ≤ k ∨ 2*x ≤ r) ∧ Coarse x b z r L l k u) ∨
-      (21 ≤ 50*L ∧ 7 ≤ 50*(L-2*t) ∧ Coarse x b z r L l k u) ∨
+    (exit : ((2*x ≤ k) ∧ Coarse x b z r L l k u) ∨
+      (4 ≤ 5*L ∧ 4 ≤ 15*(L-2*t) ∧ Coarse x b z r L l k u) ∨
       Coarse x b z r L l (2*x) u) :
     u ≤ -c := by
   unfold Regular Cap at data
@@ -43,12 +46,12 @@ theorem early_exit (x b z r L t l g p k c u : R)
     the three-step argument on its translates. -/
 def Original (x b z r L l p k S d e u : R) : Prop :=
   (12*u ≤ 15*x-1-2*b-z+2*r-6*k-L-2*l) ∨
-  (∃ X Y, Edges x b p 0 l k S S d e X Y u ∧ 2*S ≤ -4*b-2*l+4*x-Y)
+  (∃ X Y, Edges r x b p 0 l k S S d e X Y u ∧ 2*S ≤ -4*b-2*l+4*x-Y)
 
 /-- This is the full exponent elimination, with the analytic estimates
     as hypotheses. The actual sums and asymptotic factors are external. -/
 theorem lp (x b z r L t l g p a k S T d e X Y u c H D : R)
-    (hx : 33*x+10000000*c ≤ 5) (hx0 : 1 ≤ 7*x) (hc : 0 < c)
+    (hx : 58*x+100000000*c ≤ 9) (hx0 : 1 ≤ 7*x) (hc : 0 < c)
     (hz : 0 ≤ z) (hr : z ≤ r) (hL : r+2*t ≤ L)
     (ht : 0 ≤ t) (hp : 0 ≤ p) (hg : 0 ≤ g) (hl : 0 ≤ l)
     (ha : a=2*b-z) (mask : g+l+p ≤ b ∧ z ≤ 2*b ∧ z ≤ 2*(g+l+p))
@@ -56,11 +59,11 @@ theorem lp (x b z r L t l g p a k S T d e X Y u c H D : R)
     (branch :
       (2*u ≤ 2*x-2*b+z-l-k ∧ 2*x+z+2*c ≤ 2*b+l+k) ∨
       (2*b+l+k ≤ 2*x+z+2*c ∧
-        (((2*x ≤ k ∨ 2*x ≤ r) ∧ Coarse x b z r L l k u) ∨
-         (21 ≤ 50*L ∧ 7 ≤ 50*(L-2*t) ∧ Coarse x b z r L l k u) ∨
+        (((2*x ≤ k) ∧ Coarse x b z r L l k u) ∨
+         (4 ≤ 5*L ∧ 4 ≤ 15*(L-2*t) ∧ Coarse x b z r L l k u) ∨
          Coarse x b z r L l (2*x) u ∨
-          (9*e ≤ 9*(-3+3*x+b+L-2*t-g)-2*r+2*z ∧ Joint x b p l g S u ∧ Original x b z r L l p k S d e u ∧
-           Edges x b p a l k S T d e X Y u ∧ Walk x b a l r z p T d X Y H D)))) :
+          ((5*e ≤ 5*(-3+3*x+b+L-2*t-g)-2*r+2*z ∧ 3*e ≤ 3*(-3+3*x+b+L-g)-L) ∧ Joint x b p l g S u ∧ Original x b z r L l p k S d e u ∧
+           Edges r x b p a l k S T d e X Y u ∧ Walk x b a l r z p T d X Y H D)))) :
     u ≤ -c := by
   rcases branch with drop | ⟨keep,rest⟩
   · grind
@@ -75,10 +78,10 @@ theorem lp (x b z r L t l g p a k S T d e X Y u c H D : R)
   · exact walk_bound x b z r L t l g p a k S T d e X Y u c H D data edges ha sz short joint path
   · exact first_long x b z r L t l g p 0 k S S d e i j u c data ed sz joint (by grind)
 
-theorem exponent (x ξ c : R) (hx : x ≤ ξ) (endpt : 33*ξ < 5)
-    (margin : 10000000*c = 5-33*ξ) (low : 1 ≤ 7*x) :
-    0 < c ∧ 33*x+10000000*c ≤ 5 ∧ 7000000*c < 1 ∧
-      33*(2+2*x)+20000000*c ≤ 76 := by
+theorem exponent (x ξ c : R) (hx : x ≤ ξ) (endpt : 58*ξ < 9)
+    (margin : 100000000*c = 9-58*ξ) (low : 1 ≤ 7*x) :
+    0 < c ∧ 58*x+100000000*c ≤ 9 ∧ 7000000*c < 1 ∧
+      58*(2+2*x)+200000000*c ≤ 134 := by
   grind
 
 /-- The former equality configuration violates the joint mask estimate. -/
@@ -87,13 +90,18 @@ theorem removed (x b S : R) (hx : 20*x=3) (hb : b=x) (hS : 5*S= -3) :
   unfold Joint
   grind
 
-/-- A feasible point of the new short-short relaxation at zero margin. -/
-theorem boundary : ∃ x L S e d X : Rat,
-    33*x=5 ∧ 11*L=2 ∧ L+5*x ≤ 1 ∧ S+2*x-L=0 ∧
-    e= -3+3*x+L ∧ d=2*S+e ∧ S-d ≤ 2*X+2*x ∧
-    15*x-1-7*L=0 ∧ 5*S=2*(2*(1+x)+d) ∧
-    0 ≤ 2*(1+x)+d-3*S ∧ S-d-X+(2*(1+x)+d-3*S)<2 := by
-  exact ⟨5/33,2/11,-4/33,-26/11,-86/33,4/3, by decide +kernel⟩
+theorem removed_short (x L e : R) (hx : 33*x=5) (hL : 11*L=2) (he : 11*e= -26) :
+    ¬ 3*e ≤ 3*(-3+3*x+L)-L := by
+  grind
+
+/-- The two graphs put the same obstruction at the new endpoint. -/
+theorem boundary : ∃ x b S e d X T : Rat,
+    58*x=9 ∧ b=x ∧ S+2*b+2*x=(1-5*x-b)/2 ∧
+    e= -3+3*x+b ∧ d=2*(b+S)+e ∧ T=S+2*b ∧
+    S-d=2*X+2*x ∧ T-d=2*X+2*x+2*b ∧
+    2*S= -4*b+4*x-X ∧ 2*T= -4*b+4*x+4*b-X ∧
+    2+2*x=67/29 := by
+  exact ⟨9/58,9/58,-17/29,-69/29,-94/29,34/29,-8/29,by decide +kernel⟩
 
 end TernarySignedDeletion
 
@@ -106,6 +114,16 @@ end TernarySignedDeletion
 #print axioms PrimeMoments.alias_factor
 #print axioms PrimeMoments.multiplicity_tail
 #print axioms PrimeMoments.cutoff_empty
+#print axioms EulerWindow.triangular
+#print axioms EulerWindow.signed_wrap
+#print axioms EulerWindow.weighted_alias
+#print axioms EulerWindow.crossing
+#print axioms EulerWindow.moves
+#print axioms EulerWindow.large_slots
+#print axioms EulerWindow.prime_supply
+#print axioms EulerWindow.new_degree
+#print axioms EulerWindow.two_vectors
+#print axioms EulerWindow.retained
 #print axioms TernarySignedDeletion.parametrization
 #print axioms TernarySignedDeletion.second_sheet
 #print axioms TernarySignedDeletion.opposite_poles
@@ -161,6 +179,34 @@ end TernarySignedDeletion
 #print axioms PrimeMoments.stability
 #print axioms PrimeMoments.necessary_cost
 #print axioms PrimeMoments.interpolation
+#print axioms QuadraticWindow.endpoints
+#print axioms QuadraticWindow.truncation
+#print axioms QuadraticWindow.radical
+#print axioms QuadraticWindow.same_stage
+#print axioms QuadraticWindow.drop_stage
+#print axioms QuadraticWindow.smith_telescope
+#print axioms QuadraticWindow.high_count
+#print axioms QuadraticWindow.rank_bound
+#print axioms QuadraticWindow.long_window
+#print axioms QuadraticWindow.short_window
+#print axioms QuadraticWindow.all_depths
+#print axioms QuadraticWindow.mixed
+#print axioms QuadraticWindow.pure
+#print axioms QuadraticWindow.union_bound
+#print axioms TernarySignedDeletion.cleared
+#print axioms TernarySignedDeletion.invariant_coefficient
+#print axioms TernarySignedDeletion.pair_coefficient
+#print axioms TernarySignedDeletion.bilinear_translate
+#print axioms TernarySignedDeletion.shift_window
+#print axioms TernarySignedDeletion.forced_class
+#print axioms TernarySignedDeletion.sixth_shift
+#print axioms TernarySignedDeletion.fifth_shift
+#print axioms TernarySignedDeletion.capped_distance
+#print axioms TernarySignedDeletion.two_nearest
+#print axioms TernarySignedDeletion.total_budget
+#print axioms TernarySignedDeletion.shared_budget
+#print axioms TernarySignedDeletion.two_bounds
+#print axioms TernarySignedDeletion.length_profile
 #print axioms SpectralWindow.linear
 #print axioms SpectralWindow.flip
 #print axioms SpectralWindow.through
@@ -191,6 +237,12 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.high_mixed
 #print axioms TernarySignedDeletion.high_pure
 #print axioms TernarySignedDeletion.top_union
+#print axioms TangentPencil.lines
+#print axioms TangentPencil.planes_first
+#print axioms TangentPencil.planes_rest
+#print axioms TangentPencil.hyperplanes
+#print axioms TangentPencil.ambient
+#print axioms TangentPencil.isotropic_plane
 #print axioms TernarySignedDeletion.balanced
 #print axioms TernarySignedDeletion.balanced_window
 #print axioms TernarySignedDeletion.large_masks
@@ -198,6 +250,7 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.lp
 #print axioms TernarySignedDeletion.exponent
 #print axioms TernarySignedDeletion.removed
+#print axioms TernarySignedDeletion.removed_short
 #print axioms TernarySignedDeletion.boundary
 #print axioms TernarySignedDeletion.high_indices
 #print axioms TernarySignedDeletion.high_length
@@ -221,11 +274,7 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.remainder
 #print axioms TernarySignedDeletion.square_exception
 #print axioms TernarySignedDeletion.simple_or_square
-#print axioms TernarySignedDeletion.derivative_shift
-#print axioms TernarySignedDeletion.derivative_gain
-#print axioms TernarySignedDeletion.derivative_budget
 #print axioms TernarySignedDeletion.paired_refund
-#print axioms TernarySignedDeletion.completion
 #print axioms TernarySignedDeletion.projection_kernel
 #print axioms TernarySignedDeletion.conditional_fourth
 #print axioms TernarySignedDeletion.lifted_difference
@@ -242,3 +291,22 @@ end TernarySignedDeletion
 #print axioms TernarySignedDeletion.unique_lift
 #print axioms TernarySignedDeletion.multiple_lifts
 #print axioms TernarySignedDeletion.walk_bound
+#print axioms CartierWindow.fibre00
+#print axioms CartierWindow.fibre01
+#print axioms CartierWindow.fibre02
+#print axioms CartierWindow.fibre10
+#print axioms CartierWindow.fibre11
+#print axioms CartierWindow.fibre12
+#print axioms CartierWindow.fibre20
+#print axioms CartierWindow.fibre21
+#print axioms CartierWindow.fibre22
+#print axioms CartierWindow.residue_sum
+#print axioms CartierWindow.survivor
+#print axioms CartierWindow.capped_length
+#print axioms CartierWindow.small_step
+#print axioms CartierWindow.log_volume
+#print axioms CartierWindow.deep
+#print axioms CartierWindow.geometric
+#print axioms CartierWindow.shallow
+#print axioms CartierWindow.mixed
+#print axioms CartierWindow.pure
