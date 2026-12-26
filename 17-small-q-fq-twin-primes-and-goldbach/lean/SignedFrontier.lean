@@ -13,6 +13,9 @@ import PhasePrefix
 import VariableWeight
 import StrictDepth
 import FourthRestriction
+import GradientSlice
+import CenteredProjection
+import SmoothEuler
 import DualAudit
 
 set_option autoImplicit false
@@ -457,4 +460,35 @@ end SignedFrontier
 #print axioms FourthRestriction.heavy
 #print axioms FourthRestriction.reduce
 #print axioms FourthRestriction.discard
+#print axioms GradientSlice.scale
+#print axioms GradientSlice.depth
+#print axioms GradientSlice.phase
+#print axioms GradientSlice.budget
+#print axioms GradientSlice.normalization
+#print axioms GradientSlice.lowImage
+#print axioms GradientSlice.early
+#print axioms GradientSlice.common
+#print axioms GradientSlice.upper
+#print axioms GradientSlice.envelope
+#print axioms GradientSlice.knots
+#print axioms CenteredProjection.station
+#print axioms CenteredProjection.orderCap
+#print axioms CenteredProjection.slot
+#print axioms CenteredProjection.positive
+#print axioms CenteredProjection.third
+#print axioms CenteredProjection.exceptional
+#print axioms CenteredProjection.pair
+#print axioms CenteredProjection.union
+#print axioms CenteredProjection.density
+#print axioms CenteredProjection.trim
+#print axioms CenteredProjection.vertex
+#print axioms SmoothEuler.distance
+#print axioms SmoothEuler.wrap
+#print axioms SmoothEuler.centered
+#print axioms SmoothEuler.collisionCount
+#print axioms SmoothEuler.powers
+#print axioms SmoothEuler.choice
+#print axioms SmoothEuler.envelope
+#print axioms SmoothEuler.gram
+#print axioms SmoothEuler.sample
 #print axioms SignedFrontier.witnesses
