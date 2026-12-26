@@ -1,6 +1,6 @@
 name = "thin_prime_fixed_q_goldbach"
 version = "0.1.0"
-defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve", "DigitProjection", "LayerMinorant", "OrdinaryMinorant", "PeriodicDensity", "ThinIncidence", "HighLayer", "LayerCells", "NestedProjection", "PrimeStopping", "SlopePaths", "SurvivalProfile", "AnchoredPaths", "CellMeans", "DigitObstruction", "LayerRanks", "RampMoments", "SurvivalVariance", "ClippedSurvival", "DigitFrame", "PressureEnvelope", "RankThresholds", "ReciprocalSlice", "SlopePacking", "SubsetWindow", "WeightedReversal", "ClippedTags", "ClusterBudget", "DigitGridPoles", "DigitSixSlots", "FrequencyRows", "MovingSieveLevel", "OverweightSieve", "PrefixCredits", "PrimitiveCollision", "ResidueLoss"]
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve", "DigitProjection", "LayerMinorant", "OrdinaryMinorant", "PeriodicDensity", "ThinIncidence", "HighLayer", "LayerCells", "NestedProjection", "PrimeStopping", "SlopePaths", "SurvivalProfile", "AnchoredPaths", "CellMeans", "DigitObstruction", "LayerRanks", "RampMoments", "SurvivalVariance", "ClippedSurvival", "DigitFrame", "PressureEnvelope", "RankThresholds", "ReciprocalSlice", "SlopePacking", "SubsetWindow", "WeightedReversal", "ClippedTags", "ClusterBudget", "DigitGridPoles", "DigitSixSlots", "FrequencyRows", "MovingSieveLevel", "OverweightSieve", "PrefixCredits", "PrimitiveCollision", "ResidueLoss", "CapRationalFactors", "ContinuationWindows", "DigitLayerMatch", "DigitRoughCrossing", "DivisorExclusion", "PolarBudget", "ReciprocalPacking", "ResidueTilt", "SiftingTrapezoid", "TensorCapPacking"]
 allowNonModules = true
 
 [[require]]
@@ -372,5 +372,75 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "ResidueLoss"
 srcDir = "lean"
 roots = ["ResidueLoss"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CapRationalFactors"
+srcDir = "lean"
+roots = ["CapRationalFactors"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ContinuationWindows"
+srcDir = "lean"
+roots = ["ContinuationWindows"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DigitLayerMatch"
+srcDir = "lean"
+roots = ["DigitLayerMatch"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DigitRoughCrossing"
+srcDir = "lean"
+roots = ["DigitRoughCrossing"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "DivisorExclusion"
+srcDir = "lean"
+roots = ["DivisorExclusion"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PolarBudget"
+srcDir = "lean"
+roots = ["PolarBudget"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ReciprocalPacking"
+srcDir = "lean"
+roots = ["ReciprocalPacking"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ResidueTilt"
+srcDir = "lean"
+roots = ["ResidueTilt"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SiftingTrapezoid"
+srcDir = "lean"
+roots = ["SiftingTrapezoid"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TensorCapPacking"
+srcDir = "lean"
+roots = ["TensorCapPacking"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
