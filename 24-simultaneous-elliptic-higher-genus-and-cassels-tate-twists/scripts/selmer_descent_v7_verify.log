@@ -1,0 +1,1132 @@
+DescentAudit.lean: OK
+SelmerDescent/BooleanSlice.lean: OK
+SelmerDescent/Border.lean: OK
+SelmerDescent/CentralComparison.lean: OK
+SelmerDescent/Classification.lean: OK
+SelmerDescent/ClusterRank.lean: OK
+SelmerDescent/Cocycle.lean: OK
+SelmerDescent/Conjugacy.lean: OK
+SelmerDescent/CubicCentre.lean: OK
+SelmerDescent/Dyadic.lean: OK
+SelmerDescent/EighthBit.lean: OK
+SelmerDescent/Elimination.lean: OK
+SelmerDescent/Flags.lean: OK
+SelmerDescent/Forest.lean: OK
+SelmerDescent/Generic.lean: OK
+SelmerDescent/Graph.lean: OK
+SelmerDescent/HigherCube.lean: OK
+SelmerDescent/Inertia.lean: OK
+SelmerDescent/Intervals.lean: OK
+SelmerDescent/Joint.lean: OK
+SelmerDescent/LiftedRay.lean: OK
+SelmerDescent/Marked.lean: OK
+SelmerDescent/NonConstant.lean: OK
+SelmerDescent/Octic.lean: OK
+SelmerDescent/OrbitCount.lean: OK
+SelmerDescent/OrbitSign.lean: OK
+SelmerDescent/Parity.lean: OK
+SelmerDescent/ParityFibre.lean: OK
+SelmerDescent/ParityTensor.lean: OK
+SelmerDescent/Pencil.lean: OK
+SelmerDescent/Planes.lean: OK
+SelmerDescent/Projection.lean: OK
+SelmerDescent/Proportion.lean: OK
+SelmerDescent/Quartic.lean: OK
+SelmerDescent/RayFilter.lean: OK
+SelmerDescent/Realization.lean: OK
+SelmerDescent/Rigidity.lean: OK
+SelmerDescent/Semidihedral.lean: OK
+SelmerDescent/SeventhBit.lean: OK
+SelmerDescent/Sixteenth.lean: OK
+SelmerDescent/Specialization.lean: OK
+SelmerDescent/Spectrum.lean: OK
+SelmerDescent/Summand.lean: OK
+SelmerDescent/Surplus.lean: OK
+SelmerDescent/Switching.lean: OK
+SelmerDescent/ThreeCuts.lean: OK
+SelmerDescent/Transfer.lean: OK
+SelmerDescent/Weil.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+timeout 180 lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit=0 time=0.05s rss=90768KiB
+timeout 180 lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+exit=0 time=0.05s rss=109964KiB
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+module SelmerDescent/BooleanSlice.lean lines 60 named proofs 5
+module SelmerDescent/Border.lean lines 52 named proofs 3
+module SelmerDescent/CentralComparison.lean lines 72 named proofs 4
+module SelmerDescent/Classification.lean lines 179 named proofs 12
+module SelmerDescent/ClusterRank.lean lines 75 named proofs 4
+module SelmerDescent/Cocycle.lean lines 91 named proofs 8
+module SelmerDescent/Conjugacy.lean lines 86 named proofs 5
+module SelmerDescent/CubicCentre.lean lines 83 named proofs 7
+module SelmerDescent/Dyadic.lean lines 154 named proofs 10
+module SelmerDescent/EighthBit.lean lines 99 named proofs 8
+module SelmerDescent/Elimination.lean lines 46 named proofs 3
+module SelmerDescent/Flags.lean lines 287 named proofs 22
+module SelmerDescent/Forest.lean lines 168 named proofs 6
+module SelmerDescent/Generic.lean lines 191 named proofs 7
+module SelmerDescent/Graph.lean lines 114 named proofs 5
+module SelmerDescent/HigherCube.lean lines 131 named proofs 7
+module SelmerDescent/Inertia.lean lines 54 named proofs 6
+module SelmerDescent/Intervals.lean lines 157 named proofs 8
+module SelmerDescent/Joint.lean lines 121 named proofs 6
+module SelmerDescent/LiftedRay.lean lines 73 named proofs 6
+module SelmerDescent/Marked.lean lines 211 named proofs 17
+module SelmerDescent/NonConstant.lean lines 164 named proofs 7
+module SelmerDescent/Octic.lean lines 91 named proofs 7
+module SelmerDescent/OrbitCount.lean lines 86 named proofs 8
+module SelmerDescent/OrbitSign.lean lines 97 named proofs 6
+module SelmerDescent/Parity.lean lines 200 named proofs 7
+module SelmerDescent/ParityFibre.lean lines 64 named proofs 4
+module SelmerDescent/ParityTensor.lean lines 67 named proofs 6
+module SelmerDescent/Pencil.lean lines 165 named proofs 8
+module SelmerDescent/Planes.lean lines 121 named proofs 11
+module SelmerDescent/Projection.lean lines 41 named proofs 3
+module SelmerDescent/Proportion.lean lines 130 named proofs 7
+module SelmerDescent/Quartic.lean lines 73 named proofs 5
+module SelmerDescent/RayFilter.lean lines 61 named proofs 5
+module SelmerDescent/Realization.lean lines 168 named proofs 13
+module SelmerDescent/Rigidity.lean lines 84 named proofs 3
+module SelmerDescent/Semidihedral.lean lines 61 named proofs 11
+module SelmerDescent/SeventhBit.lean lines 96 named proofs 8
+module SelmerDescent/Sixteenth.lean lines 124 named proofs 8
+module SelmerDescent/Specialization.lean lines 61 named proofs 4
+module SelmerDescent/Spectrum.lean lines 120 named proofs 2
+module SelmerDescent/Summand.lean lines 109 named proofs 6
+module SelmerDescent/Surplus.lean lines 78 named proofs 4
+module SelmerDescent/Switching.lean lines 160 named proofs 8
+module SelmerDescent/ThreeCuts.lean lines 45 named proofs 3
+module SelmerDescent/Transfer.lean lines 83 named proofs 9
+module SelmerDescent/Weil.lean lines 262 named proofs 24
+module DescentAudit.lean lines 46 named proofs 0
+timeout 180 lake build
+ℹ [18250/18346] Built SelmerDescent.Border (6.0s)
+info: SelmerDescent/Border.lean:49:0: 'SelmerDescent.schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Border.lean:50:0: 'SelmerDescent.border_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Border.lean:51:0: 'SelmerDescent.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18252/18346] Built SelmerDescent.CentralComparison (6.0s)
+ℹ [18254/18346] Built SelmerDescent.Surplus (6.4s)
+info: SelmerDescent/Surplus.lean:74:0: 'SelmerDescent.half_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Surplus.lean:75:0: 'SelmerDescent.local_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Surplus.lean:76:0: 'SelmerDescent.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Surplus.lean:77:0: 'SelmerDescent.fresh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18256/18346] Built SelmerDescent.ThreeCuts (6.7s)
+✔ [18258/18346] Built SelmerDescent.ParityFibre (6.7s)
+✔ [18260/18346] Built SelmerDescent.RayFilter (6.9s)
+✔ [18262/18346] Built SelmerDescent.BooleanSlice (7.2s)
+✔ [18264/18346] Built SelmerDescent.Forest (7.4s)
+✔ [18266/18346] Built SelmerDescent.CubicCentre (7.5s)
+✔ [18268/18346] Built SelmerDescent.Proportion (7.6s)
+✔ [18270/18346] Built SelmerDescent.Conjugacy (7.6s)
+ℹ [18272/18346] Built SelmerDescent.Pencil (7.6s)
+info: SelmerDescent/Pencil.lean:157:0: 'SelmerDescent.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:158:0: 'SelmerDescent.singleton_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:159:0: 'SelmerDescent.pair_thin_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:160:0: 'SelmerDescent.pair_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:161:0: 'SelmerDescent.by_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:162:0: 'SelmerDescent.inject_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:163:0: 'SelmerDescent.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Pencil.lean:164:0: 'SelmerDescent.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18274/18346] Built SelmerDescent.Cocycle (8.1s)
+✔ [18276/18346] Built SelmerDescent.Dyadic (8.7s)
+✔ [18278/18346] Built SelmerDescent.Parity (9.2s)
+ℹ [18280/18346] Built SelmerDescent.Weil (9.6s)
+info: SelmerDescent/Weil.lean:237:0: 'SelmerDescent.wt_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:238:0: 'SelmerDescent.correct_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:239:0: 'SelmerDescent.diff_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:240:0: 'SelmerDescent.pair_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:241:0: 'SelmerDescent.swap_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:243:0: 'SelmerDescent.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:244:0: 'SelmerDescent.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:245:0: 'SelmerDescent.wt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:246:0: 'SelmerDescent.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:247:0: 'SelmerDescent.left_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:248:0: 'SelmerDescent.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:249:0: 'SelmerDescent.wt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:250:0: 'SelmerDescent.wt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:251:0: 'SelmerDescent.nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:252:0: 'SelmerDescent.glue_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:253:0: 'SelmerDescent.glue_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:254:0: 'SelmerDescent.dot_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:255:0: 'SelmerDescent.odd_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:256:0: 'SelmerDescent.involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:257:0: 'SelmerDescent.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:258:0: 'SelmerDescent.pair_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:259:0: 'SelmerDescent.pair_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:260:0: 'SelmerDescent.pair_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Weil.lean:261:0: 'SelmerDescent.ct_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18282/18346] Built SelmerDescent.ParityTensor (6.2s)
+✔ [18284/18346] Built SelmerDescent.HigherCube (5.6s)
+✔ [18286/18346] Built SelmerDescent.LiftedRay (6.0s)
+✔ [18288/18346] Built SelmerDescent.Specialization (5.5s)
+ℹ [18290/18346] Built SelmerDescent.Generic (7.6s)
+info: SelmerDescent/Generic.lean:183:0: 'SelmerDescent.excess_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Generic.lean:184:0: 'SelmerDescent.least_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Generic.lean:186:0: 'SelmerDescent.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Generic.lean:187:0: 'SelmerDescent.scalar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Generic.lean:188:0: 'SelmerDescent.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Generic.lean:189:0: 'SelmerDescent.block_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelmerDescent/Generic.lean:190:0: 'SelmerDescent.generic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18292/18346] Built SelmerDescent.Transfer (7.3s)
+✔ [18294/18346] Built SelmerDescent.ClusterRank (5.8s)
+✔ [18296/18346] Built SelmerDescent.Elimination (5.0s)
+✔ [18298/18346] Built SelmerDescent.Semidihedral (6.1s)
+✔ [18300/18346] Built SelmerDescent.Inertia (6.5s)
+✔ [18302/18346] Built SelmerDescent.Projection (6.6s)
+✔ [18304/18346] Built SelmerDescent.Joint (7.3s)
+✔ [18306/18346] Built SelmerDescent.Rigidity (7.6s)
+✔ [18308/18346] Built SelmerDescent.Switching (7.8s)
+✔ [18310/18346] Built SelmerDescent.OrbitSign (8.0s)
+✔ [18312/18346] Built SelmerDescent.Intervals (8.5s)
+✔ [18314/18346] Built SelmerDescent.Spectrum (7.2s)
+✔ [18316/18346] Built SelmerDescent.NonConstant (7.9s)
+✔ [18318/18346] Built SelmerDescent.Quartic (10s)
+✔ [18320/18346] Built SelmerDescent.Realization (11s)
+✔ [18322/18346] Built SelmerDescent.Flags (13s)
+✔ [18324/18346] Built SelmerDescent.Octic (8.3s)
+✔ [18326/18346] Built SelmerDescent.Marked (8.0s)
+✔ [18328/18346] Built SelmerDescent.Summand (6.3s)
+✔ [18330/18346] Built SelmerDescent.Sixteenth (12s)
+✔ [18332/18346] Built SelmerDescent.Planes (6.5s)
+✔ [18334/18346] Built SelmerDescent.SeventhBit (4.8s)
+✔ [18336/18346] Built SelmerDescent.Graph (6.5s)
+✔ [18338/18346] Built SelmerDescent.EighthBit (6.3s)
+✔ [18340/18346] Built SelmerDescent.Classification (9.6s)
+✔ [18342/18346] Built SelmerDescent.OrbitCount (6.2s)
+✔ [18344/18346] Built DescentAudit (5.0s)
+Build completed successfully (18346 jobs).
+exit=0 time=85.32s rss=7052588KiB
+exit=0 time=5.83s rss=6918308KiB
+timeout 180 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true tmp/Print.lean
+'SelmerDescent.BooleanSlice.missing_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.BooleanSlice.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.BooleanSlice.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.BooleanSlice.affine_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.BooleanSlice.glue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.border_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CentralComparison.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CentralComparison.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CentralComparison.product_step' depends on axioms: [propext]
+'SelmerDescent.CentralComparison.collect' depends on axioms: [propext]
+'SelmerDescent.Classification.zero_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.zero_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.same_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.axis_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.other_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.full_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.empty_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.origin_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.realizes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Classification.orbit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ClusterRank.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ClusterRank.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ClusterRank.fourth_power' depends on axioms: [propext]
+'SelmerDescent.ClusterRank.odd_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.split_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.coboundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Cocycle.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Conjugacy.inside' depends on axioms: [propext]
+'SelmerDescent.Conjugacy.combine' depends on axioms: [propext]
+'SelmerDescent.Conjugacy.normal' depends on axioms: [propext]
+'SelmerDescent.Conjugacy.derived_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Conjugacy.conjugate_of_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CubicCentre.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CubicCentre.cube_kernel' depends on axioms: [propext]
+'SelmerDescent.CubicCentre.split' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.CubicCentre.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CubicCentre.small_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CubicCentre.small_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.CubicCentre.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.mem_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.mem_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.projection_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.has_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.match_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Dyadic.lagrangian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.EighthBit.phase_add' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.EighthBit.periodic' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.EighthBit.trivial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.EighthBit.combine' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.EighthBit.lift_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.EighthBit.signed_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.EighthBit.signed_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.EighthBit.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Elimination.unit_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Elimination.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Elimination.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.dyadic_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.sum_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.sum_nd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.sum_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.prod_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.alt_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.nd_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.dim_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.dim_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.iso_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.zero_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.empty_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.common_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.opposite_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.full_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.graph_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.exact_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.mem_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Flags.two_and_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Forest.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Forest.leaf_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Forest.gradient_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Forest.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Forest.edge_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Forest.color_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.scalar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.block_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.generic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.excess_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.least_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Graph.diag_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Graph.diagonal_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Graph.in_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Graph.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Graph.graph_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.face_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.punctured_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.times_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.HigherCube.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Inertia.commute' depends on axioms: [propext]
+'SelmerDescent.Inertia.off_diagonal' does not depend on any axioms
+'SelmerDescent.Inertia.derivative' depends on axioms: [propext]
+'SelmerDescent.Inertia.error_vanishes' depends on axioms: [propext]
+'SelmerDescent.Inertia.square_error' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Inertia.improve' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Intervals.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.alternating_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.even_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.wedge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.direction_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.no_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Intervals.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Joint.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Joint.single_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Joint.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Joint.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Joint.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Joint.parity_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.LiftedRay.prod_diff' depends on axioms: [propext]
+'SelmerDescent.LiftedRay.conjugate' depends on axioms: [propext]
+'SelmerDescent.LiftedRay.one_lift' depends on axioms: [propext]
+'SelmerDescent.LiftedRay.lift_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.LiftedRay.correction' depends on axioms: [propext]
+'SelmerDescent.LiftedRay.quadratic_norm' depends on axioms: [propext]
+'SelmerDescent.Marked.orth_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.reflB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.orth_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.exists_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.iso_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.iso_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.iso_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.add_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Marked.plus_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.pair_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.separating_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.NonConstant.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Octic.reduce' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Octic.mult' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Octic.unit' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Octic.corrected' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Octic.sign_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Octic.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Octic.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.mem_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.split_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.cuts_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.split_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitCount.low_genera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitSign.product_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitSign.sum_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitSign.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitSign.next_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.OrbitSign.theta_identity' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.OrbitSign.class_number_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.step_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Parity.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityFibre.two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityFibre.two_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityFibre.four_values' depends on axioms: [propext]
+'SelmerDescent.ParityFibre.blocked' depends on axioms: [propext]
+'SelmerDescent.ParityTensor.equal_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityTensor.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityTensor.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityTensor.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityTensor.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ParityTensor.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.singleton_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.pair_thin_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.pair_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.by_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.inject_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.embed_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.embed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.axis_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.other_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.axis_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.other_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Planes.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Projection.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Projection.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Projection.word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.sum_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Proportion.inclusion_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Quartic.reduce' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Quartic.multiplicative' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Quartic.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Quartic.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Quartic.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.RayFilter.pullback' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.RayFilter.append_last' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.RayFilter.next_square' depends on axioms: [propext]
+'SelmerDescent.RayFilter.power_agreement' depends on axioms: [propext]
+'SelmerDescent.RayFilter.separate' depends on axioms: [propext]
+'SelmerDescent.Realization.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.block_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.block_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.block_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.ceiling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Realization.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Rigidity.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Rigidity.centralizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Rigidity.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Semidihedral.square' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Semidihedral.action' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Semidihedral.assoc' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Semidihedral.left_id' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Semidihedral.right_id' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Semidihedral.left_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Semidihedral.right_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Semidihedral.conjugation' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Semidihedral.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Semidihedral.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Semidihedral.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.SeventhBit.phase_add' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.SeventhBit.periodic' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.SeventhBit.trivial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.SeventhBit.combine' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.SeventhBit.lift_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.SeventhBit.signed_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.SeventhBit.signed_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.SeventhBit.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Sixteenth.reduce' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Sixteenth.mult' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Sixteenth.unit' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Sixteenth.corrected' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Sixteenth.kernel_iff' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.Sixteenth.sign_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Sixteenth.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Sixteenth.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Specialization.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Specialization.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Specialization.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Specialization.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Spectrum.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Spectrum.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Summand.rest_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Summand.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Summand.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Summand.project_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Summand.rest_nd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Summand.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.half_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.local_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.fresh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.line_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.on_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.diagonal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.glue_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Switching.switch_by_functionals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ThreeCuts.even_length' depends on axioms: [propext, Quot.sound]
+'SelmerDescent.ThreeCuts.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ThreeCuts.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.even_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.Transfer.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.wt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.left_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.wt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.wt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.glue_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.glue_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.dot_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.odd_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.pair_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.pair_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.pair_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.ct_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.wt_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.correct_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.diff_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.pair_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerDescent.swap_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked #print axioms 346
+PASS lake env leanchecker -v SelmerDescent.Border
+PASS lake env leanchecker -v SelmerDescent.CentralComparison
+PASS lake env leanchecker -v SelmerDescent.BooleanSlice
+PASS lake env leanchecker -v SelmerDescent.ClusterRank
+PASS lake env leanchecker -v SelmerDescent.Cocycle
+PASS lake env leanchecker -v SelmerDescent.Classification
+PASS lake env leanchecker -v SelmerDescent.Conjugacy
+PASS lake env leanchecker -v SelmerDescent.CubicCentre
+PASS lake env leanchecker -v SelmerDescent.Dyadic
+PASS lake env leanchecker -v SelmerDescent.EighthBit
+PASS lake env leanchecker -v SelmerDescent.Elimination
+PASS lake env leanchecker -v SelmerDescent.Flags
+PASS lake env leanchecker -v SelmerDescent.Forest
+PASS lake env leanchecker -v SelmerDescent.Generic
+PASS lake env leanchecker -v SelmerDescent.Graph
+PASS lake env leanchecker -v SelmerDescent.HigherCube
+PASS lake env leanchecker -v SelmerDescent.Inertia
+PASS lake env leanchecker -v SelmerDescent.Intervals
+PASS lake env leanchecker -v SelmerDescent.Joint
+PASS lake env leanchecker -v SelmerDescent.LiftedRay
+PASS lake env leanchecker -v SelmerDescent.Marked
+PASS lake env leanchecker -v SelmerDescent.NonConstant
+PASS lake env leanchecker -v SelmerDescent.Octic
+PASS lake env leanchecker -v SelmerDescent.OrbitCount
+PASS lake env leanchecker -v SelmerDescent.OrbitSign
+PASS lake env leanchecker -v SelmerDescent.Parity
+PASS lake env leanchecker -v SelmerDescent.ParityFibre
+PASS lake env leanchecker -v SelmerDescent.ParityTensor
+PASS lake env leanchecker -v SelmerDescent.Pencil
+PASS lake env leanchecker -v SelmerDescent.Planes
+PASS lake env leanchecker -v SelmerDescent.Projection
+PASS lake env leanchecker -v SelmerDescent.Proportion
+PASS lake env leanchecker -v SelmerDescent.Quartic
+PASS lake env leanchecker -v SelmerDescent.RayFilter
+PASS lake env leanchecker -v SelmerDescent.Realization
+PASS lake env leanchecker -v SelmerDescent.Rigidity
+PASS lake env leanchecker -v SelmerDescent.Semidihedral
+PASS lake env leanchecker -v SelmerDescent.SeventhBit
+PASS lake env leanchecker -v SelmerDescent.Sixteenth
+PASS lake env leanchecker -v SelmerDescent.Specialization
+PASS lake env leanchecker -v SelmerDescent.Spectrum
+PASS lake env leanchecker -v SelmerDescent.Summand
+PASS lake env leanchecker -v SelmerDescent.Surplus
+PASS lake env leanchecker -v SelmerDescent.Switching
+PASS lake env leanchecker -v SelmerDescent.ThreeCuts
+PASS lake env leanchecker -v SelmerDescent.Transfer
+PASS lake env leanchecker -v SelmerDescent.Weil
+PASS lake env leanchecker -v DescentAudit
+replaying SelmerDescent.BooleanSlice
+replaying SelmerDescent.Border
+replaying SelmerDescent.CentralComparison
+replaying SelmerDescent.Classification
+replaying SelmerDescent.ClusterRank
+replaying SelmerDescent.Cocycle
+replaying SelmerDescent.Conjugacy
+replaying SelmerDescent.CubicCentre
+replaying SelmerDescent.Dyadic
+replaying SelmerDescent.EighthBit
+replaying SelmerDescent.Elimination
+replaying SelmerDescent.Flags
+replaying SelmerDescent.Forest
+replaying SelmerDescent.Generic
+replaying SelmerDescent.Graph
+replaying SelmerDescent.HigherCube
+replaying SelmerDescent.Inertia
+replaying SelmerDescent.Intervals
+replaying SelmerDescent.Joint
+replaying SelmerDescent.LiftedRay
+replaying SelmerDescent.Marked
+replaying SelmerDescent.NonConstant
+replaying SelmerDescent.Octic
+replaying SelmerDescent.OrbitCount
+replaying SelmerDescent.OrbitSign
+replaying SelmerDescent.Parity
+replaying SelmerDescent.ParityFibre
+replaying SelmerDescent.ParityTensor
+replaying SelmerDescent.Pencil
+replaying SelmerDescent.Planes
+replaying SelmerDescent.Projection
+replaying SelmerDescent.Proportion
+replaying SelmerDescent.Quartic
+replaying SelmerDescent.RayFilter
+replaying SelmerDescent.Realization
+replaying SelmerDescent.Rigidity
+replaying SelmerDescent.Semidihedral
+replaying SelmerDescent.SeventhBit
+replaying SelmerDescent.Sixteenth
+replaying SelmerDescent.Specialization
+replaying SelmerDescent.Spectrum
+replaying SelmerDescent.Summand
+replaying SelmerDescent.Surplus
+replaying SelmerDescent.Switching
+replaying SelmerDescent.ThreeCuts
+replaying SelmerDescent.Transfer
+replaying SelmerDescent.Weil
+replaying DescentAudit
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.special SelmerDescent.scalar_le SelmerDescent.image SelmerDescent.block_image SelmerDescent.generic_rank SelmerDescent.excess_eq SelmerDescent.least_nullity SelmerDescent.outer SelmerDescent.singleton_thin SelmerDescent.pair_thin_aux SelmerDescent.pair_thin SelmerDescent.by_kernel SelmerDescent.inject_kernel SelmerDescent.one_block SelmerDescent.binary
+  2865120 152692843 tmp/Matrices.ndjson
+ef1582226bef821d4903236a34c196c5096b875fc5abc269c210c9f5a7836b5d  tmp/Matrices.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.schur SelmerDescent.border_constant SelmerDescent.cleared SelmerDescent.half_fixed SelmerDescent.local_conditions SelmerDescent.surplus SelmerDescent.fresh_bound SelmerDescent.twice SelmerDescent.sq SelmerDescent.wt_add SelmerDescent.alternating SelmerDescent.left_add SelmerDescent.symmetric SelmerDescent.wt_const SelmerDescent.wt_shift SelmerDescent.nondegenerate SelmerDescent.glue_linear SelmerDescent.glue_inverse SelmerDescent.dot_shift SelmerDescent.odd_cut SelmerDescent.involution SelmerDescent.isotropic SelmerDescent.pair_image SelmerDescent.pair_kernel SelmerDescent.pair_dim SelmerDescent.ct_two SelmerDescent.wt_odd SelmerDescent.correct_kernel SelmerDescent.diff_range SelmerDescent.pair_odd SelmerDescent.swap_involutive
+  3045770 162401726 tmp/Basic.ndjson
+be7a1464b967577d0588bd2610abc387e4be20d17ad39407888eb919ee511f6e  tmp/Basic.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Cocycle.isotropic SelmerDescent.Cocycle.necessity SelmerDescent.Cocycle.symmetry SelmerDescent.Cocycle.expand SelmerDescent.Cocycle.split_matrix SelmerDescent.Cocycle.triangular SelmerDescent.Cocycle.coboundary_iff SelmerDescent.Cocycle.finite_test SelmerDescent.Dyadic.mem_base SelmerDescent.Dyadic.mem_vertical SelmerDescent.Dyadic.projection_range SelmerDescent.Dyadic.dimension SelmerDescent.Dyadic.has_lift SelmerDescent.Dyadic.layers SelmerDescent.Dyadic.match_base SelmerDescent.Dyadic.intersection SelmerDescent.Dyadic.decomposition SelmerDescent.Dyadic.lagrangian SelmerDescent.Forest.unrestricted SelmerDescent.Forest.leaf_rank SelmerDescent.Forest.gradient_injective SelmerDescent.Forest.inversion SelmerDescent.Forest.edge_span SelmerDescent.Forest.color_split SelmerDescent.Parity.perp SelmerDescent.Parity.symm SelmerDescent.Parity.reduction SelmerDescent.Parity.hyperplane SelmerDescent.Parity.step_full SelmerDescent.Parity.toggle SelmerDescent.Parity.parity SelmerDescent.Proportion.solvable SelmerDescent.Proportion.count SelmerDescent.Proportion.denominator SelmerDescent.Proportion.fraction SelmerDescent.Proportion.indicator SelmerDescent.Proportion.sum_count SelmerDescent.Proportion.inclusion_exclusion SelmerDescent.Spectrum.transverse SelmerDescent.Spectrum.rank_two SelmerDescent.Switching.det_zero SelmerDescent.Switching.mixed SelmerDescent.Switching.line_aux SelmerDescent.Switching.on_add SelmerDescent.Switching.diagonal_iff SelmerDescent.Switching.glue_lines SelmerDescent.Switching.switching SelmerDescent.Switching.switch_by_functionals
+  2658907 141542034 tmp/Spaces.ndjson
+af4c647e5e8198b6017a4553b0ce3c8a94ba610c088a053df3c2bfbc907d500f  tmp/Spaces.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Flags.bounds SelmerDescent.Flags.dyadic_types SelmerDescent.Flags.sum_apply SelmerDescent.Flags.sum_nd SelmerDescent.Flags.sum_orth SelmerDescent.Flags.prod_dim SelmerDescent.Flags.combine SelmerDescent.Flags.alt_plane SelmerDescent.Flags.nd_plane SelmerDescent.Flags.dim_plane SelmerDescent.Flags.dim_axis SelmerDescent.Flags.iso_axis SelmerDescent.Flags.zero_case SelmerDescent.Flags.empty_case SelmerDescent.Flags.common_case SelmerDescent.Flags.opposite_case SelmerDescent.Flags.full_case SelmerDescent.Flags.graph_case SelmerDescent.Flags.exact_types SelmerDescent.Flags.lift SelmerDescent.Flags.mem_triples SelmerDescent.Flags.two_and_three SelmerDescent.Intervals.smaller SelmerDescent.Intervals.alternating_rank SelmerDescent.Intervals.even_rank SelmerDescent.Intervals.subadd SelmerDescent.Intervals.wedge_bound SelmerDescent.Intervals.direction_alt SelmerDescent.Intervals.no_gaps SelmerDescent.Intervals.interval SelmerDescent.Realization.lower SelmerDescent.Realization.upper SelmerDescent.Realization.block_eval SelmerDescent.Realization.block_alt SelmerDescent.Realization.block_rank SelmerDescent.Realization.dimension SelmerDescent.Realization.spans SelmerDescent.Realization.vanish SelmerDescent.Realization.bound SelmerDescent.Realization.active SelmerDescent.Realization.floor_bound SelmerDescent.Realization.ceiling_bound SelmerDescent.Realization.realize
+  2497807 132669662 tmp/Alternating.ndjson
+e1074d5ac42b53eb008fced154fed1d95813e961ce8c9c118d45763e8dcbd188  tmp/Alternating.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Joint.evaluate SelmerDescent.Joint.single_sum SelmerDescent.Joint.member SelmerDescent.Joint.independent SelmerDescent.Joint.pair SelmerDescent.Joint.parity_lock SelmerDescent.Elimination.unit_injective SelmerDescent.Elimination.unique SelmerDescent.Elimination.avoid SelmerDescent.OrbitSign.product_parity SelmerDescent.OrbitSign.sum_sign SelmerDescent.OrbitSign.normalized SelmerDescent.OrbitSign.next_bit SelmerDescent.OrbitSign.theta_identity SelmerDescent.OrbitSign.class_number_criterion SelmerDescent.Specialization.affine SelmerDescent.Specialization.homogeneous SelmerDescent.Specialization.grid SelmerDescent.Specialization.four
+  2773189 148027197 tmp/Finite.ndjson
+5ea85c7ed75e264233dc51467492ef2910eaa162d715cccba8033fe30995fc73  tmp/Finite.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Marked.orth_join SelmerDescent.Marked.cuts SelmerDescent.Marked.reflB SelmerDescent.Marked.dim SelmerDescent.Marked.orth_C SelmerDescent.Marked.reduce SelmerDescent.Marked.balance SelmerDescent.Marked.gap SelmerDescent.Marked.pieces SelmerDescent.Marked.exists_label SelmerDescent.Marked.split_iff SelmerDescent.Marked.iso_refl SelmerDescent.Marked.iso_symm SelmerDescent.Marked.iso_trans SelmerDescent.Marked.invariant SelmerDescent.Marked.add_iso SelmerDescent.Marked.plus_stats SelmerDescent.Summand.rest_mem SelmerDescent.Summand.onto SelmerDescent.Summand.project SelmerDescent.Summand.project_A SelmerDescent.Summand.rest_nd SelmerDescent.Summand.extract SelmerDescent.Planes.embed_apply SelmerDescent.Planes.embed_pair SelmerDescent.Planes.axis_lag SelmerDescent.Planes.other_lag SelmerDescent.Planes.axis_in SelmerDescent.Planes.other_in SelmerDescent.Planes.partner SelmerDescent.Planes.common SelmerDescent.Planes.opposite SelmerDescent.Planes.inside SelmerDescent.Planes.outside SelmerDescent.Graph.diag_dim SelmerDescent.Graph.diagonal_lift SelmerDescent.Graph.in_plane SelmerDescent.Graph.mixed SelmerDescent.Graph.graph_stats SelmerDescent.Classification.zero_space SelmerDescent.Classification.zero_iso SelmerDescent.Classification.same_piece SelmerDescent.Classification.classify SelmerDescent.Classification.axis_stats SelmerDescent.Classification.other_stats SelmerDescent.Classification.full_stats SelmerDescent.Classification.empty_stats SelmerDescent.Classification.origin_stats SelmerDescent.Classification.construct SelmerDescent.Classification.realizes_iff SelmerDescent.Classification.orbit_iff SelmerDescent.OrbitCount.mem_codes SelmerDescent.OrbitCount.membership SelmerDescent.OrbitCount.split_membership SelmerDescent.OrbitCount.cuts_card SelmerDescent.OrbitCount.count SelmerDescent.OrbitCount.split_count SelmerDescent.OrbitCount.all_count SelmerDescent.OrbitCount.low_genera
+  2534361 134544575 tmp/Symplectic.ndjson
+9652db6bc603d86b52fe20ea59eb47443a11874d924ce46956a4b661a6596bf1  tmp/Symplectic.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.NonConstant.separates SelmerDescent.NonConstant.parallel SelmerDescent.NonConstant.pair_det SelmerDescent.NonConstant.separating_vector SelmerDescent.NonConstant.hit SelmerDescent.NonConstant.update SelmerDescent.NonConstant.nonconstant SelmerDescent.Quartic.reduce SelmerDescent.Quartic.multiplicative SelmerDescent.Quartic.product SelmerDescent.Quartic.coordinate SelmerDescent.Quartic.criterion SelmerDescent.Projection.central SelmerDescent.Projection.injective SelmerDescent.Projection.word_count
+  2220412 117991682 tmp/Additional.ndjson
+0729d2bfcd983e8d9656779bc400fd5cc9ee1030c6e03dbaf2a0cf5133d2b50b  tmp/Additional.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Rigidity.commutator SelmerDescent.Rigidity.centralizers SelmerDescent.Rigidity.tangent
+  713200 37744029 tmp/Rigidity.ndjson
+007ef4d7b06b2fe0e5945d7890e1076f4a99be3d9572cb4db9e28ed68d090027  tmp/Rigidity.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Octic.reduce SelmerDescent.Octic.mult SelmerDescent.Octic.unit SelmerDescent.Octic.corrected SelmerDescent.Octic.sign_bit SelmerDescent.Octic.product SelmerDescent.Octic.criterion SelmerDescent.Conjugacy.inside SelmerDescent.Conjugacy.combine SelmerDescent.Conjugacy.normal SelmerDescent.Conjugacy.derived_le SelmerDescent.Conjugacy.conjugate_of_difference SelmerDescent.Transfer.half SelmerDescent.Transfer.polar SelmerDescent.Transfer.even_sum SelmerDescent.Transfer.rectangle SelmerDescent.Transfer.first SelmerDescent.Transfer.second SelmerDescent.Transfer.pairing SelmerDescent.Transfer.correction SelmerDescent.Transfer.symmetric
+  808477 42604587 tmp/Cores.ndjson
+ae8cc71b0e4d1bad961cfae8498f4c638f4b6cffa60bfe021f363ace100356a2  tmp/Cores.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Inertia.commute SelmerDescent.Inertia.off_diagonal SelmerDescent.Inertia.derivative SelmerDescent.Inertia.error_vanishes SelmerDescent.Inertia.square_error SelmerDescent.Inertia.improve SelmerDescent.Semidihedral.square SelmerDescent.Semidihedral.action SelmerDescent.Semidihedral.assoc SelmerDescent.Semidihedral.left_id SelmerDescent.Semidihedral.right_id SelmerDescent.Semidihedral.left_inv SelmerDescent.Semidihedral.right_inv SelmerDescent.Semidihedral.conjugation SelmerDescent.Semidihedral.central SelmerDescent.Semidihedral.pairs SelmerDescent.Semidihedral.disjoint
+  215162 11282538 tmp/Branches.ndjson
+bea13b7ce568a69a238de6076d350830be7d89d7565f2501c5a97a2683dcb2f5  tmp/Branches.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.Sixteenth.reduce SelmerDescent.Sixteenth.mult SelmerDescent.Sixteenth.unit SelmerDescent.Sixteenth.corrected SelmerDescent.Sixteenth.kernel_iff SelmerDescent.Sixteenth.sign_bit SelmerDescent.Sixteenth.product SelmerDescent.Sixteenth.criterion
+  267736 13783566 tmp/Sixteenth.ndjson
+b7cd6259969b5d7a24f3c8350be445bb70780c9b9c9d8221390cc4c6addf2186  tmp/Sixteenth.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.SeventhBit.phase_add SelmerDescent.SeventhBit.periodic SelmerDescent.SeventhBit.trivial_iff SelmerDescent.SeventhBit.combine SelmerDescent.SeventhBit.lift_residue SelmerDescent.SeventhBit.signed_factor SelmerDescent.SeventhBit.signed_product SelmerDescent.SeventhBit.criterion
+  292363 15053941 tmp/SeventhBit.ndjson
+196fdf007a28caf5f0de4043d616a09c331c74825bdd8198ad1f61aee27add5d  tmp/SeventhBit.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.BooleanSlice.missing_corner SelmerDescent.BooleanSlice.pieces SelmerDescent.BooleanSlice.necessary SelmerDescent.BooleanSlice.affine_difference SelmerDescent.BooleanSlice.glue_iff SelmerDescent.ClusterRank.obstruction SelmerDescent.ClusterRank.full_iff SelmerDescent.ClusterRank.fourth_power SelmerDescent.ClusterRank.odd_residue SelmerDescent.ParityFibre.two_places SelmerDescent.ParityFibre.two_slot SelmerDescent.ParityFibre.four_values SelmerDescent.ParityFibre.blocked SelmerDescent.RayFilter.pullback SelmerDescent.RayFilter.append_last SelmerDescent.RayFilter.next_square SelmerDescent.RayFilter.power_agreement SelmerDescent.RayFilter.separate
+  806860 42750176 tmp/Local.ndjson
+f9fb655fe012191968a96ef1f8bd0e9addb9546f7dd7f5ce70dbd67ac891084a  tmp/Local.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.CubicCentre.centre SelmerDescent.CubicCentre.cube_kernel SelmerDescent.CubicCentre.split SelmerDescent.CubicCentre.positive SelmerDescent.CubicCentre.small_linear SelmerDescent.CubicCentre.small_quadratic SelmerDescent.CubicCentre.impossible
+  305344 16221258 tmp/CubicCentre.ndjson
+45b07b6a79beeaf1ce042d5afd9d6e02dc57f8b6fa804fd290c6c6d8be695629  tmp/CubicCentre.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.EighthBit.phase_add SelmerDescent.EighthBit.periodic SelmerDescent.EighthBit.trivial_iff SelmerDescent.EighthBit.combine SelmerDescent.EighthBit.lift_residue SelmerDescent.EighthBit.signed_factor SelmerDescent.EighthBit.signed_product SelmerDescent.EighthBit.criterion
+  295831 15219450 tmp/EighthBit.ndjson
+50aaff8aef598dc84dbc74370be1a950047b63718154c41bd4d80a95fcea365c  tmp/EighthBit.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.LiftedRay.prod_diff SelmerDescent.LiftedRay.conjugate SelmerDescent.LiftedRay.one_lift SelmerDescent.LiftedRay.lift_choice SelmerDescent.LiftedRay.correction SelmerDescent.LiftedRay.quadratic_norm
+  78470 4098385 tmp/LiftedRay.ndjson
+7009f2856f562bb4d4fba61bab040c292ea950419ba736337cde64b134cfc65b  tmp/LiftedRay.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.HigherCube.full SelmerDescent.HigherCube.face_delta SelmerDescent.HigherCube.punctured_delta SelmerDescent.HigherCube.missing SelmerDescent.HigherCube.add SelmerDescent.HigherCube.times_bit SelmerDescent.HigherCube.merge
+  669212 35489795 tmp/HigherCube.ndjson
+56cb8343bf533e459fd25df5be03119ec44ff7f87022724f56176a66c39649fd  tmp/HigherCube.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.ParityTensor.equal_of_sum SelmerDescent.ParityTensor.diagonal SelmerDescent.ParityTensor.cross SelmerDescent.ParityTensor.classify SelmerDescent.ParityTensor.rank_two SelmerDescent.ParityTensor.middle
+  664985 35270148 tmp/ParityTensor.ndjson
+fdfb745d7dcd6c6ff44449dc661b823c830f415cbe5a71eb866ed029c983199c  tmp/ParityTensor.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.ThreeCuts.even_length SelmerDescent.ThreeCuts.square SelmerDescent.ThreeCuts.adjacent
+ 187704 9685571 tmp/ThreeCuts.ndjson
+fc6d713ffaf880f9dda3f403c255cc7112deb70bc23262051c39732d686003df  tmp/ThreeCuts.ndjson
+timeout 180 lake env leanexport DescentAudit -- SelmerDescent.CentralComparison.isolate SelmerDescent.CentralComparison.joint SelmerDescent.CentralComparison.product_step SelmerDescent.CentralComparison.collect
+  273724 14353604 tmp/CentralComparison.ndjson
+7c5f4b43cc9e7bade84b1daa65dd8752b2793558d76e5ab23d1e4302afc496fe  tmp/CentralComparison.ndjson
+The first nineteen re-exported closures agree byte for byte by SHA-256 with the exports checked in the earlier batches of this run. Per-closure logs follow.
+ef1582226bef821d4903236a34c196c5096b875fc5abc269c210c9f5a7836b5d  tmp/Matrices.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Matrices.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 23846 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 23845 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 23845 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=106.85s rss=346408KiB
+be7a1464b967577d0588bd2610abc387e4be20d17ad39407888eb919ee511f6e  tmp/Basic.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Basic.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 25184 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 25183 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 25183 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=115.23s rss=360220KiB
+af4c647e5e8198b6017a4553b0ce3c8a94ba610c088a053df3c2bfbc907d500f  tmp/Spaces.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Spaces.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 22604 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 22603 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 22603 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=99.79s rss=333420KiB
+e1074d5ac42b53eb008fced154fed1d95813e961ce8c9c118d45763e8dcbd188  tmp/Alternating.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Alternating.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 20931 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 20930 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 20930 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=95.12s rss=323552KiB
+5ea85c7ed75e264233dc51467492ef2910eaa162d715cccba8033fe30995fc73  tmp/Finite.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Finite.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 24059 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 24058 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 24058 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=88.56s rss=342364KiB
+9652db6bc603d86b52fe20ea59eb47443a11874d924ce46956a4b661a6596bf1  tmp/Symplectic.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Symplectic.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 21128 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 21127 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 21127 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=112.87s rss=327680KiB
+0729d2bfcd983e8d9656779bc400fd5cc9ee1030c6e03dbaf2a0cf5133d2b50b  tmp/Additional.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Additional.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 19847 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 19846 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 19846 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=112.69s rss=317572KiB
+007ef4d7b06b2fe0e5945d7890e1076f4a99be3d9572cb4db9e28ed68d090027  tmp/Rigidity.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Rigidity.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 9101 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 9100 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 9100 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=31.23s rss=174132KiB
+ae8cc71b0e4d1bad961cfae8498f4c638f4b6cffa60bfe021f363ace100356a2  tmp/Cores.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Cores.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 9835 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 9834 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 9834 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=32.36s rss=182264KiB
+bea13b7ce568a69a238de6076d350830be7d89d7565f2501c5a97a2683dcb2f5  tmp/Branches.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Branches.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3230 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3229 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3229 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=11.62s rss=131068KiB
+b7cd6259969b5d7a24f3c8350be445bb70780c9b9c9d8221390cc4c6addf2186  tmp/Sixteenth.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Sixteenth.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl SelmerDescent.Sixteenth.mult: lean4lean took 1010
+checked 3404 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3403 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3403 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=34.30s rss=137960KiB
+196fdf007a28caf5f0de4043d616a09c331c74825bdd8198ad1f61aee27add5d  tmp/SeventhBit.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/SeventhBit.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3658 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3657 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3657 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=25.76s rss=142056KiB
+f9fb655fe012191968a96ef1f8bd0e9addb9546f7dd7f5ce70dbd67ac891084a  tmp/Local.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/Local.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 10043 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 10042 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10042 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=29.88s rss=181576KiB
+45b07b6a79beeaf1ce042d5afd9d6e02dc57f8b6fa804fd290c6c6d8be695629  tmp/CubicCentre.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/CubicCentre.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 4545 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 4544 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 4544 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=13.49s rss=141700KiB
+50aaff8aef598dc84dbc74370be1a950047b63718154c41bd4d80a95fcea365c  tmp/EighthBit.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/EighthBit.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl SelmerDescent.Sixteenth.mult: lean4lean took 1012
+checked 3672 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3671 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3671 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=33.75s rss=141668KiB
+7009f2856f562bb4d4fba61bab040c292ea950419ba736337cde64b134cfc65b  tmp/LiftedRay.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/LiftedRay.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1402 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1401 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1401 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=2.59s rss=121492KiB
+56cb8343bf533e459fd25df5be03119ec44ff7f87022724f56176a66c39649fd  tmp/HigherCube.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/HigherCube.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8729 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8728 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8728 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=22.65s rss=171764KiB
+fdfb745d7dcd6c6ff44449dc661b823c830f415cbe5a71eb866ed029c983199c  tmp/ParityTensor.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/ParityTensor.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8756 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8755 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8755 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=24.50s rss=171544KiB
+fc6d713ffaf880f9dda3f403c255cc7112deb70bc23262051c39732d686003df  tmp/ThreeCuts.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/ThreeCuts.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2991 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2990 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2990 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=10.35s rss=129388KiB
+7c5f4b43cc9e7bade84b1daa65dd8752b2793558d76e5ab23d1e4302afc496fe  tmp/CentralComparison.ndjson
+timeout 180 lake check --paranoid --from-export=tmp/CentralComparison.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3901 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3900 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3900 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+exit=0 time=15.94s rss=138012KiB

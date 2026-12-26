@@ -34,6 +34,12 @@ import SelmerDescent.ClusterRank
 import SelmerDescent.CubicCentre
 import SelmerDescent.ParityFibre
 import SelmerDescent.RayFilter
+import SelmerDescent.EighthBit
+import SelmerDescent.LiftedRay
+import SelmerDescent.HigherCube
+import SelmerDescent.ParityTensor
+import SelmerDescent.ThreeCuts
+import SelmerDescent.CentralComparison
 set_option autoImplicit false
 set_option relaxedAutoImplicit false
 set_option Elab.async false
