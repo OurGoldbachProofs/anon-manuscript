@@ -1,6 +1,6 @@
 name = "thin_prime_fixed_q_goldbach"
 version = "0.1.0"
-defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt"]
+defaultTargets = ["ThinPrimeGoldbach", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinDigitBounds", "ThinQuadratic", "MissingDigit", "BinaryLayer", "BinaryLayerOpt", "MissingDigitOpt", "ThinQuadraticOpt", "MissingDigitSub", "BinaryLayerSub", "ThinQuadraticSub", "MixedSieve"]
 allowNonModules = true
 
 [[require]]
@@ -99,5 +99,33 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "ThinQuadraticOpt"
 srcDir = "lean"
 roots = ["ThinQuadraticOpt"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MissingDigitSub"
+srcDir = "lean"
+roots = ["MissingDigitSub"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "BinaryLayerSub"
+srcDir = "lean"
+roots = ["BinaryLayerSub"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ThinQuadraticSub"
+srcDir = "lean"
+roots = ["ThinQuadraticSub"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MixedSieve"
+srcDir = "lean"
+roots = ["MixedSieve"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
