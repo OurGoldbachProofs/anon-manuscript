@@ -1,0 +1,1154 @@
+Sat Dec 26 02:06:36 AM UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+name = "CondensedApex"
+version = "0.1.0"
+defaultTargets = ["CondensedApex"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+Elab.async = false
+warningAsError = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CondensedApex"
+Checking upstream read-only modules and adapters
+Upstream library links verified
+timeout 3600 lake --wfail build
+✔ [1684/1894] Built CondensedApex.LowerTable (2.7s)
+✔ [1685/1894] Built CondensedApex.HalfConcavity (3.8s)
+✔ [1686/1894] Built CondensedApex.ShiftDual (4.2s)
+✔ [1687/1894] Built CondensedApex.Contraction (4.5s)
+✔ [1688/1894] Built CondensedApex.ProjectionAverage (2.4s)
+✔ [1694/1894] Built CondensedApex.UpperCost (5.4s)
+✔ [1696/1894] Built CondensedApex.LowerTransport (7.1s)
+✔ [1697/1894] Built CondensedApex.LowerSlopes (9.2s)
+✔ [1698/1894] Built CondensedApex.UpperScale (5.7s)
+✔ [1699/1894] Built CondensedApex.LowerOrderEight (2.3s)
+✔ [1700/1894] Built CondensedApex.LowerOrderTwelve (4.1s)
+✔ [1701/1894] Built CondensedApex.LowerOrderFour (2.4s)
+✔ [1702/1894] Built CondensedApex.LowerAsymmetric (2.7s)
+✔ [1703/1894] Built CondensedApex.Coordinates (15s)
+✔ [1704/1894] Built CondensedApex.HalfProjection (3.5s)
+✔ [1705/1894] Built CondensedApex.LocalDual (4.3s)
+✔ [1716/1894] Built CondensedApex.Division (4.7s)
+✔ [1717/1894] Built CondensedApex.DualTest (5.8s)
+✔ [1718/1894] Built CondensedApex.Disjoint (20s)
+✔ [1719/1894] Built CondensedApex.ProjectionInjective (5.1s)
+✔ [1720/1894] Built CondensedApex.LowerExpansion (4.4s)
+✔ [1721/1894] Built CondensedApex.GridMono (24s)
+✔ [1722/1894] Built CondensedApex.UpperTerms (4.9s)
+✔ [1728/1894] Built CondensedApex.LowerEnvelope (6.0s)
+✔ [1732/1894] Built CondensedApex.LowerFrame (7.7s)
+✔ [1733/1894] Built CondensedApex.UpperForce (5.7s)
+✔ [1734/1894] Built CondensedApex.HalfInputs (3.7s)
+✔ [1735/1894] Built CondensedApex.UpperFlux (5.7s)
+✔ [1736/1894] Built CondensedApex.ProjectionCost (4.3s)
+✔ [1737/1894] Built CondensedApex.LowerPlanes (6.2s)
+✔ [1738/1894] Built CondensedApex.NullRigidity (25s)
+✔ [1739/1894] Built CondensedApex.QuotientTest (17s)
+✔ [1740/1894] Built CondensedApex.UpperSelection (7.4s)
+✔ [1749/1894] Built CondensedApex.UpperGain (4.8s)
+✔ [1752/1894] Built CondensedApex.AcyclicCover (61s)
+✔ [1753/1894] Built CondensedApex.GridCut (25s)
+✔ [1754/1894] Built CondensedApex.LowerPerturb (5.2s)
+✔ [1755/1894] Built CondensedApex.TensorExact (32s)
+✔ [1756/1894] Built CondensedApex.UpperTransport (3.0s)
+✔ [1757/1894] Built CondensedApex.ProjectionDegree (4.6s)
+✔ [1758/1894] Built CondensedApex.HalfOperators (6.4s)
+✔ [1760/1894] Built CondensedApex.PointRange (4.6s)
+✔ [1768/1894] Built CondensedApex.Bounded (5.1s)
+✔ [1769/1894] Built CondensedApex.UpperCharge (5.2s)
+✔ [1770/1894] Built CondensedApex.LowerDecompositions (9.9s)
+✔ [1771/1894] Built CondensedApex.LowerExtension (5.6s)
+✔ [1772/1894] Built CondensedApex.FieldDual (52s)
+✔ [1773/1894] Built CondensedApex.UpperTwoScales (6.6s)
+✔ [1778/1894] Built CondensedApex.ProjectionReadout (5.7s)
+✔ [1782/1894] Built CondensedApex.ProjectionProfiles (4.4s)
+✔ [1783/1894] Built CondensedApex.GridSquare (41s)
+✔ [1784/1894] Built CondensedApex.HalfBridge (6.6s)
+✔ [1785/1894] Built CondensedApex.UpperCoupled (4.1s)
+✔ [1786/1894] Built CondensedApex.LowerLocal (3.4s)
+✔ [1790/1894] Built CondensedApex.LowerWitness (6.8s)
+✔ [1794/1894] Built CondensedApex.UpperReserve (4.7s)
+✔ [1795/1894] Built CondensedApex.ProjectionSignal (5.4s)
+✔ [1796/1894] Built CondensedApex.ProjectionIdentity (3.7s)
+✔ [1800/1894] Built CondensedApex.UpperMatrix (4.0s)
+✔ [1802/1894] Built CondensedApex.HalfTables (5.4s)
+✔ [1803/1894] Built CondensedApex.UpperArea (5.4s)
+✔ [1805/1894] Built CondensedApex.ProjectionWeights (5.3s)
+✔ [1808/1894] Built CondensedApex.UpperOperator (3.6s)
+✔ [1809/1894] Built CondensedApex.HalfConclusion (4.4s)
+✔ [1812/1894] Built CondensedApex.CoronaTensor (19s)
+✔ [1814/1894] Built CondensedApex.UpperWidth (5.7s)
+✔ [1816/1894] Built CondensedApex.DivisionDual (84s)
+✔ [1818/1894] Built CondensedApex.DualExt (26s)
+✔ [1820/1894] Built CondensedApex.UpperTriple (3.1s)
+✔ [1822/1894] Built CondensedApex.UpperSparse (5.5s)
+✔ [1824/1894] Built CondensedApex.Precompose (35s)
+✔ [1826/1894] Built CondensedApex.UpperSavings (5.4s)
+✔ [1827/1894] Built CondensedApex.TransposedSequence (4.4s)
+✔ [1830/1894] Built CondensedApex.UpperSparseFee (5.1s)
+✔ [1831/1894] Built CondensedApex.UpperSheet (7.8s)
+✔ [1834/1894] Built CondensedApex.LocalFactor (95s)
+✔ [1836/1894] Built CondensedApex.SelfCone (4.2s)
+✔ [1838/1894] Built CondensedApex.UpperChart (18s)
+✔ [1840/1894] Built CondensedApex.UpperChoice (4.1s)
+✔ [1842/1894] Built CondensedApex.UpperVote (16s)
+✔ [1844/1894] Built CondensedApex.DualMap (22s)
+✔ [1846/1894] Built CondensedApex.UpperPack (3.0s)
+✔ [1848/1894] Built CondensedApex.UpperFund (3.8s)
+✔ [1850/1894] Built CondensedApex.DerivedQuotient (74s)
+✔ [1852/1894] Built CondensedApex.UpperOffer (4.2s)
+✔ [1854/1894] Built CondensedApex.UpperDense (3.4s)
+✔ [1856/1894] Built CondensedApex.Intertwine (13s)
+✔ [1858/1894] Built CondensedApex.UpperDispatch (3.9s)
+✔ [1860/1894] Built CondensedApex.UpperTheorem (3.6s)
+✔ [1862/1894] Built CondensedApex.Adelic (40s)
+✔ [1864/1894] Built CondensedApex.CoronaDual (12s)
+✔ [1866/1894] Built CondensedApex.GlobalStages (5.6s)
+✔ [1868/1894] Built CondensedApex.FactorialDual (45s)
+✔ [1870/1894] Built CondensedApex.FactorialBound (7.9s)
+✔ [1872/1894] Built CondensedApex.BoundedCharacters (12s)
+✔ [1874/1894] Built CondensedApex.FieldExt (119s)
+✔ [1876/1894] Built CondensedApex.GlobalDual (25s)
+✔ [1878/1894] Built CondensedApex.VectorTest (20s)
+✔ [1880/1894] Built CondensedApex.IntegerDual (46s)
+✔ [1882/1894] Built CondensedApex.ProfiniteDual (2.9s)
+✔ [1884/1894] Built CondensedApex.IntegerShift (43s)
+✔ [1886/1894] Built CondensedApex.IntegerValue (26s)
+✔ [1888/1894] Built CondensedApex.AdelicStages (38s)
+✔ [1890/1894] Built CondensedApex.AllDegrees (86s)
+✔ [1892/1894] Built CondensedApex (2.8s)
+Build completed successfully (1894 jobs).
+flagship groups 21 entries 153
+modules 105 lines 10292 longest 356 forbidden 0
+named declarations 808 {'def': 333, 'theorem': 150, 'lemma': 295, 'abbrev': 18, 'structure': 10, 'instance': 2}
+'CondensedApex.Cohomology.FreeOfHigher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.on_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.next_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.cover_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.null_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.adeles_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.finite_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.exchange_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.discrete_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.stages_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.powers_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Computed.higher_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Computed.higher_corona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Computed.higher_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Computed.higher_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Computed.zero_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Computed.negative_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.CompleteWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.discrete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.integral_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.boundedSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.extend_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.unique_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.Complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.adic_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.product_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.series_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.arrows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.arrows_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.unitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.atom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.value_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.value_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.takeUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.take_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.take_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.internalCorona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.atQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.corona_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.dualMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.corona_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.corona_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.series_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.cq_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.desc_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.outer_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.qq_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.productMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.productBCorona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.productCCorona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.productCorona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.compute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Cohomology.at_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.quotient_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.corona_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.corona_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.corona_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Local.distinct_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.prefixMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.pad_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.shift_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.quotientShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.shift_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.lowerTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.distinguished' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.exact_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.residue_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.residue_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.residue_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.extBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.external_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.finite_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.finite_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.dualCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.dual_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.selfDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Division.internal_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.series_field_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.vector_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.test_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.identify_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.identify_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.transpose_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.restriction_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.Tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.tested_with' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pull_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pull_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pull_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.AllOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.null_all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.bounded_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.zero_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.no_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.discrete_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.Divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.divisible_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.toFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.readHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.dual_profinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.adic_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.series_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.local_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.vector_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.corona_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.injects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.Inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.field_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.scalar_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.delta_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.field_corona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.shift_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.global_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.internal_profinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.product_profinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.C₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.Index' depends on axioms: [propext]
+'CondensedApex.IntegralCover.indexOrder' depends on axioms: [propext]
+'CondensedApex.IntegralCover.indexFiltered' depends on axioms: [propext, Quot.sound]
+'CondensedApex.IntegralCover.change' depends on axioms: [propext]
+'CondensedApex.IntegralCover.productStages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.productCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.product_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.product_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.nullProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.IntegralCover.stageProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.axis' does not depend on any axioms
+'CondensedApex.Grid.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.row_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.col_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.mono_colimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.act_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.act_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.grid_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.dilate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.alongRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.alongCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.col_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.tensor_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.square_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.square_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.form_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.col_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.col_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.op_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.product_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.Signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.cap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.cap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.cap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.four_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.perturb_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.perturb_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.perturb_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.local_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.input_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.read_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.read_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.hadamard_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.leftMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.rowForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.rightMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.weighted_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.row_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.left_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.proj_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.proj_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.sectionOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.testGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.sign_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.Excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.family1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.family7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.family9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.family15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.family19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.family21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Half.exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.extendUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.naturalUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.spike_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.split_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.integer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.torsion_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.rational_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.profinite_to_rationals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.global_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.integers_to_rationals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.rational_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.integer_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.first_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.first_cohomology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.rational_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.atom_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.transposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.swap_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.faithful_on_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.scalar_bij' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Field.scalarDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.integers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.adeles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.split_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.placeMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.placeIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.place_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.place_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.diagonal_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.place_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.complement_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.null_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Adelic.integral_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.signs15' depends on axioms: [propext]
+'CondensedApex.Rejection.rows15' does not depend on any axioms
+'CondensedApex.Rejection.cols15' does not depend on any axioms
+'CondensedApex.Rejection.left15' depends on axioms: [propext]
+'CondensedApex.Rejection.right15' depends on axioms: [propext]
+'CondensedApex.Rejection.caps15' does not depend on any axioms
+'CondensedApex.Rejection.reject15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows16' does not depend on any axioms
+'CondensedApex.Rejection.cols16' does not depend on any axioms
+'CondensedApex.Rejection.left16' depends on axioms: [propext]
+'CondensedApex.Rejection.right16' depends on axioms: [propext]
+'CondensedApex.Rejection.caps16' does not depend on any axioms
+'CondensedApex.Rejection.reject16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows17' does not depend on any axioms
+'CondensedApex.Rejection.cols17' does not depend on any axioms
+'CondensedApex.Rejection.caps17' does not depend on any axioms
+'CondensedApex.Rejection.reject17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows18' does not depend on any axioms
+'CondensedApex.Rejection.cols18' does not depend on any axioms
+'CondensedApex.Rejection.caps18' does not depend on any axioms
+'CondensedApex.Rejection.reject18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.signs19' depends on axioms: [propext]
+'CondensedApex.Rejection.rows19' does not depend on any axioms
+'CondensedApex.Rejection.cols19' does not depend on any axioms
+'CondensedApex.Rejection.left19' depends on axioms: [propext]
+'CondensedApex.Rejection.right19' depends on axioms: [propext]
+'CondensedApex.Rejection.caps19' does not depend on any axioms
+'CondensedApex.Rejection.reject19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows20' does not depend on any axioms
+'CondensedApex.Rejection.cols20' does not depend on any axioms
+'CondensedApex.Rejection.left20' depends on axioms: [propext]
+'CondensedApex.Rejection.right20' depends on axioms: [propext]
+'CondensedApex.Rejection.caps20' does not depend on any axioms
+'CondensedApex.Rejection.reject20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.wt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.pair_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.pivot_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.point_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.full_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.other_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.paired_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.pivot_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.swap_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.weightedMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.local_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.reserve_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.reserve_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.tail_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.absorb_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.Expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.expansion_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.solo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.Motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.Motion.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.Motion.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.solo_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.double_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.high_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.joined_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.rest_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.norm_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.new_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.Wge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.Wpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.shrink_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.shrink_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.norm_unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.bestPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.best_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.attain_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.best_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.envelope_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.center_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.strict_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.center_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.signs9' depends on axioms: [propext]
+'CondensedApex.Rejection.rows9' does not depend on any axioms
+'CondensedApex.Rejection.left9' depends on axioms: [propext]
+'CondensedApex.Rejection.right9' depends on axioms: [propext]
+'CondensedApex.Rejection.caps9' does not depend on any axioms
+'CondensedApex.Rejection.reject9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows10' does not depend on any axioms
+'CondensedApex.Rejection.left10' depends on axioms: [propext]
+'CondensedApex.Rejection.right10' depends on axioms: [propext]
+'CondensedApex.Rejection.caps10' does not depend on any axioms
+'CondensedApex.Rejection.reject10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows11' does not depend on any axioms
+'CondensedApex.Rejection.cols11' does not depend on any axioms
+'CondensedApex.Rejection.left11' depends on axioms: [propext]
+'CondensedApex.Rejection.right11' depends on axioms: [propext]
+'CondensedApex.Rejection.caps11' does not depend on any axioms
+'CondensedApex.Rejection.reject11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows12' does not depend on any axioms
+'CondensedApex.Rejection.cols12' does not depend on any axioms
+'CondensedApex.Rejection.left12' depends on axioms: [propext]
+'CondensedApex.Rejection.right12' depends on axioms: [propext]
+'CondensedApex.Rejection.caps12' does not depend on any axioms
+'CondensedApex.Rejection.reject12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows13' does not depend on any axioms
+'CondensedApex.Rejection.cols13' does not depend on any axioms
+'CondensedApex.Rejection.caps13' does not depend on any axioms
+'CondensedApex.Rejection.reject13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows14' does not depend on any axioms
+'CondensedApex.Rejection.cols14' does not depend on any axioms
+'CondensedApex.Rejection.left14' depends on axioms: [propext]
+'CondensedApex.Rejection.right14' depends on axioms: [propext]
+'CondensedApex.Rejection.caps14' does not depend on any axioms
+'CondensedApex.Rejection.reject14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.signs1' depends on axioms: [propext]
+'CondensedApex.Rejection.rows1' does not depend on any axioms
+'CondensedApex.Rejection.left1' depends on axioms: [propext]
+'CondensedApex.Rejection.right1' depends on axioms: [propext]
+'CondensedApex.Rejection.caps1' does not depend on any axioms
+'CondensedApex.Rejection.reject1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows3' does not depend on any axioms
+'CondensedApex.Rejection.left3' depends on axioms: [propext]
+'CondensedApex.Rejection.right3' depends on axioms: [propext]
+'CondensedApex.Rejection.caps3' does not depend on any axioms
+'CondensedApex.Rejection.reject3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows4' does not depend on any axioms
+'CondensedApex.Rejection.cols4' does not depend on any axioms
+'CondensedApex.Rejection.caps4' does not depend on any axioms
+'CondensedApex.Rejection.reject4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows5' does not depend on any axioms
+'CondensedApex.Rejection.cols5' does not depend on any axioms
+'CondensedApex.Rejection.caps5' does not depend on any axioms
+'CondensedApex.Rejection.reject5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows6' does not depend on any axioms
+'CondensedApex.Rejection.cols6' does not depend on any axioms
+'CondensedApex.Rejection.caps6' does not depend on any axioms
+'CondensedApex.Rejection.reject6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.signs7' depends on axioms: [propext]
+'CondensedApex.Rejection.left7' depends on axioms: [propext]
+'CondensedApex.Rejection.right7' depends on axioms: [propext]
+'CondensedApex.Rejection.reject7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.cols8' does not depend on any axioms
+'CondensedApex.Rejection.left8' depends on axioms: [propext]
+'CondensedApex.Rejection.right8' depends on axioms: [propext]
+'CondensedApex.Rejection.reject8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.signs21' depends on axioms: [propext]
+'CondensedApex.Rejection.rows21' does not depend on any axioms
+'CondensedApex.Rejection.left21' depends on axioms: [propext]
+'CondensedApex.Rejection.right21' depends on axioms: [propext]
+'CondensedApex.Rejection.caps21' does not depend on any axioms
+'CondensedApex.Rejection.reject21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.cols22' does not depend on any axioms
+'CondensedApex.Rejection.left22' depends on axioms: [propext]
+'CondensedApex.Rejection.right22' depends on axioms: [propext]
+'CondensedApex.Rejection.caps22' does not depend on any axioms
+'CondensedApex.Rejection.reject22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows23' does not depend on any axioms
+'CondensedApex.Rejection.left23' depends on axioms: [propext]
+'CondensedApex.Rejection.right23' depends on axioms: [propext]
+'CondensedApex.Rejection.caps23' does not depend on any axioms
+'CondensedApex.Rejection.reject23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.cols24' does not depend on any axioms
+'CondensedApex.Rejection.left24' depends on axioms: [propext]
+'CondensedApex.Rejection.right24' depends on axioms: [propext]
+'CondensedApex.Rejection.caps24' does not depend on any axioms
+'CondensedApex.Rejection.reject24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.rows25' does not depend on any axioms
+'CondensedApex.Rejection.cols25' does not depend on any axioms
+'CondensedApex.Rejection.left25' depends on axioms: [propext]
+'CondensedApex.Rejection.right25' depends on axioms: [propext]
+'CondensedApex.Rejection.caps25' does not depend on any axioms
+'CondensedApex.Rejection.reject25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.down_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.row_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.pivot_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.centering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.leftEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.rightEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.splitCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.pivotCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.rowHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.colHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.rowTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.colTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.range_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.slope_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.Errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rigidity.errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.ListN' does not depend on any axioms
+'CondensedApex.Rejection.decode' depends on axioms: [propext]
+'CondensedApex.Rejection.major' depends on axioms: [propext]
+'CondensedApex.Rejection.passes' depends on axioms: [propext]
+'CondensedApex.Rejection.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.Reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.applyWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Rejection.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.headRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.amount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.value_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.debited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.slope_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.transported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.opAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.read_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.price_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.test_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Lower.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.complete_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.null_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.unitAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.point_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.point_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pre_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pre_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pre_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.gen_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.evaluate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.evaluate_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.table_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.number_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.rectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.depth' does not depend on any axioms
+'CondensedApex.Projection.width' depends on axioms: [propext]
+'CondensedApex.Projection.leadingFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.leadingFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.balance' depends on axioms: [propext, Quot.sound]
+'CondensedApex.Projection.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.finite_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.identity_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.full_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.density_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.full_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.full_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.profilePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.local_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.alpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.alphaUsed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.price_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.both_readers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.large_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.collision_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.strong_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.loss_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.loss_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.descend_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.select_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.cancel_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.weight_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.compressed_measurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.compression_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Projection.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.shift_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.inc_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.sur_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.test_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.compare_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.moveR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.moveL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.shift_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.suspendEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.reassocDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.outputShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.inputShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.faithful_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.rowSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.clean_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.clean_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.row_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.bc_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.bq_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Grid.quotientModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.curry_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.pre_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.previous_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.delta_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Corona.delta_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.symmetric_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.local_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.tax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.weighted_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.Terms.charge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.Terms.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.pooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.funding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.column_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.base_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.point_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.choose_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.unitFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.unit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.budget_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.fee_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.budget_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.Terms.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.joint_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.single_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.dense_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.JointCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.gap_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.continuous_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.ratio_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.forced_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.pooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.buy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.fee_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.lower_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.SlopeOK.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.fee_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.quote3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.direction_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.exact_vote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.group_buy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.two_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.medium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.slope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.prize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.useRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.payout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.unitFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.unit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.budget_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.fee_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.budget_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.reserveCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.choose_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.purchase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.vertex.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.face.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Sheet.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Sheet.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Sheet.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.choose_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.purchase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Terms.charge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Terms.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.pooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.high_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.funding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.column_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.SlopeOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.Terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.Menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.strict_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Scale.transport_debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.slope3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.tariff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.saving3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.compare_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Vote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Vote.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Vote.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Vote.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Vote.abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.Triple.vote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.broad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.shape_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.chord_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Roll.cauchy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Vector.underlying' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Vector.object' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Vector.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Vector.endos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CondensedApex.Vector.matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS #print axioms 808 allowed: propext Classical.choice Quot.sound
+$ timeout 480 leanchecker -v CondensedApex
+replaying CondensedApex
+$ timeout 480 leanchecker -v CondensedApex.AcyclicCover
+replaying CondensedApex.AcyclicCover
+$ timeout 480 leanchecker -v CondensedApex.Adelic
+replaying CondensedApex.Adelic
+$ timeout 480 leanchecker -v CondensedApex.AdelicStages
+replaying CondensedApex.AdelicStages
+$ timeout 480 leanchecker -v CondensedApex.AllDegrees
+replaying CondensedApex.AllDegrees
+$ timeout 480 leanchecker -v CondensedApex.Bounded
+replaying CondensedApex.Bounded
+$ timeout 480 leanchecker -v CondensedApex.BoundedCharacters
+replaying CondensedApex.BoundedCharacters
+$ timeout 480 leanchecker -v CondensedApex.Contraction
+replaying CondensedApex.Contraction
+$ timeout 480 leanchecker -v CondensedApex.Coordinates
+replaying CondensedApex.Coordinates
+$ timeout 480 leanchecker -v CondensedApex.CoronaDual
+replaying CondensedApex.CoronaDual
+$ timeout 480 leanchecker -v CondensedApex.CoronaTensor
+replaying CondensedApex.CoronaTensor
+$ timeout 480 leanchecker -v CondensedApex.DerivedQuotient
+replaying CondensedApex.DerivedQuotient
+$ timeout 480 leanchecker -v CondensedApex.Disjoint
+replaying CondensedApex.Disjoint
+$ timeout 480 leanchecker -v CondensedApex.Division
+replaying CondensedApex.Division
+$ timeout 480 leanchecker -v CondensedApex.DivisionDual
+replaying CondensedApex.DivisionDual
+$ timeout 480 leanchecker -v CondensedApex.DualExt
+replaying CondensedApex.DualExt
+$ timeout 480 leanchecker -v CondensedApex.DualMap
+replaying CondensedApex.DualMap
+$ timeout 480 leanchecker -v CondensedApex.DualTest
+replaying CondensedApex.DualTest
+$ timeout 480 leanchecker -v CondensedApex.FactorialBound
+replaying CondensedApex.FactorialBound
+$ timeout 480 leanchecker -v CondensedApex.FactorialDual
+replaying CondensedApex.FactorialDual
+$ timeout 480 leanchecker -v CondensedApex.FieldDual
+replaying CondensedApex.FieldDual
+$ timeout 480 leanchecker -v CondensedApex.FieldExt
+replaying CondensedApex.FieldExt
+$ timeout 480 leanchecker -v CondensedApex.GlobalDual
+replaying CondensedApex.GlobalDual
+$ timeout 480 leanchecker -v CondensedApex.GlobalStages
+replaying CondensedApex.GlobalStages
+$ timeout 480 leanchecker -v CondensedApex.GridCut
+replaying CondensedApex.GridCut
+$ timeout 480 leanchecker -v CondensedApex.GridMono
+replaying CondensedApex.GridMono
+$ timeout 480 leanchecker -v CondensedApex.GridSquare
+replaying CondensedApex.GridSquare
+$ timeout 480 leanchecker -v CondensedApex.HalfBridge
+replaying CondensedApex.HalfBridge
+$ timeout 480 leanchecker -v CondensedApex.HalfConcavity
+replaying CondensedApex.HalfConcavity
+$ timeout 480 leanchecker -v CondensedApex.HalfConclusion
+replaying CondensedApex.HalfConclusion
+$ timeout 480 leanchecker -v CondensedApex.HalfInputs
+replaying CondensedApex.HalfInputs
+$ timeout 480 leanchecker -v CondensedApex.HalfOperators
+replaying CondensedApex.HalfOperators
+$ timeout 480 leanchecker -v CondensedApex.HalfProjection
+replaying CondensedApex.HalfProjection
+$ timeout 480 leanchecker -v CondensedApex.HalfTables
+replaying CondensedApex.HalfTables
+$ timeout 480 leanchecker -v CondensedApex.IntegerDual
+replaying CondensedApex.IntegerDual
+$ timeout 480 leanchecker -v CondensedApex.IntegerShift
+replaying CondensedApex.IntegerShift
+$ timeout 480 leanchecker -v CondensedApex.IntegerValue
+replaying CondensedApex.IntegerValue
+$ timeout 480 leanchecker -v CondensedApex.Intertwine
+replaying CondensedApex.Intertwine
+$ timeout 480 leanchecker -v CondensedApex.LocalDual
+replaying CondensedApex.LocalDual
+$ timeout 480 leanchecker -v CondensedApex.LocalFactor
+replaying CondensedApex.LocalFactor
+$ timeout 480 leanchecker -v CondensedApex.LowerAsymmetric
+replaying CondensedApex.LowerAsymmetric
+$ timeout 480 leanchecker -v CondensedApex.LowerDecompositions
+replaying CondensedApex.LowerDecompositions
+$ timeout 480 leanchecker -v CondensedApex.LowerEnvelope
+replaying CondensedApex.LowerEnvelope
+$ timeout 480 leanchecker -v CondensedApex.LowerExpansion
+replaying CondensedApex.LowerExpansion
+$ timeout 480 leanchecker -v CondensedApex.LowerExtension
+replaying CondensedApex.LowerExtension
+$ timeout 480 leanchecker -v CondensedApex.LowerFrame
+replaying CondensedApex.LowerFrame
+$ timeout 480 leanchecker -v CondensedApex.LowerLocal
+replaying CondensedApex.LowerLocal
+$ timeout 480 leanchecker -v CondensedApex.LowerOrderEight
+replaying CondensedApex.LowerOrderEight
+$ timeout 480 leanchecker -v CondensedApex.LowerOrderFour
+replaying CondensedApex.LowerOrderFour
+$ timeout 480 leanchecker -v CondensedApex.LowerOrderTwelve
+replaying CondensedApex.LowerOrderTwelve
+$ timeout 480 leanchecker -v CondensedApex.LowerPerturb
+replaying CondensedApex.LowerPerturb
+$ timeout 480 leanchecker -v CondensedApex.LowerPlanes
+replaying CondensedApex.LowerPlanes
+$ timeout 480 leanchecker -v CondensedApex.LowerSlopes
+replaying CondensedApex.LowerSlopes
+$ timeout 480 leanchecker -v CondensedApex.LowerTable
+replaying CondensedApex.LowerTable
+$ timeout 480 leanchecker -v CondensedApex.LowerTransport
+replaying CondensedApex.LowerTransport
+$ timeout 480 leanchecker -v CondensedApex.LowerWitness
+replaying CondensedApex.LowerWitness
+$ timeout 480 leanchecker -v CondensedApex.NullRigidity
+replaying CondensedApex.NullRigidity
+$ timeout 480 leanchecker -v CondensedApex.PointRange
+replaying CondensedApex.PointRange
+$ timeout 480 leanchecker -v CondensedApex.Precompose
+replaying CondensedApex.Precompose
+$ timeout 480 leanchecker -v CondensedApex.ProfiniteDual
+replaying CondensedApex.ProfiniteDual
+$ timeout 480 leanchecker -v CondensedApex.ProjectionAverage
+replaying CondensedApex.ProjectionAverage
+$ timeout 480 leanchecker -v CondensedApex.ProjectionCost
+replaying CondensedApex.ProjectionCost
+$ timeout 480 leanchecker -v CondensedApex.ProjectionDegree
+replaying CondensedApex.ProjectionDegree
+$ timeout 480 leanchecker -v CondensedApex.ProjectionIdentity
+replaying CondensedApex.ProjectionIdentity
+$ timeout 480 leanchecker -v CondensedApex.ProjectionInjective
+replaying CondensedApex.ProjectionInjective
+$ timeout 480 leanchecker -v CondensedApex.ProjectionProfiles
+replaying CondensedApex.ProjectionProfiles
+$ timeout 480 leanchecker -v CondensedApex.ProjectionReadout
+replaying CondensedApex.ProjectionReadout
+$ timeout 480 leanchecker -v CondensedApex.ProjectionSignal
+replaying CondensedApex.ProjectionSignal
+$ timeout 480 leanchecker -v CondensedApex.ProjectionWeights
+replaying CondensedApex.ProjectionWeights
+$ timeout 480 leanchecker -v CondensedApex.QuotientTest
+replaying CondensedApex.QuotientTest
+$ timeout 480 leanchecker -v CondensedApex.SelfCone
+replaying CondensedApex.SelfCone
+$ timeout 480 leanchecker -v CondensedApex.ShiftDual
+replaying CondensedApex.ShiftDual
+$ timeout 480 leanchecker -v CondensedApex.TensorExact
+replaying CondensedApex.TensorExact
+$ timeout 480 leanchecker -v CondensedApex.TransposedSequence
+replaying CondensedApex.TransposedSequence
+$ timeout 480 leanchecker -v CondensedApex.UpperArea
+replaying CondensedApex.UpperArea
+$ timeout 480 leanchecker -v CondensedApex.UpperCharge
+replaying CondensedApex.UpperCharge
+$ timeout 480 leanchecker -v CondensedApex.UpperChart
+replaying CondensedApex.UpperChart
+$ timeout 480 leanchecker -v CondensedApex.UpperChoice
+replaying CondensedApex.UpperChoice
+$ timeout 480 leanchecker -v CondensedApex.UpperCost
+replaying CondensedApex.UpperCost
+$ timeout 480 leanchecker -v CondensedApex.UpperCoupled
+replaying CondensedApex.UpperCoupled
+$ timeout 480 leanchecker -v CondensedApex.UpperDense
+replaying CondensedApex.UpperDense
+$ timeout 480 leanchecker -v CondensedApex.UpperDispatch
+replaying CondensedApex.UpperDispatch
+$ timeout 480 leanchecker -v CondensedApex.UpperFlux
+replaying CondensedApex.UpperFlux
+$ timeout 480 leanchecker -v CondensedApex.UpperForce
+replaying CondensedApex.UpperForce
+$ timeout 480 leanchecker -v CondensedApex.UpperFund
+replaying CondensedApex.UpperFund
+$ timeout 480 leanchecker -v CondensedApex.UpperGain
+replaying CondensedApex.UpperGain
+$ timeout 480 leanchecker -v CondensedApex.UpperMatrix
+replaying CondensedApex.UpperMatrix
+$ timeout 480 leanchecker -v CondensedApex.UpperOffer
+replaying CondensedApex.UpperOffer
+$ timeout 480 leanchecker -v CondensedApex.UpperOperator
+replaying CondensedApex.UpperOperator
+$ timeout 480 leanchecker -v CondensedApex.UpperPack
+replaying CondensedApex.UpperPack
+$ timeout 480 leanchecker -v CondensedApex.UpperReserve
+replaying CondensedApex.UpperReserve
+$ timeout 480 leanchecker -v CondensedApex.UpperSavings
+replaying CondensedApex.UpperSavings
+$ timeout 480 leanchecker -v CondensedApex.UpperScale
+replaying CondensedApex.UpperScale
+$ timeout 480 leanchecker -v CondensedApex.UpperSelection
+replaying CondensedApex.UpperSelection
+$ timeout 480 leanchecker -v CondensedApex.UpperSheet
+replaying CondensedApex.UpperSheet
+$ timeout 480 leanchecker -v CondensedApex.UpperSparse
+replaying CondensedApex.UpperSparse
+$ timeout 480 leanchecker -v CondensedApex.UpperSparseFee
+replaying CondensedApex.UpperSparseFee
+$ timeout 480 leanchecker -v CondensedApex.UpperTerms
+replaying CondensedApex.UpperTerms
+$ timeout 480 leanchecker -v CondensedApex.UpperTheorem
+replaying CondensedApex.UpperTheorem
+$ timeout 480 leanchecker -v CondensedApex.UpperTransport
+replaying CondensedApex.UpperTransport
+$ timeout 480 leanchecker -v CondensedApex.UpperTriple
+replaying CondensedApex.UpperTriple
+$ timeout 480 leanchecker -v CondensedApex.UpperTwoScales
+replaying CondensedApex.UpperTwoScales
+$ timeout 480 leanchecker -v CondensedApex.UpperVote
+replaying CondensedApex.UpperVote
+$ timeout 480 leanchecker -v CondensedApex.UpperWidth
+replaying CondensedApex.UpperWidth
+$ timeout 480 leanchecker -v CondensedApex.VectorTest
+replaying CondensedApex.VectorTest
+PASS leanchecker -v 105 of 105
