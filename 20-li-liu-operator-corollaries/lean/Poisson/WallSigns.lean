@@ -7,51 +7,38 @@ set_option maxHeartbeats 24000000
 set_option maxRecDepth 30000
 namespace Poisson.WallSigns
 
-/-- The two child prices can be raised separately when bounding the rebate below. -/
-theorem change (m M n u v q : ℝ) (hm : 0 < m) (hM : 0 < M)
-    (hd : 0 < m*n-u*v*q^2/4) (he : 0 < M*n-u*v*q^2/4) :
-    (u/m - (n*u+m*v-q*u*v)/(m*n-u*v*q^2/4)) -
-    (u/M - (n*u+M*v-q*u*v)/(M*n-u*v*q^2/4)) =
-    (M-m)*u*(1/(m*M) -
-      (n-v*q/2)/(m*n-u*v*q^2/4)*((n-v*q/2)/(M*n-u*v*q^2/4))) := by
-  generalize hd1 : m*n-u*v*q^2/4 = D at hd ⊢
-  generalize he1 : M*n-u*v*q^2/4 = E at he ⊢
-  field_simp
-  subst D
-  subst E
+/-- Shift both coordinates by a multiple of a common trial vector. -/
+theorem trial (x y z w a b c e f m n k : ℝ) :
+    let Q := fun u v => m*u^2+2*k*u*v+n*v^2
+    let h := x-c*z
+    let j := y-c*w
+    2*((c*a+e)*x+(c*b+f)*y)-Q x y =
+      c^2*(2*(a*z+b*w)-Q z w) + 2*c*(e*z+f*w) +
+      2*((c*(a-m*z-k*w)+e)*h+(c*(b-k*z-n*w)+f)*j)-Q h j := by
+  dsimp
   ring
 
-theorem rebate (m M u z w : ℝ) (hu : 0 ≤ u) (h : m ≤ M)
-    (hz : z ≤ 1/m) (hw : w ≤ 1/M) (hp : 0 ≤ w) (hm : 0 < m) :
-    0 ≤ (M-m)*u*(1/(m*M)-z*w) := by
-  apply mul_nonneg (mul_nonneg (sub_nonneg.mpr h) hu)
-  apply sub_nonneg.mpr
-  rw [one_div, mul_inv]
-  simpa only [one_div] using mul_le_mul hz hw hp (by positivity)
+theorem coercive (x y m n k l : ℝ) (hm : l ≤ m) (hn : l ≤ n)
+    (hk : 0 ≤ k) (hb : k ≤ 1/2) :
+    (l-1/2)*(x^2+y^2) ≤ m*x^2+2*k*x*y+n*y^2 := by
+  nlinarith only [mul_nonneg (sub_nonneg.mpr hm) (sq_nonneg x),
+    mul_nonneg (sub_nonneg.mpr hn) (sq_nonneg y), mul_nonneg hk (sq_nonneg (x+y)),
+    mul_nonneg (sub_nonneg.mpr hb) (add_nonneg (sq_nonneg x) (sq_nonneg y))]
 
-theorem tangent (a b s c d j t : ℝ) (hs : a ≤ s) (ht : s ≤ b)
-    (hd : 0 ≤ d) (hj : 0 ≤ t) :
-    c*(j+t*(b-s))+d*j*(s-a) ≤ (c+d*(s-a))*(j+t*(b-s)) := by
-  nlinarith only [mul_nonneg (mul_nonneg hd hj)
-    (mul_nonneg (sub_nonneg.mpr hs) (sub_nonneg.mpr ht))]
+theorem residual (x y q : ℝ) (hq : 0 < q) : 2*x*y-q*y^2 ≤ x^2/q := by
+  rw [le_div_iff₀ hq]
+  nlinarith only [sq_nonneg (x-q*y)]
 
-theorem quadraticGap (A B C a b t p : ℝ) (h : A ≤ p) (hp : 0 ≤ p)
-    (ht : 0 ≤ t) (hu : t ≤ 1)
-    (hl : p*(b-a)^2/4 ≤ A*a^2+B*a+C) (hr : p*(b-a)^2/4 ≤ A*b^2+B*b+C) :
-    let s := (1-t)*a+t*b
-    0 ≤ A*s^2+B*s+C := by
-  dsimp
-  nlinarith only [mul_nonneg ht (sub_nonneg.mpr hr),
-    mul_nonneg (sub_nonneg.mpr hu) (sub_nonneg.mpr hl),
-    mul_nonneg hp (mul_nonneg (sq_nonneg (t-1/2)) (sq_nonneg (b-a))),
-    mul_nonneg (sub_nonneg.mpr h)
-      (mul_nonneg (mul_nonneg ht (sub_nonneg.mpr hu)) (sq_nonneg (a-b)))]
+theorem allocate (x y d : ℝ) (hd : 0 < d) :
+    (x+y)^2 ≤ (1+1/d)*x^2+(1+d)*y^2 := by
+  apply sub_nonneg.mp
+  rw [show (1+1/d)*x^2+(1+d)*y^2-(x+y)^2 = (x-d*y)^2/d by field_simp; ring]
+  exact div_nonneg (sq_nonneg _) hd.le
 
-/-- Twelve times the variance of A*t + B*t^2/2 on the unit interval. -/
-theorem variance (A B : ℝ) :
-    12*(A^2/3+A*B/4+B^2/20-(A/2+B/6)^2) = A^2+A*B+4*B^2/15 := by ring
+theorem shiftedVariance (r I J : ℝ) (hr : 0 < r) :
+    r^2*(J/(2*r)-(I/r)^2) = r*J/2-I^2 := by
+  field_simp
 
-/-- An extra nonconstant coordinate has no effect in the central pairing. -/
 theorem noDirectMode (w a b c d : ℝ) (hc : c=0) (hd : d=0) :
     w*(a+c)*(b+d) = w*a*b := by rw [hc,hd,add_zero,add_zero]
 
@@ -71,53 +58,73 @@ theorem absorb (L z d A H τ : ℝ) (hd : 0 < L-z*d) (ha : 0 < L-z*A)
   rw [div_le_div_iff₀ (by positivity) hu]
   nlinarith only [mul_le_mul_of_nonneg_right h (sub_nonneg.mpr he)]
 
-/-- Each unpaired low coordinate must pay at least the missing support. -/
 theorem chargePair (x y u v h : ℝ) (ha : 1 ≤ h) (hb : h < x+y) (hc : h < u+v) :
     2 < x+y+u+v := by linarith
 
-theorem clippedBand (h e t : ℝ) (he : 0 < e) (ht : 0 < t) (hb : t < 1)
-    (ha : 1 ≤ h) :
-    2/3 < 1-t/3 ∧ 0 < h-1+e+t/2 ∧
-    h < (h-1+e+t/2)+(1-t/3) ∧ h-1+e+t ≤ 2*(h-1+e+t/2) := by
-  constructor
-  · linarith
-  constructor
-  · linarith
+/-- Neither low band suffices on its own. -/
+theorem twoNeeded (h t : ℝ) (ht : 0 < t) (hb : t < 1/2) (ha : 1 ≤ h) :
+    2/3 < 1-t/2 ∧ 0 < (h-1)/2+3*t/10 ∧
+    1-49*t/100+((h-1)/2+9*t/25) < h ∧
+    h < 1-t/2+((h-1)/2+3*t/10)+((h-1)/2+7*t/20) ∧
+    (h-1)/2+31*t/100 ≤ (9/8)*((h-1)/2+3*t/10) ∧
+    (h-1)/2+9*t/25 ≤ (9/8)*((h-1)/2+7*t/20) := by
+  refine ⟨?_,?_,?_,?_,?_,?_⟩ <;> linarith
+
+/-- If two blocks share their auxiliary sign, the two residual singletons
+    cannot both be below the unsigned threshold. -/
+theorem shared (y u z v w s a b : ℝ) (hu : y+u < 1) (hv : z+v < 1)
+    (hw : w^2 = 1) (hs : s^2 = 1) :
+    y+u+z+v < 2 ∧ (w*s*a)*(w*s*b) = a*b := by
+  refine ⟨by linarith, ?_⟩
+  calc
+    _ = w^2*s^2*(a*b) := by ring
+    _ = _ := by rw [hw, hs, one_mul, one_mul]
+
+theorem sharedEven (t a : ℝ) (ht : 0 < t) (ha : t < a) :
+    2 < 2*(1-t/2)+2*(a/2+3*t/10) ∧ a/2+9*t/25 < a := by
   constructor <;> linarith
 
-/-- Absolute ratios of successive odd Hermite contributions are strictly below one. -/
-theorem alternates (j a : ℝ) (hj : 1 ≤ j) (ha : a^2 ≤ (7/5)^2) :
+theorem alternates (j a : ℝ) (hj : 1 ≤ j) (ha : a^2 ≤ (8/5)^2) :
     j*a^2 < (j+1)*(j+2) := by
   nlinarith only [hj, sq_nonneg j, mul_le_mul_of_nonneg_left ha (by linarith : 0 ≤ j)]
 
-/-- Two disjoint low directions give a product of signs. -/
-theorem pairedTail (j a : ℝ) (hj : 1 ≤ j) (ha : a^2 ≤ (1/2)^2) :
-    16*j*a^2 < (j+1)*(j+2) := by
-  nlinarith only [hj, sq_nonneg (j-1/2), mul_le_mul_of_nonneg_left ha (by linarith : 0 ≤ j)]
+theorem pairedTail (j a : ℝ) (hj : 1 ≤ j) (ht : j = 1 ∨ 3 ≤ j) (ha : a^2 < 1/3) :
+    18*j*a^2 < (j+1)*(j+2) := by
+  have v := mul_lt_mul_of_pos_left ha (by linarith : 0 < j)
+  rcases ht with h|h
+  · subst j
+    norm_num at v ⊢
+    linarith
+  · nlinarith only [v,h,sq_nonneg (j-3)]
 
-theorem twoClip :
-    ((7/5:ℚ)^2/8 < (1/2)^2) ∧
-    (1-1/16:ℚ)*(16/15)=1 ∧ (16/15:ℚ)^2*(1/2) < 1 ∧
-    (1/2:ℚ) < 9/16 ∧ (9/16:ℚ) < 3/4 ∧ (3/4:ℚ) < 27/32 ∧
-    (27/32:ℚ) < 1 ∧ (9/16:ℚ) = (9/8)*(1/2) ∧ (27/32:ℚ) = (9/8)*(3/4) := by
-  decide +kernel
+def B : ℚ := (2/3)*(18/17)^2
+
+theorem constants :
+    (1/10^18:ℚ) < 23938/10^5 ∧ (23938/10^5:ℚ) < 28441/10^5 ∧
+    (12/5:ℚ)^4 > 2^5 ∧ (8/5:ℚ)^2/8 < 1/3 ∧ (1/3:ℚ)*(18/17)^4 < 1 ∧
+    (3/2*B)^4*3^3 < 8^2 ∧ (1/3:ℚ)*(3*(4/5)*B/8)^2 < 1/50 ∧
+    (1:ℚ)-1/3+1/5-1/7+1/9-1/11+1/13-1/15 > 3/4 ∧
+    (41619/100000:ℚ) < 4163/10000 ∧ (6999/5000:ℚ) < 14/10 ∧
+    (3293/2500:ℚ) < 132/100 := by decide +kernel
 
 theorem perturb (G L F P : ℝ) (hG : 0 ≤ G) (hF : F ≤ L*G)
-    (hP : P-F ≤ (2/10^6)*G) :
-    P ≤ (L+1/10^5)*G := by linarith
+    (hP : P-F ≤ (2/10^9)*G) :
+    P ≤ (L+1/10^8)*G := by linarith
 
-#print axioms change
-#print axioms rebate
-#print axioms tangent
-#print axioms quadraticGap
-#print axioms variance
+#print axioms trial
+#print axioms coercive
+#print axioms residual
+#print axioms allocate
+#print axioms shiftedVariance
 #print axioms noDirectMode
 #print axioms difference
 #print axioms absorb
 #print axioms chargePair
-#print axioms clippedBand
+#print axioms twoNeeded
+#print axioms shared
+#print axioms sharedEven
 #print axioms alternates
 #print axioms pairedTail
-#print axioms twoClip
+#print axioms constants
 #print axioms perturb
 end Poisson.WallSigns

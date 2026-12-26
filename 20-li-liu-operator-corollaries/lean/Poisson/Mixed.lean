@@ -1,4 +1,8 @@
-import Poisson.MixedProfile
+import Poisson.MixedUpper
+import Poisson.MixedTrace
+import Poisson.MixedLow
+import Poisson.MixedCaph
+import Poisson.MixedRatio
 import Poisson.MixedCore
 import Poisson.MixedBand1
 import Poisson.MixedBand2
@@ -16,24 +20,31 @@ open Poisson.Integrals
 def cap1 := Bound1.cap Band1.lo Band1.hi Band1.lo Band1.hi
 def cap2 := Bound2.cap Band2.lo Band2.hi Band1.lo Band1.hi
 def cap3 := Bound3.cap Band3.lo Band3.hi Band1.lo Band1.hi
-def x : ℚ := 41892833/10^8
-def width : ℚ := 2*x/(1+2*x)-1/10^11
+def x : ℚ := 418888771606/10^12
+def width : ℚ := 2*x/(1+2*x)-1/10^14
 def saving := Band1.saving + Band2.saving + Band3.saving
 def cap := cap1 + cap2 + cap3
-def margin := width*(B-eps+saving/2)-G-eps
-def demand (y : ℚ) := (G-eps)/y-2*(B-G+2*eps)
-theorem enough : 0 < width ∧ width < 2*x/(1+2*x) ∧ x < 418930/10^6 ∧
-    bracket saving 409713745634 ∧ bracket margin 7723160 ∧
+def withGain (v : ℚ) := width*(B-eps+v/2)-G-eps
+def margin := withGain saving
+def demand (y : ℚ) := (G-eps)/y-2*(B-G+1/10^7)
+def critical := (G+eps)/(2*(B-G-2*eps)+saving)
+def barrier := (G-eps)/(2*(B-G+1/10^7)+cap)
+theorem enough : 0 < width ∧ width < 2*x/(1+2*x) ∧ x < 4189/10^4 ∧
+    bracket saving 3044758874926 ∧ bracket margin 3527 ∧
     0 < margin := by decide +kernel
+theorem ablation :
+    bracket (withGain Band1.saving) (-10668328194) ∧
+    bracket (withGain (Band1.saving + Band2.saving)) (-32999267) ∧
+    withGain Band1.saving < withGain (Band1.saving + Band2.saving) ∧
+    withGain (Band1.saving + Band2.saving) < 0 ∧
+    bracket critical 418888771605324 ∧ 0 < B-G-2*eps ∧ critical < x := by decide +kernel
 theorem ceiling :
-    bracket cap1 570673004712 ∧ bracket cap2 9318618352 ∧
-    bracket cap3 193686370 ∧ bracket cap 580185309435 ∧
-    bracket (demand (41892/10^5)) 610865818455 ∧
-    bracket (demand (41891/10^5)) 852396629680 ∧
-    bracket (demand (4189/10^4)) 1093938972575 ∧
-    cap < demand (41892/10^5) ∧ demand (41892/10^5) < demand (41891/10^5) ∧
-    demand (41891/10^5) < demand (4189/10^4) := by
-  decide +kernel
+    bracket cap1 3926538819900 ∧ bracket cap2 79805351421 ∧
+    bracket cap3 962071433 ∧ bracket cap 4007306242755 ∧
+    bracket (demand (41884782/10^8)) 4007388233230 ∧
+    cap < demand (41884782/10^8) ∧ bracket barrier 418847823486924 ∧
+    41884782/10^8 < barrier ∧ barrier < critical := by decide +kernel
 #print axioms enough
+#print axioms ablation
 #print axioms ceiling
 end Poisson.Mixed

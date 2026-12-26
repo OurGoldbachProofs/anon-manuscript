@@ -7,7 +7,7 @@ set_option Elab.async false
 namespace Poisson.Mixed
 
 abbrev Tape := List ℤ
-def p : ℚ := 169/900
+def p : ℚ := 49/256
 def eps : ℚ := 1/10^15
 def rat (t : Tape) (q : ℕ) := t.map fun x => (x:ℚ)/q
 def upper (k : ℕ) (a : ℚ) (lo hi : ℚ) := a*(if a < 0 then lo else hi)^k
@@ -17,37 +17,53 @@ instance (x : ℚ) (a : ℤ) : Decidable (bracket x a) := by unfold bracket; inf
 /-- Evaluate an antiderivative after removing the fractional power of its endpoint.
 All divisions inside the integer loop have a separate divisibility check. -/
 def integrate (a : Tape) (d m t z : ℕ) (ans : ℚ) : Bool :=
-  let ds := a.zipIdx.map fun (x,i) => (x,(169+900*(t+i))*m^(t+i))
+  let ds := a.zipIdx.map fun (x,i) => (x,(49+256*(t+i))*m^(t+i))
   0 < d && 0 < z && 0 < m &&
     ds.all (fun (_,v) => z%v == 0) &&
-    decide ((900:ℚ) * ((ds.map fun (x,v) => x*(z/v : ℕ)).sum : ℤ) / (z*d:ℕ) = ans)
+    decide ((256:ℚ) * ((ds.map fun (x,v) => x*(z/v : ℕ)).sum : ℤ) / (z*d:ℕ) = ans)
 
 def dot (x y : Tape) := (List.zipWith (· * ·) x y).sum
 def cost (a : Tape) := (a.map Int.natAbs).sum
 def projected (w v : Tape) (r : ℚ) : Prop :=
-  v.length = 324 ∧
-  -100000000000000 < r * 10^40 - (dot w v : ℚ) ∧
-  r * 10^40 - (dot w v : ℚ) < 100000000000000
+  v.length = 735 ∧
+  -(10^18) < r * 10^41 - (dot w v : ℚ) ∧
+  r * 10^41 - (dot w v : ℚ) < 10^18
 instance (w v : Tape) (r : ℚ) : Decidable (projected w v r) := by
   unfold projected; infer_instance
 
 def rootTest (k n : ℕ) := decide
-  (n^900 * (2*k)^169 ≤ (10^28:ℕ)^900 ∧ (10^28:ℕ)^900 < (n+1)^900 * (2*k)^169)
+  (n^256 * (2*k)^49 ≤ (10^28:ℕ)^256 ∧ (10^28:ℕ)^256 < (n+1)^256 * (2*k)^49)
 
 theorem tails :
-    p = (13/30)^2 ∧ (1:ℚ)/256/4 = 1/1024 ∧
-    2*10^40 < (128:ℕ)^14 * Nat.factorial 14 ∧
-    2*10^47 < (1024:ℕ)^16 ∧
-    ((10:ℚ)^14 * (1/10^40+6/10^47)) < 1/10^24 ∧
-    6*256^2*16*(10:ℚ)^14*(1/10^40+6/10^47) < eps/10 ∧
-    2*(10:ℚ)^6/10^24 < 1/10^14 ∧
-    1/10^24 + (20000:ℚ)/10^26 < 1/10^21 := by decide +kernel
+    p = (7/16)^2 ∧ 1/p < 6 ∧ p < 1/4 ∧
+    2*10^48 < (512:ℕ)^14 * Nat.factorial 14 ∧
+    (10:ℚ)^18 * 4 /10^48 < 1/10^28 ∧
+    6*256^2*64*(10:ℚ)^18/10^48 < eps/10 ∧
+    2*(10:ℚ)^9/10^28 < 1/10^14 ∧
+    1/10^28 + (20000:ℚ)/10^26 < 1/10^21 := by decide +kernel
 
-theorem ridge (a b x : ℝ) :
-    (a+|x| * b)^2 = (a+x*b)^2 + (if x<0 then -4*x*a*b else 0) := by
-  split
-  · rename_i h; rw [abs_of_neg h]; ring
-  · rename_i h; rw [abs_of_nonneg (le_of_not_gt h)]; ring
+theorem endpointMin (u v x t : ℝ) (hu : 0 < u) (hv : 0 < v) :
+    x^2/u + (t-x)^2/v = t^2/(u+v) + ((u+v)*x-u*t)^2/(u*v*(u+v)) := by
+  have hp : 0 < u+v := by positivity
+  field_simp
+  ring
+
+theorem separateKnown (a b x y : ℝ) (h : a+b = 0 ∨ x = 0) :
+    a*x*y + b*x*y = 0 := by
+  rcases h with h | h
+  · linear_combination x*y*h
+  · simp [h]
+
+theorem secondWindow (d : ℝ) (hd : 1/5 ≤ d) (hu : d ≤ 1/2) :
+    0 < 219/100-27/10*(1-d) ∧ 0 < 219/100-9/4*d ∧
+    d*(1-d)/4 < (219/100-27/10*(1-d))*(219/100-9/4*d) := by
+  refine ⟨by linarith, by linarith, ?_⟩
+  nlinarith [mul_nonneg (sub_nonneg.mpr hd) (sub_nonneg.mpr hu)]
+
+theorem windowNumbers :
+    (1:ℚ)+1/2 > 1 ∧ 2*(1/2:ℚ) = 1 ∧
+    (5/2:ℚ)+1/(2*(27/10)) < 27/10 ∧ (2:ℚ)+1/(2*(9/4)) < 9/4 ∧
+    (219/100:ℚ) < 1+1/(2*(41892833/10^8)) := by decide +kernel
 
 theorem traceBound (v c t a : ℝ) (hv : 0 < v) (hc : v*t^2 ≤ c) :
     2*a*t-c ≤ a^2/v := by
@@ -94,7 +110,10 @@ theorem inverseBound (u : ℝ) (hu : 0 ≤ u) (hh : u ≤ 1/2) :
     exact h2.trans (mul_le_mul_of_nonneg_left h1 (by linarith))
 
 #print axioms tails
-#print axioms ridge
+#print axioms endpointMin
+#print axioms separateKnown
+#print axioms secondWindow
+#print axioms windowNumbers
 #print axioms traceBound
 #print axioms tracePair
 #print axioms endpoints

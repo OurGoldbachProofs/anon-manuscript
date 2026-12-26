@@ -11,7 +11,7 @@ def height (f : Vec) : ℕ → ℚ
   | 0 => ints (prod [11/144,1/144] f)
   | n+1 => height (prod [11/12,1/12] f) n
 def mu (f : Vec) (j n : ℕ) : ℚ :=
-  if j = 6 then height f n else (lowMu[j]!)[n]!
+  if j = 7 then height f n else (lowMu[j]!)[n]!
 def power : List ℕ → ℕ → ℚ
   | [],_ => 1
   | j::js,n => ((List.range (n+1)).map fun i =>
@@ -40,7 +40,7 @@ def qform (N : Vec) (u : Row) : ℚ :=
   (List.zipWith (fun x y => x*((y:ℤ):ℚ)^2) N u).sum
 def normSum (N : Vec) (ms : List MatrixRows) : ℚ :=
   let rows := (ms.flatten.map fun u => u.map (fun z => z*z))
-  let sums := rows.foldl (List.zipWith (·+·)) (List.replicate 46 (0:ℤ))
+  let sums := rows.foldl (List.zipWith (·+·)) (List.replicate 65 (0:ℤ))
   (List.zipWith (fun x y => x*((y:ℤ):ℚ)) N sums).sum
 def unpack (ms : List (List ℕ)) : List (ℤ × List ℕ) :=
   match ms with
@@ -63,15 +63,15 @@ def shapeTest (b k : ℚ) (p : ℕ) (shape : Vec) (coeffs o : Row) (d : ℤ)
     min (t * lo[r]!) (t * hi[r]!)).sum
   let fee := (maxFee:ℚ)*10^14
   let gain : ℚ := b*(k*V+2*E-D-fee-(d:ℚ)*(unit:ℚ)*(p:ℚ)/100000000)-G
-  decide (coeffs.length = 46 ∧ coeffs[0]! = unit ∧ o.length = 38 ∧ 0 < d ∧
-    0 < z ∧ z < 1 ∧ 0 < p ∧ p < 100000000 ∧ 0 < minGain ∧ (minGain:ℚ)*10^14 < gain)
+  decide (coeffs.length = 65 ∧ coeffs[0]! = unit ∧ o.length = 69 ∧ 0 < d ∧
+    (k = 2 → coeffs[45]! = 0) ∧ 0 < z ∧ z < 1 ∧ 0 < p ∧ p < 100000000 ∧ 0 < minGain ∧ (minGain:ℚ)*10^14 < gain)
 def massTest (k : ℚ) (shape : Vec) (coeffs : Row) (code : ℕ) (tapes : List (List ℕ)) (D : ℚ) : Bool :=
   let ms := unpack tapes
   let f := prod [1,-1] (shape.map (·/100))
   let N := norm (height (prod f f) 0)
   let bad := ms.take (if k = 2 then 2 else 1)
   let cost := normSum N (bad.map fun (w,m) => m.map (packet w))/(bad.length:ℚ)
-  (List.range 46).map (word code) == coeffs && tapes.all (fun g => g.length == 46) &&
+  (List.range 65).map (word code) == coeffs && tapes.all (fun g => g.length == 65) &&
     decide (ms.length = (if k = 2 then 4 else 2) ∧ cost = D)
 def gramTest (code : ℕ) (d : ℤ) (tapes : List (List ℕ)) (maxFee : ℕ) : Bool :=
   decide (bill code d (unpack tapes) < (maxFee:ℚ)*10^14)

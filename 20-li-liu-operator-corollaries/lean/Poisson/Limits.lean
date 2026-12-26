@@ -6,20 +6,20 @@ set_option maxHeartbeats 4000000
 namespace Poisson.Limits
 
 theorem mixed (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (h : F ≤ (22027/10000)*G) (win : G < (2*x/(1+2*x))*F) : 5000/12027 < x := by
-  have a := Reflection.necessity (22027/10000) x G F (by norm_num) hx hg h win
+    (h : F ≤ (220192/100000)*G) (win : G < (2*x/(1+2*x))*F) : 3125/7512 < x := by
+  have a := Reflection.necessity (220192/100000) x G F (by norm_num) hx hg h win
   norm_num at a ⊢
   exact a
 
 theorem oneSide (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (h : F ≤ (13583/10000)*G) (win : G < (2*x/(1+2*x))*F) : 5000/3583 < x := by
-  have a := Reflection.necessity (13583/10000) x G F (by norm_num) hx hg h win
+    (h : F ≤ (1357795/1000000)*G) (win : G < (2*x/(1+2*x))*F) : 100000/71559 < x := by
+  have a := Reflection.necessity (1357795/1000000) x G F (by norm_num) hx hg h win
   norm_num at a ⊢
   exact a
 
 theorem bothSides (x G F : ℝ) (hx : 0 ≤ x) (hg : 0 < G)
-    (h : F ≤ (1381/1000)*G) (win : G < (2*x/(1+2*x))*F) : 500/381 < x := by
-  have a := Reflection.necessity (1381/1000) x G F (by norm_num) hx hg h win
+    (h : F ≤ (138031/100000)*G) (win : G < (2*x/(1+2*x))*F) : 50000/38031 < x := by
+  have a := Reflection.necessity (138031/100000) x G F (by norm_num) hx hg h win
   norm_num at a ⊢
   exact a
 

@@ -1,0 +1,252 @@
+GraphMatroidApex.lean: OK
+GraphMatroidApexCore/Actions.lean: OK
+GraphMatroidApexCore/Center.lean: OK
+GraphMatroidApexCore/Characters.lean: OK
+GraphMatroidApexCore/Circulant.lean: OK
+GraphMatroidApexCore/Classes.lean: OK
+GraphMatroidApexCore/Common.lean: OK
+GraphMatroidApexCore/Correction.lean: OK
+GraphMatroidApexCore/Four.lean: OK
+GraphMatroidApexCore/Free.lean: OK
+GraphMatroidApexCore/Labels.lean: OK
+GraphMatroidApexCore/OddFour.lean: OK
+GraphMatroidApexCore/Orbit.lean: OK
+GraphMatroidApexCore/Quartic.lean: OK
+GraphMatroidApexCore/Screws.lean: OK
+GraphMatroidApexCore/Thin.lean: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+✔ [18250/18282] Built GraphMatroidApexCore.Actions (5.4s)
+✔ [18252/18282] Built GraphMatroidApexCore.Circulant (6.4s)
+✔ [18254/18282] Built GraphMatroidApexCore.Labels (5.8s)
+✔ [18256/18282] Built GraphMatroidApexCore.Four (11s)
+✔ [18258/18282] Built GraphMatroidApexCore.Classes (5.6s)
+✔ [18260/18282] Built GraphMatroidApexCore.OddFour (8.1s)
+✔ [18262/18282] Built GraphMatroidApexCore.Orbit (7.9s)
+✔ [18264/18282] Built GraphMatroidApexCore.Thin (5.4s)
+✔ [18266/18282] Built GraphMatroidApexCore.Correction (6.7s)
+✔ [18268/18282] Built GraphMatroidApexCore.Common (6.2s)
+✔ [18270/18282] Built GraphMatroidApexCore.Characters (5.3s)
+✔ [18272/18282] Built GraphMatroidApexCore.Screws (6.3s)
+✔ [18274/18282] Built GraphMatroidApexCore.Free (6.5s)
+✔ [18276/18282] Built GraphMatroidApexCore.Center (5.4s)
+✔ [18278/18282] Built GraphMatroidApexCore.Quartic (5.4s)
+ℹ [18280/18282] Built GraphMatroidApex (4.5s)
+info: GraphMatroidApex.lean:5:0: 'GraphMatroidApex.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:6:0: 'GraphMatroidApex.packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:7:0: 'GraphMatroidApex.carried' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:8:0: 'GraphMatroidApex.Characters.ezero' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:9:0: 'GraphMatroidApex.Characters.eone' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:10:0: 'GraphMatroidApex.edge' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:11:0: 'GraphMatroidApex.hasRow' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:12:0: 'GraphMatroidApex.hasCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:13:0: 'GraphMatroidApex.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:14:0: 'GraphMatroidApex.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:15:0: 'GraphMatroidApex.pairCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:16:0: 'GraphMatroidApex.classTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:17:0: 'GraphMatroidApex.cyclicRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:18:0: 'GraphMatroidApex.zline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:19:0: 'GraphMatroidApex.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:20:0: 'GraphMatroidApex.expCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:21:0: 'GraphMatroidApex.noncommutativeBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:22:0: 'GraphMatroidApex.singlePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:23:0: 'GraphMatroidApex.powerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:24:0: 'GraphMatroidApex.normFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:25:0: 'GraphMatroidApex.squarefreeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:26:0: 'GraphMatroidApex.squarefreeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:27:0: 'GraphMatroidApex.fixedCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:28:0: 'GraphMatroidApex.rowClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:29:0: 'GraphMatroidApex.colClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:30:0: 'GraphMatroidApex.pureUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:31:0: 'GraphMatroidApex.manyClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:32:0: 'GraphMatroidApex.pureNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:33:0: 'GraphMatroidApex.onMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:34:0: 'GraphMatroidApex.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:35:0: 'GraphMatroidApex.genPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:36:0: 'GraphMatroidApex.correctionAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:37:0: 'GraphMatroidApex.sameCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:38:0: 'GraphMatroidApex.fixedCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:39:0: 'GraphMatroidApex.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:40:0: 'GraphMatroidApex.centerBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:41:0: 'GraphMatroidApex.centerThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:42:0: 'GraphMatroidApex.properBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:43:0: 'GraphMatroidApex.centCom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:44:0: 'GraphMatroidApex.twoProj' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:45:0: 'GraphMatroidApex.fiberLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:46:0: 'GraphMatroidApex.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:47:0: 'GraphMatroidApex.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:48:0: 'GraphMatroidApex.evenIdentity' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:49:0: 'GraphMatroidApex.untwisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:50:0: 'GraphMatroidApex.fixedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:51:0: 'GraphMatroidApex.freeCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:52:0: 'GraphMatroidApex.bumpπ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:53:0: 'GraphMatroidApex.bumpEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:54:0: 'GraphMatroidApex.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:55:0: 'GraphMatroidApex.onePure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:56:0: 'GraphMatroidApex.quietEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:57:0: 'GraphMatroidApex.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:58:0: 'GraphMatroidApex.labelCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:59:0: 'GraphMatroidApex.universalTwelve' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:60:0: 'GraphMatroidApex.universalEight' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:61:0: 'GraphMatroidApex.fourOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:62:0: 'GraphMatroidApex.stab' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:63:0: 'GraphMatroidApex.orbitSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:64:0: 'GraphMatroidApex.orbitLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:65:0: 'GraphMatroidApex.sent' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:66:0: 'GraphMatroidApex.sentSupport' depends on axioms: [propext, Quot.sound]
+info: GraphMatroidApex.lean:67:0: 'GraphMatroidApex.sameCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:68:0: 'GraphMatroidApex.bundleSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:69:0: 'GraphMatroidApex.sameQuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:70:0: 'GraphMatroidApex.countByOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:71:0: 'GraphMatroidApex.classPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:72:0: 'GraphMatroidApex.quotientOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:73:0: 'GraphMatroidApex.nonabelianQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:74:0: 'GraphMatroidApex.twistVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:75:0: 'GraphMatroidApex.appliedπ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:76:0: 'GraphMatroidApex.applyMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:77:0: 'GraphMatroidApex.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:78:0: 'GraphMatroidApex.changeVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:79:0: 'GraphMatroidApex.changeMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:80:0: 'GraphMatroidApex.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:81:0: 'GraphMatroidApex.swept' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:82:0: 'GraphMatroidApex.periodicNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphMatroidApex.lean:83:0: 'GraphMatroidApex.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18282 jobs).
+'GraphMatroidApex.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.carried' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.Characters.ezero' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.Characters.eone' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.edge' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.hasRow' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.hasCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.pairCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.classTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.cyclicRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.zline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.expCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.noncommutativeBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.singlePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.powerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.normFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.squarefreeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.squarefreeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.fixedCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.rowClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.colClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.pureUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.manyClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.pureNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.onMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.genPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.correctionAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.sameCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.fixedCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.centerBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.centerThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.properBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.centCom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.twoProj' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.fiberLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.evenIdentity' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.untwisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.fixedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.freeCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.bumpπ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.bumpEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.onePure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.quietEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.labelCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.universalTwelve' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.universalEight' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.fourOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.stab' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.orbitSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.orbitLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.sent' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.sentSupport' depends on axioms: [propext, Quot.sound]
+'GraphMatroidApex.sameCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.bundleSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.sameQuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.countByOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.classPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.quotientOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.nonabelianQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.twistVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.appliedπ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.applyMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.changeVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.changeMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.swept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.periodicNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphMatroidApex.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+16 modules 1840 lines 161 longest 79 theorems, axiom audit PASS, forbidden 0
+replaying GraphMatroidApexCore.Actions
+PASS GraphMatroidApexCore.Actions
+replaying GraphMatroidApexCore.Center
+PASS GraphMatroidApexCore.Center
+replaying GraphMatroidApexCore.Characters
+PASS GraphMatroidApexCore.Characters
+replaying GraphMatroidApexCore.Circulant
+PASS GraphMatroidApexCore.Circulant
+replaying GraphMatroidApexCore.Classes
+PASS GraphMatroidApexCore.Classes
+replaying GraphMatroidApexCore.Common
+PASS GraphMatroidApexCore.Common
+replaying GraphMatroidApexCore.Correction
+PASS GraphMatroidApexCore.Correction
+replaying GraphMatroidApexCore.Four
+PASS GraphMatroidApexCore.Four
+replaying GraphMatroidApexCore.Free
+PASS GraphMatroidApexCore.Free
+replaying GraphMatroidApexCore.Labels
+PASS GraphMatroidApexCore.Labels
+replaying GraphMatroidApexCore.OddFour
+PASS GraphMatroidApexCore.OddFour
+replaying GraphMatroidApexCore.Orbit
+PASS GraphMatroidApexCore.Orbit
+replaying GraphMatroidApexCore.Quartic
+PASS GraphMatroidApexCore.Quartic
+replaying GraphMatroidApexCore.Screws
+PASS GraphMatroidApexCore.Screws
+replaying GraphMatroidApexCore.Thin
+PASS GraphMatroidApexCore.Thin
+replaying GraphMatroidApex
+PASS GraphMatroidApex
+leanchecker PASS 16 modules
+GraphMatroidApex.lean: OK
+GraphMatroidApexCore/Actions.lean: OK
+GraphMatroidApexCore/Center.lean: OK
+GraphMatroidApexCore/Characters.lean: OK
+GraphMatroidApexCore/Circulant.lean: OK
+GraphMatroidApexCore/Classes.lean: OK
+GraphMatroidApexCore/Common.lean: OK
+GraphMatroidApexCore/Correction.lean: OK
+GraphMatroidApexCore/Four.lean: OK
+GraphMatroidApexCore/Free.lean: OK
+GraphMatroidApexCore/Labels.lean: OK
+GraphMatroidApexCore/OddFour.lean: OK
+GraphMatroidApexCore/Orbit.lean: OK
+GraphMatroidApexCore/Quartic.lean: OK
+GraphMatroidApexCore/Screws.lean: OK
+GraphMatroidApexCore/Thin.lean: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+verify.sh: OK
