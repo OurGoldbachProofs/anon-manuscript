@@ -1,0 +1,72 @@
+import ExactOddAsymptotic.HigherDivisibility.AbelTransfer
+import ExactOddAsymptotic.HigherDivisibility.CarryDeterminant
+import ExactOddAsymptotic.HigherDivisibility.CosetProjection
+import ExactOddAsymptotic.HigherDivisibility.FieldLedger
+import ExactOddAsymptotic.HigherDivisibility.SlopeBudget
+import ExactOddAsymptotic.HigherDivisibility.UniformEnvelope
+import ExactOddAsymptotic.HigherDivisibility.WronskianTransport
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
+#print axioms ExactOddAsymptotic.HigherDivisibility.abel_ramp
+#print axioms ExactOddAsymptotic.HigherDivisibility.abel_cost
+#print axioms ExactOddAsymptotic.HigherDivisibility.merged_cut
+#print axioms ExactOddAsymptotic.HigherDivisibility.surviving_count
+#print axioms ExactOddAsymptotic.HigherDivisibility.signedKernel
+#print axioms ExactOddAsymptotic.HigherDivisibility.low_pair
+#print axioms ExactOddAsymptotic.HigherDivisibility.mixed_pair
+#print axioms ExactOddAsymptotic.HigherDivisibility.upper_pair
+#print axioms ExactOddAsymptotic.HigherDivisibility.cross_difference
+#print axioms ExactOddAsymptotic.HigherDivisibility.mark_four
+#print axioms ExactOddAsymptotic.HigherDivisibility.dual_masses
+#print axioms ExactOddAsymptotic.HigherDivisibility.carry_factor
+#print axioms ExactOddAsymptotic.HigherDivisibility.first_carry
+#print axioms ExactOddAsymptotic.HigherDivisibility.carry_minor
+#print axioms ExactOddAsymptotic.HigherDivisibility.window_elimination
+#print axioms ExactOddAsymptotic.HigherDivisibility.propagate_symmetry
+#print axioms ExactOddAsymptotic.HigherDivisibility.product_functional
+#print axioms ExactOddAsymptotic.HigherDivisibility.weighted_schwarz
+#print axioms ExactOddAsymptotic.HigherDivisibility.masked_energy
+#print axioms ExactOddAsymptotic.HigherDivisibility.disjoint_square
+#print axioms ExactOddAsymptotic.HigherDivisibility.coset_cancellation
+#print axioms ExactOddAsymptotic.HigherDivisibility.common_target
+#print axioms ExactOddAsymptotic.HigherDivisibility.Entry
+#print axioms ExactOddAsymptotic.HigherDivisibility.denominator
+#print axioms ExactOddAsymptotic.HigherDivisibility.ledger
+#print axioms ExactOddAsymptotic.HigherDivisibility.rounded
+#print axioms ExactOddAsymptotic.HigherDivisibility.ledger_length
+#print axioms ExactOddAsymptotic.HigherDivisibility.rounded_all
+#print axioms ExactOddAsymptotic.HigherDivisibility.rounding_for
+#print axioms ExactOddAsymptotic.HigherDivisibility.normalised_cut
+#print axioms ExactOddAsymptotic.HigherDivisibility.slope_improves
+#print axioms ExactOddAsymptotic.HigherDivisibility.extended_lengths
+#print axioms ExactOddAsymptotic.HigherDivisibility.fixed_residue_ceiling
+#print axioms ExactOddAsymptotic.HigherDivisibility.coset_ceiling
+#print axioms ExactOddAsymptotic.HigherDivisibility.high_projection_cost
+#print axioms ExactOddAsymptotic.HigherDivisibility.fifth_target
+#print axioms ExactOddAsymptotic.HigherDivisibility.small_entropy
+#print axioms ExactOddAsymptotic.HigherDivisibility.large_entropy
+#print axioms ExactOddAsymptotic.HigherDivisibility.mark_gap
+#print axioms ExactOddAsymptotic.HigherDivisibility.mark_upper
+#print axioms ExactOddAsymptotic.HigherDivisibility.UniformBound
+#print axioms ExactOddAsymptotic.HigherDivisibility.Expansion
+#print axioms ExactOddAsymptotic.HigherDivisibility.mass
+#print axioms ExactOddAsymptotic.HigherDivisibility.LocalBounds
+#print axioms ExactOddAsymptotic.HigherDivisibility.sum_local
+#print axioms ExactOddAsymptotic.HigherDivisibility.MeshInputs
+#print axioms ExactOddAsymptotic.HigherDivisibility.common_scale
+#print axioms ExactOddAsymptotic.HigherDivisibility.uniform_field
+#print axioms ExactOddAsymptotic.HigherDivisibility.bracket
+#print axioms ExactOddAsymptotic.HigherDivisibility.change_denominator
+#print axioms ExactOddAsymptotic.HigherDivisibility.change_numerator
+#print axioms ExactOddAsymptotic.HigherDivisibility.mixed_pencil
+#print axioms ExactOddAsymptotic.HigherDivisibility.constancy
+#print axioms ExactOddAsymptotic.HigherDivisibility.transport
+#print axioms ExactOddAsymptotic.HigherDivisibility.successive_transport
+#print axioms ExactOddAsymptotic.HigherDivisibility.change_representative
+#print axioms ExactOddAsymptotic.HigherDivisibility.direction
+#print axioms ExactOddAsymptotic.HigherDivisibility.pellet
+#print axioms ExactOddAsymptotic.HigherDivisibility.lower_jets
