@@ -1,6 +1,6 @@
 name = "algebraic-lifting-pe-tensors-and-exact-bezout"
 version = "0.1.0"
-defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting", "NumberFieldTwoTorsionV2", "AuditIndex", "AuditIndexV2", "AuditIndexV3", "NumberFieldTwoTorsionV3", "NumberFieldTwoTorsionV4", "NumberFieldTwoTorsionV5", "SupportTraceAudit", "NumberFieldTwoTorsionV6", "BoundarySwitchAudit", "NumberFieldTwoTorsionV7"]
+defaultTargets = ["Char2Transfer", "OddCharPTensors", "ExactBezout", "NumberFieldTwoTorsion", "Char2Symplectic", "AlgebraicLifting", "NumberFieldTwoTorsionV2", "AuditIndex", "AuditIndexV2", "AuditIndexV3", "NumberFieldTwoTorsionV3", "NumberFieldTwoTorsionV4", "NumberFieldTwoTorsionV5", "SupportTraceAudit", "NumberFieldTwoTorsionV6", "BoundarySwitchAudit", "NumberFieldTwoTorsionV7", "FilteredMinorAudit"]
 allowNonModules = true
 
 [[require]]
@@ -124,5 +124,12 @@ leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = f
 name = "NumberFieldTwoTorsionV7"
 srcDir = "lean"
 globs = ["NumberFieldTwoTorsionV7.+"]
+allowNonModules = true
+leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}
+
+[[lean_lib]]
+name = "FilteredMinorAudit"
+srcDir = "lean"
+roots = ["FilteredMinorAudit"]
 allowNonModules = true
 leanOptions = {autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true}

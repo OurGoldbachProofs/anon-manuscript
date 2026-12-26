@@ -1,0 +1,363 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Source audit passed for 44 theorems and 9 modules
+Build completed successfully (3560 jobs).
+ModularTorus.BoxConvolution.count_pairs propext Classical.choice Quot.sound
+ModularTorus.BoxConvolution.layer_bound propext Classical.choice Quot.sound
+ModularTorus.QuarterCounts.inner_plane closed
+ModularTorus.QuarterCounts.full_row_boundary propext
+ModularTorus.QuarterCounts.all_splits propext Quot.sound
+ModularTorus.QuarterCounts.unrestricted_section propext Quot.sound
+ModularTorus.QuarterCounts.polynomial_tail propext Quot.sound
+TensorRigidity.FilteredBlocks.initial_minor propext Classical.choice Quot.sound
+TensorRigidity.FilteredBlocks.fixed_lift propext Classical.choice Quot.sound
+TensorRigidity.FilteredBlocks.rank_budget propext Quot.sound
+TensorRigidity.HiddenProducts.sum_relation propext
+TensorRigidity.HiddenProducts.factors propext
+TensorRigidity.HiddenProducts.recover propext
+TensorRigidity.HiddenProducts.symmetric_slope propext Quot.sound
+TensorRigidity.HiddenProducts.formal_diagonal propext Quot.sound
+TensorRigidity.HiddenProducts.skew_minor propext Quot.sound
+TensorRigidity.HiddenProducts.parameter_gap closed
+TensorRigidity.KernelFiltration.invisible propext Classical.choice Quot.sound
+TensorRigidity.KernelFiltration.slice_same propext Classical.choice Quot.sound
+TensorRigidity.KernelFiltration.full_fibre propext Classical.choice Quot.sound
+TensorRigidity.KernelFiltration.projection_cost propext Quot.sound
+TensorRigidity.KernelFiltration.ternary_five propext Quot.sound
+TensorRigidity.SecantDescent.complementary propext Classical.choice Quot.sound
+TensorRigidity.SecantDescent.diagonal_projection propext Classical.choice Quot.sound
+TensorRigidity.SecantDescent.square_relation propext Classical.choice Quot.sound
+TensorRigidity.SecantDescent.fixed_coordinates propext Classical.choice Quot.sound
+TensorRigidity.SecantDescent.dimension_drop propext Classical.choice Quot.sound
+TensorRigidity.TernaryFibres.mixed_zero propext Classical.choice Quot.sound
+TensorRigidity.TernaryFibres.shared_axis propext Quot.sound
+TensorRigidity.TernaryFibres.unique_line closed
+TensorRigidity.TernaryFibres.repeated propext Quot.sound
+TensorRigidity.TernaryFibres.rank_three_offset propext Quot.sound
+TensorRigidity.TernaryFibres.rank_two_offset closed
+TensorRigidity.TernaryFibres.rank_two_direction propext Quot.sound
+TensorRigidity.TernaryFibres.permutation_difference propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.axis_intersection propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.unique_shear propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.pair_ratio propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.signs propext Classical.choice Quot.sound
+TensorRigidity.TernaryFrameRigidity.disjoint_triples propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.rank_three_direction propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.parallel_exclusion propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.rank_four_direction propext Quot.sound
+TensorRigidity.TernaryFrameRigidity.third_ball propext Quot.sound
+replaying ModularTorus.BoxConvolution
+replaying ModularTorus.QuarterCounts
+replaying TensorRigidity.FilteredBlocks
+replaying TensorRigidity.HiddenProducts
+replaying TensorRigidity.KernelFiltration
+replaying TensorRigidity.SecantDescent
+replaying TensorRigidity.TernaryFibres
+replaying TensorRigidity.TernaryFrameRigidity
+replaying FilteredMinorAudit
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking BoxConvolution
+15029513 BoxConvolution.ndjson
+ecbd6fbdca722ed83c49952c99b991e10bd57e377eb0f326e6663f073b370062  BoxConvolution.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 3653 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 3652 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 3652 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+BoxConvolution.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking QuarterCounts
+5562657 QuarterCounts.ndjson
+1ec69ec8a9ef9afbf2aba56c1eaddc3409c3a3251d384f1d246b5e672bc4a084  QuarterCounts.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1665 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1664 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1664 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound
+QuarterCounts.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking FilteredBlocks
+30287674 FilteredBlocks.ndjson
+9338f94eca1ba116ce7cb822e476683ec993dca5f3adc3ab7b5901d35f440399  FilteredBlocks.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 7023 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 7022 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7022 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+FilteredBlocks.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking HiddenProducts
+4566323 HiddenProducts.ndjson
+1685e2f73684fcbba2fe35bb901a6814e609afc2a681ea565e75d8baed045000  HiddenProducts.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 1372 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 1371 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 1371 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound
+HiddenProducts.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking KernelFiltration
+10548024 KernelFiltration.ndjson
+0017abc7f0ec4e9072568435181666c53a9984508ced226717399e3cd15ffe39  KernelFiltration.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2992 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2991 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2991 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+KernelFiltration.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking SecantDescent
+57650225 SecantDescent.ndjson
+169b5f79a9d35e2e7d65817f4854b60832b897c5e24f45112b2e9467e2393df4  SecantDescent.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 11919 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 11918 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 11918 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+SecantDescent.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking TernaryFibres
+7676549 TernaryFibres.ndjson
+363cb8979841539927a455848f9f3aabe22c3f6a41ebe386b007c7322fe029fa  TernaryFibres.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2331 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2330 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2330 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+TernaryFibres.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+Checking TernaryFrameRigidity
+7951193 TernaryFrameRigidity.ndjson
+b0e737ceff645db29edd3caa72b16404204a11cf18b378837bc1634632c66663  TernaryFrameRigidity.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2351 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 2350 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 2350 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+TernaryFrameRigidity.ndjson: OK
+FilteredMinorAudit.lean: OK
+ModularTorus/BoxConvolution.lean: OK
+ModularTorus/QuarterCounts.lean: OK
+TensorRigidity/FilteredBlocks.lean: OK
+TensorRigidity/HiddenProducts.lean: OK
+TensorRigidity/KernelFiltration.lean: OK
+TensorRigidity/SecantDescent.lean: OK
+TensorRigidity/TernaryFibres.lean: OK
+TensorRigidity/TernaryFrameRigidity.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
