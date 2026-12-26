@@ -1,0 +1,43 @@
+import AllQGoldbach.SmallOddP.HasseCartier
+import AllQGoldbach.SmallOddP.Prop28Audit
+import AllQGoldbach.SmallOddP.SmallOddPAssembly
+import AllQGoldbach.SmallOddP.SmallOddPMargins
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.powerFactor
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.frobeniusDerivative
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.shiftInvariant
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.stripAuxiliary
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.shiftedNumerator
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.pelletMultiplier
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.lowHasse
+#print axioms ExactOddAsymptotic.SmallOddP.HasseCartier.quotientRule
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.cutoff
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.testCases
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.anyFactor
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.spectralWindow
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.inversionBudget
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.collisionCost
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.breachMargins
+#print axioms ExactOddAsymptotic.SmallOddP.Prop28Audit.oldWitness
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPAssembly.lowStrip
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPAssembly.reduction
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPAssembly.sevenCut
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPAssembly.elevenCut
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPAssembly.thirteenCut
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.universalCorner
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.charFiveCorner
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.charSevenCorner
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.auxiliaryCorner
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.branchConversion
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.auxiliaryLimit
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.auxiliaryConversion
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.feasible
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.rawMinimum
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.sevenMin
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.elevenMin
+#print axioms ExactOddAsymptotic.SmallOddP.SmallOddPMargins.thirteenMin

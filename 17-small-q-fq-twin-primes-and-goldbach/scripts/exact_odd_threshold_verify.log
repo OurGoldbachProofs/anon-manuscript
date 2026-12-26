@@ -1,0 +1,259 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+1e41bc118b7fe03d5f1b73de0cea4294307a0d7e796742a4fadaeef9ab4b8c94  lakefile.toml
+02aacc0f4c736174dce73a361c6abea93b1756ee0ab4597ef35989a20f990537  lake-manifest.json
+7bd14e060d876f622a4845e5717e8cff913f39efd778392d2386d1282505ed60  ExactOddAsymptotic/Threshold.lean
+00504ca1bd7b13644008bb801394caeeec822fb1ce2ec2db2818e24f64df83fe  ExactOddAsymptotic/Threshold/OverHalfBetti.lean
+4a62a04d328fdb770ee289d0cde59ff64e99fc3dfef2fec7ddfe84892d133dd9  ExactOddAsymptotic/Threshold/OverHalfEntropy.lean
+1fa0039837316649d97826b864589c3cc8a4609da6260b84deedfa837be860a6  ExactOddAsymptotic/Threshold/OverHalfFields.lean
+ed3a655464a84841d24e2d6e10aa6b6ea35c8b66eaeb6d56ca1bf90d5780dd10  ExactOddAsymptotic/Threshold/OverHalfHooks.lean
+8065199f9dff38bf08b73df05d50e625726aefc71297db64cf69d3750f5e0187  ExactOddAsymptotic/Threshold/OverHalfInputs.lean
+61c2587077b7c4512a3e79bc98e58b7520d8e368a171beeec6419ce061501900  ExactOddAsymptotic/Threshold/OverHalfMarks.lean
+2a968d1ba22b5ffc17f3d22a2c77e1fd6fa42b9c53a0d4a75f8a197e10d50118  ExactOddAsymptotic/Threshold/OverHalfRegions.lean
+lean flags -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+compile ExactOddAsymptotic.Threshold.OverHalfFields (32 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfFields
+replaying ExactOddAsymptotic.Threshold.OverHalfFields
+compile ExactOddAsymptotic.Threshold.OverHalfEntropy (121 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfEntropy
+replaying ExactOddAsymptotic.Threshold.OverHalfEntropy
+compile ExactOddAsymptotic.Threshold.OverHalfBetti (90 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfBetti
+replaying ExactOddAsymptotic.Threshold.OverHalfBetti
+compile ExactOddAsymptotic.Threshold.OverHalfHooks (76 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfHooks
+replaying ExactOddAsymptotic.Threshold.OverHalfHooks
+compile ExactOddAsymptotic.Threshold.OverHalfRegions (107 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfRegions
+replaying ExactOddAsymptotic.Threshold.OverHalfRegions
+compile ExactOddAsymptotic.Threshold.OverHalfMarks (175 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfMarks
+replaying ExactOddAsymptotic.Threshold.OverHalfMarks
+compile ExactOddAsymptotic.Threshold.OverHalfInputs (69 lines)
+leanchecker -v ExactOddAsymptotic.Threshold.OverHalfInputs
+replaying ExactOddAsymptotic.Threshold.OverHalfInputs
+compile ExactOddAsymptotic.Threshold (102 lines)
+leanchecker -v --fresh ExactOddAsymptotic.Threshold
+replaying ExactOddAsymptotic.Threshold with --fresh
+All 182 module constants, including generated auxiliaries
+'ExactOddAsymptotic.Threshold.OverHalf.APbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.APbound._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.B.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.B₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.K4BreachInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.N.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.constantTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.halfTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.markedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.mk._flat_ctor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.smallSigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.RowInputs.smallUnsigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.SawinProgressionInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.Shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.U.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.UniformSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.Weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.Z.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.absolute_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.adjacent._proof_1' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.alternating_pieri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.band._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.band._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.bandPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.both.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.branchI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.breach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.breach._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.breach._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.breach._proof_3' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.breach._proof_4' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.cOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cOne_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cOne_floor._proof_1' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cOne_generating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cTwo' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.cZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cZero._proof_1' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cZero._proof_2' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cZero._proof_3' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.capX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.capX._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.classification._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.classification._proof_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.classification._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.comparePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.comparePart._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.cost._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.edge._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.edge._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.erased_leg_cost' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.exceptionalPowers' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.field_count' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.field_count._proof_1' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.floorX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.floorX._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.floorX._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.four_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.four_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.gained' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.gained_class' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.half_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.half_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.hook_split' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.hook_split._proof_1' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.identity._simp_5' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.identity.match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.k4_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.largeCharCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.least_order' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.leg' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mass_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mass_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mass_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.mu.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.muCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.noDivisor' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.noDivisor.eq_1' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.orders' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.outerRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.outer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.outer_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.outer_digits._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.pairRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.pair_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.pair_digits._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.pairs.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.plain_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_10' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_11' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_12' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_13' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_14' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_15' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_16' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._proof_9' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_3' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_4' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_5' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_6' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.prime_filter._simp_9' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.psi_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.remaining' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.residual._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.residual._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.residual._proof_3' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.residual.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.restricted_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.restricted_agrees._simp_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.restricted_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.room._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.room._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.roomFor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.roomFor._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.roughLeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.roughTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.rough_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.smallCharCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.smallPrimes' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.smallPrimes.eq_1' does not depend on any axioms
+'ExactOddAsymptotic.Threshold.OverHalf.strip_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.sum_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.sum_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.tangentTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.telescoping._proof_1' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.telescoping._proof_2' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.triangle._proof_1' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.triangle._proof_2' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.triangle._proof_3' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.triangle._proof_4' depends on axioms: [propext]
+'ExactOddAsymptotic.Threshold.OverHalf.two_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.visit_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Threshold.OverHalf.wedge_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanexport ExactOddAsymptotic.Threshold -- 182 roots
+ 1484821 79081918 ../tmp/proof.ndjson
+3df020bf69538efa7199b21e563d9a4e702d8319a67ed0e25c4fb0eddf5cdd02  ../tmp/proof.ndjson
+lake check --paranoid --from-export ../tmp/proof.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl ExactOddAsymptotic.Threshold.OverHalf.classification._proof_2: lean4lean took 1005
+[anonymous]:thmDecl ExactOddAsymptotic.Threshold.OverHalf.classification._proof_3: lean4lean took 1030
+checked 16820 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 16819 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 16819 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+PASS

@@ -1,6 +1,6 @@
 name = "small_q_fq_twin_primes_and_goldbach"
 version = "0.1.0"
-defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion", "JointResults"]
+defaultTargets = ["SignedDeletionBounds", "TernarySignedDeletion", "JointResults", "ExactOddChar5", "ExactOddThreshold", "UniversalBreach", "SmallOddPAudit"]
 allowNonModules = true
 
 [[require]]
@@ -26,5 +26,33 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "JointResults"
 srcDir = "lean"
 roots = ["DoubleDrop", "DoubleDropTail", "CheckDrop", "CheckTail", "RecordSavings", "MixedRecords", "NormalMap", "FoldBounds", "JointResults"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ExactOddChar5"
+srcDir = "lean"
+globs = ["ExactOddAsymptotic.Char5.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ExactOddThreshold"
+srcDir = "lean"
+globs = ["ExactOddAsymptotic.Threshold", "ExactOddAsymptotic.Threshold.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "UniversalBreach"
+srcDir = "lean"
+globs = ["UniversalBreach", "ExactOddAsymptotic.UniversalBreach.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SmallOddPAudit"
+srcDir = "lean"
+globs = ["SmallOddPAudit", "AllQGoldbach.SmallOddP.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

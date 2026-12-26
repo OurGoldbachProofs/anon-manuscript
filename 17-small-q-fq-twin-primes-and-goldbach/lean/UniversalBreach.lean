@@ -1,0 +1,8 @@
+import ExactOddAsymptotic.UniversalBreach.Normal
+import ExactOddAsymptotic.UniversalBreach.Countermodels
+import ExactOddAsymptotic.UniversalBreach.Reduction
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

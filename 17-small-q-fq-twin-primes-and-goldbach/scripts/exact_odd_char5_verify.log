@@ -1,0 +1,160 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+ExactOddAsymptotic/Char5/QuinticAudit.lean: OK
+ExactOddAsymptotic/Char5/QuinticEnergy.lean: OK
+ExactOddAsymptotic/Char5/QuinticInputs.lean: OK
+ExactOddAsymptotic/Char5/QuinticJets.lean: OK
+ExactOddAsymptotic/Char5/QuinticLedger.lean: OK
+ExactOddAsymptotic/Char5/QuinticMarkedInputs.lean: OK
+ExactOddAsymptotic/Char5/QuinticReduction.lean: OK
+ExactOddAsymptotic/Char5/QuinticWindow.lean: OK
+ExactOddAsymptotic/Char5/QuinticWronskian.lean: OK
+QuinticAudit 97 lines
+QuinticEnergy 76 lines
+QuinticInputs 89 lines
+QuinticJets 70 lines
+QuinticLedger 39 lines
+QuinticMarkedInputs 140 lines
+QuinticReduction 57 lines
+QuinticWindow 74 lines
+QuinticWronskian 77 lines
+40 theorems and 79 named roots
+Build completed successfully (3350 jobs).
+'ExactOddAsymptotic.Char5.QuinticEnergy.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticEnergy.disjoint_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticEnergy.folded_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticEnergy.mass_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.monics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.sameTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.exactClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.SmoothInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.HayesInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.WeilInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.mobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticInputs.SawinInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticJets.Coefficients' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticJets.solves' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticJets.jet_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticJets.one_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticJets.unit_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticJets.diff' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticJets.fourth_difference' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticLedger.common_rounding' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticLedger.refined_rounding' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticLedger.plain_margin' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticLedger.two_block_deficit' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticLedger.area_change' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticLedger.restored_balance' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticLedger.no_mixed_cancellation' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.Test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.unsigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.ComparisonInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.MinimalInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.HalfInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.piecewiseAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.doubleCusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.fourthMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.RegionInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.SpectralInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.kernelTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.CompressionInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticMarkedInputs.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticReduction.erase_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticReduction.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticReduction.low_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticReduction.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.inside' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticWindow.left' does not depend on any axioms
+'ExactOddAsymptotic.Char5.QuinticWindow.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.high_corner' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.row_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.selection_limit' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.old_direction_limit' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.surviving_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.square_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.split_union' depends on axioms: [propext, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.even_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.old_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWindow.discrete_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.wr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.fifth_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.common_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.frobenius_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.fifth_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.fourth_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOddAsymptotic.Char5.QuinticWronskian.signed_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v ExactOddAsymptotic.Char5.QuinticAudit
+replaying ExactOddAsymptotic.Char5.QuinticAudit
+PASS ExactOddAsymptotic.Char5.QuinticAudit
+leanchecker -v ExactOddAsymptotic.Char5.QuinticEnergy
+replaying ExactOddAsymptotic.Char5.QuinticEnergy
+PASS ExactOddAsymptotic.Char5.QuinticEnergy
+leanchecker -v ExactOddAsymptotic.Char5.QuinticInputs
+replaying ExactOddAsymptotic.Char5.QuinticInputs
+PASS ExactOddAsymptotic.Char5.QuinticInputs
+leanchecker -v ExactOddAsymptotic.Char5.QuinticJets
+replaying ExactOddAsymptotic.Char5.QuinticJets
+PASS ExactOddAsymptotic.Char5.QuinticJets
+leanchecker -v ExactOddAsymptotic.Char5.QuinticLedger
+replaying ExactOddAsymptotic.Char5.QuinticLedger
+PASS ExactOddAsymptotic.Char5.QuinticLedger
+leanchecker -v ExactOddAsymptotic.Char5.QuinticMarkedInputs
+replaying ExactOddAsymptotic.Char5.QuinticMarkedInputs
+PASS ExactOddAsymptotic.Char5.QuinticMarkedInputs
+leanchecker -v ExactOddAsymptotic.Char5.QuinticReduction
+replaying ExactOddAsymptotic.Char5.QuinticReduction
+PASS ExactOddAsymptotic.Char5.QuinticReduction
+leanchecker -v ExactOddAsymptotic.Char5.QuinticWindow
+replaying ExactOddAsymptotic.Char5.QuinticWindow
+PASS ExactOddAsymptotic.Char5.QuinticWindow
+leanchecker -v ExactOddAsymptotic.Char5.QuinticWronskian
+replaying ExactOddAsymptotic.Char5.QuinticWronskian
+PASS ExactOddAsymptotic.Char5.QuinticWronskian
+leanexport ExactOddAsymptotic.Char5.QuinticAudit with all named roots
+ 1295218 68290114 export.ndjson
+9d08462b7db2be49ff1238802871f055d791986e1602a38b0d468e1e83d2421a  export.ndjson
+lake check --paranoid --from-export
+Lean default kernel accepts the solution
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+con-leche: accepted 13742 declarations (--verified)
+con-ron: accepted 13742 declarations (--verified)
+export.ndjson: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+ExactOddAsymptotic/Char5/QuinticAudit.lean: OK
+ExactOddAsymptotic/Char5/QuinticEnergy.lean: OK
+ExactOddAsymptotic/Char5/QuinticInputs.lean: OK
+ExactOddAsymptotic/Char5/QuinticJets.lean: OK
+ExactOddAsymptotic/Char5/QuinticLedger.lean: OK
+ExactOddAsymptotic/Char5/QuinticMarkedInputs.lean: OK
+ExactOddAsymptotic/Char5/QuinticReduction.lean: OK
+ExactOddAsymptotic/Char5/QuinticWindow.lean: OK
+ExactOddAsymptotic/Char5/QuinticWronskian.lean: OK
+PASS all modules, one export, six kernels
