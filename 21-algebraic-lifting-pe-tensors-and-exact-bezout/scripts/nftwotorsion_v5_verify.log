@@ -1,0 +1,103 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+NumberFieldTwoTorsionV5/ExactThresholds.lean: OK
+NumberFieldTwoTorsionV5/Geometry.lean: OK
+NumberFieldTwoTorsionV5/RealSigns.lean: OK
+NumberFieldTwoTorsionV5/Reduction.lean: OK
+NumberFieldTwoTorsionV5/Sextic.lean: OK
+NumberFieldTwoTorsionV5/SharedPrime.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+verify.sh: OK
+source audit PASS 6 modules 41 statements
+✔ [3450/3462] Built NumberFieldTwoTorsionV5.RealSigns (337ms)
+✔ [3452/3462] Built NumberFieldTwoTorsionV5.Geometry (1.2s)
+✔ [3454/3462] Built NumberFieldTwoTorsionV5.Sextic (1.2s)
+✔ [3456/3462] Built NumberFieldTwoTorsionV5.Reduction (1.3s)
+✔ [3458/3462] Built NumberFieldTwoTorsionV5.SharedPrime (1.4s)
+✔ [3460/3462] Built NumberFieldTwoTorsionV5.ExactThresholds (1.1s)
+Build completed successfully (3462 jobs).
+replaying NumberFieldTwoTorsionV5.ExactThresholds
+replaying NumberFieldTwoTorsionV5.Geometry
+replaying NumberFieldTwoTorsionV5.RealSigns
+replaying NumberFieldTwoTorsionV5.Reduction
+replaying NumberFieldTwoTorsionV5.Sextic
+replaying NumberFieldTwoTorsionV5.SharedPrime
+'NumberFieldTwoTorsionV5.ExactThresholds.witness_cells' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.ExactThresholds.separated' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.ExactThresholds.row_histogram' does not depend on any axioms
+'NumberFieldTwoTorsionV5.ExactThresholds.split_bound_of_spectra' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.ExactThresholds.split_threshold' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.ExactThresholds.split_obstruction' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.ExactThresholds.four_real' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.ExactThresholds.norm_witness' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.Geometry.forced_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Geometry.common_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Geometry.preserve_rows' does not depend on any axioms
+'NumberFieldTwoTorsionV5.Geometry.rejection_bound' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.Geometry.sixteen_cells' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.RealSigns.third_plane' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.RealSigns.exclude_two' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.RealSigns.simultaneous' does not depend on any axioms
+'NumberFieldTwoTorsionV5.RealSigns.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.RealSigns.lift_three' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.RealSigns.restricted_triple' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.RealSigns.counterexample_needs_rank' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.RealSigns.one_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.RealSigns.common_corner' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.RealSigns.count_triples' does not depend on any axioms
+'NumberFieldTwoTorsionV5.Reduction.restored_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Reduction.transverse_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Reduction.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Reduction.shared_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Sextic.independent_lines' does not depend on any axioms
+'NumberFieldTwoTorsionV5.Sextic.common_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Sextic.span_obstruction' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.Sextic.strict_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.Sextic.shallow_layer' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.Sextic.model_counts' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.SharedPrime.last_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.SharedPrime.triangular_rows' depends on axioms: [propext]
+'NumberFieldTwoTorsionV5.SharedPrime.two_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.SharedPrime.partition_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.SharedPrime.balanced_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.SharedPrime.choose_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldTwoTorsionV5.SharedPrime.obstruction' depends on axioms: [propext, Quot.sound]
+'NumberFieldTwoTorsionV5.SharedPrime.rational' depends on axioms: [propext]
+all theorem dependencies PASS 41
+leanexport NumberFieldTwoTorsionV5.ExactThresholds -- NumberFieldTwoTorsionV5.ExactThresholds.witness_cells NumberFieldTwoTorsionV5.ExactThresholds.separated NumberFieldTwoTorsionV5.ExactThresholds.row_histogram NumberFieldTwoTorsionV5.ExactThresholds.split_bound_of_spectra NumberFieldTwoTorsionV5.ExactThresholds.split_threshold NumberFieldTwoTorsionV5.ExactThresholds.split_obstruction NumberFieldTwoTorsionV5.ExactThresholds.four_real NumberFieldTwoTorsionV5.ExactThresholds.norm_witness NumberFieldTwoTorsionV5.Geometry.forced_line NumberFieldTwoTorsionV5.Geometry.common_columns NumberFieldTwoTorsionV5.Geometry.preserve_rows NumberFieldTwoTorsionV5.Geometry.rejection_bound NumberFieldTwoTorsionV5.Geometry.sixteen_cells NumberFieldTwoTorsionV5.RealSigns.third_plane NumberFieldTwoTorsionV5.RealSigns.exclude_two NumberFieldTwoTorsionV5.RealSigns.simultaneous NumberFieldTwoTorsionV5.RealSigns.budget NumberFieldTwoTorsionV5.RealSigns.lift_three NumberFieldTwoTorsionV5.RealSigns.restricted_triple NumberFieldTwoTorsionV5.RealSigns.counterexample_needs_rank NumberFieldTwoTorsionV5.RealSigns.one_active NumberFieldTwoTorsionV5.RealSigns.common_corner NumberFieldTwoTorsionV5.RealSigns.count_triples NumberFieldTwoTorsionV5.Reduction.restored_budget NumberFieldTwoTorsionV5.Reduction.transverse_test NumberFieldTwoTorsionV5.Reduction.at_most_one NumberFieldTwoTorsionV5.Reduction.shared_component NumberFieldTwoTorsionV5.Sextic.independent_lines NumberFieldTwoTorsionV5.Sextic.common_row NumberFieldTwoTorsionV5.Sextic.span_obstruction NumberFieldTwoTorsionV5.Sextic.strict_choice NumberFieldTwoTorsionV5.Sextic.shallow_layer NumberFieldTwoTorsionV5.Sextic.model_counts NumberFieldTwoTorsionV5.SharedPrime.last_row NumberFieldTwoTorsionV5.SharedPrime.triangular_rows NumberFieldTwoTorsionV5.SharedPrime.two_avoid NumberFieldTwoTorsionV5.SharedPrime.partition_exists NumberFieldTwoTorsionV5.SharedPrime.balanced_dual NumberFieldTwoTorsionV5.SharedPrime.choose_endpoint NumberFieldTwoTorsionV5.SharedPrime.obstruction NumberFieldTwoTorsionV5.SharedPrime.rational
+ 1731748 92004368 tmp/all.ndjson
+48db1b50762aa395e26655a407ed5eb473667717fa03a7c6e1881a8801824f02  tmp/all.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 17066 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 17065 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 17065 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+NumberFieldTwoTorsionV5/ExactThresholds.lean: OK
+NumberFieldTwoTorsionV5/Geometry.lean: OK
+NumberFieldTwoTorsionV5/RealSigns.lean: OK
+NumberFieldTwoTorsionV5/Reduction.lean: OK
+NumberFieldTwoTorsionV5/Sextic.lean: OK
+NumberFieldTwoTorsionV5/SharedPrime.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+verify.sh: OK
+PASS
