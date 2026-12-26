@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy"]
 allowNonModules = true
 
 [[require]]
@@ -79,5 +79,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "PointReduction"
 srcDir = "lean"
 roots = ["EnergyData", "TriangleTest", "EnergyBounds", "EnergyTransfer", "IntersectingEdges", "CriticalMoments", "ShiftPath", "SurfaceCounts"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "AxialEnergy"
+srcDir = "lean"
+roots = ["RadialCheck", "PositiveChart", "ShellProof", "TriangleSigns", "HarmonicGram", "PartialColumns", "ProjectionRanks", "SieveCutoff"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
