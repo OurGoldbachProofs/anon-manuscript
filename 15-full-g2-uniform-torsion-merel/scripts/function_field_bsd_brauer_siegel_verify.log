@@ -1,0 +1,343 @@
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+FunctionFieldBSDBrauerSiegel.lean: OK
+FunctionFieldBSDBrauerSiegel/ArithmeticTransfer.lean: OK
+FunctionFieldBSDBrauerSiegel/ArtinInvariant.lean: OK
+FunctionFieldBSDBrauerSiegel/BrumerWindow.lean: OK
+FunctionFieldBSDBrauerSiegel/CentralInteger.lean: OK
+FunctionFieldBSDBrauerSiegel/ConductorAccounting.lean: OK
+FunctionFieldBSDBrauerSiegel/EndpointKernel.lean: OK
+FunctionFieldBSDBrauerSiegel/FunctionFieldInterfaces.lean: OK
+FunctionFieldBSDBrauerSiegel/NeronMinima.lean: OK
+FunctionFieldBSDBrauerSiegel/RadialMajorant.lean: OK
+FunctionFieldBSDBrauerSiegel/RadialSeries.lean: OK
+FunctionFieldBSDBrauerSiegel/SpectralObstruction.lean: OK
+FunctionFieldBSDBrauerSiegel/TowerOrbits.lean: OK
+FunctionFieldBSDBrauerSiegel/WeilFejer.lean: OK
+FunctionFieldBSDBrauerSiegel/ZeroArcCriterion.lean: OK
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+FunctionFieldBSDBrauerSiegel.ArithmeticTransfer 150 lines 13 proofs
+FunctionFieldBSDBrauerSiegel.scalePositive depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.regDenominator depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.goldfeldSzpiro depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.goldfeldWindow depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.bsdSandwich depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.logSandwich depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.brauerSiegel depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.realRegulatorConversion depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.surfaceScalePositive depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.artinTateFinite depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.artinTateRatio depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.picardWindow depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.surfaceZeta depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.ArtinInvariant 106 lines 10 proofs
+FunctionFieldBSDBrauerSiegel.splitInvariants depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.splitPicard depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.splitBrauer depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.splitDegreeObstruction depends on axioms: [propext]
+FunctionFieldBSDBrauerSiegel.k3Order depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.k3Minimal depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.k3AdmissibleTable depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.k3AllTen depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.exceptionalProduct depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.primeSquareExample depends on axioms: [propext]
+FunctionFieldBSDBrauerSiegel.BrumerWindow 104 lines 6 proofs
+FunctionFieldBSDBrauerSiegel.windowPower depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.smoothRounding depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.brumerUlmer depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.halfSlope depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.curveBudget depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.algebraicRank depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.CentralInteger 91 lines 6 proofs
+FunctionFieldBSDBrauerSiegel.awayCard depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.specialAway depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.specialTrivial depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.shiftProduct depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.centralInteger depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.liouville depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.ConductorAccounting 77 lines 7 proofs
+FunctionFieldBSDBrauerSiegel.degreeFormula depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.eulerExponent depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.oggBudget depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.jetLoss depends on axioms: [propext, Quot.sound]
+FunctionFieldBSDBrauerSiegel.jetThreshold depends on axioms: [propext, Quot.sound]
+FunctionFieldBSDBrauerSiegel.swanAccounting depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.weightedLocalTrace depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.EndpointKernel 87 lines 4 proofs
+FunctionFieldBSDBrauerSiegel.endpointIdentity depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.endpointRank depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.endpointBudget depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.endpointOptimum depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.FunctionFieldInterfaces 111 lines 5 proofs
+FunctionFieldBSDBrauerSiegel.regularPositive depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.specialPositive depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.centralBound depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.centralSum depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.emptyProduct depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.NeronMinima 146 lines 7 proofs
+FunctionFieldBSDBrauerSiegel.minorFloor depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.projectedEstimate depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.projectedHeight depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.integralBasisHeight depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.basisVolume depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.northcottCertificate depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.gapRefinement depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.RadialMajorant 141 lines 5 proofs
+FunctionFieldBSDBrauerSiegel.radiusBounds depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.radialPoint depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.weightedMoment depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.logMajorant depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.effectiveLogWindow depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.RadialSeries 103 lines 5 proofs
+FunctionFieldBSDBrauerSiegel.radialDerivative depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.radialRemainder depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.radialSeriesReal depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.radialChord depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.radialComparison depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.SpectralObstruction 104 lines 6 proofs
+FunctionFieldBSDBrauerSiegel.nearUnit depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.blockFactorization depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.blockValue depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.obstructionSlope depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.sparseMoments depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.griffonTransfer depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.TowerOrbits 112 lines 11 proofs
+FunctionFieldBSDBrauerSiegel.ulmerTower depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.towerSlope depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.fiveEven depends on axioms: [propext]
+FunctionFieldBSDBrauerSiegel.exceptionalSmallLevel does not depend on any axioms
+FunctionFieldBSDBrauerSiegel.cyclicCentralFactor depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.legendreProduct depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.kloostermanFactor depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.schreierProduct depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.wildInfinity depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.constantBaseRanks depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.ordinaryPair depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.WeilFejer 152 lines 11 proofs
+FunctionFieldBSDBrauerSiegel.triangleStep depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.fejerIdentity depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.fejerPositive depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.fejerPeak depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.triangleSum depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.fejerRank depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.triangleMonotone depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.triangleScale depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.triangleGeometric depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.triangleEstimate depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.traceCeiling depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.ZeroArcCriterion 120 lines 6 proofs
+FunctionFieldBSDBrauerSiegel.insideChord depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.arcPoint depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.zeroArcLower depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.cutoffCharge depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.rankFreeLog depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.legendreSharpWindow depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel 71 lines 4 proofs
+FunctionFieldBSDBrauerSiegel.effectiveBSD depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.explicitExponent depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.effectiveSurface depends on axioms: [propext, Classical.choice, Quot.sound]
+FunctionFieldBSDBrauerSiegel.filteredSurface depends on axioms: [propext, Classical.choice, Quot.sound]
+106 declaration audits PASS
+FunctionFieldBSDBrauerSiegel.ArithmeticTransfer
+replaying FunctionFieldBSDBrauerSiegel.ArithmeticTransfer
+leanchecker -v PASS
+13 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.ArtinInvariant
+replaying FunctionFieldBSDBrauerSiegel.ArtinInvariant
+leanchecker -v PASS
+10 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.BrumerWindow
+replaying FunctionFieldBSDBrauerSiegel.BrumerWindow
+leanchecker -v PASS
+6 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.CentralInteger
+replaying FunctionFieldBSDBrauerSiegel.CentralInteger
+leanchecker -v PASS
+6 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.ConductorAccounting
+replaying FunctionFieldBSDBrauerSiegel.ConductorAccounting
+leanchecker -v PASS
+7 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.EndpointKernel
+replaying FunctionFieldBSDBrauerSiegel.EndpointKernel
+leanchecker -v PASS
+4 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.FunctionFieldInterfaces
+replaying FunctionFieldBSDBrauerSiegel.FunctionFieldInterfaces
+leanchecker -v PASS
+5 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.NeronMinima
+replaying FunctionFieldBSDBrauerSiegel.NeronMinima
+leanchecker -v PASS
+7 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.RadialMajorant
+replaying FunctionFieldBSDBrauerSiegel.RadialMajorant
+leanchecker -v PASS
+5 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.RadialSeries
+replaying FunctionFieldBSDBrauerSiegel.RadialSeries
+leanchecker -v PASS
+5 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.SpectralObstruction
+replaying FunctionFieldBSDBrauerSiegel.SpectralObstruction
+leanchecker -v PASS
+6 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.TowerOrbits
+replaying FunctionFieldBSDBrauerSiegel.TowerOrbits
+leanchecker -v PASS
+11 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.WeilFejer
+replaying FunctionFieldBSDBrauerSiegel.WeilFejer
+leanchecker -v PASS
+11 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel.ZeroArcCriterion
+replaying FunctionFieldBSDBrauerSiegel.ZeroArcCriterion
+leanchecker -v PASS
+6 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+FunctionFieldBSDBrauerSiegel
+replaying FunctionFieldBSDBrauerSiegel
+leanchecker -v PASS
+4 theorems located in export
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+FunctionFieldBSDBrauerSiegel.lean: OK
+FunctionFieldBSDBrauerSiegel/ArithmeticTransfer.lean: OK
+FunctionFieldBSDBrauerSiegel/ArtinInvariant.lean: OK
+FunctionFieldBSDBrauerSiegel/BrumerWindow.lean: OK
+FunctionFieldBSDBrauerSiegel/CentralInteger.lean: OK
+FunctionFieldBSDBrauerSiegel/ConductorAccounting.lean: OK
+FunctionFieldBSDBrauerSiegel/EndpointKernel.lean: OK
+FunctionFieldBSDBrauerSiegel/FunctionFieldInterfaces.lean: OK
+FunctionFieldBSDBrauerSiegel/NeronMinima.lean: OK
+FunctionFieldBSDBrauerSiegel/RadialMajorant.lean: OK
+FunctionFieldBSDBrauerSiegel/RadialSeries.lean: OK
+FunctionFieldBSDBrauerSiegel/SpectralObstruction.lean: OK
+FunctionFieldBSDBrauerSiegel/TowerOrbits.lean: OK
+FunctionFieldBSDBrauerSiegel/WeilFejer.lean: OK
+FunctionFieldBSDBrauerSiegel/ZeroArcCriterion.lean: OK
+All modules accepted

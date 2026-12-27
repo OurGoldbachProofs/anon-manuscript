@@ -1,6 +1,6 @@
 name = "all_g_merel"
 version = "0.1.0"
-defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich", "EffectiveMordellWeilBSD"]
+defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich", "EffectiveMordellWeilBSD", "FunctionFieldBSDBrauerSiegel"]
 allowNonModules = true
 
 [[require]]
@@ -33,5 +33,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "EffectiveMordellWeilBSD"
 srcDir = "lean"
 globs = ["EffectiveMordellWeilBSD", "EffectiveMordellWeilBSD.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "FunctionFieldBSDBrauerSiegel"
+srcDir = "lean"
+globs = ["FunctionFieldBSDBrauerSiegel", "FunctionFieldBSDBrauerSiegel.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
