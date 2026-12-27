@@ -1,0 +1,25 @@
+import BrauerManinLifting.Affine
+import BrauerManinLifting.Bundle
+import BrauerManinLifting.Campaign
+import BrauerManinLifting.Charts
+import BrauerManinLifting.Companions
+import BrauerManinLifting.Consequences
+import BrauerManinLifting.Coupling
+import BrauerManinLifting.Examples
+import BrauerManinLifting.Exterior
+import BrauerManinLifting.Grid
+import BrauerManinLifting.Interfaces
+import BrauerManinLifting.Laurent
+import BrauerManinLifting.Pairing
+import BrauerManinLifting.Pencil
+import BrauerManinLifting.Residues
+import BrauerManinLifting.Selection
+import BrauerManinLifting.ShortWindow
+import BrauerManinLifting.Sieve
+import BrauerManinLifting.Surface
+import BrauerManinLifting.Symbols
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
