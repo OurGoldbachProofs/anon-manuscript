@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG", "SerreUniformity", "HigherGenusFrobenius"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG", "SerreUniformity", "HigherGenusFrobenius", "EffectiveModularCurvesAndIsogenies"]
 allowNonModules = true
 
 [[require]]
@@ -135,5 +135,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "HigherGenusFrobenius"
 srcDir = "lean"
 globs = ["HigherGenusFrobenius", "HigherGenusFrobenius.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "EffectiveModularCurvesAndIsogenies"
+srcDir = "lean"
+globs = ["EffectiveModularCurvesAndIsogenies", "EffectiveModularCurvesAndIsogenies.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
