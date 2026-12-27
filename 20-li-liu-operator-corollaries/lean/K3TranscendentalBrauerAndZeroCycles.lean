@@ -1,0 +1,19 @@
+import K3TranscendentalBrauerAndZeroCycles.CubicWildChart
+import K3TranscendentalBrauerAndZeroCycles.BaseChange
+import K3TranscendentalBrauerAndZeroCycles.CubicTransfer
+import K3TranscendentalBrauerAndZeroCycles.QuadraticDescent
+import K3TranscendentalBrauerAndZeroCycles.QuarticClassification
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
+namespace K3TranscendentalBrauerAndZeroCycles
+
+/- The main entry points are Family.unified, Window.short_window,
+Certificates.four_orders, Quartic.quaternion_image, Quintic.separation_wall,
+UnionExample.everywhere_separation, Cubic.least_degree, Cubic.WildChart.omitted_residue and
+Cubic.ChowData.index_three. -/
+
+end K3TranscendentalBrauerAndZeroCycles
