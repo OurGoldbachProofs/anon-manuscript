@@ -1,0 +1,11 @@
+import FranklUnionClosedEntropy.FucTheorem
+import FranklUnionClosedEntropy.FucPosteriorWall
+import FranklUnionClosedEntropy.FucProductWall
+import FranklUnionClosedEntropy.FucMultiplicity
+import FranklUnionClosedEntropy.FucEdgeCases
+import FranklUnionClosedEntropy.FucDivergence
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

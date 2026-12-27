@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy"]
 allowNonModules = true
 
 [leanOptions]
@@ -116,5 +116,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SymmetricTableauxAndCodingBounds"
 srcDir = "lean"
 globs = ["SymmetricTableauxAndCodingBounds", "SymmetricTableauxAndCodingBounds.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "FranklUnionClosedEntropy"
+srcDir = "lean"
+globs = ["FranklUnionClosedEntropy", "FranklUnionClosedEntropy.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

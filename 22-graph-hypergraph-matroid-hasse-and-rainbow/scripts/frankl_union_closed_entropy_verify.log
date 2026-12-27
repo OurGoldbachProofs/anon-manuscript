@@ -1,0 +1,1707 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source integrity PASS
+lake --wfail build PASS
+120 modules | 21991 lines | 1553 named declarations
+1553 audited, 784 empty
+FranklUnionClosedEntropy.B_cell | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.B_cell_eq_sum | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.B_cell_pos | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band0.band0_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band0.checkNRow | propext
+FranklUnionClosedEntropy.Band0.checkRange_succ | propext
+FranklUnionClosedEntropy.Band0.checkVRow | propext
+FranklUnionClosedEntropy.Band0.data | none
+FranklUnionClosedEntropy.Band0.eHi | none
+FranklUnionClosedEntropy.Band0.eLo | none
+FranklUnionClosedEntropy.Band0.err | none
+FranklUnionClosedEntropy.Band0.hinter_chk | propext
+FranklUnionClosedEntropy.Band0.hn_L0 | propext
+FranklUnionClosedEntropy.Band0.hn_L1 | propext
+FranklUnionClosedEntropy.Band0.hn_L10 | propext
+FranklUnionClosedEntropy.Band0.hn_L11 | propext
+FranklUnionClosedEntropy.Band0.hn_L12 | propext
+FranklUnionClosedEntropy.Band0.hn_L13 | propext
+FranklUnionClosedEntropy.Band0.hn_L14 | propext
+FranklUnionClosedEntropy.Band0.hn_L15 | propext
+FranklUnionClosedEntropy.Band0.hn_L16 | propext
+FranklUnionClosedEntropy.Band0.hn_L17 | propext
+FranklUnionClosedEntropy.Band0.hn_L18 | propext
+FranklUnionClosedEntropy.Band0.hn_L19 | propext
+FranklUnionClosedEntropy.Band0.hn_L2 | propext
+FranklUnionClosedEntropy.Band0.hn_L20 | propext
+FranklUnionClosedEntropy.Band0.hn_L21 | propext
+FranklUnionClosedEntropy.Band0.hn_L22 | propext
+FranklUnionClosedEntropy.Band0.hn_L23 | propext
+FranklUnionClosedEntropy.Band0.hn_L24 | propext
+FranklUnionClosedEntropy.Band0.hn_L25 | propext
+FranklUnionClosedEntropy.Band0.hn_L26 | propext
+FranklUnionClosedEntropy.Band0.hn_L27 | propext
+FranklUnionClosedEntropy.Band0.hn_L28 | propext
+FranklUnionClosedEntropy.Band0.hn_L29 | propext
+FranklUnionClosedEntropy.Band0.hn_L3 | propext
+FranklUnionClosedEntropy.Band0.hn_L30 | propext
+FranklUnionClosedEntropy.Band0.hn_L31 | propext
+FranklUnionClosedEntropy.Band0.hn_L4 | propext
+FranklUnionClosedEntropy.Band0.hn_L5 | propext
+FranklUnionClosedEntropy.Band0.hn_L6 | propext
+FranklUnionClosedEntropy.Band0.hn_L7 | propext
+FranklUnionClosedEntropy.Band0.hn_L8 | propext
+FranklUnionClosedEntropy.Band0.hn_L9 | propext
+FranklUnionClosedEntropy.Band0.hnodes_chk | propext
+FranklUnionClosedEntropy.Band0.hnpairs_chk | propext
+FranklUnionClosedEntropy.Band0.hv_L0 | propext
+FranklUnionClosedEntropy.Band0.hv_L1 | propext
+FranklUnionClosedEntropy.Band0.hv_L10 | propext
+FranklUnionClosedEntropy.Band0.hv_L11 | propext
+FranklUnionClosedEntropy.Band0.hv_L12 | propext
+FranklUnionClosedEntropy.Band0.hv_L13 | propext
+FranklUnionClosedEntropy.Band0.hv_L14 | propext
+FranklUnionClosedEntropy.Band0.hv_L15 | propext
+FranklUnionClosedEntropy.Band0.hv_L16 | propext
+FranklUnionClosedEntropy.Band0.hv_L17 | propext
+FranklUnionClosedEntropy.Band0.hv_L18 | propext
+FranklUnionClosedEntropy.Band0.hv_L19 | propext
+FranklUnionClosedEntropy.Band0.hv_L2 | propext
+FranklUnionClosedEntropy.Band0.hv_L20 | propext
+FranklUnionClosedEntropy.Band0.hv_L21 | propext
+FranklUnionClosedEntropy.Band0.hv_L22 | propext
+FranklUnionClosedEntropy.Band0.hv_L23 | propext
+FranklUnionClosedEntropy.Band0.hv_L24 | propext
+FranklUnionClosedEntropy.Band0.hv_L25 | propext
+FranklUnionClosedEntropy.Band0.hv_L26 | propext
+FranklUnionClosedEntropy.Band0.hv_L27 | propext
+FranklUnionClosedEntropy.Band0.hv_L28 | propext
+FranklUnionClosedEntropy.Band0.hv_L29 | propext
+FranklUnionClosedEntropy.Band0.hv_L3 | propext
+FranklUnionClosedEntropy.Band0.hv_L30 | propext
+FranklUnionClosedEntropy.Band0.hv_L31 | propext
+FranklUnionClosedEntropy.Band0.hv_L4 | propext
+FranklUnionClosedEntropy.Band0.hv_L5 | propext
+FranklUnionClosedEntropy.Band0.hv_L6 | propext
+FranklUnionClosedEntropy.Band0.hv_L7 | propext
+FranklUnionClosedEntropy.Band0.hv_L8 | propext
+FranklUnionClosedEntropy.Band0.hv_L9 | propext
+FranklUnionClosedEntropy.Band0.hverts_chk | propext
+FranklUnionClosedEntropy.Band0.hvpairs_chk | propext
+FranklUnionClosedEntropy.Band0.mix | none
+FranklUnionClosedEntropy.Band0.mixRow_0 | none
+FranklUnionClosedEntropy.Band0.mixRow_1 | none
+FranklUnionClosedEntropy.Band0.mixRow_10 | none
+FranklUnionClosedEntropy.Band0.mixRow_11 | none
+FranklUnionClosedEntropy.Band0.mixRow_12 | none
+FranklUnionClosedEntropy.Band0.mixRow_13 | none
+FranklUnionClosedEntropy.Band0.mixRow_14 | none
+FranklUnionClosedEntropy.Band0.mixRow_15 | none
+FranklUnionClosedEntropy.Band0.mixRow_16 | none
+FranklUnionClosedEntropy.Band0.mixRow_17 | none
+FranklUnionClosedEntropy.Band0.mixRow_18 | none
+FranklUnionClosedEntropy.Band0.mixRow_19 | none
+FranklUnionClosedEntropy.Band0.mixRow_2 | none
+FranklUnionClosedEntropy.Band0.mixRow_20 | none
+FranklUnionClosedEntropy.Band0.mixRow_21 | none
+FranklUnionClosedEntropy.Band0.mixRow_22 | none
+FranklUnionClosedEntropy.Band0.mixRow_23 | none
+FranklUnionClosedEntropy.Band0.mixRow_24 | none
+FranklUnionClosedEntropy.Band0.mixRow_25 | none
+FranklUnionClosedEntropy.Band0.mixRow_26 | none
+FranklUnionClosedEntropy.Band0.mixRow_27 | none
+FranklUnionClosedEntropy.Band0.mixRow_28 | none
+FranklUnionClosedEntropy.Band0.mixRow_29 | none
+FranklUnionClosedEntropy.Band0.mixRow_3 | none
+FranklUnionClosedEntropy.Band0.mixRow_30 | none
+FranklUnionClosedEntropy.Band0.mixRow_31 | none
+FranklUnionClosedEntropy.Band0.mixRow_32 | none
+FranklUnionClosedEntropy.Band0.mixRow_33 | none
+FranklUnionClosedEntropy.Band0.mixRow_34 | none
+FranklUnionClosedEntropy.Band0.mixRow_35 | none
+FranklUnionClosedEntropy.Band0.mixRow_36 | none
+FranklUnionClosedEntropy.Band0.mixRow_37 | none
+FranklUnionClosedEntropy.Band0.mixRow_38 | none
+FranklUnionClosedEntropy.Band0.mixRow_39 | none
+FranklUnionClosedEntropy.Band0.mixRow_4 | none
+FranklUnionClosedEntropy.Band0.mixRow_40 | none
+FranklUnionClosedEntropy.Band0.mixRow_41 | none
+FranklUnionClosedEntropy.Band0.mixRow_42 | none
+FranklUnionClosedEntropy.Band0.mixRow_43 | none
+FranklUnionClosedEntropy.Band0.mixRow_44 | none
+FranklUnionClosedEntropy.Band0.mixRow_45 | none
+FranklUnionClosedEntropy.Band0.mixRow_46 | none
+FranklUnionClosedEntropy.Band0.mixRow_47 | none
+FranklUnionClosedEntropy.Band0.mixRow_48 | none
+FranklUnionClosedEntropy.Band0.mixRow_49 | none
+FranklUnionClosedEntropy.Band0.mixRow_5 | none
+FranklUnionClosedEntropy.Band0.mixRow_50 | none
+FranklUnionClosedEntropy.Band0.mixRow_51 | none
+FranklUnionClosedEntropy.Band0.mixRow_52 | none
+FranklUnionClosedEntropy.Band0.mixRow_53 | none
+FranklUnionClosedEntropy.Band0.mixRow_54 | none
+FranklUnionClosedEntropy.Band0.mixRow_55 | none
+FranklUnionClosedEntropy.Band0.mixRow_56 | none
+FranklUnionClosedEntropy.Band0.mixRow_6 | none
+FranklUnionClosedEntropy.Band0.mixRow_7 | none
+FranklUnionClosedEntropy.Band0.mixRow_8 | none
+FranklUnionClosedEntropy.Band0.mixRow_9 | none
+FranklUnionClosedEntropy.Band0.node | none
+FranklUnionClosedEntropy.Band0.priceA | none
+FranklUnionClosedEntropy.Band0.priceF | none
+FranklUnionClosedEntropy.Band0.priceG | none
+FranklUnionClosedEntropy.Band0.tmid | none
+FranklUnionClosedEntropy.Band0.vert | none
+FranklUnionClosedEntropy.Band0.wit | none
+FranklUnionClosedEntropy.Band0.witRow_0 | none
+FranklUnionClosedEntropy.Band0.witRow_1 | none
+FranklUnionClosedEntropy.Band0.witRow_10 | none
+FranklUnionClosedEntropy.Band0.witRow_100 | none
+FranklUnionClosedEntropy.Band0.witRow_101 | none
+FranklUnionClosedEntropy.Band0.witRow_102 | none
+FranklUnionClosedEntropy.Band0.witRow_103 | none
+FranklUnionClosedEntropy.Band0.witRow_104 | none
+FranklUnionClosedEntropy.Band0.witRow_105 | none
+FranklUnionClosedEntropy.Band0.witRow_106 | none
+FranklUnionClosedEntropy.Band0.witRow_107 | none
+FranklUnionClosedEntropy.Band0.witRow_108 | none
+FranklUnionClosedEntropy.Band0.witRow_109 | none
+FranklUnionClosedEntropy.Band0.witRow_11 | none
+FranklUnionClosedEntropy.Band0.witRow_110 | none
+FranklUnionClosedEntropy.Band0.witRow_111 | none
+FranklUnionClosedEntropy.Band0.witRow_112 | none
+FranklUnionClosedEntropy.Band0.witRow_12 | none
+FranklUnionClosedEntropy.Band0.witRow_13 | none
+FranklUnionClosedEntropy.Band0.witRow_14 | none
+FranklUnionClosedEntropy.Band0.witRow_15 | none
+FranklUnionClosedEntropy.Band0.witRow_16 | none
+FranklUnionClosedEntropy.Band0.witRow_17 | none
+FranklUnionClosedEntropy.Band0.witRow_18 | none
+FranklUnionClosedEntropy.Band0.witRow_19 | none
+FranklUnionClosedEntropy.Band0.witRow_2 | none
+FranklUnionClosedEntropy.Band0.witRow_20 | none
+FranklUnionClosedEntropy.Band0.witRow_21 | none
+FranklUnionClosedEntropy.Band0.witRow_22 | none
+FranklUnionClosedEntropy.Band0.witRow_23 | none
+FranklUnionClosedEntropy.Band0.witRow_24 | none
+FranklUnionClosedEntropy.Band0.witRow_25 | none
+FranklUnionClosedEntropy.Band0.witRow_26 | none
+FranklUnionClosedEntropy.Band0.witRow_27 | none
+FranklUnionClosedEntropy.Band0.witRow_28 | none
+FranklUnionClosedEntropy.Band0.witRow_29 | none
+FranklUnionClosedEntropy.Band0.witRow_3 | none
+FranklUnionClosedEntropy.Band0.witRow_30 | none
+FranklUnionClosedEntropy.Band0.witRow_31 | none
+FranklUnionClosedEntropy.Band0.witRow_32 | none
+FranklUnionClosedEntropy.Band0.witRow_33 | none
+FranklUnionClosedEntropy.Band0.witRow_34 | none
+FranklUnionClosedEntropy.Band0.witRow_35 | none
+FranklUnionClosedEntropy.Band0.witRow_36 | none
+FranklUnionClosedEntropy.Band0.witRow_37 | none
+FranklUnionClosedEntropy.Band0.witRow_38 | none
+FranklUnionClosedEntropy.Band0.witRow_39 | none
+FranklUnionClosedEntropy.Band0.witRow_4 | none
+FranklUnionClosedEntropy.Band0.witRow_40 | none
+FranklUnionClosedEntropy.Band0.witRow_41 | none
+FranklUnionClosedEntropy.Band0.witRow_42 | none
+FranklUnionClosedEntropy.Band0.witRow_43 | none
+FranklUnionClosedEntropy.Band0.witRow_44 | none
+FranklUnionClosedEntropy.Band0.witRow_45 | none
+FranklUnionClosedEntropy.Band0.witRow_46 | none
+FranklUnionClosedEntropy.Band0.witRow_47 | none
+FranklUnionClosedEntropy.Band0.witRow_48 | none
+FranklUnionClosedEntropy.Band0.witRow_49 | none
+FranklUnionClosedEntropy.Band0.witRow_5 | none
+FranklUnionClosedEntropy.Band0.witRow_50 | none
+FranklUnionClosedEntropy.Band0.witRow_51 | none
+FranklUnionClosedEntropy.Band0.witRow_52 | none
+FranklUnionClosedEntropy.Band0.witRow_53 | none
+FranklUnionClosedEntropy.Band0.witRow_54 | none
+FranklUnionClosedEntropy.Band0.witRow_55 | none
+FranklUnionClosedEntropy.Band0.witRow_56 | none
+FranklUnionClosedEntropy.Band0.witRow_57 | none
+FranklUnionClosedEntropy.Band0.witRow_58 | none
+FranklUnionClosedEntropy.Band0.witRow_59 | none
+FranklUnionClosedEntropy.Band0.witRow_6 | none
+FranklUnionClosedEntropy.Band0.witRow_60 | none
+FranklUnionClosedEntropy.Band0.witRow_61 | none
+FranklUnionClosedEntropy.Band0.witRow_62 | none
+FranklUnionClosedEntropy.Band0.witRow_63 | none
+FranklUnionClosedEntropy.Band0.witRow_64 | none
+FranklUnionClosedEntropy.Band0.witRow_65 | none
+FranklUnionClosedEntropy.Band0.witRow_66 | none
+FranklUnionClosedEntropy.Band0.witRow_67 | none
+FranklUnionClosedEntropy.Band0.witRow_68 | none
+FranklUnionClosedEntropy.Band0.witRow_69 | none
+FranklUnionClosedEntropy.Band0.witRow_7 | none
+FranklUnionClosedEntropy.Band0.witRow_70 | none
+FranklUnionClosedEntropy.Band0.witRow_71 | none
+FranklUnionClosedEntropy.Band0.witRow_72 | none
+FranklUnionClosedEntropy.Band0.witRow_73 | none
+FranklUnionClosedEntropy.Band0.witRow_74 | none
+FranklUnionClosedEntropy.Band0.witRow_75 | none
+FranklUnionClosedEntropy.Band0.witRow_76 | none
+FranklUnionClosedEntropy.Band0.witRow_77 | none
+FranklUnionClosedEntropy.Band0.witRow_78 | none
+FranklUnionClosedEntropy.Band0.witRow_79 | none
+FranklUnionClosedEntropy.Band0.witRow_8 | none
+FranklUnionClosedEntropy.Band0.witRow_80 | none
+FranklUnionClosedEntropy.Band0.witRow_81 | none
+FranklUnionClosedEntropy.Band0.witRow_82 | none
+FranklUnionClosedEntropy.Band0.witRow_83 | none
+FranklUnionClosedEntropy.Band0.witRow_84 | none
+FranklUnionClosedEntropy.Band0.witRow_85 | none
+FranklUnionClosedEntropy.Band0.witRow_86 | none
+FranklUnionClosedEntropy.Band0.witRow_87 | none
+FranklUnionClosedEntropy.Band0.witRow_88 | none
+FranklUnionClosedEntropy.Band0.witRow_89 | none
+FranklUnionClosedEntropy.Band0.witRow_9 | none
+FranklUnionClosedEntropy.Band0.witRow_90 | none
+FranklUnionClosedEntropy.Band0.witRow_91 | none
+FranklUnionClosedEntropy.Band0.witRow_92 | none
+FranklUnionClosedEntropy.Band0.witRow_93 | none
+FranklUnionClosedEntropy.Band0.witRow_94 | none
+FranklUnionClosedEntropy.Band0.witRow_95 | none
+FranklUnionClosedEntropy.Band0.witRow_96 | none
+FranklUnionClosedEntropy.Band0.witRow_97 | none
+FranklUnionClosedEntropy.Band0.witRow_98 | none
+FranklUnionClosedEntropy.Band0.witRow_99 | none
+FranklUnionClosedEntropy.Band1.band1_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band1.checkNRow | propext
+FranklUnionClosedEntropy.Band1.checkRange_succ | propext
+FranklUnionClosedEntropy.Band1.checkVRow | propext
+FranklUnionClosedEntropy.Band1.data | none
+FranklUnionClosedEntropy.Band1.eHi | none
+FranklUnionClosedEntropy.Band1.eLo | none
+FranklUnionClosedEntropy.Band1.err | none
+FranklUnionClosedEntropy.Band1.hinter_chk | propext
+FranklUnionClosedEntropy.Band1.hn_L0 | propext
+FranklUnionClosedEntropy.Band1.hn_L1 | propext
+FranklUnionClosedEntropy.Band1.hn_L10 | propext
+FranklUnionClosedEntropy.Band1.hn_L11 | propext
+FranklUnionClosedEntropy.Band1.hn_L12 | propext
+FranklUnionClosedEntropy.Band1.hn_L13 | propext
+FranklUnionClosedEntropy.Band1.hn_L14 | propext
+FranklUnionClosedEntropy.Band1.hn_L15 | propext
+FranklUnionClosedEntropy.Band1.hn_L16 | propext
+FranklUnionClosedEntropy.Band1.hn_L17 | propext
+FranklUnionClosedEntropy.Band1.hn_L18 | propext
+FranklUnionClosedEntropy.Band1.hn_L19 | propext
+FranklUnionClosedEntropy.Band1.hn_L2 | propext
+FranklUnionClosedEntropy.Band1.hn_L20 | propext
+FranklUnionClosedEntropy.Band1.hn_L21 | propext
+FranklUnionClosedEntropy.Band1.hn_L22 | propext
+FranklUnionClosedEntropy.Band1.hn_L23 | propext
+FranklUnionClosedEntropy.Band1.hn_L24 | propext
+FranklUnionClosedEntropy.Band1.hn_L25 | propext
+FranklUnionClosedEntropy.Band1.hn_L26 | propext
+FranklUnionClosedEntropy.Band1.hn_L27 | propext
+FranklUnionClosedEntropy.Band1.hn_L28 | propext
+FranklUnionClosedEntropy.Band1.hn_L29 | propext
+FranklUnionClosedEntropy.Band1.hn_L3 | propext
+FranklUnionClosedEntropy.Band1.hn_L30 | propext
+FranklUnionClosedEntropy.Band1.hn_L31 | propext
+FranklUnionClosedEntropy.Band1.hn_L4 | propext
+FranklUnionClosedEntropy.Band1.hn_L5 | propext
+FranklUnionClosedEntropy.Band1.hn_L6 | propext
+FranklUnionClosedEntropy.Band1.hn_L7 | propext
+FranklUnionClosedEntropy.Band1.hn_L8 | propext
+FranklUnionClosedEntropy.Band1.hn_L9 | propext
+FranklUnionClosedEntropy.Band1.hnodes_chk | propext
+FranklUnionClosedEntropy.Band1.hnpairs_chk | propext
+FranklUnionClosedEntropy.Band1.hv_L0 | propext
+FranklUnionClosedEntropy.Band1.hv_L1 | propext
+FranklUnionClosedEntropy.Band1.hv_L10 | propext
+FranklUnionClosedEntropy.Band1.hv_L11 | propext
+FranklUnionClosedEntropy.Band1.hv_L12 | propext
+FranklUnionClosedEntropy.Band1.hv_L13 | propext
+FranklUnionClosedEntropy.Band1.hv_L14 | propext
+FranklUnionClosedEntropy.Band1.hv_L15 | propext
+FranklUnionClosedEntropy.Band1.hv_L2 | propext
+FranklUnionClosedEntropy.Band1.hv_L3 | propext
+FranklUnionClosedEntropy.Band1.hv_L4 | propext
+FranklUnionClosedEntropy.Band1.hv_L5 | propext
+FranklUnionClosedEntropy.Band1.hv_L6 | propext
+FranklUnionClosedEntropy.Band1.hv_L7 | propext
+FranklUnionClosedEntropy.Band1.hv_L8 | propext
+FranklUnionClosedEntropy.Band1.hv_L9 | propext
+FranklUnionClosedEntropy.Band1.hverts_chk | propext
+FranklUnionClosedEntropy.Band1.hvpairs_chk | propext
+FranklUnionClosedEntropy.Band1.mix | none
+FranklUnionClosedEntropy.Band1.mixRow_0 | none
+FranklUnionClosedEntropy.Band1.mixRow_1 | none
+FranklUnionClosedEntropy.Band1.mixRow_10 | none
+FranklUnionClosedEntropy.Band1.mixRow_11 | none
+FranklUnionClosedEntropy.Band1.mixRow_12 | none
+FranklUnionClosedEntropy.Band1.mixRow_13 | none
+FranklUnionClosedEntropy.Band1.mixRow_14 | none
+FranklUnionClosedEntropy.Band1.mixRow_15 | none
+FranklUnionClosedEntropy.Band1.mixRow_16 | none
+FranklUnionClosedEntropy.Band1.mixRow_17 | none
+FranklUnionClosedEntropy.Band1.mixRow_18 | none
+FranklUnionClosedEntropy.Band1.mixRow_19 | none
+FranklUnionClosedEntropy.Band1.mixRow_2 | none
+FranklUnionClosedEntropy.Band1.mixRow_20 | none
+FranklUnionClosedEntropy.Band1.mixRow_21 | none
+FranklUnionClosedEntropy.Band1.mixRow_22 | none
+FranklUnionClosedEntropy.Band1.mixRow_23 | none
+FranklUnionClosedEntropy.Band1.mixRow_24 | none
+FranklUnionClosedEntropy.Band1.mixRow_25 | none
+FranklUnionClosedEntropy.Band1.mixRow_26 | none
+FranklUnionClosedEntropy.Band1.mixRow_27 | none
+FranklUnionClosedEntropy.Band1.mixRow_28 | none
+FranklUnionClosedEntropy.Band1.mixRow_29 | none
+FranklUnionClosedEntropy.Band1.mixRow_3 | none
+FranklUnionClosedEntropy.Band1.mixRow_30 | none
+FranklUnionClosedEntropy.Band1.mixRow_31 | none
+FranklUnionClosedEntropy.Band1.mixRow_32 | none
+FranklUnionClosedEntropy.Band1.mixRow_33 | none
+FranklUnionClosedEntropy.Band1.mixRow_34 | none
+FranklUnionClosedEntropy.Band1.mixRow_35 | none
+FranklUnionClosedEntropy.Band1.mixRow_36 | none
+FranklUnionClosedEntropy.Band1.mixRow_37 | none
+FranklUnionClosedEntropy.Band1.mixRow_38 | none
+FranklUnionClosedEntropy.Band1.mixRow_39 | none
+FranklUnionClosedEntropy.Band1.mixRow_4 | none
+FranklUnionClosedEntropy.Band1.mixRow_40 | none
+FranklUnionClosedEntropy.Band1.mixRow_41 | none
+FranklUnionClosedEntropy.Band1.mixRow_42 | none
+FranklUnionClosedEntropy.Band1.mixRow_5 | none
+FranklUnionClosedEntropy.Band1.mixRow_6 | none
+FranklUnionClosedEntropy.Band1.mixRow_7 | none
+FranklUnionClosedEntropy.Band1.mixRow_8 | none
+FranklUnionClosedEntropy.Band1.mixRow_9 | none
+FranklUnionClosedEntropy.Band1.node | none
+FranklUnionClosedEntropy.Band1.priceA | none
+FranklUnionClosedEntropy.Band1.priceF | none
+FranklUnionClosedEntropy.Band1.priceG | none
+FranklUnionClosedEntropy.Band1.tmid | none
+FranklUnionClosedEntropy.Band1.vert | none
+FranklUnionClosedEntropy.Band1.wit | none
+FranklUnionClosedEntropy.Band1.witRow_0 | none
+FranklUnionClosedEntropy.Band1.witRow_1 | none
+FranklUnionClosedEntropy.Band1.witRow_10 | none
+FranklUnionClosedEntropy.Band1.witRow_11 | none
+FranklUnionClosedEntropy.Band1.witRow_12 | none
+FranklUnionClosedEntropy.Band1.witRow_13 | none
+FranklUnionClosedEntropy.Band1.witRow_14 | none
+FranklUnionClosedEntropy.Band1.witRow_15 | none
+FranklUnionClosedEntropy.Band1.witRow_16 | none
+FranklUnionClosedEntropy.Band1.witRow_17 | none
+FranklUnionClosedEntropy.Band1.witRow_18 | none
+FranklUnionClosedEntropy.Band1.witRow_19 | none
+FranklUnionClosedEntropy.Band1.witRow_2 | none
+FranklUnionClosedEntropy.Band1.witRow_20 | none
+FranklUnionClosedEntropy.Band1.witRow_21 | none
+FranklUnionClosedEntropy.Band1.witRow_22 | none
+FranklUnionClosedEntropy.Band1.witRow_23 | none
+FranklUnionClosedEntropy.Band1.witRow_24 | none
+FranklUnionClosedEntropy.Band1.witRow_25 | none
+FranklUnionClosedEntropy.Band1.witRow_26 | none
+FranklUnionClosedEntropy.Band1.witRow_27 | none
+FranklUnionClosedEntropy.Band1.witRow_28 | none
+FranklUnionClosedEntropy.Band1.witRow_29 | none
+FranklUnionClosedEntropy.Band1.witRow_3 | none
+FranklUnionClosedEntropy.Band1.witRow_30 | none
+FranklUnionClosedEntropy.Band1.witRow_31 | none
+FranklUnionClosedEntropy.Band1.witRow_32 | none
+FranklUnionClosedEntropy.Band1.witRow_33 | none
+FranklUnionClosedEntropy.Band1.witRow_34 | none
+FranklUnionClosedEntropy.Band1.witRow_35 | none
+FranklUnionClosedEntropy.Band1.witRow_36 | none
+FranklUnionClosedEntropy.Band1.witRow_37 | none
+FranklUnionClosedEntropy.Band1.witRow_38 | none
+FranklUnionClosedEntropy.Band1.witRow_39 | none
+FranklUnionClosedEntropy.Band1.witRow_4 | none
+FranklUnionClosedEntropy.Band1.witRow_40 | none
+FranklUnionClosedEntropy.Band1.witRow_41 | none
+FranklUnionClosedEntropy.Band1.witRow_42 | none
+FranklUnionClosedEntropy.Band1.witRow_43 | none
+FranklUnionClosedEntropy.Band1.witRow_44 | none
+FranklUnionClosedEntropy.Band1.witRow_45 | none
+FranklUnionClosedEntropy.Band1.witRow_46 | none
+FranklUnionClosedEntropy.Band1.witRow_47 | none
+FranklUnionClosedEntropy.Band1.witRow_48 | none
+FranklUnionClosedEntropy.Band1.witRow_49 | none
+FranklUnionClosedEntropy.Band1.witRow_5 | none
+FranklUnionClosedEntropy.Band1.witRow_50 | none
+FranklUnionClosedEntropy.Band1.witRow_51 | none
+FranklUnionClosedEntropy.Band1.witRow_52 | none
+FranklUnionClosedEntropy.Band1.witRow_53 | none
+FranklUnionClosedEntropy.Band1.witRow_54 | none
+FranklUnionClosedEntropy.Band1.witRow_55 | none
+FranklUnionClosedEntropy.Band1.witRow_56 | none
+FranklUnionClosedEntropy.Band1.witRow_57 | none
+FranklUnionClosedEntropy.Band1.witRow_58 | none
+FranklUnionClosedEntropy.Band1.witRow_6 | none
+FranklUnionClosedEntropy.Band1.witRow_7 | none
+FranklUnionClosedEntropy.Band1.witRow_8 | none
+FranklUnionClosedEntropy.Band1.witRow_9 | none
+FranklUnionClosedEntropy.Band2.band2_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band2.checkNRow | propext
+FranklUnionClosedEntropy.Band2.checkRange_succ | propext
+FranklUnionClosedEntropy.Band2.checkVRow | propext
+FranklUnionClosedEntropy.Band2.data | none
+FranklUnionClosedEntropy.Band2.eHi | none
+FranklUnionClosedEntropy.Band2.eLo | none
+FranklUnionClosedEntropy.Band2.err | none
+FranklUnionClosedEntropy.Band2.hinter_chk | propext
+FranklUnionClosedEntropy.Band2.hn_L0 | propext
+FranklUnionClosedEntropy.Band2.hn_L1 | propext
+FranklUnionClosedEntropy.Band2.hn_L10 | propext
+FranklUnionClosedEntropy.Band2.hn_L11 | propext
+FranklUnionClosedEntropy.Band2.hn_L12 | propext
+FranklUnionClosedEntropy.Band2.hn_L13 | propext
+FranklUnionClosedEntropy.Band2.hn_L14 | propext
+FranklUnionClosedEntropy.Band2.hn_L15 | propext
+FranklUnionClosedEntropy.Band2.hn_L16 | propext
+FranklUnionClosedEntropy.Band2.hn_L17 | propext
+FranklUnionClosedEntropy.Band2.hn_L18 | propext
+FranklUnionClosedEntropy.Band2.hn_L19 | propext
+FranklUnionClosedEntropy.Band2.hn_L2 | propext
+FranklUnionClosedEntropy.Band2.hn_L20 | propext
+FranklUnionClosedEntropy.Band2.hn_L21 | propext
+FranklUnionClosedEntropy.Band2.hn_L22 | propext
+FranklUnionClosedEntropy.Band2.hn_L23 | propext
+FranklUnionClosedEntropy.Band2.hn_L24 | propext
+FranklUnionClosedEntropy.Band2.hn_L25 | propext
+FranklUnionClosedEntropy.Band2.hn_L26 | propext
+FranklUnionClosedEntropy.Band2.hn_L27 | propext
+FranklUnionClosedEntropy.Band2.hn_L28 | propext
+FranklUnionClosedEntropy.Band2.hn_L29 | propext
+FranklUnionClosedEntropy.Band2.hn_L3 | propext
+FranklUnionClosedEntropy.Band2.hn_L30 | propext
+FranklUnionClosedEntropy.Band2.hn_L31 | propext
+FranklUnionClosedEntropy.Band2.hn_L4 | propext
+FranklUnionClosedEntropy.Band2.hn_L5 | propext
+FranklUnionClosedEntropy.Band2.hn_L6 | propext
+FranklUnionClosedEntropy.Band2.hn_L7 | propext
+FranklUnionClosedEntropy.Band2.hn_L8 | propext
+FranklUnionClosedEntropy.Band2.hn_L9 | propext
+FranklUnionClosedEntropy.Band2.hnodes_chk | propext
+FranklUnionClosedEntropy.Band2.hnpairs_chk | propext
+FranklUnionClosedEntropy.Band2.hv_L0 | propext
+FranklUnionClosedEntropy.Band2.hv_L1 | propext
+FranklUnionClosedEntropy.Band2.hv_L10 | propext
+FranklUnionClosedEntropy.Band2.hv_L11 | propext
+FranklUnionClosedEntropy.Band2.hv_L12 | propext
+FranklUnionClosedEntropy.Band2.hv_L13 | propext
+FranklUnionClosedEntropy.Band2.hv_L14 | propext
+FranklUnionClosedEntropy.Band2.hv_L15 | propext
+FranklUnionClosedEntropy.Band2.hv_L2 | propext
+FranklUnionClosedEntropy.Band2.hv_L3 | propext
+FranklUnionClosedEntropy.Band2.hv_L4 | propext
+FranklUnionClosedEntropy.Band2.hv_L5 | propext
+FranklUnionClosedEntropy.Band2.hv_L6 | propext
+FranklUnionClosedEntropy.Band2.hv_L7 | propext
+FranklUnionClosedEntropy.Band2.hv_L8 | propext
+FranklUnionClosedEntropy.Band2.hv_L9 | propext
+FranklUnionClosedEntropy.Band2.hverts_chk | propext
+FranklUnionClosedEntropy.Band2.hvpairs_chk | propext
+FranklUnionClosedEntropy.Band2.mix | none
+FranklUnionClosedEntropy.Band2.mixRow_0 | none
+FranklUnionClosedEntropy.Band2.mixRow_1 | none
+FranklUnionClosedEntropy.Band2.mixRow_10 | none
+FranklUnionClosedEntropy.Band2.mixRow_11 | none
+FranklUnionClosedEntropy.Band2.mixRow_12 | none
+FranklUnionClosedEntropy.Band2.mixRow_13 | none
+FranklUnionClosedEntropy.Band2.mixRow_14 | none
+FranklUnionClosedEntropy.Band2.mixRow_15 | none
+FranklUnionClosedEntropy.Band2.mixRow_16 | none
+FranklUnionClosedEntropy.Band2.mixRow_17 | none
+FranklUnionClosedEntropy.Band2.mixRow_18 | none
+FranklUnionClosedEntropy.Band2.mixRow_19 | none
+FranklUnionClosedEntropy.Band2.mixRow_2 | none
+FranklUnionClosedEntropy.Band2.mixRow_20 | none
+FranklUnionClosedEntropy.Band2.mixRow_21 | none
+FranklUnionClosedEntropy.Band2.mixRow_22 | none
+FranklUnionClosedEntropy.Band2.mixRow_23 | none
+FranklUnionClosedEntropy.Band2.mixRow_24 | none
+FranklUnionClosedEntropy.Band2.mixRow_25 | none
+FranklUnionClosedEntropy.Band2.mixRow_26 | none
+FranklUnionClosedEntropy.Band2.mixRow_27 | none
+FranklUnionClosedEntropy.Band2.mixRow_28 | none
+FranklUnionClosedEntropy.Band2.mixRow_29 | none
+FranklUnionClosedEntropy.Band2.mixRow_3 | none
+FranklUnionClosedEntropy.Band2.mixRow_30 | none
+FranklUnionClosedEntropy.Band2.mixRow_31 | none
+FranklUnionClosedEntropy.Band2.mixRow_32 | none
+FranklUnionClosedEntropy.Band2.mixRow_33 | none
+FranklUnionClosedEntropy.Band2.mixRow_4 | none
+FranklUnionClosedEntropy.Band2.mixRow_5 | none
+FranklUnionClosedEntropy.Band2.mixRow_6 | none
+FranklUnionClosedEntropy.Band2.mixRow_7 | none
+FranklUnionClosedEntropy.Band2.mixRow_8 | none
+FranklUnionClosedEntropy.Band2.mixRow_9 | none
+FranklUnionClosedEntropy.Band2.node | none
+FranklUnionClosedEntropy.Band2.priceA | none
+FranklUnionClosedEntropy.Band2.priceF | none
+FranklUnionClosedEntropy.Band2.priceG | none
+FranklUnionClosedEntropy.Band2.tmid | none
+FranklUnionClosedEntropy.Band2.vert | none
+FranklUnionClosedEntropy.Band2.wit | none
+FranklUnionClosedEntropy.Band2.witRow_0 | none
+FranklUnionClosedEntropy.Band2.witRow_1 | none
+FranklUnionClosedEntropy.Band2.witRow_10 | none
+FranklUnionClosedEntropy.Band2.witRow_11 | none
+FranklUnionClosedEntropy.Band2.witRow_12 | none
+FranklUnionClosedEntropy.Band2.witRow_13 | none
+FranklUnionClosedEntropy.Band2.witRow_14 | none
+FranklUnionClosedEntropy.Band2.witRow_15 | none
+FranklUnionClosedEntropy.Band2.witRow_16 | none
+FranklUnionClosedEntropy.Band2.witRow_17 | none
+FranklUnionClosedEntropy.Band2.witRow_18 | none
+FranklUnionClosedEntropy.Band2.witRow_19 | none
+FranklUnionClosedEntropy.Band2.witRow_2 | none
+FranklUnionClosedEntropy.Band2.witRow_20 | none
+FranklUnionClosedEntropy.Band2.witRow_21 | none
+FranklUnionClosedEntropy.Band2.witRow_22 | none
+FranklUnionClosedEntropy.Band2.witRow_23 | none
+FranklUnionClosedEntropy.Band2.witRow_24 | none
+FranklUnionClosedEntropy.Band2.witRow_25 | none
+FranklUnionClosedEntropy.Band2.witRow_26 | none
+FranklUnionClosedEntropy.Band2.witRow_27 | none
+FranklUnionClosedEntropy.Band2.witRow_28 | none
+FranklUnionClosedEntropy.Band2.witRow_29 | none
+FranklUnionClosedEntropy.Band2.witRow_3 | none
+FranklUnionClosedEntropy.Band2.witRow_30 | none
+FranklUnionClosedEntropy.Band2.witRow_31 | none
+FranklUnionClosedEntropy.Band2.witRow_32 | none
+FranklUnionClosedEntropy.Band2.witRow_33 | none
+FranklUnionClosedEntropy.Band2.witRow_34 | none
+FranklUnionClosedEntropy.Band2.witRow_35 | none
+FranklUnionClosedEntropy.Band2.witRow_36 | none
+FranklUnionClosedEntropy.Band2.witRow_37 | none
+FranklUnionClosedEntropy.Band2.witRow_38 | none
+FranklUnionClosedEntropy.Band2.witRow_39 | none
+FranklUnionClosedEntropy.Band2.witRow_4 | none
+FranklUnionClosedEntropy.Band2.witRow_40 | none
+FranklUnionClosedEntropy.Band2.witRow_5 | none
+FranklUnionClosedEntropy.Band2.witRow_6 | none
+FranklUnionClosedEntropy.Band2.witRow_7 | none
+FranklUnionClosedEntropy.Band2.witRow_8 | none
+FranklUnionClosedEntropy.Band2.witRow_9 | none
+FranklUnionClosedEntropy.Band3.band3_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band3.checkNRow | propext
+FranklUnionClosedEntropy.Band3.checkRange_succ | propext
+FranklUnionClosedEntropy.Band3.checkVRow | propext
+FranklUnionClosedEntropy.Band3.data | none
+FranklUnionClosedEntropy.Band3.eHi | none
+FranklUnionClosedEntropy.Band3.eLo | none
+FranklUnionClosedEntropy.Band3.err | none
+FranklUnionClosedEntropy.Band3.hinter_chk | propext
+FranklUnionClosedEntropy.Band3.hn_L0 | propext
+FranklUnionClosedEntropy.Band3.hn_L1 | propext
+FranklUnionClosedEntropy.Band3.hn_L10 | propext
+FranklUnionClosedEntropy.Band3.hn_L11 | propext
+FranklUnionClosedEntropy.Band3.hn_L12 | propext
+FranklUnionClosedEntropy.Band3.hn_L13 | propext
+FranklUnionClosedEntropy.Band3.hn_L14 | propext
+FranklUnionClosedEntropy.Band3.hn_L15 | propext
+FranklUnionClosedEntropy.Band3.hn_L2 | propext
+FranklUnionClosedEntropy.Band3.hn_L3 | propext
+FranklUnionClosedEntropy.Band3.hn_L4 | propext
+FranklUnionClosedEntropy.Band3.hn_L5 | propext
+FranklUnionClosedEntropy.Band3.hn_L6 | propext
+FranklUnionClosedEntropy.Band3.hn_L7 | propext
+FranklUnionClosedEntropy.Band3.hn_L8 | propext
+FranklUnionClosedEntropy.Band3.hn_L9 | propext
+FranklUnionClosedEntropy.Band3.hnodes_chk | propext
+FranklUnionClosedEntropy.Band3.hnpairs_chk | propext
+FranklUnionClosedEntropy.Band3.hv_L0 | propext
+FranklUnionClosedEntropy.Band3.hv_L1 | propext
+FranklUnionClosedEntropy.Band3.hv_L10 | propext
+FranklUnionClosedEntropy.Band3.hv_L11 | propext
+FranklUnionClosedEntropy.Band3.hv_L12 | propext
+FranklUnionClosedEntropy.Band3.hv_L13 | propext
+FranklUnionClosedEntropy.Band3.hv_L14 | propext
+FranklUnionClosedEntropy.Band3.hv_L15 | propext
+FranklUnionClosedEntropy.Band3.hv_L2 | propext
+FranklUnionClosedEntropy.Band3.hv_L3 | propext
+FranklUnionClosedEntropy.Band3.hv_L4 | propext
+FranklUnionClosedEntropy.Band3.hv_L5 | propext
+FranklUnionClosedEntropy.Band3.hv_L6 | propext
+FranklUnionClosedEntropy.Band3.hv_L7 | propext
+FranklUnionClosedEntropy.Band3.hv_L8 | propext
+FranklUnionClosedEntropy.Band3.hv_L9 | propext
+FranklUnionClosedEntropy.Band3.hverts_chk | propext
+FranklUnionClosedEntropy.Band3.hvpairs_chk | propext
+FranklUnionClosedEntropy.Band3.mix | none
+FranklUnionClosedEntropy.Band3.mixRow_0 | none
+FranklUnionClosedEntropy.Band3.mixRow_1 | none
+FranklUnionClosedEntropy.Band3.mixRow_10 | none
+FranklUnionClosedEntropy.Band3.mixRow_11 | none
+FranklUnionClosedEntropy.Band3.mixRow_12 | none
+FranklUnionClosedEntropy.Band3.mixRow_13 | none
+FranklUnionClosedEntropy.Band3.mixRow_14 | none
+FranklUnionClosedEntropy.Band3.mixRow_15 | none
+FranklUnionClosedEntropy.Band3.mixRow_16 | none
+FranklUnionClosedEntropy.Band3.mixRow_17 | none
+FranklUnionClosedEntropy.Band3.mixRow_18 | none
+FranklUnionClosedEntropy.Band3.mixRow_19 | none
+FranklUnionClosedEntropy.Band3.mixRow_2 | none
+FranklUnionClosedEntropy.Band3.mixRow_20 | none
+FranklUnionClosedEntropy.Band3.mixRow_21 | none
+FranklUnionClosedEntropy.Band3.mixRow_22 | none
+FranklUnionClosedEntropy.Band3.mixRow_23 | none
+FranklUnionClosedEntropy.Band3.mixRow_24 | none
+FranklUnionClosedEntropy.Band3.mixRow_25 | none
+FranklUnionClosedEntropy.Band3.mixRow_26 | none
+FranklUnionClosedEntropy.Band3.mixRow_27 | none
+FranklUnionClosedEntropy.Band3.mixRow_28 | none
+FranklUnionClosedEntropy.Band3.mixRow_3 | none
+FranklUnionClosedEntropy.Band3.mixRow_4 | none
+FranklUnionClosedEntropy.Band3.mixRow_5 | none
+FranklUnionClosedEntropy.Band3.mixRow_6 | none
+FranklUnionClosedEntropy.Band3.mixRow_7 | none
+FranklUnionClosedEntropy.Band3.mixRow_8 | none
+FranklUnionClosedEntropy.Band3.mixRow_9 | none
+FranklUnionClosedEntropy.Band3.node | none
+FranklUnionClosedEntropy.Band3.priceA | none
+FranklUnionClosedEntropy.Band3.priceF | none
+FranklUnionClosedEntropy.Band3.priceG | none
+FranklUnionClosedEntropy.Band3.tmid | none
+FranklUnionClosedEntropy.Band3.vert | none
+FranklUnionClosedEntropy.Band3.wit | none
+FranklUnionClosedEntropy.Band3.witRow_0 | none
+FranklUnionClosedEntropy.Band3.witRow_1 | none
+FranklUnionClosedEntropy.Band3.witRow_10 | none
+FranklUnionClosedEntropy.Band3.witRow_11 | none
+FranklUnionClosedEntropy.Band3.witRow_12 | none
+FranklUnionClosedEntropy.Band3.witRow_13 | none
+FranklUnionClosedEntropy.Band3.witRow_14 | none
+FranklUnionClosedEntropy.Band3.witRow_15 | none
+FranklUnionClosedEntropy.Band3.witRow_16 | none
+FranklUnionClosedEntropy.Band3.witRow_17 | none
+FranklUnionClosedEntropy.Band3.witRow_18 | none
+FranklUnionClosedEntropy.Band3.witRow_19 | none
+FranklUnionClosedEntropy.Band3.witRow_2 | none
+FranklUnionClosedEntropy.Band3.witRow_20 | none
+FranklUnionClosedEntropy.Band3.witRow_21 | none
+FranklUnionClosedEntropy.Band3.witRow_22 | none
+FranklUnionClosedEntropy.Band3.witRow_23 | none
+FranklUnionClosedEntropy.Band3.witRow_24 | none
+FranklUnionClosedEntropy.Band3.witRow_25 | none
+FranklUnionClosedEntropy.Band3.witRow_26 | none
+FranklUnionClosedEntropy.Band3.witRow_27 | none
+FranklUnionClosedEntropy.Band3.witRow_28 | none
+FranklUnionClosedEntropy.Band3.witRow_29 | none
+FranklUnionClosedEntropy.Band3.witRow_3 | none
+FranklUnionClosedEntropy.Band3.witRow_30 | none
+FranklUnionClosedEntropy.Band3.witRow_31 | none
+FranklUnionClosedEntropy.Band3.witRow_32 | none
+FranklUnionClosedEntropy.Band3.witRow_33 | none
+FranklUnionClosedEntropy.Band3.witRow_34 | none
+FranklUnionClosedEntropy.Band3.witRow_35 | none
+FranklUnionClosedEntropy.Band3.witRow_36 | none
+FranklUnionClosedEntropy.Band3.witRow_37 | none
+FranklUnionClosedEntropy.Band3.witRow_38 | none
+FranklUnionClosedEntropy.Band3.witRow_39 | none
+FranklUnionClosedEntropy.Band3.witRow_4 | none
+FranklUnionClosedEntropy.Band3.witRow_40 | none
+FranklUnionClosedEntropy.Band3.witRow_5 | none
+FranklUnionClosedEntropy.Band3.witRow_6 | none
+FranklUnionClosedEntropy.Band3.witRow_7 | none
+FranklUnionClosedEntropy.Band3.witRow_8 | none
+FranklUnionClosedEntropy.Band3.witRow_9 | none
+FranklUnionClosedEntropy.Band4.band4_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band4.checkNRow | propext
+FranklUnionClosedEntropy.Band4.checkRange_succ | propext
+FranklUnionClosedEntropy.Band4.checkVRow | propext
+FranklUnionClosedEntropy.Band4.data | none
+FranklUnionClosedEntropy.Band4.eHi | none
+FranklUnionClosedEntropy.Band4.eLo | none
+FranklUnionClosedEntropy.Band4.err | none
+FranklUnionClosedEntropy.Band4.hinter_chk | propext
+FranklUnionClosedEntropy.Band4.hn_L0 | propext
+FranklUnionClosedEntropy.Band4.hn_L1 | propext
+FranklUnionClosedEntropy.Band4.hn_L10 | propext
+FranklUnionClosedEntropy.Band4.hn_L11 | propext
+FranklUnionClosedEntropy.Band4.hn_L12 | propext
+FranklUnionClosedEntropy.Band4.hn_L13 | propext
+FranklUnionClosedEntropy.Band4.hn_L14 | propext
+FranklUnionClosedEntropy.Band4.hn_L15 | propext
+FranklUnionClosedEntropy.Band4.hn_L2 | propext
+FranklUnionClosedEntropy.Band4.hn_L3 | propext
+FranklUnionClosedEntropy.Band4.hn_L4 | propext
+FranklUnionClosedEntropy.Band4.hn_L5 | propext
+FranklUnionClosedEntropy.Band4.hn_L6 | propext
+FranklUnionClosedEntropy.Band4.hn_L7 | propext
+FranklUnionClosedEntropy.Band4.hn_L8 | propext
+FranklUnionClosedEntropy.Band4.hn_L9 | propext
+FranklUnionClosedEntropy.Band4.hnodes_chk | propext
+FranklUnionClosedEntropy.Band4.hnpairs_chk | propext
+FranklUnionClosedEntropy.Band4.hv_L0 | propext
+FranklUnionClosedEntropy.Band4.hv_L1 | propext
+FranklUnionClosedEntropy.Band4.hv_L10 | propext
+FranklUnionClosedEntropy.Band4.hv_L11 | propext
+FranklUnionClosedEntropy.Band4.hv_L12 | propext
+FranklUnionClosedEntropy.Band4.hv_L13 | propext
+FranklUnionClosedEntropy.Band4.hv_L14 | propext
+FranklUnionClosedEntropy.Band4.hv_L15 | propext
+FranklUnionClosedEntropy.Band4.hv_L2 | propext
+FranklUnionClosedEntropy.Band4.hv_L3 | propext
+FranklUnionClosedEntropy.Band4.hv_L4 | propext
+FranklUnionClosedEntropy.Band4.hv_L5 | propext
+FranklUnionClosedEntropy.Band4.hv_L6 | propext
+FranklUnionClosedEntropy.Band4.hv_L7 | propext
+FranklUnionClosedEntropy.Band4.hv_L8 | propext
+FranklUnionClosedEntropy.Band4.hv_L9 | propext
+FranklUnionClosedEntropy.Band4.hverts_chk | propext
+FranklUnionClosedEntropy.Band4.hvpairs_chk | propext
+FranklUnionClosedEntropy.Band4.mix | none
+FranklUnionClosedEntropy.Band4.mixRow_0 | none
+FranklUnionClosedEntropy.Band4.mixRow_1 | none
+FranklUnionClosedEntropy.Band4.mixRow_10 | none
+FranklUnionClosedEntropy.Band4.mixRow_11 | none
+FranklUnionClosedEntropy.Band4.mixRow_12 | none
+FranklUnionClosedEntropy.Band4.mixRow_13 | none
+FranklUnionClosedEntropy.Band4.mixRow_14 | none
+FranklUnionClosedEntropy.Band4.mixRow_15 | none
+FranklUnionClosedEntropy.Band4.mixRow_16 | none
+FranklUnionClosedEntropy.Band4.mixRow_17 | none
+FranklUnionClosedEntropy.Band4.mixRow_18 | none
+FranklUnionClosedEntropy.Band4.mixRow_19 | none
+FranklUnionClosedEntropy.Band4.mixRow_2 | none
+FranklUnionClosedEntropy.Band4.mixRow_20 | none
+FranklUnionClosedEntropy.Band4.mixRow_21 | none
+FranklUnionClosedEntropy.Band4.mixRow_22 | none
+FranklUnionClosedEntropy.Band4.mixRow_23 | none
+FranklUnionClosedEntropy.Band4.mixRow_24 | none
+FranklUnionClosedEntropy.Band4.mixRow_25 | none
+FranklUnionClosedEntropy.Band4.mixRow_26 | none
+FranklUnionClosedEntropy.Band4.mixRow_27 | none
+FranklUnionClosedEntropy.Band4.mixRow_28 | none
+FranklUnionClosedEntropy.Band4.mixRow_3 | none
+FranklUnionClosedEntropy.Band4.mixRow_4 | none
+FranklUnionClosedEntropy.Band4.mixRow_5 | none
+FranklUnionClosedEntropy.Band4.mixRow_6 | none
+FranklUnionClosedEntropy.Band4.mixRow_7 | none
+FranklUnionClosedEntropy.Band4.mixRow_8 | none
+FranklUnionClosedEntropy.Band4.mixRow_9 | none
+FranklUnionClosedEntropy.Band4.node | none
+FranklUnionClosedEntropy.Band4.priceA | none
+FranklUnionClosedEntropy.Band4.priceF | none
+FranklUnionClosedEntropy.Band4.priceG | none
+FranklUnionClosedEntropy.Band4.tmid | none
+FranklUnionClosedEntropy.Band4.vert | none
+FranklUnionClosedEntropy.Band4.wit | none
+FranklUnionClosedEntropy.Band4.witRow_0 | none
+FranklUnionClosedEntropy.Band4.witRow_1 | none
+FranklUnionClosedEntropy.Band4.witRow_10 | none
+FranklUnionClosedEntropy.Band4.witRow_11 | none
+FranklUnionClosedEntropy.Band4.witRow_12 | none
+FranklUnionClosedEntropy.Band4.witRow_13 | none
+FranklUnionClosedEntropy.Band4.witRow_14 | none
+FranklUnionClosedEntropy.Band4.witRow_15 | none
+FranklUnionClosedEntropy.Band4.witRow_16 | none
+FranklUnionClosedEntropy.Band4.witRow_17 | none
+FranklUnionClosedEntropy.Band4.witRow_18 | none
+FranklUnionClosedEntropy.Band4.witRow_19 | none
+FranklUnionClosedEntropy.Band4.witRow_2 | none
+FranklUnionClosedEntropy.Band4.witRow_20 | none
+FranklUnionClosedEntropy.Band4.witRow_21 | none
+FranklUnionClosedEntropy.Band4.witRow_22 | none
+FranklUnionClosedEntropy.Band4.witRow_23 | none
+FranklUnionClosedEntropy.Band4.witRow_24 | none
+FranklUnionClosedEntropy.Band4.witRow_25 | none
+FranklUnionClosedEntropy.Band4.witRow_26 | none
+FranklUnionClosedEntropy.Band4.witRow_27 | none
+FranklUnionClosedEntropy.Band4.witRow_28 | none
+FranklUnionClosedEntropy.Band4.witRow_29 | none
+FranklUnionClosedEntropy.Band4.witRow_3 | none
+FranklUnionClosedEntropy.Band4.witRow_30 | none
+FranklUnionClosedEntropy.Band4.witRow_31 | none
+FranklUnionClosedEntropy.Band4.witRow_32 | none
+FranklUnionClosedEntropy.Band4.witRow_33 | none
+FranklUnionClosedEntropy.Band4.witRow_34 | none
+FranklUnionClosedEntropy.Band4.witRow_35 | none
+FranklUnionClosedEntropy.Band4.witRow_36 | none
+FranklUnionClosedEntropy.Band4.witRow_37 | none
+FranklUnionClosedEntropy.Band4.witRow_38 | none
+FranklUnionClosedEntropy.Band4.witRow_39 | none
+FranklUnionClosedEntropy.Band4.witRow_4 | none
+FranklUnionClosedEntropy.Band4.witRow_40 | none
+FranklUnionClosedEntropy.Band4.witRow_41 | none
+FranklUnionClosedEntropy.Band4.witRow_5 | none
+FranklUnionClosedEntropy.Band4.witRow_6 | none
+FranklUnionClosedEntropy.Band4.witRow_7 | none
+FranklUnionClosedEntropy.Band4.witRow_8 | none
+FranklUnionClosedEntropy.Band4.witRow_9 | none
+FranklUnionClosedEntropy.Band5.band5_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Band5.checkNRow | propext
+FranklUnionClosedEntropy.Band5.checkRange_succ | propext
+FranklUnionClosedEntropy.Band5.checkVRow | propext
+FranklUnionClosedEntropy.Band5.data | none
+FranklUnionClosedEntropy.Band5.eHi | none
+FranklUnionClosedEntropy.Band5.eLo | none
+FranklUnionClosedEntropy.Band5.err | none
+FranklUnionClosedEntropy.Band5.hinter_chk | propext
+FranklUnionClosedEntropy.Band5.hn_L0 | propext
+FranklUnionClosedEntropy.Band5.hn_L1 | propext
+FranklUnionClosedEntropy.Band5.hn_L10 | propext
+FranklUnionClosedEntropy.Band5.hn_L100 | propext
+FranklUnionClosedEntropy.Band5.hn_L101 | propext
+FranklUnionClosedEntropy.Band5.hn_L102 | propext
+FranklUnionClosedEntropy.Band5.hn_L103 | propext
+FranklUnionClosedEntropy.Band5.hn_L104 | propext
+FranklUnionClosedEntropy.Band5.hn_L105 | propext
+FranklUnionClosedEntropy.Band5.hn_L106 | propext
+FranklUnionClosedEntropy.Band5.hn_L107 | propext
+FranklUnionClosedEntropy.Band5.hn_L108 | propext
+FranklUnionClosedEntropy.Band5.hn_L109 | propext
+FranklUnionClosedEntropy.Band5.hn_L11 | propext
+FranklUnionClosedEntropy.Band5.hn_L110 | propext
+FranklUnionClosedEntropy.Band5.hn_L111 | propext
+FranklUnionClosedEntropy.Band5.hn_L112 | propext
+FranklUnionClosedEntropy.Band5.hn_L113 | propext
+FranklUnionClosedEntropy.Band5.hn_L114 | propext
+FranklUnionClosedEntropy.Band5.hn_L115 | propext
+FranklUnionClosedEntropy.Band5.hn_L116 | propext
+FranklUnionClosedEntropy.Band5.hn_L117 | propext
+FranklUnionClosedEntropy.Band5.hn_L118 | propext
+FranklUnionClosedEntropy.Band5.hn_L119 | propext
+FranklUnionClosedEntropy.Band5.hn_L12 | propext
+FranklUnionClosedEntropy.Band5.hn_L120 | propext
+FranklUnionClosedEntropy.Band5.hn_L121 | propext
+FranklUnionClosedEntropy.Band5.hn_L122 | propext
+FranklUnionClosedEntropy.Band5.hn_L123 | propext
+FranklUnionClosedEntropy.Band5.hn_L124 | propext
+FranklUnionClosedEntropy.Band5.hn_L125 | propext
+FranklUnionClosedEntropy.Band5.hn_L126 | propext
+FranklUnionClosedEntropy.Band5.hn_L127 | propext
+FranklUnionClosedEntropy.Band5.hn_L13 | propext
+FranklUnionClosedEntropy.Band5.hn_L14 | propext
+FranklUnionClosedEntropy.Band5.hn_L15 | propext
+FranklUnionClosedEntropy.Band5.hn_L16 | propext
+FranklUnionClosedEntropy.Band5.hn_L17 | propext
+FranklUnionClosedEntropy.Band5.hn_L18 | propext
+FranklUnionClosedEntropy.Band5.hn_L19 | propext
+FranklUnionClosedEntropy.Band5.hn_L2 | propext
+FranklUnionClosedEntropy.Band5.hn_L20 | propext
+FranklUnionClosedEntropy.Band5.hn_L21 | propext
+FranklUnionClosedEntropy.Band5.hn_L22 | propext
+FranklUnionClosedEntropy.Band5.hn_L23 | propext
+FranklUnionClosedEntropy.Band5.hn_L24 | propext
+FranklUnionClosedEntropy.Band5.hn_L25 | propext
+FranklUnionClosedEntropy.Band5.hn_L26 | propext
+FranklUnionClosedEntropy.Band5.hn_L27 | propext
+FranklUnionClosedEntropy.Band5.hn_L28 | propext
+FranklUnionClosedEntropy.Band5.hn_L29 | propext
+FranklUnionClosedEntropy.Band5.hn_L3 | propext
+FranklUnionClosedEntropy.Band5.hn_L30 | propext
+FranklUnionClosedEntropy.Band5.hn_L31 | propext
+FranklUnionClosedEntropy.Band5.hn_L32 | propext
+FranklUnionClosedEntropy.Band5.hn_L33 | propext
+FranklUnionClosedEntropy.Band5.hn_L34 | propext
+FranklUnionClosedEntropy.Band5.hn_L35 | propext
+FranklUnionClosedEntropy.Band5.hn_L36 | propext
+FranklUnionClosedEntropy.Band5.hn_L37 | propext
+FranklUnionClosedEntropy.Band5.hn_L38 | propext
+FranklUnionClosedEntropy.Band5.hn_L39 | propext
+FranklUnionClosedEntropy.Band5.hn_L4 | propext
+FranklUnionClosedEntropy.Band5.hn_L40 | propext
+FranklUnionClosedEntropy.Band5.hn_L41 | propext
+FranklUnionClosedEntropy.Band5.hn_L42 | propext
+FranklUnionClosedEntropy.Band5.hn_L43 | propext
+FranklUnionClosedEntropy.Band5.hn_L44 | propext
+FranklUnionClosedEntropy.Band5.hn_L45 | propext
+FranklUnionClosedEntropy.Band5.hn_L46 | propext
+FranklUnionClosedEntropy.Band5.hn_L47 | propext
+FranklUnionClosedEntropy.Band5.hn_L48 | propext
+FranklUnionClosedEntropy.Band5.hn_L49 | propext
+FranklUnionClosedEntropy.Band5.hn_L5 | propext
+FranklUnionClosedEntropy.Band5.hn_L50 | propext
+FranklUnionClosedEntropy.Band5.hn_L51 | propext
+FranklUnionClosedEntropy.Band5.hn_L52 | propext
+FranklUnionClosedEntropy.Band5.hn_L53 | propext
+FranklUnionClosedEntropy.Band5.hn_L54 | propext
+FranklUnionClosedEntropy.Band5.hn_L55 | propext
+FranklUnionClosedEntropy.Band5.hn_L56 | propext
+FranklUnionClosedEntropy.Band5.hn_L57 | propext
+FranklUnionClosedEntropy.Band5.hn_L58 | propext
+FranklUnionClosedEntropy.Band5.hn_L59 | propext
+FranklUnionClosedEntropy.Band5.hn_L6 | propext
+FranklUnionClosedEntropy.Band5.hn_L60 | propext
+FranklUnionClosedEntropy.Band5.hn_L61 | propext
+FranklUnionClosedEntropy.Band5.hn_L62 | propext
+FranklUnionClosedEntropy.Band5.hn_L63 | propext
+FranklUnionClosedEntropy.Band5.hn_L64 | propext
+FranklUnionClosedEntropy.Band5.hn_L65 | propext
+FranklUnionClosedEntropy.Band5.hn_L66 | propext
+FranklUnionClosedEntropy.Band5.hn_L67 | propext
+FranklUnionClosedEntropy.Band5.hn_L68 | propext
+FranklUnionClosedEntropy.Band5.hn_L69 | propext
+FranklUnionClosedEntropy.Band5.hn_L7 | propext
+FranklUnionClosedEntropy.Band5.hn_L70 | propext
+FranklUnionClosedEntropy.Band5.hn_L71 | propext
+FranklUnionClosedEntropy.Band5.hn_L72 | propext
+FranklUnionClosedEntropy.Band5.hn_L73 | propext
+FranklUnionClosedEntropy.Band5.hn_L74 | propext
+FranklUnionClosedEntropy.Band5.hn_L75 | propext
+FranklUnionClosedEntropy.Band5.hn_L76 | propext
+FranklUnionClosedEntropy.Band5.hn_L77 | propext
+FranklUnionClosedEntropy.Band5.hn_L78 | propext
+FranklUnionClosedEntropy.Band5.hn_L79 | propext
+FranklUnionClosedEntropy.Band5.hn_L8 | propext
+FranklUnionClosedEntropy.Band5.hn_L80 | propext
+FranklUnionClosedEntropy.Band5.hn_L81 | propext
+FranklUnionClosedEntropy.Band5.hn_L82 | propext
+FranklUnionClosedEntropy.Band5.hn_L83 | propext
+FranklUnionClosedEntropy.Band5.hn_L84 | propext
+FranklUnionClosedEntropy.Band5.hn_L85 | propext
+FranklUnionClosedEntropy.Band5.hn_L86 | propext
+FranklUnionClosedEntropy.Band5.hn_L87 | propext
+FranklUnionClosedEntropy.Band5.hn_L88 | propext
+FranklUnionClosedEntropy.Band5.hn_L89 | propext
+FranklUnionClosedEntropy.Band5.hn_L9 | propext
+FranklUnionClosedEntropy.Band5.hn_L90 | propext
+FranklUnionClosedEntropy.Band5.hn_L91 | propext
+FranklUnionClosedEntropy.Band5.hn_L92 | propext
+FranklUnionClosedEntropy.Band5.hn_L93 | propext
+FranklUnionClosedEntropy.Band5.hn_L94 | propext
+FranklUnionClosedEntropy.Band5.hn_L95 | propext
+FranklUnionClosedEntropy.Band5.hn_L96 | propext
+FranklUnionClosedEntropy.Band5.hn_L97 | propext
+FranklUnionClosedEntropy.Band5.hn_L98 | propext
+FranklUnionClosedEntropy.Band5.hn_L99 | propext
+FranklUnionClosedEntropy.Band5.hnodes_chk | propext
+FranklUnionClosedEntropy.Band5.hnpairs_chk | propext
+FranklUnionClosedEntropy.Band5.hv_L0 | propext
+FranklUnionClosedEntropy.Band5.hv_L1 | propext
+FranklUnionClosedEntropy.Band5.hv_L10 | propext
+FranklUnionClosedEntropy.Band5.hv_L11 | propext
+FranklUnionClosedEntropy.Band5.hv_L12 | propext
+FranklUnionClosedEntropy.Band5.hv_L13 | propext
+FranklUnionClosedEntropy.Band5.hv_L14 | propext
+FranklUnionClosedEntropy.Band5.hv_L15 | propext
+FranklUnionClosedEntropy.Band5.hv_L16 | propext
+FranklUnionClosedEntropy.Band5.hv_L17 | propext
+FranklUnionClosedEntropy.Band5.hv_L18 | propext
+FranklUnionClosedEntropy.Band5.hv_L19 | propext
+FranklUnionClosedEntropy.Band5.hv_L2 | propext
+FranklUnionClosedEntropy.Band5.hv_L20 | propext
+FranklUnionClosedEntropy.Band5.hv_L21 | propext
+FranklUnionClosedEntropy.Band5.hv_L22 | propext
+FranklUnionClosedEntropy.Band5.hv_L23 | propext
+FranklUnionClosedEntropy.Band5.hv_L24 | propext
+FranklUnionClosedEntropy.Band5.hv_L25 | propext
+FranklUnionClosedEntropy.Band5.hv_L26 | propext
+FranklUnionClosedEntropy.Band5.hv_L27 | propext
+FranklUnionClosedEntropy.Band5.hv_L28 | propext
+FranklUnionClosedEntropy.Band5.hv_L29 | propext
+FranklUnionClosedEntropy.Band5.hv_L3 | propext
+FranklUnionClosedEntropy.Band5.hv_L30 | propext
+FranklUnionClosedEntropy.Band5.hv_L31 | propext
+FranklUnionClosedEntropy.Band5.hv_L4 | propext
+FranklUnionClosedEntropy.Band5.hv_L5 | propext
+FranklUnionClosedEntropy.Band5.hv_L6 | propext
+FranklUnionClosedEntropy.Band5.hv_L7 | propext
+FranklUnionClosedEntropy.Band5.hv_L8 | propext
+FranklUnionClosedEntropy.Band5.hv_L9 | propext
+FranklUnionClosedEntropy.Band5.hverts_chk | propext
+FranklUnionClosedEntropy.Band5.hvpairs_chk | propext
+FranklUnionClosedEntropy.Band5.mix | none
+FranklUnionClosedEntropy.Band5.mixRow_0 | none
+FranklUnionClosedEntropy.Band5.mixRow_1 | none
+FranklUnionClosedEntropy.Band5.mixRow_10 | none
+FranklUnionClosedEntropy.Band5.mixRow_11 | none
+FranklUnionClosedEntropy.Band5.mixRow_12 | none
+FranklUnionClosedEntropy.Band5.mixRow_13 | none
+FranklUnionClosedEntropy.Band5.mixRow_14 | none
+FranklUnionClosedEntropy.Band5.mixRow_15 | none
+FranklUnionClosedEntropy.Band5.mixRow_16 | none
+FranklUnionClosedEntropy.Band5.mixRow_17 | none
+FranklUnionClosedEntropy.Band5.mixRow_18 | none
+FranklUnionClosedEntropy.Band5.mixRow_19 | none
+FranklUnionClosedEntropy.Band5.mixRow_2 | none
+FranklUnionClosedEntropy.Band5.mixRow_20 | none
+FranklUnionClosedEntropy.Band5.mixRow_21 | none
+FranklUnionClosedEntropy.Band5.mixRow_22 | none
+FranklUnionClosedEntropy.Band5.mixRow_23 | none
+FranklUnionClosedEntropy.Band5.mixRow_24 | none
+FranklUnionClosedEntropy.Band5.mixRow_25 | none
+FranklUnionClosedEntropy.Band5.mixRow_26 | none
+FranklUnionClosedEntropy.Band5.mixRow_27 | none
+FranklUnionClosedEntropy.Band5.mixRow_28 | none
+FranklUnionClosedEntropy.Band5.mixRow_29 | none
+FranklUnionClosedEntropy.Band5.mixRow_3 | none
+FranklUnionClosedEntropy.Band5.mixRow_30 | none
+FranklUnionClosedEntropy.Band5.mixRow_31 | none
+FranklUnionClosedEntropy.Band5.mixRow_32 | none
+FranklUnionClosedEntropy.Band5.mixRow_33 | none
+FranklUnionClosedEntropy.Band5.mixRow_34 | none
+FranklUnionClosedEntropy.Band5.mixRow_35 | none
+FranklUnionClosedEntropy.Band5.mixRow_36 | none
+FranklUnionClosedEntropy.Band5.mixRow_37 | none
+FranklUnionClosedEntropy.Band5.mixRow_38 | none
+FranklUnionClosedEntropy.Band5.mixRow_39 | none
+FranklUnionClosedEntropy.Band5.mixRow_4 | none
+FranklUnionClosedEntropy.Band5.mixRow_40 | none
+FranklUnionClosedEntropy.Band5.mixRow_41 | none
+FranklUnionClosedEntropy.Band5.mixRow_42 | none
+FranklUnionClosedEntropy.Band5.mixRow_43 | none
+FranklUnionClosedEntropy.Band5.mixRow_44 | none
+FranklUnionClosedEntropy.Band5.mixRow_45 | none
+FranklUnionClosedEntropy.Band5.mixRow_46 | none
+FranklUnionClosedEntropy.Band5.mixRow_47 | none
+FranklUnionClosedEntropy.Band5.mixRow_48 | none
+FranklUnionClosedEntropy.Band5.mixRow_49 | none
+FranklUnionClosedEntropy.Band5.mixRow_5 | none
+FranklUnionClosedEntropy.Band5.mixRow_50 | none
+FranklUnionClosedEntropy.Band5.mixRow_51 | none
+FranklUnionClosedEntropy.Band5.mixRow_52 | none
+FranklUnionClosedEntropy.Band5.mixRow_53 | none
+FranklUnionClosedEntropy.Band5.mixRow_54 | none
+FranklUnionClosedEntropy.Band5.mixRow_55 | none
+FranklUnionClosedEntropy.Band5.mixRow_56 | none
+FranklUnionClosedEntropy.Band5.mixRow_57 | none
+FranklUnionClosedEntropy.Band5.mixRow_58 | none
+FranklUnionClosedEntropy.Band5.mixRow_59 | none
+FranklUnionClosedEntropy.Band5.mixRow_6 | none
+FranklUnionClosedEntropy.Band5.mixRow_60 | none
+FranklUnionClosedEntropy.Band5.mixRow_61 | none
+FranklUnionClosedEntropy.Band5.mixRow_62 | none
+FranklUnionClosedEntropy.Band5.mixRow_63 | none
+FranklUnionClosedEntropy.Band5.mixRow_64 | none
+FranklUnionClosedEntropy.Band5.mixRow_65 | none
+FranklUnionClosedEntropy.Band5.mixRow_66 | none
+FranklUnionClosedEntropy.Band5.mixRow_67 | none
+FranklUnionClosedEntropy.Band5.mixRow_68 | none
+FranklUnionClosedEntropy.Band5.mixRow_69 | none
+FranklUnionClosedEntropy.Band5.mixRow_7 | none
+FranklUnionClosedEntropy.Band5.mixRow_70 | none
+FranklUnionClosedEntropy.Band5.mixRow_71 | none
+FranklUnionClosedEntropy.Band5.mixRow_72 | none
+FranklUnionClosedEntropy.Band5.mixRow_73 | none
+FranklUnionClosedEntropy.Band5.mixRow_74 | none
+FranklUnionClosedEntropy.Band5.mixRow_75 | none
+FranklUnionClosedEntropy.Band5.mixRow_76 | none
+FranklUnionClosedEntropy.Band5.mixRow_8 | none
+FranklUnionClosedEntropy.Band5.mixRow_9 | none
+FranklUnionClosedEntropy.Band5.node | none
+FranklUnionClosedEntropy.Band5.priceA | none
+FranklUnionClosedEntropy.Band5.priceF | none
+FranklUnionClosedEntropy.Band5.priceG | none
+FranklUnionClosedEntropy.Band5.tmid | none
+FranklUnionClosedEntropy.Band5.vert | none
+FranklUnionClosedEntropy.Band5.wit | none
+FranklUnionClosedEntropy.Band5.witRow_0 | none
+FranklUnionClosedEntropy.Band5.witRow_1 | none
+FranklUnionClosedEntropy.Band5.witRow_10 | none
+FranklUnionClosedEntropy.Band5.witRow_100 | none
+FranklUnionClosedEntropy.Band5.witRow_101 | none
+FranklUnionClosedEntropy.Band5.witRow_102 | none
+FranklUnionClosedEntropy.Band5.witRow_103 | none
+FranklUnionClosedEntropy.Band5.witRow_104 | none
+FranklUnionClosedEntropy.Band5.witRow_105 | none
+FranklUnionClosedEntropy.Band5.witRow_106 | none
+FranklUnionClosedEntropy.Band5.witRow_107 | none
+FranklUnionClosedEntropy.Band5.witRow_108 | none
+FranklUnionClosedEntropy.Band5.witRow_109 | none
+FranklUnionClosedEntropy.Band5.witRow_11 | none
+FranklUnionClosedEntropy.Band5.witRow_110 | none
+FranklUnionClosedEntropy.Band5.witRow_111 | none
+FranklUnionClosedEntropy.Band5.witRow_112 | none
+FranklUnionClosedEntropy.Band5.witRow_113 | none
+FranklUnionClosedEntropy.Band5.witRow_12 | none
+FranklUnionClosedEntropy.Band5.witRow_13 | none
+FranklUnionClosedEntropy.Band5.witRow_14 | none
+FranklUnionClosedEntropy.Band5.witRow_15 | none
+FranklUnionClosedEntropy.Band5.witRow_16 | none
+FranklUnionClosedEntropy.Band5.witRow_17 | none
+FranklUnionClosedEntropy.Band5.witRow_18 | none
+FranklUnionClosedEntropy.Band5.witRow_19 | none
+FranklUnionClosedEntropy.Band5.witRow_2 | none
+FranklUnionClosedEntropy.Band5.witRow_20 | none
+FranklUnionClosedEntropy.Band5.witRow_21 | none
+FranklUnionClosedEntropy.Band5.witRow_22 | none
+FranklUnionClosedEntropy.Band5.witRow_23 | none
+FranklUnionClosedEntropy.Band5.witRow_24 | none
+FranklUnionClosedEntropy.Band5.witRow_25 | none
+FranklUnionClosedEntropy.Band5.witRow_26 | none
+FranklUnionClosedEntropy.Band5.witRow_27 | none
+FranklUnionClosedEntropy.Band5.witRow_28 | none
+FranklUnionClosedEntropy.Band5.witRow_29 | none
+FranklUnionClosedEntropy.Band5.witRow_3 | none
+FranklUnionClosedEntropy.Band5.witRow_30 | none
+FranklUnionClosedEntropy.Band5.witRow_31 | none
+FranklUnionClosedEntropy.Band5.witRow_32 | none
+FranklUnionClosedEntropy.Band5.witRow_33 | none
+FranklUnionClosedEntropy.Band5.witRow_34 | none
+FranklUnionClosedEntropy.Band5.witRow_35 | none
+FranklUnionClosedEntropy.Band5.witRow_36 | none
+FranklUnionClosedEntropy.Band5.witRow_37 | none
+FranklUnionClosedEntropy.Band5.witRow_38 | none
+FranklUnionClosedEntropy.Band5.witRow_39 | none
+FranklUnionClosedEntropy.Band5.witRow_4 | none
+FranklUnionClosedEntropy.Band5.witRow_40 | none
+FranklUnionClosedEntropy.Band5.witRow_41 | none
+FranklUnionClosedEntropy.Band5.witRow_42 | none
+FranklUnionClosedEntropy.Band5.witRow_43 | none
+FranklUnionClosedEntropy.Band5.witRow_44 | none
+FranklUnionClosedEntropy.Band5.witRow_45 | none
+FranklUnionClosedEntropy.Band5.witRow_46 | none
+FranklUnionClosedEntropy.Band5.witRow_47 | none
+FranklUnionClosedEntropy.Band5.witRow_48 | none
+FranklUnionClosedEntropy.Band5.witRow_49 | none
+FranklUnionClosedEntropy.Band5.witRow_5 | none
+FranklUnionClosedEntropy.Band5.witRow_50 | none
+FranklUnionClosedEntropy.Band5.witRow_51 | none
+FranklUnionClosedEntropy.Band5.witRow_52 | none
+FranklUnionClosedEntropy.Band5.witRow_53 | none
+FranklUnionClosedEntropy.Band5.witRow_54 | none
+FranklUnionClosedEntropy.Band5.witRow_55 | none
+FranklUnionClosedEntropy.Band5.witRow_56 | none
+FranklUnionClosedEntropy.Band5.witRow_57 | none
+FranklUnionClosedEntropy.Band5.witRow_58 | none
+FranklUnionClosedEntropy.Band5.witRow_59 | none
+FranklUnionClosedEntropy.Band5.witRow_6 | none
+FranklUnionClosedEntropy.Band5.witRow_60 | none
+FranklUnionClosedEntropy.Band5.witRow_61 | none
+FranklUnionClosedEntropy.Band5.witRow_62 | none
+FranklUnionClosedEntropy.Band5.witRow_63 | none
+FranklUnionClosedEntropy.Band5.witRow_64 | none
+FranklUnionClosedEntropy.Band5.witRow_65 | none
+FranklUnionClosedEntropy.Band5.witRow_66 | none
+FranklUnionClosedEntropy.Band5.witRow_67 | none
+FranklUnionClosedEntropy.Band5.witRow_68 | none
+FranklUnionClosedEntropy.Band5.witRow_69 | none
+FranklUnionClosedEntropy.Band5.witRow_7 | none
+FranklUnionClosedEntropy.Band5.witRow_70 | none
+FranklUnionClosedEntropy.Band5.witRow_71 | none
+FranklUnionClosedEntropy.Band5.witRow_72 | none
+FranklUnionClosedEntropy.Band5.witRow_73 | none
+FranklUnionClosedEntropy.Band5.witRow_74 | none
+FranklUnionClosedEntropy.Band5.witRow_75 | none
+FranklUnionClosedEntropy.Band5.witRow_76 | none
+FranklUnionClosedEntropy.Band5.witRow_77 | none
+FranklUnionClosedEntropy.Band5.witRow_78 | none
+FranklUnionClosedEntropy.Band5.witRow_79 | none
+FranklUnionClosedEntropy.Band5.witRow_8 | none
+FranklUnionClosedEntropy.Band5.witRow_80 | none
+FranklUnionClosedEntropy.Band5.witRow_81 | none
+FranklUnionClosedEntropy.Band5.witRow_82 | none
+FranklUnionClosedEntropy.Band5.witRow_83 | none
+FranklUnionClosedEntropy.Band5.witRow_84 | none
+FranklUnionClosedEntropy.Band5.witRow_85 | none
+FranklUnionClosedEntropy.Band5.witRow_86 | none
+FranklUnionClosedEntropy.Band5.witRow_87 | none
+FranklUnionClosedEntropy.Band5.witRow_88 | none
+FranklUnionClosedEntropy.Band5.witRow_89 | none
+FranklUnionClosedEntropy.Band5.witRow_9 | none
+FranklUnionClosedEntropy.Band5.witRow_90 | none
+FranklUnionClosedEntropy.Band5.witRow_91 | none
+FranklUnionClosedEntropy.Band5.witRow_92 | none
+FranklUnionClosedEntropy.Band5.witRow_93 | none
+FranklUnionClosedEntropy.Band5.witRow_94 | none
+FranklUnionClosedEntropy.Band5.witRow_95 | none
+FranklUnionClosedEntropy.Band5.witRow_96 | none
+FranklUnionClosedEntropy.Band5.witRow_97 | none
+FranklUnionClosedEntropy.Band5.witRow_98 | none
+FranklUnionClosedEntropy.Band5.witRow_99 | none
+FranklUnionClosedEntropy.BandData | none
+FranklUnionClosedEntropy.BandData.vertBoth | none
+FranklUnionClosedEntropy.C_new | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FallsOnce | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_comp_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_comp_le | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_const | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_eq_of_equiv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_pair_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_pair_le | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_pair_of_comp | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_prefMask_succ | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_swap | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.H_word_chain_rule | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_comp_eq_zero | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_comp_right_equiv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_eq_sum_condDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_le_H | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_le_Hcond_comp | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_map | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_pair_le | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.Hcond_split_comp | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.condDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent_bool | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent_le_log_card | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent_map_of_equiv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent_map_of_injective | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ent_prod | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.ext | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.le_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.log_sum_grouped | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map_comp | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map_eq_of_support | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map_fst_prod | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map_id | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map_p_eq_sum_filter | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.map_snd_prod | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.prefMask | none
+FranklUnionClosedEntropy.FinDist.prefMask_full | Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.prefMask_map_comm | Quot.sound
+FranklUnionClosedEntropy.FinDist.prefMask_zero | Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.prod | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.FinDist.sum_map_mul | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GU_MILLI | none
+FranklUnionClosedEntropy.G_SCALE | none
+FranklUnionClosedEntropy.GridSpec | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.baryW | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.baryW_spec | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.exists_baryWeights | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.exists_bracket | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.nodes_le_of_le | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.nodes_le_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.GridSpec.nodes_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.LOG2_HI | none
+FranklUnionClosedEntropy.LOG2_LO | none
+FranklUnionClosedEntropy.LOG2_LO_eq | none
+FranklUnionClosedEntropy.LOG2_LO_le_log_two | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.M2_SCALE | none
+FranklUnionClosedEntropy.M8_SCALE | none
+FranklUnionClosedEntropy.M_SCALE | none
+FranklUnionClosedEntropy.N_cell | propext
+FranklUnionClosedEntropy.P_SCALE | none
+FranklUnionClosedEntropy.PredBound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.PredBound.swapLeft | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.PredBound.swapRight | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.PredBound.symm | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.PredBound_convex_combo | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.PredBound_imp_table_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Quad | none
+FranklUnionClosedEntropy.S_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.S_site_ge_low_linear | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.TableBound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.UNIT | none
+FranklUnionClosedEntropy.Vec4 | none
+FranklUnionClosedEntropy.Vec6 | none
+FranklUnionClosedEntropy.W_table | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.W_table_ge_three_quarters_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.W_table_le_cross_entropy | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.Word | none
+FranklUnionClosedEntropy.all_independent_powers_fail | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.armLabelDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.armLabelDist_Hcond_bit_given_past_label | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.armLabelDist_mutual_info | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.avoid_injection | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.avoids | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.band_sound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.bayes_joint_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_antitoneOn_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_concaveOn | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_convex_combo_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_ge_small | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_le_hbHi | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_le_small | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_le_tangent | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_max | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_omission_le | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_strictAntiOn_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_symm | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binEnt_zero | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.binary_jensen | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.bitOr | none
+FranklUnionClosedEntropy.bitOr_comm | Quot.sound, propext
+FranklUnionClosedEntropy.boppana | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.boppana_ratio | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.boppana_upper_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.bounded_multiplicity | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.cellBit | none
+FranklUnionClosedEntropy.cellBit_cellOf | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.cellOf | propext
+FranklUnionClosedEntropy.checkInterval | propext
+FranklUnionClosedEntropy.checkMixList | none
+FranklUnionClosedEntropy.checkNode | propext
+FranklUnionClosedEntropy.checkNodePair | propext
+FranklUnionClosedEntropy.checkRange | propext
+FranklUnionClosedEntropy.checkRange_spec | Quot.sound, propext
+FranklUnionClosedEntropy.checkTabTree | propext
+FranklUnionClosedEntropy.checkTabTree_8 | propext
+FranklUnionClosedEntropy.checkTabTree_spec | Quot.sound, propext
+FranklUnionClosedEntropy.checkVPair | none
+FranklUnionClosedEntropy.checkVPair_sound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.checkVertPos | none
+FranklUnionClosedEntropy.coin | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.coin_cross | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.coin_union | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.combine_quicklog | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.condDist_quadWord_compat | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.covers | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.critical | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.critical_bounds | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.critical_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.crossBit | propext
+FranklUnionClosedEntropy.crossBit_pairState | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.crossUnion | propext
+FranklUnionClosedEntropy.cross_entropy_ge_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.degree | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.degree_witness | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.denseWeight | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.denseWeight_props | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.dense_ground_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.density_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.e_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.e_site_eq_sum_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.empty_only | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.endpoint_diagonal_limit | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.endpoint_min | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entRatio | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entRatio_continuousOn | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entRatio_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entRatio_strictAntiOn | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entRatio_supporting_line | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.ent_jensen | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entropy_chain | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entropy_closer | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entropy_positive | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.entropy_strict_low | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.erase_upper | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.evalMixVec | none
+FranklUnionClosedEntropy.exact_gain | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.exists_entRatio_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.extractPasts | propext
+FranklUnionClosedEntropy.extractPasts_pastQuad | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.first_rises | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.fixed_weights_wall | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.foldl_add_init | Quot.sound, propext
+FranklUnionClosedEntropy.foldl_filter_add | Quot.sound, propext
+FranklUnionClosedEntropy.foldl_vec4_init | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.four_tenths | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.frankl | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.frankl_strict | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.geomPred | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.geomPred_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.geomPred_pos | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.geomPred_pow_four | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.gibbs | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.gilmer_transfer | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.golden | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.golden_bounds | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.golden_sq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.grouped_sixcell_kl | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.hasDerivAt_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.hasDerivAt_entRatio | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.hasDerivAt_log_ratio | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.hasDerivAt_poly6 | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.hbHi | propext
+FranklUnionClosedEntropy.hbHi_omission_le | propext
+FranklUnionClosedEntropy.hbLo | propext
+FranklUnionClosedEntropy.hbLo_le_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.incidence_sum | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_coordinate | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_pair_equal | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_pair_gain | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_pair_loss | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_pair_wall | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_power_loss | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_power_order | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_power_strict | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.independent_union_chain | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.insertion_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.isCompat | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.isCompat_pairState | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.j_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.j_site_le_low | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelKer | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelKer_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelKer_sum_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelPrior | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelPrior_ent_gap | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelPrior_mean | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.labelPrior_p | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.liftedDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.liftedDist_Hcond_labels_given_quad | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.liftedDist_j_gap | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.liftedDist_map_quad | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.liftedDist_map_ret1 | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.liftedDist_map_ret2 | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.logTab | none
+FranklUnionClosedEntropy.log_div_ge_series6 | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_div_le_series6_rem | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_geomPred_eq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_lower_large | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_lower_small | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_one_add_ge_sub_sq | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_tab_le_reducedLogLo | Quot.sound, propext
+FranklUnionClosedEntropy.log_two_le_LOG2_HI | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.log_upper_two | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.low_check_denom_pos | propext
+FranklUnionClosedEntropy.low_check_excess_clean | propext
+FranklUnionClosedEntropy.low_check_q0 | propext
+FranklUnionClosedEntropy.low_entropy_site_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.mass_formula | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.mean_omitForecast | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.mixture | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.multiplicity | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.multiplicity_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.nat_div_le_real_div | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.omitForecast | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.omitForecast_le_one | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.omitForecast_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.oneBit | none
+FranklUnionClosedEntropy.oneBitEquiv | Quot.sound, propext
+FranklUnionClosedEntropy.one_entropy | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.one_inj | Quot.sound, propext
+FranklUnionClosedEntropy.one_or | none
+FranklUnionClosedEntropy.one_sum | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.pairState | propext
+FranklUnionClosedEntropy.pairStateEquiv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.pairState_or_eq_false | propext
+FranklUnionClosedEntropy.pair_saturation | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.pastBary | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.pastDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.pastQuad | propext
+FranklUnionClosedEntropy.pastRet1 | none
+FranklUnionClosedEntropy.pastRet1_from_pastQuad | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.pastRet2 | none
+FranklUnionClosedEntropy.pastRet2_from_pastQuad | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.penalty_identity | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.phi_superlinear | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.posterior_scalar_ceiling | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.power_wall_rational | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.powerset_saturation | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.predFactor | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.predFactor_nonneg | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.predFactor_pos | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.prod_eq_zero_of_union_eq_zero | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.product_wall | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.quadWord | propext
+FranklUnionClosedEntropy.quicklogLo | propext
+FranklUnionClosedEntropy.quicklogLo_le_log | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.ratioGap | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.ratioGap_at_golden | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.ratioGap_continuous | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.ratioGap_deriv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.ratio_antitoneOn | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.receiptEntropy | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.receipt_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.receipt_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.receipt_two_fifths | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.receipt_witness | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.reducedLogLo | none
+FranklUnionClosedEntropy.reducedLogLo_le_log | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.refinement_site_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.relativeEntropy | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_ent | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_map_crossUnion | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_map_ret1 | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_map_ret2 | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_map_union | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_support_compat | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_swap_ret1_p | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_swap_ret2_p | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resampDist_swap_returns_p | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.resamp_sum_S_le | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.scaledCost | none
+FranklUnionClosedEntropy.second_at_golden | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.second_rises | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.shared_bit_gain | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.shortcut_imp_PredBound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.sign_from_derivative | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.singleton_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.site_score_ge | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.sixcell_witness_imp_PredBound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.size_profile | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slopeFirst | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slopeNum | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slopeSecond | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_deriv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_first_deriv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_initial | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_nonpos | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_second_deriv | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_second_sign | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_sign | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.slope_zero | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.sq_div_two_le_ceil | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.statePair | propext
+FranklUnionClosedEntropy.statePair_pairState | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.stateProb | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.stateProb_pairState | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.strict_improvement | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.swapMid | propext
+FranklUnionClosedEntropy.table_bound_imp_PredBound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.thirdShape | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.third_falls | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.trace_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.triple_five_twelfths | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.two_set_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.u_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.u_site_eq_sum_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.u_site_ge_label_binEnt | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.u_site_ge_sq_entRatio | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.unionCount | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.unionDist | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.unionDist_p | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.union_closed_frequency_strict | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.universal_transfer | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.upper_family_half | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.v_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.v_site_eq_sum_binEnt_zero | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.v_site_le_u_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.vec4Flip | none
+FranklUnionClosedEntropy.vec4Get | none
+FranklUnionClosedEntropy.vec4ToReal | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.vec4ToReal_flip | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.vec6ToFin | none
+FranklUnionClosedEntropy.w_site | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.w_site_eq_sum_W_table | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.word_entropy_bound | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.zpow_two_rel | Classical.choice, Quot.sound, propext
+FranklUnionClosedEntropy.zpow_two_step | Classical.choice, Quot.sound, propext
+Checked export coverage 1450 including 601 proofs
+Checked export coverage 103 including 84 proofs
+2593 namespace constants incl. generated auxiliaries | 1307 empty | 0 outside allowed set
+1040 generated entries checked in aggregate
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data3 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data4 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data5 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data6 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data7 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Data8 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0NP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0NP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0NP2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0Tests PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0VP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0VP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand0VP2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1Data0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1Data1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1Data2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1Data3 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1NP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1NP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1NP2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1Tests PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1VP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand1VP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2Data0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2Data1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2Data2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2NP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2NP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2NP2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2Tests PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2VP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand2VP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3Data0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3Data1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3NP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3NP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3Tests PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3VP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand3VP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4Data0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4Data1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4NP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4NP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4Tests PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4VP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand4VP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data10 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data3 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data4 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data5 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data6 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data7 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data8 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Data9 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP10 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP3 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP4 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP5 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP6 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP7 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP8 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5NP9 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5Tests PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5VP0 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5VP1 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBand5VP2 PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBandSound PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBandVerify PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucBoppana PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucChainRule PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucConcavity PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucConditioning PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucConvex PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucCouplingWalls PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucDirectedLog PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucDivergence PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucEdgeCases PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucEntropy PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucForecast PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucForecastBound PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucFrequency PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucGrid PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucIndependent PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucLabelCost PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucLabels PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucLift PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucLogBounds PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucLowEntropy PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucMultiplicity PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucPosteriorWall PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucPredictors PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucProductWall PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucReceipts PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucRefinement PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucResampling PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucShape PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucShortcut PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucSite PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucSixCell PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucStructural PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucSupportingLine PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucTheorem PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucVertices PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy.FucWitness PASS
+leanchecker -v and --fresh FranklUnionClosedEntropy PASS
+leanexport whole
+3ee16b218879dcc1d2a45697994a7dd8568902af1d0693c07c5833a7505f59f9
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 30011 declarations
+con-leche: accepted 30010 declarations (--verified)
+con-ron: accepted 30010 declarations (--verified)
+6/6 PASS
+leanexport extra
+c78c895b0036e7214c3ad09ea0db8685b4b736a8805a505ad301735b49fb61e9
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 27784 declarations
+con-leche: accepted 27783 declarations (--verified)
+con-ron: accepted 27783 declarations (--verified)
+6/6 PASS
