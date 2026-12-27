@@ -1,6 +1,6 @@
 name = "general_skolem_positivity"
 version = "0.1.0"
-defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot", "LehmerHedgehogAndHankelSystems"]
+defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot", "LehmerHedgehogAndHankelSystems", "CharTwoPadicLittlewoodNumberWalls"]
 allowNonModules = true
 
 [[require]]
@@ -26,5 +26,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "LehmerHedgehogAndHankelSystems"
 srcDir = "lean"
 globs = ["LehmerHedgehogAndHankelSystems", "LehmerHedgehogAndHankelSystems.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "CharTwoPadicLittlewoodNumberWalls"
+srcDir = "lean"
+globs = ["CharTwoPadicLittlewoodNumberWalls", "CharTwoPadicLittlewoodNumberWalls.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
