@@ -1,0 +1,14 @@
+import HigherOrderTwists.Assembly
+import HigherOrderTwists.Carry
+import HigherOrderTwists.Families
+import HigherOrderTwists.Quartic
+import HigherOrderTwists.Sextic
+import HigherOrderTwists.Simultaneous
+import HigherOrderTwists.StarLocal
+import HigherOrderTwists.WildFour
+import HigherOrderTwists.WildSix
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
