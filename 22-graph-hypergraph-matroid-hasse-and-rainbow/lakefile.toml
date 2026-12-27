@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow"]
 allowNonModules = true
 
 [leanOptions]
@@ -102,5 +102,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "ExpandersDiscrepancyAndTucker"
 srcDir = "lean"
 globs = ["ExpandersDiscrepancyAndTucker", "ExpandersDiscrepancyAndTucker.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "StructuralGraphsAndMatroidFlow"
+srcDir = "lean"
+globs = ["StructuralGraphsAndMatroidFlow", "StructuralGraphsAndMatroidFlow.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
