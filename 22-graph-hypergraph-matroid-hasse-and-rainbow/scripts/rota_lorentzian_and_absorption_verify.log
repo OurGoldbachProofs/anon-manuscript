@@ -1,0 +1,495 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+27 modules | 2808 lines | maximum 163
+234 named | 207 generated | 441 checked
+{'abbrev': 2, 'def': 63, 'structure': 1, 'theorem': 168}
+Named | Classical.choice, Quot.sound, propext | 213
+Named | Quot.sound, propext | 5
+Named | none | 8
+Named | propext | 8
+All | Classical.choice, Quot.sound, propext | 395
+All | Quot.sound, propext | 21
+All | none | 9
+All | propext | 16
+RotaLorentzianAndAbsorption.Active | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Active.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Admissible | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Apart | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Best | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Best.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Common | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Common.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Direction | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.DistinctFlats | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Feasible | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Four | abbrev | none
+RotaLorentzianAndAbsorption.FourGrid | abbrev | none
+RotaLorentzianAndAbsorption.Fractional | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.FreeAt | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.FreeAt.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.FreeAt.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Good | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Good.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.InSpan | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.InSpan.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.InSpan.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Larger | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Layout | def | none
+RotaLorentzianAndAbsorption.LocalGirth | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Mix | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.NearlyPaving | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.NoTwoRowLine | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.OneDefect | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Paving | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RainbowCuts | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat | structure | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat._sizeOf_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat._sizeOf_inst | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.bound | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.casesOn | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.ctorIdx | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mk | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mk.inj | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mk.injEq | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mk.noConfusion | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mk.sizeOf_spec | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.mono | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.noConfusion | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.noConfusionType | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.r | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.rec | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.recOn | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.RankMat.submod | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Repair | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Repair.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Solved | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Solved.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Square | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Tight | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Tight.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.Whole | def | Quot.sound, propext
+RotaLorentzianAndAbsorption.allPowersFail | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.antiTwo | def | Quot.sound, propext
+RotaLorentzianAndAbsorption.antiTwo.eq_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.apartNe | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.badMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.badSet | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.badSet.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.badSpan | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.badSpan._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.balance | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.balance._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.baseRank | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bin | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bin.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binMass | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binMass._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binMass._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binMass._simp_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binMass._simp_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binSelf | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.binTight | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bit | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bit.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bit.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bitCommon | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.bitCount | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.boundedImprovement | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.boundedImprovement._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.carry | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cells | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cells.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cellsCard | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cellsInter | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cellsInter._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cellsInter._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cellsMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cellsMono | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.closeAll | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.closureSwap | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.closureSwap._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.colours | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.colours._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.colours._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.colours._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.commonUnique | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.completionMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.completions | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.completions.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.counted | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.counted.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.coverCell | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cut | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cut.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cutFull | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.cutStep | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_5 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_6 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.defectDistinct._proof_7 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.diagTwo | def | Quot.sound, propext
+RotaLorentzianAndAbsorption.diagTwo.eq_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices._proof_2 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices._simp_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.differentChoices._simp_4 | generated | propext
+RotaLorentzianAndAbsorption.directionExists | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.directionExists._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.directionExists._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.distinctChildren | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.distinctChildren._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.donor | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.donor._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.eigPair | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.eigPair.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.emptyTight | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.entropyCapacity | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.exchangeSum | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.factorialCompletions | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.factorialCompletions._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.factorialCompletions._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.factorialCompletions._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.factorialTransversals | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fewerSteps | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fibre | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fibre.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fibre.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fibreTotal | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.finiteRankValue | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fiveDistinct | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fiveDistinct._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fiveDistinct._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fiveLastColumn | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fiveLastColumn._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.flipLeft | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.flipOther | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.flipRight | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.flipRow | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.flipRow.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.forgetCount | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fourSolved | def | propext
+RotaLorentzianAndAbsorption.fourthLower | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fractionalBases | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fractionalRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fractionalRota._simp_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.freeCount | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.freeCount._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.freeStep | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.freeStep._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fromMatroid | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fromMatroid._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fromMatroid._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fromMatroid._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.fullSpan | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.grow | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.grow._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree._proof_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree._proof_5 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.growThree._proof_6 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.halfCount | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.halfCount._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.hessianCoordinates | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.hessianDiagonal | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.hitBoundary | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.improvePower | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.improvePower._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.improvePower._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.improvePower._simp_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.indepRank | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.independentSubset | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.independentSubset._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.intersectionMix | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.kernelVector | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.kernelVector._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.lastColumn | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.lastColumn._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.lastColumn._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.layoutFlip | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.layoutReach | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.loadBound | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.localGirthRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.logLoads | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.logLoads._simp_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.logTangent | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.loose | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.loose.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.looseMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.manyCuts | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.manyCuts._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.migrate | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.mixBlend | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.mixBlend._simp_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.monotoneAbsorption | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.moveFour | def | none
+RotaLorentzianAndAbsorption.nearLocal | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.nearLocal._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.nearLocal._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.nearPavingBases | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.nearPavingBases._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.nearPavingRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.neverTwo | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.neverTwo._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.neverTwo._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.noApart | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.noComplement | theorem | Quot.sound, propext
+RotaLorentzianAndAbsorption.noComplement._proof_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.noMidpoint | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.noTwoOutside | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.noTwoOutside._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.noTwoOutside._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offRow | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offRow._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offRow._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offRow._simp_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offerMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offers | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.offers.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.oneDefectRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.otherCut | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.otherCut._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.otherCut._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.otherCut._simp_2 | generated | propext
+RotaLorentzianAndAbsorption.outsideColumn | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideCut | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideInequality | theorem | Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideInequality._proof_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideInequality._proof_2 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideInequality._proof_3 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideInequality._proof_4 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.outsideInequality._proof_5 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.packingUpper | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairExpansion | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairExpansion._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairFamily | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairFamily.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairHessian | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairHessian.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairOfFailure | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairOfFailure._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairOfFailure._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairPoly | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pairPoly.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.parallelTwo | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.partMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.parts | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.parts.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pavingLocal | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pavingLocal._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pavingLocal._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pavingRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.positivePlane | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.positiveSide | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.powerExchangeRigid | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.powerSupport | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.prepareRows | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.prepareRows._proof_2 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.prepareRows._proof_3 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.projectedCapacity | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.projection | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.projection.congr_simp | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pureMix | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.pureMix._proof_1 | generated | Quot.sound, propext
+RotaLorentzianAndAbsorption.radiusThreeRepair | theorem | propext
+RotaLorentzianAndAbsorption.radiusThreeRepair._proof_1 | generated | propext
+RotaLorentzianAndAbsorption.radiusTwoTrap | theorem | propext
+RotaLorentzianAndAbsorption.radiusTwoTrap._proof_1 | generated | propext
+RotaLorentzianAndAbsorption.rainbowAbsorption | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowBases | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowBases._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_10 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_5 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_6 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_7 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_8 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowGrow._proof_9 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowImprovement | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowImprovement._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowImprovement._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowImprovement._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowImprovement._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowIndependent | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowIndependent._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowLastColumn | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowLastColumn._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowLastColumn._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rainbowRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankExchange | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankFiveAbsorption | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankFiveAbsorption._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankFiveRota | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankStep | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankStep._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankTwoAllPowers | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rankTwoAllPowers._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachApart | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachApart._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachApart._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachApart._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow._proof_5 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow._proof_6 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reachRainbow._proof_7 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.realLoads | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reduceBudget | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rejectAt | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reverseDir | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.reverseOffers | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.row | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.row.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rowCard | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rowFibre | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rowFibre._simp_1 | generated | propext
+RotaLorentzianAndAbsorption.rowMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rowOutside | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rowOutside._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.rowTotal | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.sameBin | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.sameRowRank | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.sameRowRank._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.sameRowRank._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.shift | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.shift.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanEqual | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanEqual._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanInter | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanInter._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanMono | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanMono._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanMono._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanMono._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanOfSpanned | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanOfSpanned._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanRank | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spanSelf | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair._proof_5 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair._simp_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair._simp_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair._simp_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.spannedPair._simp_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.splitMix | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.squareDensity | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.squareLower | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.squareOfRows | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.squareSupport | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.squareSupport._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.starCapacity | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.starSharp | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.starWord | def | propext
+RotaLorentzianAndAbsorption.stars | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.stars.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.step | def | none
+RotaLorentzianAndAbsorption.step.eq_1 | generated | none
+RotaLorentzianAndAbsorption.stepBack | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.stepCells | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.stepCells._simp_1 | generated | propext
+RotaLorentzianAndAbsorption.stepEq | theorem | propext
+RotaLorentzianAndAbsorption.stepNe | theorem | none
+RotaLorentzianAndAbsorption.sumShift | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.supportWall | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.supportWall._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.supportWall._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.supportWall._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.supportWall._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.swapBound | def | none
+RotaLorentzianAndAbsorption.swappable | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.tally | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.tally.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.tallyPos | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.tallySum | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.thirdApart | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.thirdOffers | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.thirdReject | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.thirdRejectBoth | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transMem | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer._proof_2 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer._proof_3 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer._proof_4 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer._proof_5 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transfer._proof_6 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transversals | def | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.transversals.eq_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.turnActive | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.turnPair | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.twoCommon | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.twoCommon._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.twoOffers | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.twoPointSection | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.twoRepair | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.uncross | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.uniformMix | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.unitBounds | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.unitExchange | def | none
+RotaLorentzianAndAbsorption.validTwo | theorem | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.validTwo._proof_1 | generated | Classical.choice, Quot.sound, propext
+RotaLorentzianAndAbsorption.vamosInput | def | propext
+RotaLorentzianAndAbsorption.vamosRows | theorem | propext
+RotaLorentzianAndAbsorption.vamosRows._proof_1 | generated | propext
+RotaLorentzianAndAbsorption.vamosTest | def | propext
+RotaLorentzianAndAbsorption.vamosTest._proof_1 | generated | propext
+RotaLorentzianAndAbsorption.wholeSum | theorem | Classical.choice, Quot.sound, propext
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaAbsorption PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaBalance PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaCapacity PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaCount PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaDefect PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaDiagonal PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaExchange PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaFive PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaFractional PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaGrowth PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaIntersection PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaLayout PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaMatroid PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaOffers PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaOrient PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaOutside PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaPerturb PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaPowerWall PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaPowers PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaRainbow PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaRankBridge PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaSeparation PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaTight PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaTransversal PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaTrap PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption.RlaWall PASS
+leanchecker -v and --fresh RotaLorentzianAndAbsorption PASS
+leanexport 441/441 covered
+Export SHA-256 ed166662a88896761b9ce05e5076e28dd307e77f7fdcca3122b251a73a38b851
+checked 21744 declarations
+con-leche: accepted 21743 declarations (--verified)
+con-ron: accepted 21743 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS

@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture", "DiagonalRamseyBookDescent", "TuzaTriangleTransversal", "AlonTarsiAndRotaBasisSystems"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture", "DiagonalRamseyBookDescent", "TuzaTriangleTransversal", "AlonTarsiAndRotaBasisSystems", "RotaLorentzianAndAbsorption"]
 allowNonModules = true
 
 [leanOptions]
@@ -172,5 +172,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "AlonTarsiAndRotaBasisSystems"
 srcDir = "lean"
 globs = ["AlonTarsiAndRotaBasisSystems", "AlonTarsiAndRotaBasisSystems.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "RotaLorentzianAndAbsorption"
+srcDir = "lean"
+globs = ["RotaLorentzianAndAbsorption", "RotaLorentzianAndAbsorption.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
