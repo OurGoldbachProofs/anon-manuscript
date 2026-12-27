@@ -1,0 +1,10 @@
+import TranscendentalK3AndEtaleBrauerObstructions.TkeCampaign
+import TranscendentalK3AndEtaleBrauerObstructions.TkeCovariant
+import TranscendentalK3AndEtaleBrauerObstructions.TkeFourLift
+import TranscendentalK3AndEtaleBrauerObstructions.TkeHierarchy
+import TranscendentalK3AndEtaleBrauerObstructions.TkeWeakApproximation
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
