@@ -1,0 +1,830 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+28 modules | 3417 lines | maximum 188
+267 named | 508 generated | 775 checked
+{'abbrev': 5, 'def': 77, 'instance': 1, 'structure': 8, 'theorem': 176}
+Named | Classical.choice, Quot.sound, propext | 203
+Named | Quot.sound, propext | 8
+Named | none | 50
+Named | propext | 6
+All | Classical.choice, Quot.sound, propext | 433
+All | Quot.sound, propext | 208
+All | none | 110
+All | propext | 24
+TotalColoringConjecture.Allowed | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Allowed.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt | structure | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.casesOn | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.cross | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.cross._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Attempt.cross._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Attempt.distinct | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.distinct._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Attempt.eh | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.localEdge | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.mk | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.privateEqual | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.privateEqual._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Attempt.privateEqual._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Attempt.rec | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.recOn | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.row | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.row._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Attempt.toProper | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Attempt.vh | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain | structure | none
+TotalColoringConjecture.Chain.adj | generated | none
+TotalColoringConjecture.Chain.append | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.append._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.casesOn | generated | none
+TotalColoringConjecture.Chain.closed | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain.closed._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.closed._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.closed._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.closed._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.edgeSequence | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain.edgeSequence._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.inj | generated | none
+TotalColoringConjecture.Chain.internal | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain.internal._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.internal._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.internal._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.internal._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.internal._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain.mk | generated | none
+TotalColoringConjecture.Chain.mk._flat_ctor | generated | none
+TotalColoringConjecture.Chain.ordered | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_10 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_11 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_12 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_13 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_14 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_15 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.ordered._proof_9 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity | theorem | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.parity._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.rec | generated | none
+TotalColoringConjecture.Chain.recOn | generated | none
+TotalColoringConjecture.Chain.reverse | theorem | Quot.sound, propext
+TotalColoringConjecture.Chain.reverse._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.reverse._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.reverse._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Chain.steps | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Choosable | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Choosable.more | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Choosable.total | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Conformable | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.CoreMin | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical | structure | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_10 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_11 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_12 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_13 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_14 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_15 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_16 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_17 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_18 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_19 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_20 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_21 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_22 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_23 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_7 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_8 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundEight._proof_9 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_10 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_11 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_12 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_13 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_14 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_15 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_16 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_17 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_18 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_19 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_20 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_21 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_22 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_23 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_24 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_25 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_26 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_27 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_28 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_29 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_30 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_31 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_7 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_8 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.boundSeven._proof_9 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.casesOn | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.degree | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.fail | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.four | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.four._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.four._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.four._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.four._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.mk | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.rec | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.recOn | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.smaller | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_7 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_8 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.structureLow._proof_9 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Critical.sum | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.EdgeLists | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.EdgePaint | def | none
+TotalColoringConjecture.EdgeProper | structure | none
+TotalColoringConjecture.EdgeProper.casesOn | generated | none
+TotalColoringConjecture.EdgeProper.inj | generated | none
+TotalColoringConjecture.EdgeProper.mk | generated | none
+TotalColoringConjecture.EdgeProper.mk._flat_ctor | generated | none
+TotalColoringConjecture.EdgeProper.rec | generated | none
+TotalColoringConjecture.EdgeProper.recOn | generated | none
+TotalColoringConjecture.EdgeProper.sym | generated | none
+TotalColoringConjecture.EulerBound | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Exact | def | none
+TotalColoringConjecture.Exact.value | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.FaceEight | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.FaceSeven | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.FromLists | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Inside | def | none
+TotalColoringConjecture.Line | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Line.snoc | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Line.snoc._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Line.snoc._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.Line.snoc._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.Lists | structure | Quot.sound, propext
+TotalColoringConjecture.Lists._sizeOf_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Lists._sizeOf_inst | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.casesOn | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.ctorIdx | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.edge | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.es | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.mk | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.mk._flat_ctor | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.mk.inj | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.mk.injEq | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.mk.noConfusion | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.mk.sizeOf_spec | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.noConfusion | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.noConfusionType | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.rec | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.recOn | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.sym | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.vert | generated | Quot.sound, propext
+TotalColoringConjecture.Lists.vs | generated | Quot.sound, propext
+TotalColoringConjecture.MadLess | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Pair | def | none
+TotalColoringConjecture.Pair.eq_1 | generated | none
+TotalColoringConjecture.Pair.flip | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Pentagon | abbrev | none
+TotalColoringConjecture.Point | abbrev | none
+TotalColoringConjecture.Profile | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Proper | structure | none
+TotalColoringConjecture.Proper.casesOn | generated | none
+TotalColoringConjecture.Proper.count | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Proper.inc | generated | none
+TotalColoringConjecture.Proper.inj | generated | none
+TotalColoringConjecture.Proper.mk | generated | none
+TotalColoringConjecture.Proper.mk._flat_ctor | generated | none
+TotalColoringConjecture.Proper.rec | generated | none
+TotalColoringConjecture.Proper.recOn | generated | none
+TotalColoringConjecture.Proper.sym | generated | none
+TotalColoringConjecture.Proper.vert | generated | none
+TotalColoringConjecture.Residual | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Site | abbrev | none
+TotalColoringConjecture.Split | def | none
+TotalColoringConjecture.Stable | def | none
+TotalColoringConjecture.Step | def | none
+TotalColoringConjecture.Strip | structure | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.casesOn | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.edge | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.mk | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.rec | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.recOn | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Strip.vertex | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Thin | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Thin.listBound | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Thin.listBound._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.Thin.listBound._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Thin.listBound._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total | def | none
+TotalColoringConjecture.Total.conformable | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total.conformable._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total.conformable._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total.conformable._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total.lower | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total.mono | theorem | none
+TotalColoringConjecture.Total.pull | theorem | none
+TotalColoringConjecture.Total.star | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Total.subgraph | theorem | none
+TotalColoringConjecture.Valid | structure | none
+TotalColoringConjecture.Valid.casesOn | generated | none
+TotalColoringConjecture.Valid.census | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Valid.eb | generated | none
+TotalColoringConjecture.Valid.full | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Valid.mk | generated | none
+TotalColoringConjecture.Valid.mk._flat_ctor | generated | none
+TotalColoringConjecture.Valid.rec | generated | none
+TotalColoringConjecture.Valid.recOn | generated | none
+TotalColoringConjecture.Valid.subset | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.Valid.toProper | generated | none
+TotalColoringConjecture.Valid.vb | generated | none
+TotalColoringConjecture.Wrap | def | none
+TotalColoringConjecture.allAcross | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.alt | def | none
+TotalColoringConjecture.alt.eq_1 | generated | none
+TotalColoringConjecture.alternate | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.alternate._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.alternate._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.alternate._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.arc | def | propext
+TotalColoringConjecture.arc._proof_1 | generated | propext
+TotalColoringConjecture.arc.eq_1 | generated | propext
+TotalColoringConjecture.arcOK | theorem | propext
+TotalColoringConjecture.arcOK._proof_1 | generated | propext
+TotalColoringConjecture.atLeast | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.atLeast._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.avoid | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.balanced | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.balanced._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.balancedBarrier | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.biclique | abbrev | Quot.sound, propext
+TotalColoringConjecture.bicliqueDegree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_10 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_11 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._proof_9 | generated | Quot.sound, propext
+TotalColoringConjecture.bicliqueUpper._simp_6 | generated | propext
+TotalColoringConjecture.bipartiteFactor | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.bipartiteFactor._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.bipartiteFactor._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.bipartiteTotal | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.bipartiteTotal._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.bipartiteTotal._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.bipartiteTotal._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.bipartiteTotal._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.bipartiteTotal._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.bond | def | none
+TotalColoringConjecture.boundary | def | none
+TotalColoringConjecture.cartesian | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cartesian._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.cartesian._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.cartesian._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.chooseOutside | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cliqueEven | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cliqueEven._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.cliqueEven._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.cliqueEven._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.cliqueOdd | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cliqueOdd._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.colorsAt | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.colorsAt.congr_simp | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.colorsAt.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.column | def | none
+TotalColoringConjecture.column.match_1 | generated | none
+TotalColoringConjecture.columnOK | theorem | none
+TotalColoringConjecture.columnOK._proof_1 | generated | none
+TotalColoringConjecture.combine | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.countTwice | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.credit7 | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.credit7.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.credit8 | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.credit8.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.crossing | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.crossing._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.crossing._proof_2 | generated | none
+TotalColoringConjecture.cut | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cut._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cut._proof_2 | generated | none
+TotalColoringConjecture.cut.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cutBound | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cutLow | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cut_degree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cut_degree._simp_3 | generated | propext
+TotalColoringConjecture.cut_lt | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleBuild | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleBuild._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleExact | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleExact._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleExact._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleExact._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleExact._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleExact._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleExact._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.cyclePeriod | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cyclePeriod._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleTriple | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleTriple._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.cycleWord | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleWord._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleWord._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleWord._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleWord._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleWord._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cycleWord._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cyclicClique | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.cyclicNeighbors | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.deg | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.deg.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.degDiff | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.degDiff._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.degDiff._simp_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.degPos | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.deg_eq | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.deg_eq._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.deg_mono | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.diamond._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._simp_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._simp_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.diamond._simp_7 | generated | propext
+TotalColoringConjecture.discharge | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.discharge._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.discharge._simp_1 | generated | Quot.sound, propext
+TotalColoringConjecture.edgeCount | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.edgeCount.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.edgeTwoLists | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.edgeTwoLists._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.edgeTwoLists._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.edgeless | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.eightSum | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.eliminate | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.emptyLists | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.evenCliqueBarrier | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.evenCliqueBarrier._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.evenCliqueBarrier._simp_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.evenCliqueBarrier._simp_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.evenLists | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.evenLists._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.exactNext | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.exactNext._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.exhaustion | theorem | Quot.sound, propext
+TotalColoringConjecture.exhaustion._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.faceEight | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.faceEight._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.faceSeven | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.faceSeven._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.first | def | none
+TotalColoringConjecture.fits | def | none
+TotalColoringConjecture.fitsDec | instance | Quot.sound, propext
+TotalColoringConjecture.fiveCover | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fiveCover._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.fiveCover._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fiveCover._simp_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fixedE | def | none
+TotalColoringConjecture.fixedE.match_1 | generated | none
+TotalColoringConjecture.fixedV | def | none
+TotalColoringConjecture.fixedV.match_1 | generated | none
+TotalColoringConjecture.flow | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.flow._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.flow._simp_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.flow._simp_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forbid | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forcedParity | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forcedParity._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.forcedParity._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.forcedParity._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forcedPrevious | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forest | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forest._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forest._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestBudget._proof_7 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestExact | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestOne | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestOne._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestThin | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestThin._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forestThin._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.forward | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.four | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._simp_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourPath._simp_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourSize | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.fourSize._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.frame | def | none
+TotalColoringConjecture.frame._proof_1 | generated | none
+TotalColoringConjecture.frame._proof_2 | generated | none
+TotalColoringConjecture.frame._proof_3 | generated | none
+TotalColoringConjecture.frame._proof_4 | generated | none
+TotalColoringConjecture.frameValid | theorem | none
+TotalColoringConjecture.frameValid._proof_1 | generated | none
+TotalColoringConjecture.frameValid._proof_2 | generated | none
+TotalColoringConjecture.frameValid._proof_3 | generated | none
+TotalColoringConjecture.frameValid._proof_4 | generated | none
+TotalColoringConjecture.frameValid._proof_5 | generated | none
+TotalColoringConjecture.frameValid._proof_6 | generated | none
+TotalColoringConjecture.frequency | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.frequency.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.frozenDiamond | theorem | Quot.sound, propext
+TotalColoringConjecture.frozenDiamond._proof_2 | generated | propext
+TotalColoringConjecture.frozenDiamond._proof_3 | generated | propext
+TotalColoringConjecture.frozenDiamond._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.frozenDiamond._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.frozenDiamond._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.frozenDiamond._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.frozenDiamond._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.idx | def | none
+TotalColoringConjecture.idx.eq_1 | generated | none
+TotalColoringConjecture.independentHigh | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.independentHigh._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.independentHigh._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.independentHigh._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.inflow | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.insertEdge | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.insertEdge._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.joinParts | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_10 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.joinParts._proof_9 | generated | Quot.sound, propext
+TotalColoringConjecture.joinSite | def | none
+TotalColoringConjecture.kempe | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.kept | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.konig | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.konig._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.konig._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.label | def | none
+TotalColoringConjecture.label.match_1 | generated | none
+TotalColoringConjecture.leftDegree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.leftDegree._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.link | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.link.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.linkInj | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.linkInj._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.linkInj._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.linkProper | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.listAttained | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.listNumber | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.listSeparation | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.loadAt | def | none
+TotalColoringConjecture.loadBound | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.loadBound._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.loadThree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.loadThree._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.localCount | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.longest | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.longest._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.longest._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.longest._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.longest._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.lowSide | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.lowSide._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.madEight | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madEight._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madSeven | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madSeven._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madThree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madThree._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madThree._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.madThree._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.makeStrip | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.makeStrip._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.makeStrip._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.mark | def | none
+TotalColoringConjecture.mark.eq_1 | generated | none
+TotalColoringConjecture.memnb | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.minimalFailure | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.nb | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.nb.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noAlternator | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noBack | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noThree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.node | def | none
+TotalColoringConjecture.noel | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noel._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noel._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noel._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noel._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelBad | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelCubic | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelCubic._aux_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelCubic._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelExact | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelFour._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelLists | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelLists._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.noelLists._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelLists._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelLists._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.noelStrict | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.nonconformable | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.nonconformable._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.omitLt | theorem | none
+TotalColoringConjecture.omitLt._proof_1 | generated | none
+TotalColoringConjecture.omitSym | theorem | none
+TotalColoringConjecture.omitSym._proof_1 | generated | none
+TotalColoringConjecture.omitted | def | none
+TotalColoringConjecture.omitted.eq_1 | generated | none
+TotalColoringConjecture.omitted.match_1 | generated | none
+TotalColoringConjecture.orderOfSupport | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.orderOfSupport.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.other | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.other._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.outflow | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.outside | def | none
+TotalColoringConjecture.outside._proof_1 | generated | none
+TotalColoringConjecture.outside._proof_2 | generated | none
+TotalColoringConjecture.parityInsufficient | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.patch | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.patch.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.patched | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.pathLists | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.pathLists._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.pathLists._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.pentagonBarrier | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.pentagonBarrier._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.port | def | none
+TotalColoringConjecture.portInj | theorem | none
+TotalColoringConjecture.ports | theorem | propext
+TotalColoringConjecture.ports._proof_1 | generated | propext
+TotalColoringConjecture.prism | abbrev | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.prismDegree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.prismExact | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.prismExact._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.prismExact._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.prismFour._simp_8 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.productDegree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.productOfTotals | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.productSharp | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.productSharp._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.productUpper | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.productUpper._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.profileEight | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.profileLists | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.profileSeven | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.rail | def | none
+TotalColoringConjecture.railAdj | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.regularParity | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.regularParity._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.residual | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.residueCancel | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restore | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restore._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restoreChain | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restoreChain._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.restoreChain._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restoreChain._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restoreChain._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restoreChain._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.restoreLow | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.rightDegree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.rosenfeldVijayaditya | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.rung | def | none
+TotalColoringConjecture.rungAdj | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.second | def | propext
+TotalColoringConjecture.second._proof_1 | generated | propext
+TotalColoringConjecture.sevenSum | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.sixIndependent | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.sixIndependent._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.skip | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.slice | def | none
+TotalColoringConjecture.slice._proof_1 | generated | none
+TotalColoringConjecture.slice._proof_2 | generated | none
+TotalColoringConjecture.smallDegree | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.smallDegree._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.smallDegree._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.spare | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.sparseTypeI | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.splitDeg | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.splitOfBipartite | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.squareConformable | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.squareConformable._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.squareConformable._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.squareConformable._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.squareConformable._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stableDominating | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stableDominating._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.stableRemainder | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stableRemainder._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stepLink | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stepLink._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.stepLink._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.stepLink._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.stepLink._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_10 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_11 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_12 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_6 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_8 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stripEnd._proof_9 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEven | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stripEven._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEven._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEven._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.stripEven._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.stripEven._proof_5 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.subcubic | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.subcubic._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.subcubic._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.terminal | def | none
+TotalColoringConjecture.threeNeighbors | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.tile | def | Quot.sound, propext
+TotalColoringConjecture.tile._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.tile._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.tile._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.tile._proof_4 | generated | Quot.sound, propext
+TotalColoringConjecture.tile.eq_1 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_10 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_11 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_12 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_13 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_14 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_15 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_3 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_4 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_5 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_6 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_7 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_8 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._proof_9 | generated | Quot.sound, propext
+TotalColoringConjecture.tileNext._simp_3 | generated | propext
+TotalColoringConjecture.totalExact | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.totalNumber | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.twig | def | none
+TotalColoringConjecture.twoDegenerate | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.twoDegenerate._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.twoDegenerate._proof_2 | generated | Quot.sound, propext
+TotalColoringConjecture.twoNbr | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.twoNbr._simp_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.twoNbr._simp_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.unbalanced | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.universalLists | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.universalLists._proof_1 | generated | Quot.sound, propext
+TotalColoringConjecture.universalLists._proof_2 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.universalLists._proof_3 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.voidExact | theorem | none
+TotalColoringConjecture.weight7 | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.weight7.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.weight8 | def | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.weight8.eq_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.whole | def | propext
+TotalColoringConjecture.whole._proof_1 | generated | propext
+TotalColoringConjecture.whole._proof_2 | generated | propext
+TotalColoringConjecture.whole._proof_3 | generated | propext
+TotalColoringConjecture.whole._proof_4 | generated | propext
+TotalColoringConjecture.wholeAdj | def | propext
+TotalColoringConjecture.wholeAdj._proof_1 | generated | propext
+TotalColoringConjecture.wholeAdj.eq_1 | generated | propext
+TotalColoringConjecture.wholeDegrees | theorem | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.wholeDegrees._aux_1 | generated | propext
+TotalColoringConjecture.wholeDegrees._proof_1 | generated | Classical.choice, Quot.sound, propext
+TotalColoringConjecture.wordE | def | none
+TotalColoringConjecture.wordV | def | none
+leanchecker -v and --fresh TotalColoringConjecture.TccAlternating PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccBiclique PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccComplete PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccConformable PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccCore PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccCycles PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccDiamond PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccDischarging PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccEvenEdges PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccFaceBudget PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccForest PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccFrozen PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccKempe PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccList PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccListWall PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccLongest PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccMad PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccNoel PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccNumbers PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccPathLists PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccPentagon PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccPrism PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccProduct PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccRemove PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccResidual PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccStrip PASS
+leanchecker -v and --fresh TotalColoringConjecture.TccSubcubic PASS
+leanchecker -v and --fresh TotalColoringConjecture PASS
+leanexport 775/775 covered
+Export SHA-256 1ce124b97ce197505e675c2688e5e5f5a9ab4a12ba81a9496d677e86563a445c
+checked 12034 declarations
+con-leche: accepted 12033 declarations (--verified)
+con-ron: accepted 12033 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS

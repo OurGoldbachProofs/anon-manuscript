@@ -1,0 +1,14 @@
+import TotalColoringConjecture.TccBiclique
+import TotalColoringConjecture.TccCycles
+import TotalColoringConjecture.TccForest
+import TotalColoringConjecture.TccListWall
+import TotalColoringConjecture.TccMad
+import TotalColoringConjecture.TccProduct
+import TotalColoringConjecture.TccPentagon
+import TotalColoringConjecture.TccFrozen
+import TotalColoringConjecture.TccFaceBudget
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

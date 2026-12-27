@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture"]
 allowNonModules = true
 
 [leanOptions]
@@ -144,5 +144,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "PosetBalanceOneThird"
 srcDir = "lean"
 globs = ["PosetBalanceOneThird", "PosetBalanceOneThird.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TotalColoringConjecture"
+srcDir = "lean"
+globs = ["TotalColoringConjecture", "TotalColoringConjecture.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
