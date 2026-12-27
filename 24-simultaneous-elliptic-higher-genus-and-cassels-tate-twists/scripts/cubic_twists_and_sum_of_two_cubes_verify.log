@@ -1,0 +1,387 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+33 source files, 3685 lines, 336 named roots
+$ lake --wfail build CubicTwistsAndSumOfTwoCubes
+✔ [18250/18316] Built CubicTwistsAndSumOfTwoCubes.CtcInterfaces (2.5s)
+✔ [18252/18316] Built CubicTwistsAndSumOfTwoCubes.CtcCensus (2.6s)
+✔ [18254/18316] Built CubicTwistsAndSumOfTwoCubes.CtcPrimary (2.6s)
+✔ [18256/18316] Built CubicTwistsAndSumOfTwoCubes.CtcValuation (2.8s)
+✔ [18258/18316] Built CubicTwistsAndSumOfTwoCubes.CtcEisenstein (3.3s)
+✔ [18260/18316] Built CubicTwistsAndSumOfTwoCubes.CtcMaps (3.3s)
+✔ [18262/18316] Built CubicTwistsAndSumOfTwoCubes.CtcSquareClasses (2.6s)
+✔ [18264/18316] Built CubicTwistsAndSumOfTwoCubes.CtcBlocks (2.8s)
+✔ [18266/18316] Built CubicTwistsAndSumOfTwoCubes.CtcVelu (3.5s)
+✔ [18268/18316] Built CubicTwistsAndSumOfTwoCubes.CtcHeight (3.7s)
+✔ [18270/18316] Built CubicTwistsAndSumOfTwoCubes.CtcGrowth (2.3s)
+✔ [18272/18316] Built CubicTwistsAndSumOfTwoCubes.CtcWalls (2.7s)
+✔ [18274/18316] Built CubicTwistsAndSumOfTwoCubes.CtcQuartics (3.2s)
+✔ [18276/18316] Built CubicTwistsAndSumOfTwoCubes.CtcOrbit (2.7s)
+✔ [18278/18316] Built CubicTwistsAndSumOfTwoCubes.CtcTorsion (2.6s)
+✔ [18280/18316] Built CubicTwistsAndSumOfTwoCubes.CtcSigns (2.3s)
+✔ [18282/18316] Built CubicTwistsAndSumOfTwoCubes.CtcFamilies (2.7s)
+✔ [18284/18316] Built CubicTwistsAndSumOfTwoCubes.CtcPositive (2.0s)
+✔ [18286/18316] Built CubicTwistsAndSumOfTwoCubes.CtcEuler (3.2s)
+✔ [18288/18316] Built CubicTwistsAndSumOfTwoCubes.CtcProducts (2.3s)
+✔ [18290/18316] Built CubicTwistsAndSumOfTwoCubes.CtcEquivalence (2.4s)
+✔ [18292/18316] Built CubicTwistsAndSumOfTwoCubes.CtcPrimitive (3.2s)
+✔ [18294/18316] Built CubicTwistsAndSumOfTwoCubes.CtcWindow (2.4s)
+✔ [18296/18316] Built CubicTwistsAndSumOfTwoCubes.CtcCubeClasses (2.7s)
+✔ [18298/18316] Built CubicTwistsAndSumOfTwoCubes.CtcFirstDescent (3.1s)
+✔ [18300/18316] Built CubicTwistsAndSumOfTwoCubes.CtcMatrix (2.3s)
+✔ [18302/18316] Built CubicTwistsAndSumOfTwoCubes.CtcRotations (3.1s)
+✔ [18304/18316] Built CubicTwistsAndSumOfTwoCubes.CtcNormParity (2.9s)
+✔ [18306/18316] Built CubicTwistsAndSumOfTwoCubes.CtcPrimeDescent (2.5s)
+✔ [18308/18316] Built CubicTwistsAndSumOfTwoCubes.CtcMixedLocal (2.7s)
+✔ [18310/18316] Built CubicTwistsAndSumOfTwoCubes.CtcMixedRotation (2.6s)
+✔ [18312/18316] Built CubicTwistsAndSumOfTwoCubes.CtcComposite (3.3s)
+✔ [18314/18316] Built CubicTwistsAndSumOfTwoCubes (2.3s)
+Build completed successfully (18316 jobs).
+$ lake env lean AxiomList.lean
+'CubicTwistsAndSumOfTwoCubes.block_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.block_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.block_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.vector_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.space_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.radical_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.growth_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.same_dimension_different_radical_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.fixed_size_barrier_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.block_conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.lift94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_69' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.witness_657' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.census_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.reduced94_1' depends on axioms: [propext]
+'CubicTwistsAndSumOfTwoCubes.reduced94_2' depends on axioms: [propext]
+'CubicTwistsAndSumOfTwoCubes.reduced94_4' depends on axioms: [propext]
+'CubicTwistsAndSumOfTwoCubes.witness_94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_sum_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.five_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sum_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ten_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.nat_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.rational_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.outside_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.choose_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.omega_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.coordinate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.pi_sq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.eisenstein_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.eisenstein_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.opposite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.one_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.exceptional_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.exceptional_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.return_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.euler_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.euler_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.E_two_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.euler_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.two_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.free_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.factor_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cube_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cyclo_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.unbounded_every_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.prime_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.split_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ratio_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.shape_to_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.inverse_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.growth_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.growth_contrast' does not depend on any axioms
+'CubicTwistsAndSumOfTwoCubes.growth_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.height_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.denominator_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.height_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.height_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.effective_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.curveEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.Xpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sum_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.toCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.fromCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.curveRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cubesRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.positiveArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sum_iff_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.fermat_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.row_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.row_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.row_at_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.pad_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.padded_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.local_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.half_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.five_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.seven_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.no_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ratio_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.supported_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.supported_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.supported_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.preserve_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.splitE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cube_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.odd_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.real_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.seven_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.seven_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.vy_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.first_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.second_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ratio_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.growth_forces_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.torsion_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ratio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ratio_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mixed_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.tangent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.range_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.radical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.primary_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.card_kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.elementary_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.primary_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.level_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.level_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.single_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.inert_prime_not_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.inert_square_not_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.three_not_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.small_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.single_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.clear_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.primitive_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.prime_on_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mod_three_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.inert_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.support_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.pad_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.mod_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.product_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.powers_eight' depends on axioms: [propext]
+'CubicTwistsAndSumOfTwoCubes.product_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.product_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.integer_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.quartic_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.not_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.at_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.at_twenty_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.no_bad_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.even_denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.dual_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.second_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.first_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.dual_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.rational_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.dual_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.first_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.inverse_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sign_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.local_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.prime_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.square_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.inert_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sylvester_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.residue_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.no_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.bsd_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cube_for_negative_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sums_at_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.negative_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.outside_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.valuation_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.square_or_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.square_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cube_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.free_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.free_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.finite_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.torsion_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.sum_iff_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.order_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.one_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.two_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.cyclic_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.torsion_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.exceptional_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.val_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.val_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.val_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.first_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.first_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.second_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.escape_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.ordinate_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.velu_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.velu_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.flex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.secantY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.compositionY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.velu_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.dual_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.phi_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.size_zero_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.embed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.dimension_does_not_exclude_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.square_cubeFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.exact_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.central_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.tag_to_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.all_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.positive_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.composite_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicTwistsAndSumOfTwoCubes.initial_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms audit PASS 254/254
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcBlocks
+replaying CubicTwistsAndSumOfTwoCubes.CtcBlocks
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcCensus
+replaying CubicTwistsAndSumOfTwoCubes.CtcCensus
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcComposite
+replaying CubicTwistsAndSumOfTwoCubes.CtcComposite
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcCubeClasses
+replaying CubicTwistsAndSumOfTwoCubes.CtcCubeClasses
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcEisenstein
+replaying CubicTwistsAndSumOfTwoCubes.CtcEisenstein
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcEquivalence
+replaying CubicTwistsAndSumOfTwoCubes.CtcEquivalence
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcEuler
+replaying CubicTwistsAndSumOfTwoCubes.CtcEuler
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcFamilies
+replaying CubicTwistsAndSumOfTwoCubes.CtcFamilies
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcFirstDescent
+replaying CubicTwistsAndSumOfTwoCubes.CtcFirstDescent
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcGrowth
+replaying CubicTwistsAndSumOfTwoCubes.CtcGrowth
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcHeight
+replaying CubicTwistsAndSumOfTwoCubes.CtcHeight
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcInterfaces
+replaying CubicTwistsAndSumOfTwoCubes.CtcInterfaces
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcMaps
+replaying CubicTwistsAndSumOfTwoCubes.CtcMaps
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcMatrix
+replaying CubicTwistsAndSumOfTwoCubes.CtcMatrix
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcMixedLocal
+replaying CubicTwistsAndSumOfTwoCubes.CtcMixedLocal
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcMixedRotation
+replaying CubicTwistsAndSumOfTwoCubes.CtcMixedRotation
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcNormParity
+replaying CubicTwistsAndSumOfTwoCubes.CtcNormParity
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcOrbit
+replaying CubicTwistsAndSumOfTwoCubes.CtcOrbit
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcPositive
+replaying CubicTwistsAndSumOfTwoCubes.CtcPositive
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcPrimary
+replaying CubicTwistsAndSumOfTwoCubes.CtcPrimary
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcPrimeDescent
+replaying CubicTwistsAndSumOfTwoCubes.CtcPrimeDescent
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcPrimitive
+replaying CubicTwistsAndSumOfTwoCubes.CtcPrimitive
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcProducts
+replaying CubicTwistsAndSumOfTwoCubes.CtcProducts
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcQuartics
+replaying CubicTwistsAndSumOfTwoCubes.CtcQuartics
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcRotations
+replaying CubicTwistsAndSumOfTwoCubes.CtcRotations
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcSigns
+replaying CubicTwistsAndSumOfTwoCubes.CtcSigns
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcSquareClasses
+replaying CubicTwistsAndSumOfTwoCubes.CtcSquareClasses
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcTorsion
+replaying CubicTwistsAndSumOfTwoCubes.CtcTorsion
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcValuation
+replaying CubicTwistsAndSumOfTwoCubes.CtcValuation
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcVelu
+replaying CubicTwistsAndSumOfTwoCubes.CtcVelu
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcWalls
+replaying CubicTwistsAndSumOfTwoCubes.CtcWalls
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes.CtcWindow
+replaying CubicTwistsAndSumOfTwoCubes.CtcWindow
+Isolated root only, byte-identical object
+$ leanchecker -v CubicTwistsAndSumOfTwoCubes
+replaying CubicTwistsAndSumOfTwoCubes
+leanexport 336 named roots with closed dependencies PASS
+$ lake check --paranoid --from-export proofs.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 2149
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 47814
+checked 75424 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 75423 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 75423 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 kernels ACCEPT
