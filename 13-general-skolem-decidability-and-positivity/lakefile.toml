@@ -1,6 +1,6 @@
 name = "general_skolem_positivity"
 version = "0.1.0"
-defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot"]
+defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot", "LehmerHedgehogAndHankelSystems"]
 allowNonModules = true
 
 [[require]]
@@ -19,5 +19,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "EffectiveRothLehmerAndPisot"
 srcDir = "lean"
 globs = ["EffectiveRothLehmerAndPisot", "EffectiveRothLehmerAndPisot.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "LehmerHedgehogAndHankelSystems"
+srcDir = "lean"
+globs = ["LehmerHedgehogAndHankelSystems", "LehmerHedgehogAndHankelSystems.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

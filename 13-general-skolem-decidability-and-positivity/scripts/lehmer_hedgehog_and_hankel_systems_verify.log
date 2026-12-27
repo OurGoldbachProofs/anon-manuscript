@@ -1,0 +1,405 @@
+LehmerHedgehogAndHankelSystems.LhhCapacity 126 lines 7 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhCubic 98 lines 6 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhCubicMeasure 105 lines 6 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkBinomial 109 lines 7 proofs 3 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkBudget 146 lines 8 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkCriterion 160 lines 9 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkDeterminant 167 lines 10 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkExtremal 121 lines 9 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkFrobenius 153 lines 8 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkIntegral 154 lines 11 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkMixtures 133 lines 6 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkOtherPlaces 175 lines 11 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkProducts 166 lines 13 proofs 3 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkSeries 143 lines 10 proofs 3 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkSharp 114 lines 5 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkShift 135 lines 7 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhDworkThreshold 232 lines 11 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhEnvelope 118 lines 6 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhExcess 88 lines 4 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhExcessHouse 82 lines 3 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhFamily 108 lines 7 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhGain 57 lines 4 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhGraeffe 113 lines 9 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhHankel 148 lines 8 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhHankelBudget 123 lines 6 proofs 3 definitions
+LehmerHedgehogAndHankelSystems.LhhHankelKernel 147 lines 8 proofs 2 definitions
+LehmerHedgehogAndHankelSystems.LhhHankelScale 98 lines 7 proofs 2 definitions
+LehmerHedgehogAndHankelSystems.LhhHankelSharp 135 lines 5 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhHouse 103 lines 7 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhInterfaces 59 lines 0 proofs 9 definitions
+LehmerHedgehogAndHankelSystems.LhhKummer 106 lines 6 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhLifting 114 lines 5 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhParity 150 lines 9 proofs 1 definitions
+LehmerHedgehogAndHankelSystems.LhhRadical 78 lines 4 proofs 2 definitions
+LehmerHedgehogAndHankelSystems.LhhReciprocal 108 lines 8 proofs 2 definitions
+LehmerHedgehogAndHankelSystems.LhhResultant 121 lines 9 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhSalem 133 lines 6 proofs 3 definitions
+LehmerHedgehogAndHankelSystems.LhhSalemTen 152 lines 10 proofs 4 definitions
+LehmerHedgehogAndHankelSystems.LhhUniform 73 lines 4 proofs 0 definitions
+LehmerHedgehogAndHankelSystems.LhhVanishing 125 lines 10 proofs 0 definitions
+LehmerHedgehogAndHankelSystems 64 lines 3 proofs 0 definitions
+41 modules 5040 lines 232 maximum 292 proofs 50 definitions
+Source hashes, options, line limits, interface isolation and forbidden tokens PASS
+Lean 4.36.0
+lake --wfail build LehmerHedgehogAndHankelSystems
+Build completed successfully (18332 jobs).
+Pinned plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+Pinned LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+Pinned importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+Pinned proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Pinned aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Pinned Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+Pinned batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Pinned Cli 50810f72af7618bee62fe9800dc26e806c188703
+Pinned mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+#print axioms LehmerHedgehogAndHankelSystems.radicand_one depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.radicand_degree depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.radicand_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cap_floor depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.unpaired_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.wandering_contract depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.reciprocal_house depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.eval_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.no_integral_third depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cubic_nonvanishing depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cube_aux_value depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cube_aux_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cube_aux_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.aux_divisibility depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.aux_nonvanishing depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cubic_power_gap depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cubic_uniform depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cubic_example_nocollision depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cubic_examples depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_power_identity depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomialRoot_power depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rootNumerator_identity depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rootNumerator_residue depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.clearedRootCoeff_eq depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.clearedRootCoeff_residue depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomialRoot_residues depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.seriesTail_eq depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rational_seriesTail depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.seriesTail_hankel depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_not_rational depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_no_budget depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinMixture_no_budget depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.outsideLog_one_place depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_rate_ceiling depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.integral_frobenius_defect depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.jet_power_sub depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.jet_expand_sub depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.coeff_toPadicSeries depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.constant_toPadicSeries depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dwork_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.toPadicSeries_expand depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dwork_compare depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dieudonne_dwork depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.valuation_product depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.valuation_sum_strict depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.valuation_sum_unique depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.signedHankelTerm_ne depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.signedHankelTerm_val depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_prime_power_val_at depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_prime_power_val depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.formalExponential_val_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.exponential_hankel_exact depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasse_hankel_exact depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankelIndex_neg depends on axioms: [propext, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankelIndex_sum depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankelIndex_nondvd depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_floor_total depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_floor_comparison depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_floor_strict depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_neg_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_legendre depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_unique_factorial_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_difference depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_difference_data depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_ratio_data depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_root_series depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_hankel_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinArgument_residues depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinFrobenius_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.factorial_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.exp_quotient_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.exp_quotient_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rescaled_exp_dwork depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasse_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasse_nonnegative depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_factor_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_numerator_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_root_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_scaled_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_scale_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinProduct_residues depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.exponentialResidues_weighted depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_valuation_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_valuation_exact depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_hankel_loss depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinMixture_hankel_loss depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.clearedExpCoeff_map depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.series_coeff_subst_finite depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.clearedExpCoeff_eq depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.first_power_coeff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.last_factor_dvd depends on axioms: [propext, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.clearedExpCoeff_residue depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.padicValRat_of_unit_residue depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.exponential_other_place depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasseLog_q_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasseLog_q_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasse_other_place depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.integralArgument_zero depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.subst_zero_constant depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.subst_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.map_substitution depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.map_integralArgument depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinArgument_exp depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinArgumentLog_zero depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.argument_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinArgument_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinArgumentLog_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinProduct_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.prime_power_factorial_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinProduct_hankel_loss depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.formalExponential_normalized depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.formalExponential_derivative depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.formalExponential_cancel depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.formalExponential_add depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.formalExponential_mul_nat depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasseLog_zero depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasse_one depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasseLog_mul depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasseLog_functional depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.artinHasse_functional depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_degree_total depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.factorial_hankel_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.valuation_sum_scaled_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rational_hankel_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.residue_hankel_optimal depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_indices_total depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_indices_nondvd depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_floor_comparison depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_floor_strict depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_hankel_unique_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_prime_power_val depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shifted_residue_hankel_loss depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.universal_p_root depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.integral_p_root_of_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.integral_p_root_requires_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.integral_frobenius_root_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.polynomial_square_dvd depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.polynomial_frobenius_root_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rescale_modulus depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.first_coefficient_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.first_scale_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.higher_scale_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rescaled_root_threshold depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.envelope_amgm depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.envelope_real depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.envelope_circle depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.envelope_disk depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.envelope_reciprocal depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.envelope_global depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.coeff_mod_prime depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.derivative_rigidity depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_derivative depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_capacity depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_house depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_house_two depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cubic_irreducible_gap depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_gap depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_excess depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_integral_root depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.measure_wandering depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_minors depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.net_gain_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.budget_net_gain depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.gap_from_net_gain depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.gap_input_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.twist_coeff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.even_contract depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_spec depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_constant depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_degree depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_mod_two depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.even_coeff_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.arnold_smyth_four depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_coeff_product depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_denominator depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_of_quotient depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.kronecker_cutoff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.kronecker_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_nonzero_often depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_polynomial depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_cyclotomic depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.outsideLog_nonneg depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.split_prime_log depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rational_balance depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rational_product_formula depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_rate_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.budget_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.map_hankel_det depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_int_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_row depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_pairing depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_singular_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_last_support depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_recurrence depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shiftedHankel_zero depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankelMinor_rescale depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shiftedHankel_rescale depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_rescale depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shiftedHankel_valuation depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_local_balance depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.shiftedHankel_balance depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_last_change depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.unitMinorStep_det depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.unitMinorStep_stable depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.unitMinor_extension depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.hankel_boundary depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.mirror_unit depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.mirror_irreducible depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.reverse_data depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.reverse_zero_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.large_irreducible_constant depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.large_wandering depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.schinzel_zassenhaus depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.congruence_root depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.prime_radical_descent depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.irreducible_radical depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_radical depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_root_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.excess_minors depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.twice_divisible depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lifted_power depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_correction depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.frobenius_excess depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.normalized_degree depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.prime_square_descent depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.twist_equal depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rational_forces_divisibility depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_eval depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_preimage depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.wandering_powers depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dimitrov_nonrational depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dimitrov_hankel depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.catalan_radical depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.radical_pair depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dimitrov_series depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.monic_dimitrov_series depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.order_two_at_three depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binary_cyclotomic_three depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_form depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftTail_degree depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_data depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_symmetry depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_binary depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.liftFamily_irreducible depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.res_product depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.aroots_card depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.resultant_congruent_power depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.local_factor depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.simultaneous_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.res_norm depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.res_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.res_upper depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lifted_measure depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.salem_moduli depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.salem_house_measure depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.salem_threshold_bounds depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.salem_threshold_limit depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.salem_profile_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.salem_sz_transfer depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_first depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_second depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_negative depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.negative_radicand depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_frequent_minor depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_integer_series depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_no_budget depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_residual depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_prefix depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.lehmer_early_hankel depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.binomial_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.family_degree depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.prime_uniform depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.triple_uniform depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.polynomial_radical_vanishes depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_expanded depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_squared depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.expanded_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.normalized_dvd_equal depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_primitive depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.graeffe_odd depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cyclotomic_square depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.cyclotomic_vanishing depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.parity_classification depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.rational_base_change depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.dimitrov_budget depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms LehmerHedgehogAndHankelSystems.family_certificate depends on axioms: [propext, Classical.choice, Quot.sound]
+292/292 proof dependency checks PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhCapacity PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhCubic PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhCubicMeasure PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkBinomial PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkBudget PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkCriterion PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkDeterminant PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkExtremal PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkFrobenius PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkIntegral PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkMixtures PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkOtherPlaces PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkProducts PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkSeries PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkSharp PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkShift PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhDworkThreshold PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhEnvelope PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhExcess PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhExcessHouse PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhFamily PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhGain PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhGraeffe PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhHankel PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhHankelBudget PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhHankelKernel PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhHankelScale PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhHankelSharp PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhHouse PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhInterfaces PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhKummer PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhLifting PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhParity PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhRadical PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhReciprocal PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhResultant PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhSalem PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhSalemTen PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhUniform PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems.LhhVanishing PASS
+leanchecker -v replaying LehmerHedgehogAndHankelSystems PASS
+41/41 isolated replays PASS
+leanexport closed SHA256 153a28f2c5e12848a339d52fa6a9d8d40253013dcd61bc9cb4441450b78728a4
+Located 292 proofs and 50 definitions in the export
+Export axioms ['Classical.choice', 'Quot.sound', 'propext']
+lake check --paranoid --from-export closed.ndjson
+Lean default kernel accepts the solution
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche: accepted 64310 declarations (--verified)
+con-leche kernel accepts the solution
+con-ron: accepted 64310 declarations (--verified)
+con-ron kernel accepts the solution
+6/6 ACCEPT
+Final source hashes PASS
+PASS
