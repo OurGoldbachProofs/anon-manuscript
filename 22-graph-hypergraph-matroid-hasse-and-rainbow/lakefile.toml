@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion"]
 allowNonModules = true
 
 [leanOptions]
@@ -123,5 +123,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "FranklUnionClosedEntropy"
 srcDir = "lean"
 globs = ["FranklUnionClosedEntropy", "FranklUnionClosedEntropy.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "OddCoveringSystemsDistortion"
+srcDir = "lean"
+globs = ["OddCoveringSystemsDistortion", "OddCoveringSystemsDistortion.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
