@@ -1,0 +1,275 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ git -C .lake/packages/mathlib rev-parse HEAD
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+source manifest 92a8d09aea12fac36dc30c02774a6e4a05ec79e5e1b5ed86e78a2b9f35ef07cb
+$ sha256sum -c sources.sha256
+MumfordTateCycleLifting/MtlAssembly.lean: OK
+MumfordTateCycleLifting/MtlCatalogue.lean: OK
+MumfordTateCycleLifting/MtlCayley.lean: OK
+MumfordTateCycleLifting/MtlCollision.lean: OK
+MumfordTateCycleLifting/MtlCube.lean: OK
+MumfordTateCycleLifting/MtlEscape.lean: OK
+MumfordTateCycleLifting/MtlFactors.lean: OK
+MumfordTateCycleLifting/MtlGluing.lean: OK
+MumfordTateCycleLifting/MtlInterfaces.lean: OK
+MumfordTateCycleLifting/MtlProjector.lean: OK
+MumfordTateCycleLifting/MtlRanks.lean: OK
+MumfordTateCycleLifting/MtlRoots.lean: OK
+MumfordTateCycleLifting/MtlSieve.lean: OK
+MumfordTateCycleLifting/MtlSixth.lean: OK
+MumfordTateCycleLifting/MtlTen.lean: OK
+MumfordTateCycleLifting/MtlWeights.lean: OK
+MumfordTateCycleLifting/MtlWidths.lean: OK
+MumfordTateCycleLifting.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+verify.py: OK
+MumfordTateCycleLifting.MtlAssembly  lines=68  proofs=5
+MumfordTateCycleLifting.MtlCatalogue  lines=120  proofs=2
+MumfordTateCycleLifting.MtlCayley  lines=144  proofs=9
+MumfordTateCycleLifting.MtlCollision  lines=136  proofs=9
+MumfordTateCycleLifting.MtlCube  lines=180  proofs=15
+MumfordTateCycleLifting.MtlEscape  lines=131  proofs=7
+MumfordTateCycleLifting.MtlFactors  lines=151  proofs=6
+MumfordTateCycleLifting.MtlGluing  lines=122  proofs=10
+MumfordTateCycleLifting.MtlInterfaces  lines=109  proofs=0
+MumfordTateCycleLifting.MtlProjector  lines=68  proofs=4
+MumfordTateCycleLifting.MtlRanks  lines=74  proofs=4
+MumfordTateCycleLifting.MtlRoots  lines=137  proofs=6
+MumfordTateCycleLifting.MtlSieve  lines=165  proofs=12
+MumfordTateCycleLifting.MtlSixth  lines=137  proofs=7
+MumfordTateCycleLifting.MtlTen  lines=113  proofs=7
+MumfordTateCycleLifting.MtlWeights  lines=92  proofs=11
+MumfordTateCycleLifting.MtlWidths  lines=140  proofs=6
+MumfordTateCycleLifting  lines=38  proofs=2
+Source audit PASS  modules=18  proofs=122  explicit declarations=231
+$ lake --wfail build MumfordTateCycleLifting
+✔ [18250/18286] Built MumfordTateCycleLifting.MtlRoots (2.7s)
+✔ [18252/18286] Built MumfordTateCycleLifting.MtlWeights (2.6s)
+✔ [18254/18286] Built MumfordTateCycleLifting.MtlInterfaces (2.7s)
+✔ [18256/18286] Built MumfordTateCycleLifting.MtlCube (2.7s)
+✔ [18258/18286] Built MumfordTateCycleLifting.MtlSieve (2.0s)
+✔ [18260/18286] Built MumfordTateCycleLifting.MtlCayley (3.0s)
+✔ [18262/18286] Built MumfordTateCycleLifting.MtlWidths (3.3s)
+✔ [18264/18286] Built MumfordTateCycleLifting.MtlProjector (2.6s)
+✔ [18266/18286] Built MumfordTateCycleLifting.MtlGluing (2.6s)
+✔ [18268/18286] Built MumfordTateCycleLifting.MtlCollision (2.6s)
+✔ [18270/18286] Built MumfordTateCycleLifting.MtlFactors (2.6s)
+✔ [18272/18286] Built MumfordTateCycleLifting.MtlRanks (2.2s)
+✔ [18274/18286] Built MumfordTateCycleLifting.MtlEscape (2.4s)
+✔ [18276/18286] Built MumfordTateCycleLifting.MtlAssembly (2.3s)
+✔ [18278/18286] Built MumfordTateCycleLifting.MtlSixth (2.5s)
+✔ [18280/18286] Built MumfordTateCycleLifting.MtlCatalogue (2.4s)
+✔ [18282/18286] Built MumfordTateCycleLifting.MtlTen (2.5s)
+✔ [18284/18286] Built MumfordTateCycleLifting (2.0s)
+Build completed successfully (18286 jobs).
+$ lean -DwarningAsError=true Print.lean
+'MumfordTateCycleLifting.projector_lift' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.projector_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.strict_forces_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.local_without_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.all_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.single_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.isotypic_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.bits' depends on axioms: [propext]
+'MumfordTateCycleLifting.Cayley.off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cayley.tensor_degrees' depends on axioms: [propext]
+'MumfordTateCycleLifting.Cube.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.same_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.dim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.cross_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.extra_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.cross_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.strict_quartics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.bar_bar' depends on axioms: [propext]
+'MumfordTateCycleLifting.Cube.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.sign_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.parity_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.eps_bar' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.Cube.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.alternates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.eps_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.j_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.on_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.connected' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.Cube.ratio_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.unique_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Cube.forms_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.fixed_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.all_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.not_hodge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.not_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.actual_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Escape.comparison_without_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.alternating_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.spin_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.simple_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.strong_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.weak_mix_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.signs_at_thresholds' depends on axioms: [propext]
+'MumfordTateCycleLifting.bounded_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.signed_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.support_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.spread_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.approximate_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.escaping_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.full_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.tate_of_hodge_and_comparison' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.complete_field_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.projector_rigidity' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.quartic_separator' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.quartic_strict' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.quartic_dimension_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.rank_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.eventual_stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.rank_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.one_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.word_zero' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.word_edge' depends on axioms: [propext]
+'MumfordTateCycleLifting.take_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.root_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.diagonal_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.common_cartan_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.odd_central_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.exception_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.odd_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.power_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.pink_through_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.pink_5_to_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.eight_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.prime_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.cubic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.third_through_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.relative_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.type_four_scale' depends on axioms: [propext]
+'MumfordTateCycleLifting.sixth_trace_eval' depends on axioms: [propext]
+'MumfordTateCycleLifting.sixth_distinguishes' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.a_five_excess' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.d_six_excess' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.first_detection' depends on axioms: [propext]
+'MumfordTateCycleLifting.symmetric_four_excess' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.sixth_rank_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Ten.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Ten.all_exterior' depends on axioms: [propext]
+'MumfordTateCycleLifting.Ten.first_powers' depends on axioms: [propext]
+'MumfordTateCycleLifting.Ten.symmetric_square' does not depend on any axioms
+'MumfordTateCycleLifting.Ten.exterior_cube' does not depend on any axioms
+'MumfordTateCycleLifting.Ten.single_variety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.Ten.one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.exterior_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.axis_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.spin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.half_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.exterior_cocharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.axis_cocharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.spin_cocharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.half_cocharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.tensor_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.power_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.independent_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.fundamental_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.rectangle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.singleton_of_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.classify_width_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.tensor_exclusive' depends on axioms: [propext, Quot.sound]
+'MumfordTateCycleLifting.certified_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MumfordTateCycleLifting.two_distinct_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Proof dependencies 122/122 PASS
+$ leanchecker -v MumfordTateCycleLifting.MtlAssembly
+replaying MumfordTateCycleLifting.MtlAssembly
+$ leanchecker -v MumfordTateCycleLifting.MtlCatalogue
+replaying MumfordTateCycleLifting.MtlCatalogue
+$ leanchecker -v MumfordTateCycleLifting.MtlCayley
+replaying MumfordTateCycleLifting.MtlCayley
+$ leanchecker -v MumfordTateCycleLifting.MtlCollision
+replaying MumfordTateCycleLifting.MtlCollision
+$ leanchecker -v MumfordTateCycleLifting.MtlCube
+replaying MumfordTateCycleLifting.MtlCube
+$ leanchecker -v MumfordTateCycleLifting.MtlEscape
+replaying MumfordTateCycleLifting.MtlEscape
+$ leanchecker -v MumfordTateCycleLifting.MtlFactors
+replaying MumfordTateCycleLifting.MtlFactors
+$ leanchecker -v MumfordTateCycleLifting.MtlGluing
+replaying MumfordTateCycleLifting.MtlGluing
+$ leanchecker -v MumfordTateCycleLifting.MtlInterfaces
+replaying MumfordTateCycleLifting.MtlInterfaces
+$ leanchecker -v MumfordTateCycleLifting.MtlProjector
+replaying MumfordTateCycleLifting.MtlProjector
+$ leanchecker -v MumfordTateCycleLifting.MtlRanks
+replaying MumfordTateCycleLifting.MtlRanks
+$ leanchecker -v MumfordTateCycleLifting.MtlRoots
+replaying MumfordTateCycleLifting.MtlRoots
+$ leanchecker -v MumfordTateCycleLifting.MtlSieve
+replaying MumfordTateCycleLifting.MtlSieve
+$ leanchecker -v MumfordTateCycleLifting.MtlSixth
+replaying MumfordTateCycleLifting.MtlSixth
+$ leanchecker -v MumfordTateCycleLifting.MtlTen
+replaying MumfordTateCycleLifting.MtlTen
+$ leanchecker -v MumfordTateCycleLifting.MtlWeights
+replaying MumfordTateCycleLifting.MtlWeights
+$ leanchecker -v MumfordTateCycleLifting.MtlWidths
+replaying MumfordTateCycleLifting.MtlWidths
+Submodule replay 17/17 PASS
+$ leanchecker -v MumfordTateCycleLifting
+replaying MumfordTateCycleLifting
+Isolated root 1/1 PASS  total 18/18 PASS
+$ leanexport MumfordTateCycleLifting -- MumfordTateCycleLifting.projector_lift MumfordTateCycleLifting.projector_support MumfordTateCycleLifting.strict_forces_escape MumfordTateCycleLifting.local_without_uniformity MumfordTateCycleLifting.all_powers MumfordTateCycleLifting.Fits MumfordTateCycleLifting.single_catalogue MumfordTateCycleLifting.isotypic_catalogue MumfordTateCycleLifting.Cayley.I MumfordTateCycleLifting.Cayley.Blade MumfordTateCycleLifting.Cayley.phi MumfordTateCycleLifting.Cayley.psi MumfordTateCycleLifting.Cayley.Monomial MumfordTateCycleLifting.Cayley.inversions MumfordTateCycleLifting.Cayley.put MumfordTateCycleLifting.Cayley.act MumfordTateCycleLifting.Cayley.volume MumfordTateCycleLifting.Cayley.special MumfordTateCycleLifting.Cayley.preserves MumfordTateCycleLifting.Cayley.H MumfordTateCycleLifting.Cayley.rotate MumfordTateCycleLifting.Cayley.swap MumfordTateCycleLifting.Cayley.diag MumfordTateCycleLifting.Cayley.kick MumfordTateCycleLifting.Cayley.rotation MumfordTateCycleLifting.Cayley.translation MumfordTateCycleLifting.Cayley.characters MumfordTateCycleLifting.Cayley.proper MumfordTateCycleLifting.Cayley.bits MumfordTateCycleLifting.Cayley.Active MumfordTateCycleLifting.Cayley.Invariant MumfordTateCycleLifting.Cayley.off_diagonal MumfordTateCycleLifting.Cayley.diagonal MumfordTateCycleLifting.Cayley.scalar MumfordTateCycleLifting.Cayley.tensor_degrees MumfordTateCycleLifting.Cube.Comm MumfordTateCycleLifting.Cube.scalar MumfordTateCycleLifting.Cube.same_commutant MumfordTateCycleLifting.Cube.dim_two MumfordTateCycleLifting.Cube.quartics MumfordTateCycleLifting.Cube.cross MumfordTateCycleLifting.Cube.cross_in MumfordTateCycleLifting.Cube.extra MumfordTateCycleLifting.Cube.extra_in MumfordTateCycleLifting.Cube.cross_out MumfordTateCycleLifting.Cube.proper MumfordTateCycleLifting.Cube.strict_quartics MumfordTateCycleLifting.Cube.collision MumfordTateCycleLifting.Cube.Vertex MumfordTateCycleLifting.Cube.Two MumfordTateCycleLifting.Cube.Four MumfordTateCycleLifting.Cube.sign MumfordTateCycleLifting.Cube.eps MumfordTateCycleLifting.Cube.bar MumfordTateCycleLifting.Cube.parity MumfordTateCycleLifting.Cube.J MumfordTateCycleLifting.Cube.bar_bar MumfordTateCycleLifting.Cube.opposite MumfordTateCycleLifting.Cube.sign_nonzero MumfordTateCycleLifting.Cube.parity_nonzero MumfordTateCycleLifting.Cube.eps_bar MumfordTateCycleLifting.Cube.pairing MumfordTateCycleLifting.Cube.alternates MumfordTateCycleLifting.Cube.Op MumfordTateCycleLifting.Cube.X MumfordTateCycleLifting.Cube.Y MumfordTateCycleLifting.Cube.Z MumfordTateCycleLifting.Cube.small MumfordTateCycleLifting.Cube.preserves MumfordTateCycleLifting.Cube.large MumfordTateCycleLifting.Cube.forms MumfordTateCycleLifting.Cube.eps_move MumfordTateCycleLifting.Cube.contained MumfordTateCycleLifting.Cube.j_large MumfordTateCycleLifting.Cube.on_bar MumfordTateCycleLifting.Cube.connected MumfordTateCycleLifting.Cube.ratio_fixed MumfordTateCycleLifting.Cube.unique_form MumfordTateCycleLifting.Cube.forms_equal MumfordTateCycleLifting.Escape.V MumfordTateCycleLifting.Escape.base MumfordTateCycleLifting.Escape.target MumfordTateCycleLifting.Escape.u MumfordTateCycleLifting.Escape.v MumfordTateCycleLifting.Escape.degree MumfordTateCycleLifting.Escape.square MumfordTateCycleLifting.Escape.atlas MumfordTateCycleLifting.Escape.line MumfordTateCycleLifting.Escape.realization MumfordTateCycleLifting.Escape.fixed_pairing MumfordTateCycleLifting.Escape.all_fibres MumfordTateCycleLifting.Escape.not_hodge MumfordTateCycleLifting.Escape.not_global MumfordTateCycleLifting.Escape.unbounded MumfordTateCycleLifting.Escape.actual_gap MumfordTateCycleLifting.Escape.matched MumfordTateCycleLifting.Escape.comparison_without_cycles MumfordTateCycleLifting.Sign MumfordTateCycleLifting.Sign.times MumfordTateCycleLifting.tensorSign MumfordTateCycleLifting.alternating_copies MumfordTateCycleLifting.Factor MumfordTateCycleLifting.dimension MumfordTateCycleLifting.polarization MumfordTateCycleLifting.standard MumfordTateCycleLifting.admissible MumfordTateCycleLifting.spin_exception MumfordTateCycleLifting.simple_elimination MumfordTateCycleLifting.strong_elimination MumfordTateCycleLifting.weak_mix_eight MumfordTateCycleLifting.signs_at_thresholds MumfordTateCycleLifting.bounded_generators MumfordTateCycleLifting.signed_lift MumfordTateCycleLifting.support_span MumfordTateCycleLifting.spread_span MumfordTateCycleLifting.approximate_lift MumfordTateCycleLifting.support_iff MumfordTateCycleLifting.escaping_support MumfordTateCycleLifting.full_span MumfordTateCycleLifting.tate_of_hodge_and_comparison MumfordTateCycleLifting.complete_field_lift MumfordTateCycleLifting.CycleAtlas MumfordTateCycleLifting.OftenAtPlaces MumfordTateCycleLifting.BoundedSupport MumfordTateCycleLifting.Realizations MumfordTateCycleLifting.FibreTate MumfordTateCycleLifting.DivisorInput MumfordTateCycleLifting.UniformCycleDegreeBound MumfordTateCycleLifting.BoundedSupportRank MumfordTateCycleLifting.Fourth MumfordTateCycleLifting.AdFixed MumfordTateCycleLifting.LieComparison MumfordTateCycleLifting.FourthComparison MumfordTateCycleLifting.Bidegree MumfordTateCycleLifting.AllSupportRanks MumfordTateCycleLifting.fixedSpace MumfordTateCycleLifting.projector_rigidity MumfordTateCycleLifting.quartic_separator MumfordTateCycleLifting.quartic_strict MumfordTateCycleLifting.quartic_dimension_gap MumfordTateCycleLifting.rank_suffices MumfordTateCycleLifting.eventual_stabilization MumfordTateCycleLifting.rank_iff MumfordTateCycleLifting.one_place MumfordTateCycleLifting.RootInclusion MumfordTateCycleLifting.Word MumfordTateCycleLifting.word_zero MumfordTateCycleLifting.word_edge MumfordTateCycleLifting.take_positive MumfordTateCycleLifting.root_saturation MumfordTateCycleLifting.Supported MumfordTateCycleLifting.Detected MumfordTateCycleLifting.Centralizes MumfordTateCycleLifting.diagonal_word MumfordTateCycleLifting.common_cartan_rigidity MumfordTateCycleLifting.PinkException MumfordTateCycleLifting.odd_central_four MumfordTateCycleLifting.exception_even MumfordTateCycleLifting.odd_clear MumfordTateCycleLifting.power_cut MumfordTateCycleLifting.pink_through_128 MumfordTateCycleLifting.pink_5_to_64 MumfordTateCycleLifting.eight_clear MumfordTateCycleLifting.prime_clear MumfordTateCycleLifting.cubic_family MumfordTateCycleLifting.ThirdException MumfordTateCycleLifting.third_through_128 MumfordTateCycleLifting.Albert MumfordTateCycleLifting.Relative MumfordTateCycleLifting.relative_unique MumfordTateCycleLifting.type_four_scale MumfordTateCycleLifting.TraceSix MumfordTateCycleLifting.altSix MumfordTateCycleLifting.Shape MumfordTateCycleLifting.sixTable MumfordTateCycleLifting.sixthOnCube MumfordTateCycleLifting.sixth_trace_eval MumfordTateCycleLifting.sixth_distinguishes MumfordTateCycleLifting.a_five_excess MumfordTateCycleLifting.d_six_excess MumfordTateCycleLifting.first_detection MumfordTateCycleLifting.altFour MumfordTateCycleLifting.symmetric_four_excess MumfordTateCycleLifting.lieSize MumfordTateCycleLifting.sixth_rank_test MumfordTateCycleLifting.Ten.alternatives MumfordTateCycleLifting.Ten.exps MumfordTateCycleLifting.Ten.packet MumfordTateCycleLifting.Ten.vertical MumfordTateCycleLifting.Ten.count MumfordTateCycleLifting.Ten.middle MumfordTateCycleLifting.Ten.all_exterior MumfordTateCycleLifting.Ten.first_powers MumfordTateCycleLifting.Ten.vand MumfordTateCycleLifting.Ten.size MumfordTateCycleLifting.Ten.symmetric_square MumfordTateCycleLifting.Ten.exterior_cube MumfordTateCycleLifting.Ten.single_variety MumfordTateCycleLifting.Ten.one_more MumfordTateCycleLifting.Lattice MumfordTateCycleLifting.exteriorWeights MumfordTateCycleLifting.axisWeights MumfordTateCycleLifting.spinWeights MumfordTateCycleLifting.halfWeights MumfordTateCycleLifting.exterior_count MumfordTateCycleLifting.axis_count MumfordTateCycleLifting.spin_count MumfordTateCycleLifting.half_count MumfordTateCycleLifting.exterior_cocharacter MumfordTateCycleLifting.axis_cocharacter MumfordTateCycleLifting.spin_cocharacter MumfordTateCycleLifting.half_cocharacter MumfordTateCycleLifting.tensorWeights MumfordTateCycleLifting.tensor_card MumfordTateCycleLifting.tensorPower MumfordTateCycleLifting.power_card MumfordTateCycleLifting.independent_products MumfordTateCycleLifting.Diagram MumfordTateCycleLifting.GoodRank MumfordTateCycleLifting.exceptionalWidths MumfordTateCycleLifting.width MumfordTateCycleLifting.Allowed MumfordTateCycleLifting.fundamental_width MumfordTateCycleLifting.totalWidth MumfordTateCycleLifting.rows_lower MumfordTateCycleLifting.rectangle_lower MumfordTateCycleLifting.singleton_of_length MumfordTateCycleLifting.classify_width_one MumfordTateCycleLifting.tensor_exclusive MumfordTateCycleLifting.certified_window MumfordTateCycleLifting.two_distinct_failures > closure.ndjson
+Closed export  bytes=197562371  sha256=a980c7f980185a0e3d76490b83431ecd4ae694fa0e278fa02bb9108303d7c036
+$ lake check --paranoid --from-export=closure.ndjson
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 32431 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 32430 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 32430 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+Kernels 6/6 PASS
+$ sha256sum -c sources.sha256
+MumfordTateCycleLifting/MtlAssembly.lean: OK
+MumfordTateCycleLifting/MtlCatalogue.lean: OK
+MumfordTateCycleLifting/MtlCayley.lean: OK
+MumfordTateCycleLifting/MtlCollision.lean: OK
+MumfordTateCycleLifting/MtlCube.lean: OK
+MumfordTateCycleLifting/MtlEscape.lean: OK
+MumfordTateCycleLifting/MtlFactors.lean: OK
+MumfordTateCycleLifting/MtlGluing.lean: OK
+MumfordTateCycleLifting/MtlInterfaces.lean: OK
+MumfordTateCycleLifting/MtlProjector.lean: OK
+MumfordTateCycleLifting/MtlRanks.lean: OK
+MumfordTateCycleLifting/MtlRoots.lean: OK
+MumfordTateCycleLifting/MtlSieve.lean: OK
+MumfordTateCycleLifting/MtlSixth.lean: OK
+MumfordTateCycleLifting/MtlTen.lean: OK
+MumfordTateCycleLifting/MtlWeights.lean: OK
+MumfordTateCycleLifting/MtlWidths.lean: OK
+MumfordTateCycleLifting.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+verify.py: OK
+PASS

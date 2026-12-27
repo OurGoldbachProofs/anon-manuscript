@@ -1,6 +1,6 @@
 name = "all_g_merel"
 version = "0.1.0"
-defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich", "EffectiveMordellWeilBSD", "FunctionFieldBSDBrauerSiegel", "EffectiveMordellLangAndChabauty", "UniformFaltingsCHMAndHigherRankChabauty"]
+defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich", "EffectiveMordellWeilBSD", "FunctionFieldBSDBrauerSiegel", "EffectiveMordellLangAndChabauty", "UniformFaltingsCHMAndHigherRankChabauty", "MumfordTateCycleLifting"]
 allowNonModules = true
 
 [[require]]
@@ -54,5 +54,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "UniformFaltingsCHMAndHigherRankChabauty"
 srcDir = "lean"
 globs = ["UniformFaltingsCHMAndHigherRankChabauty", "UniformFaltingsCHMAndHigherRankChabauty.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "MumfordTateCycleLifting"
+srcDir = "lean"
+globs = ["MumfordTateCycleLifting", "MumfordTateCycleLifting.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
