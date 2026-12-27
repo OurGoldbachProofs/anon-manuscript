@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture", "DiagonalRamseyBookDescent", "TuzaTriangleTransversal", "AlonTarsiAndRotaBasisSystems", "RotaLorentzianAndAbsorption"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture", "DiagonalRamseyBookDescent", "TuzaTriangleTransversal", "AlonTarsiAndRotaBasisSystems", "RotaLorentzianAndAbsorption", "TutteFlowBoundaryPotentialSystems"]
 allowNonModules = true
 
 [leanOptions]
@@ -179,5 +179,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "RotaLorentzianAndAbsorption"
 srcDir = "lean"
 globs = ["RotaLorentzianAndAbsorption", "RotaLorentzianAndAbsorption.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "TutteFlowBoundaryPotentialSystems"
+srcDir = "lean"
+globs = ["TutteFlowBoundaryPotentialSystems", "TutteFlowBoundaryPotentialSystems.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
