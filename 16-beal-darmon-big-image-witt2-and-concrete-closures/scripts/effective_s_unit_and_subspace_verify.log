@@ -1,0 +1,138 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+144 existing source paths. No path, namespace directory or basename collisions.
+EffectiveSUnitAndSubspace/ArithmeticCounterexamples.lean 93 lines, 9 theorems, 2 definitions
+EffectiveSUnitAndSubspace/ArithmeticInputs.lean 105 lines, 5 theorems, 7 definitions
+EffectiveSUnitAndSubspace/DescentCertificates.lean 88 lines, 5 theorems, 5 definitions
+EffectiveSUnitAndSubspace/DifferentialSpan.lean 164 lines, 6 theorems, 5 definitions
+EffectiveSUnitAndSubspace/FactorPartitions.lean 107 lines, 9 theorems, 1 definitions
+EffectiveSUnitAndSubspace/GeometricEstimates.lean 108 lines, 5 theorems, 12 definitions
+EffectiveSUnitAndSubspace/JetProximity.lean 89 lines, 4 theorems, 3 definitions
+EffectiveSUnitAndSubspace/MinimalRatioBounds.lean 66 lines, 3 theorems, 2 definitions
+EffectiveSUnitAndSubspace/OsculatingFlags.lean 90 lines, 7 theorems, 0 definitions
+EffectiveSUnitAndSubspace/PowerCurveCuts.lean 111 lines, 6 theorems, 2 definitions
+EffectiveSUnitAndSubspace/ResidueComparison.lean 87 lines, 6 theorems, 2 definitions
+EffectiveSUnitAndSubspace/SimultaneousPowers.lean 81 lines, 6 theorems, 3 definitions
+EffectiveSUnitAndSubspace/UnitCharacterFibres.lean 84 lines, 5 theorems, 2 definitions
+EffectiveSUnitAndSubspace/UnitOrbitLattices.lean 91 lines, 8 theorems, 1 definitions
+EffectiveSUnitAndSubspace.lean 119 lines, 6 theorems, 0 definitions
+Clean lake build EffectiveSUnitAndSubspace PASS
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.pell_succ' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.pell_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.pell_growth' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.pell_distinct' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.dependent_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.polynomial_origin' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.shift_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.many_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticCounterexamples.repeated_form_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticInputs.min_formula' depends on axioms: [propext]
+'EffectiveSUnitAndSubspace.ArithmeticInputs.lift_avoids' depends on axioms: [propext]
+'EffectiveSUnitAndSubspace.ArithmeticInputs.specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticInputs.short_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ArithmeticInputs.complete_small_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DescentCertificates.reaches_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DescentCertificates.global_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DescentCertificates.global_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DescentCertificates.cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DescentCertificates.exact_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DifferentialSpan.minimal_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DifferentialSpan.coordinate_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DifferentialSpan.pivots_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DifferentialSpan.pivot_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DifferentialSpan.impossible_stall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.DifferentialSpan.osculates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.choose_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.ratio_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.block_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.all_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.weighted_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.fixed_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.FactorPartitions.scalar_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.GeometricEstimates.different_compensates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.GeometricEstimates.unit_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.GeometricEstimates.mixed_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.GeometricEstimates.blowup_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.GeometricEstimates.relative_rank_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.JetProximity.jet_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.JetProximity.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.JetProximity.chart_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.JetProximity.point_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.MinimalRatioBounds.block_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.MinimalRatioBounds.power_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.MinimalRatioBounds.power_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.full_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.annihilates_first' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.change_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.row_and_column_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.frame_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.order_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.OsculatingFlags.product_formula_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.PowerCurveCuts.block_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.PowerCurveCuts.term_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.PowerCurveCuts.ratio_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.PowerCurveCuts.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.PowerCurveCuts.min_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.PowerCurveCuts.finite_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ResidueComparison.existence_by_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ResidueComparison.cancel_extra_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ResidueComparison.convex_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ResidueComparison.crossing_drop' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.ResidueComparison.crossing_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.ResidueComparison.eliminate_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.SimultaneousPowers.residual_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.SimultaneousPowers.height_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.SimultaneousPowers.exponent_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.SimultaneousPowers.triples_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.SimultaneousPowers.torsion_repeat' does not depend on any axioms
+'EffectiveSUnitAndSubspace.SimultaneousPowers.unbounded_triple_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitCharacterFibres.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitCharacterFibres.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitCharacterFibres.trivial_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitCharacterFibres.forced_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitCharacterFibres.fixed_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.stable_le' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.stable_mul' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.maximal' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.antitone' depends on axioms: [propext, Quot.sound]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.lattice_residue' depends on axioms: [propext]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.norm_fibre' depends on axioms: [propext]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.double_fibre' depends on axioms: [propext]
+'EffectiveSUnitAndSubspace.UnitOrbitLattices.orbit_injective' does not depend on any axioms
+'EffectiveSUnitAndSubspace.general_type_at_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.positive_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.normalize_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.height_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.linear_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveSUnitAndSubspace.all_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+All printed dependencies PASS
+leanchecker -v EffectiveSUnitAndSubspace.ArithmeticCounterexamples ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.ArithmeticInputs ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.DescentCertificates ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.DifferentialSpan ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.FactorPartitions ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.GeometricEstimates ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.JetProximity ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.MinimalRatioBounds ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.OsculatingFlags ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.PowerCurveCuts ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.ResidueComparison ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.SimultaneousPowers ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.UnitCharacterFibres ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace.UnitOrbitLattices ACCEPT
+leanchecker -v EffectiveSUnitAndSubspace ACCEPT
+Checked export membership of all 90 theorems and 47 definitions.
+Export SHA256 e1adf8377b5e2704516b54c41d3b9e7ce93a58708aa064dc8bcba9553c650e29
+Export dependencies Classical.choice, Quot.sound, propext
+lean4lean kernel accepts the solution
+con-leche: accepted 28172 declarations (--verified)
+con-leche kernel accepts the solution
+con-ron: accepted 28172 declarations (--verified)
+con-ron kernel accepts the solution
+nanoda kernel accepts the solution
+Lean paranoid kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+PASS 15 modules, 90 named theorems
