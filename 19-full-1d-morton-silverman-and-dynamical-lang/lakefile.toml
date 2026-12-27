@@ -1,6 +1,6 @@
 name = "morton_silverman_1d"
 version = "0.1.0"
-defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics", "HenonPlane", "HenonPlaneV2", "HenonPlaneV3", "HenonPlaneV4", "HenonPlaneV5", "HenonPlaneV6", "HenonPlaneV7", "HenonPlaneV8", "UniformDynamicalOrbits", "EffectiveUnlikelyIntersections"]
+defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics", "HenonPlane", "HenonPlaneV2", "HenonPlaneV3", "HenonPlaneV4", "HenonPlaneV5", "HenonPlaneV6", "HenonPlaneV7", "HenonPlaneV8", "UniformDynamicalOrbits", "EffectiveUnlikelyIntersections", "EffectivePCFAndArborealGalois"]
 allowNonModules = true
 
 [[require]]
@@ -103,5 +103,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "EffectiveUnlikelyIntersections"
 srcDir = "lean"
 globs = ["EffectiveUnlikelyIntersections", "EffectiveUnlikelyIntersections.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "EffectivePCFAndArborealGalois"
+srcDir = "lean"
+globs = ["EffectivePCFAndArborealGalois", "EffectivePCFAndArborealGalois.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
