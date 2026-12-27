@@ -1,6 +1,6 @@
 name = "fouvry_iwaniec_bv_artin"
 version = "0.1.0"
-defaultTargets = ["FouvryIwaniecBV", "HarvestedConjectures", "Harvested", "VerifyAll"]
+defaultTargets = ["FouvryIwaniecBV", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinPrimeBV"]
 allowNonModules = true
 
 [[require]]
@@ -37,3 +37,10 @@ srcDir = "lean"
 roots = ["VerifyAll"]
 allowNonModules = true
 leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "ThinPrimeBV"
+srcDir = "lean"
+globs = ["ThinPrimeBV", "ThinPrimeBV.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
