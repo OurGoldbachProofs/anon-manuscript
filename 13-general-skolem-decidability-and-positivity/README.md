@@ -12,7 +12,7 @@
 | 算法需要多长时间 | 对每个固定阶，整数输入的判定和完整零集输出都可在输入二进制长度的确定性多项式时间内完成。阶数可变时不作此承诺 | 给出随阶数与输入数值上界变化的可计算停止界，未在首版中给出相同的多项式时间保证 |
 | 处处非负与最终非负 | 对实值代数递推，按周期拆分并合并同类项后，每个非零尾部子序列中，模最大的根所乘的多项式都须为常数 | 要求特征根全部互异且非零，给出仅依赖阶数与输入数值上界的统一检查截止点 |
 
-例如，$u_n=3^n+n2^n$ 的最小特征多项式为 $(x-3)(x-2)^2$。重根 2 只产生增长较慢的项，主根 3 的系数恒为 1。因此它满足我们手稿的正性条件，却不满足对方正性定理的单根条件。这个例子只说明假设的差别，双方的零点判定都允许重根。
+例如，$`u_n=3^n+n2^n`$ 的最小特征多项式为 $`(x-3)(x-2)^2`$。重根 2 只产生增长较慢的项，主根 3 的系数恒为 1。因此它满足我们手稿的正性条件，却不满足对方正性定理的单根条件。这个例子只说明假设的差别，双方的零点判定都允许重根。
 
 **证明路线也有区别。** 我们从 OpenAI 的有效截断 Vojta 不等式出发，逐处控制接触项，构造无加法误差的高度比较，再沿例外子簇降维。固定阶分析还要单独处理远处的多项式公共根，避免直接计算巨大幂。Baccetti 从同一工作的算术 Jacobian 估计出发，用两组对数微分和刚性引理控制抵消，再按求和项数下降，导出停止界。
 
@@ -99,6 +99,7 @@ python3 -B scripts/verify.py > scripts/verify.log
 | 敌对审稿修复与 5 模块纯标准库双回放 / Hostile-referee repair & deterministic replay | OurGoldbachProofs · [脚本](scripts/verify.py) · [日志](scripts/verify.log) | 2026-12-13 16:32 UTC+8 / 2026-12-13 08:32 UTC · 双回放 `cmp` 退出码 `0` |
 | 英文 AMS 预印本成稿与零警告编译 / Preprint drafting & clean compilation | OurGoldbachProofs · [TeX](paper/main.tex) · [PDF](paper/main.pdf) | 2026-12-13 UTC+8 · 13 页，0 错误 / 0 溢出框 |
 | 中文独立纸笔推理手稿与双语总览 / Chinese notebook & bilingual README | OurGoldbachProofs · [中文手稿](MANUSCRIPT.md) · [README](README.md) | 2026-12-13 UTC+8 · 全量 GFM 数学渲染门通过 |
+| 首个 6 内核 Lean 4.36.0 形式化库 [`GeneralSkolemPositivity`](lean/GeneralSkolemPositivity/)（升级 `P → P+L`） / First 6-kernel Lean 4.36.0 library `GeneralSkolemPositivity` (`P → P+L`) | OurGoldbachProofs · [`lean/GeneralSkolemPositivity/`](lean/GeneralSkolemPositivity/) · [`lakefile.toml`](lakefile.toml) · [`scripts/general_skolem_positivity_verify.log`](scripts/general_skolem_positivity_verify.log) | 2026-12-27 UTC+8 · 新增 10 模块（`Algebra, Arithmetic, Assembly, Blocks, Jets, Lattice, Orbit, Signs, Skolem, Vojta`；`1,115` 行，`warningAsError = true`，10/10 `leanchecker -v` PASS，63/63 标准公理，**60/60 = 6/6 独立内核 ACCEPT**）：多变量纯指数半线性可判定（`383 Thm A` 显式 Smith 盒）、任意重数 2-LRS 轨道交集分类、重根正性 Łojasiewicz/Baker 间隙二分、8,192 项认证连分数收敛子（4,165 位分母排除全部 `c ≥ 1/37000`）与 3 组 Type-A 壁垒（秩 1 MRDP 编码等）；`#13` 现为 **10 Lean 文件** |
 
 ## 论文、引用与许可证 / Paper, citation, and license
 

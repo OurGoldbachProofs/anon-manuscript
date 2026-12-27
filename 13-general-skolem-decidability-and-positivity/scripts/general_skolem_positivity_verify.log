@@ -1,0 +1,341 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Elaboration with warnings as errors. All declared theorem roots exported with transitive dependencies.
+Each source checked against its compiled module. Checker transcripts below.
+
+GeneralSkolemPositivity.Algebra
+Source SHA-256 a82748274470ad202f3a5ed08deac5d2bd4191f1d708f5285974e7b50359b45c
+Closed export SHA-256 31b6c952f1a3a581a5da23435bd03f1428c52198065321298dfc9cfc759333fb
+Declarations audited 12
+'GeneralSkolemPositivity.segre_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.adapted_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.zero_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.branch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.moments_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.newton_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.hensel_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.newton_termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.jordan_split' depends on axioms: [propext, Quot.sound]
+'GeneralSkolemPositivity.newton_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.newton_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Algebra
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 23020 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 23019 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 23019 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Arithmetic
+Source SHA-256 3cdf46c605b2c522bc7d934e17c6894bbd9a376aace953cb56ea060bcabe9067
+Closed export SHA-256 080b5bb45a5823dacb69ef4130ec0ab1ef561ab1a54c9b7297fc4055d11c20a3
+Declarations audited 5
+'GeneralSkolemPositivity.totient_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.torsion_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.log_sqrt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.stop_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.stop_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Arithmetic
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 17101 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 17100 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 17100 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Assembly
+Source SHA-256 da61bf5c30e6838455d976c8d5f4915befe3e6b6da0db606c1d30bffa00d3262
+Closed export SHA-256 cc836a141471695c869e2330f8de6b0245455ce1c23d99a4c10b1e9ebd1e9f44
+Declarations audited 3
+'GeneralSkolemPositivity.adapted_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.bounded_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.product_zero_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Assembly
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 26556 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 26555 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 26555 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Blocks
+Source SHA-256 f8be10ecc5925c8b4be7ede2ec5a520ef605eea25f6a21a8ac74f65c2f528cdc
+Closed export SHA-256 79acf8a794bd1f3ef01072ae3ca8c6e52d1e874073e304bc13db8b4b820ca914
+Declarations audited 7
+'GeneralSkolemPositivity.extract_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.partition_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.char_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.coset_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.polynomial_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.translate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.integer_intersection_iff' depends on axioms: [propext, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Blocks
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 19859 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 19858 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 19858 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Jets
+Source SHA-256 ffb97d12ea9c5426255fd35846bcd77b21faf5832fd09e94bbe7e7b69894bfd8
+Closed export SHA-256 a65c2c1ef74d631283efadb130780733c552b504595465e957a4a87b5829c638
+Declarations audited 10
+'GeneralSkolemPositivity.tangent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.negative_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.wall_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.jet_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.balanced_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.gap_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.baker_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.baker_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.choose_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.many_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Jets
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 16125 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 16124 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 16124 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Lattice
+Source SHA-256 2fcba8ec9044ee29e9238990415cea20d0687c2936b014861271dd8923201a5c
+Closed export SHA-256 44d3d3b3686730d9b0cc0c9d0c6e200ca3866d43d8f2105e92158008aace8066
+Declarations audited 5
+'GeneralSkolemPositivity.quotient_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.class_shift' depends on axioms: [propext, Quot.sound]
+'GeneralSkolemPositivity.finite_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.pure_zero_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.logarithmic_tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Lattice
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 26500 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 26499 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 26499 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Orbit
+Source SHA-256 8aa0e5abd28ad0f15feacb68ab2df4b8d65b6a98ba8e18dfa006b00bf4c1d9fd
+Closed export SHA-256 5d0c8a3c51c4c3388a335d10101ac414eabd5519f42bbeec3b4a6fdb807c8fe5
+Declarations audited 6
+'GeneralSkolemPositivity.active_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.rank_one_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.unbounded_offset' depends on axioms: [propext]
+'GeneralSkolemPositivity.offset_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.offset_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.one_root_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Orbit
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 26212 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 26211 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 26211 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Signs
+Source SHA-256 38f6d103e649177a0f2a800e0ab07c495600f8275a6ceeefcf8e4e6244f70779
+Closed export SHA-256 6ca8880628b3d39e63608d13198954d1696900ad58155fd7dfd53c7a65a43986
+Declarations audited 7
+'GeneralSkolemPositivity.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.simple_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.negative_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.simple_ultimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.simple_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.all_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.ultimate_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Signs
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 12956 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 12955 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 12955 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Skolem
+Source SHA-256 8427bffe0a0ec21841398771dc50f6b93b25be50c48963677711bda37842f43c
+Closed export SHA-256 f3bce1eb1c3a2fb65b53f5c2d02d16f8a80be68ccd3d866460299cf17118d43b
+Declarations audited 4
+'GeneralSkolemPositivity.active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.tail_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.effective_sml' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Skolem
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 18150 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 18149 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 18149 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+GeneralSkolemPositivity.Vojta
+Source SHA-256 e4f6bee6550d760a01eea934ff9b7a83b8ac47feba8e17e649126ea2451c53eb
+Closed export SHA-256 0b2e08ca36c83b75b8f11b049b3f4f1a58a28b1b19bd2e33b88fab82181ec27d
+Declarations audited 4
+'GeneralSkolemPositivity.uniform_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.paid_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.marked_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralSkolemPositivity.lifted_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v
+replaying GeneralSkolemPositivity.Vojta
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 15497 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 15496 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 15496 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+ACCEPT 6/6
+
+PASS 10 modules, 63 theorem audits, 60 kernel acceptances
