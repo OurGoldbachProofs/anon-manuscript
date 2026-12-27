@@ -1,6 +1,6 @@
 name = "all_g_merel"
 version = "0.1.0"
-defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich"]
+defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich", "EffectiveMordellWeilBSD"]
 allowNonModules = true
 
 [[require]]
@@ -26,5 +26,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "EffectiveShafarevich"
 srcDir = "lean"
 globs = ["EffectiveShafarevich", "EffectiveShafarevich.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "EffectiveMordellWeilBSD"
+srcDir = "lean"
+globs = ["EffectiveMordellWeilBSD", "EffectiveMordellWeilBSD.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
