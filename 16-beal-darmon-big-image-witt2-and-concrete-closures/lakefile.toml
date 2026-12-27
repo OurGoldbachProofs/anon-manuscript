@@ -1,6 +1,6 @@
 name = "beal_darmon_witt2_closures"
 version = "0.2.0"
-defaultTargets = ["BealWave14A", "BealWave14B", "Harvested", "GfeReciprocity", "PowerReciprocity", "PowerReciprocityV2", "PowerReciprocityV3", "PowerReciprocityV4", "PowerReciprocityV5", "PowerReciprocityV6", "PowerReciprocityV7", "PowerReciprocityV8", "GeneralizedFermatOrderThree", "EffectiveSUnitAndSubspace"]
+defaultTargets = ["BealWave14A", "BealWave14B", "Harvested", "GfeReciprocity", "PowerReciprocity", "PowerReciprocityV2", "PowerReciprocityV3", "PowerReciprocityV4", "PowerReciprocityV5", "PowerReciprocityV6", "PowerReciprocityV7", "PowerReciprocityV8", "GeneralizedFermatOrderThree", "EffectiveSUnitAndSubspace", "EffectiveHallPillaiAndIntegralCurves"]
 allowNonModules = true
 
 [[require]]
@@ -131,5 +131,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "EffectiveSUnitAndSubspace"
 srcDir = "lean"
 globs = ["EffectiveSUnitAndSubspace", "EffectiveSUnitAndSubspace.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "EffectiveHallPillaiAndIntegralCurves"
+srcDir = "lean"
+globs = ["EffectiveHallPillaiAndIntegralCurves", "EffectiveHallPillaiAndIntegralCurves.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
