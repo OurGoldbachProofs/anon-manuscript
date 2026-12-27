@@ -1,0 +1,183 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source hashes, strict elaboration and declaration dependencies PASS
+13 modules | 1529 lines | 155 named declarations
+EffectiveZeroSpacingAndShortPrimes.deduction | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.combMass | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.comb_origin | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.comb_even | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.comb_odd | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.comb_positive | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.no_short_atom | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.period_pos | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tent_character | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tentMean | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.halfSample | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.sample_integral | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.comb_pairing | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tent_coefficient | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.circleTent | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.circleTent_value | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.deduction_sum | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.periodic_series | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.folded_value | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.bond | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.bond_probability | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.bond_odd | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.bond_positive | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.matching_pair_law | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.feeLimit | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.fee_total | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.fee_cap | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.mixture_fits | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.motif_size | Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.hole | none
+EffectiveZeroSpacingAndShortPrimes.domino | none
+EffectiveZeroSpacingAndShortPrimes.motif_partition | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.four_sites | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gueDensity | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.sample_recovery | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gue_pair | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.alternative_hypothesis | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.poissonLine | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.bandPoisson | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.band_sandwich | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.band_contact | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.poissonSpectrum | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.poisson_integral | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.band_synthesis | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.logWindow | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.logKernel | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.log_integral | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.band_continuous | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.log_sandwich | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.logSpectrum | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.spectral_edge | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.log_synthesis | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.logScale | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.valueCeiling | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.argumentCeiling | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.scale_identity | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.body_budget | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.edge_budget | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.spectrum_budget | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.prime_degree | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.critical_value | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.argument_bound | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.zeta_rescale | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.sharpKnots | none
+EffectiveZeroSpacingAndShortPrimes.finiteKnots | none
+EffectiveZeroSpacingAndShortPrimes.doubledMass | propext
+EffectiveZeroSpacingAndShortPrimes.tailCharge | propext
+EffectiveZeroSpacingAndShortPrimes.curvature | propext
+EffectiveZeroSpacingAndShortPrimes.sharp_data | propext
+EffectiveZeroSpacingAndShortPrimes.finite_data | propext
+EffectiveZeroSpacingAndShortPrimes.tail_linear | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.sharp_ratio | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.finite_ratio | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gap_witness | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.effective_margin | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.sharp_margin | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.next_prime | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.multiplicity_profile | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.two_thirds_equality | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.general_profile | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.alignedHeight | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.realTerm | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.phase_alignment | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.triangle_wall | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.spike_invisible | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.model_floor | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.increment | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.secondMoment | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.badMeasure | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.SquareIntegrableOnBlock | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.three_terms | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.variance_split | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.variance_via_form | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.varianceConstant | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.variance_explicit | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.exceptional_set | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.weighted_square | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.class_variance | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.density_one | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.diagonal | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.simpleCount | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.diagonal_lower | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.diagonal_upper | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.general_simple_bound | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.triangleProfile | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.triangle_transform | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.triangle_first_moment | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.diagonalFactor | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.triangle_zeros | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.two_thirds | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.higher_degree | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.firstRamp | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.ramp_eval | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tent | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tent_split | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tentValue | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tent_fourier | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.tent_sinc | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gapWeight | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.correction | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.lowerMoment | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.beta_area | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.sinc_floor | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gapFloor | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gap_certificate | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.large_test | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.small_test | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gap_large | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.gap_small | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.narrow_band | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.degree_large | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.degree_small | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.ZetaRH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.CompletedRH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.ClearedPoles | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.DedekindERH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.DirichletGRH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.ArtinRH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.EllipticRH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.symPole | propext
+EffectiveZeroSpacingAndShortPrimes.SymmetricRH | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.analyticConductor | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.totalZeros | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.pairEnergy | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.spectralCost | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.profileTransform | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.MontgomeryPairing | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.CountAsymptotic | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.GuinandWeil | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.PrimeExplicit | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.IntervalFormula | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.CoverageData | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.MixedLimit | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.prime_gap_transfer | Classical.choice, Quot.sound, propext
+EffectiveZeroSpacingAndShortPrimes.almost_all_transfer | Classical.choice, Quot.sound, propext
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.AlternativeHypothesis PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.BoundedGapModel PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.CombInversion PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.ExtremalMajorants PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.LogAndSBounds PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.PointwiseShortPrimes PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.SharpnessWalls PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.ShortIntervalVariance PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.SimpleZeros PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.TriangleTransform PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.ZeroGaps PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes.ZeroSpacingInterfaces PASS
+leanchecker -v EffectiveZeroSpacingAndShortPrimes PASS
+leanexport covered 155 bodies including 92 proofs
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 52855 declarations
+con-leche: accepted 52854 declarations (--verified)
+con-ron: accepted 52854 declarations (--verified)
+6/6 PASS
