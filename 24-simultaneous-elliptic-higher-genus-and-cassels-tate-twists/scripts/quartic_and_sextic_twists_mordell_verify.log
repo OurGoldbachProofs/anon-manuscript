@@ -1,0 +1,569 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+66 modules, 400 theorems and lemmas, 542 named declarations
+lake --wfail build QuarticAndSexticTwistsMordell
+✔ [18378/18382] Built QuarticAndSexticTwistsMordell.QstQuarticDescent (2.6s)
+✔ [18380/18382] Built QuarticAndSexticTwistsMordell (2.0s)
+Build completed successfully (18382 jobs).
+'QuarticAndSexticTwistsMordell.local_matrix_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.local_cassels_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.case_neg17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.case_neg136' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.case_positive_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.narrow_residue_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusShift' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusNoSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusSignMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusSignedCounts' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusSeventeenIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusTwentyFourIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusMinusSevenIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusBitsSeventeen' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.censusCandidatesSeventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusBitsTwentyFour' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.censusCandidatesTwentyFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusBitsMinusSeven' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.censusCandidatesMinusSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusAllSpec' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusExpandLt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusExpandSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.censusSieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.model6129_free' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.target_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cover_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sha_three_227' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cover_discriminant' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.cover_syzygy' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cover_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cover_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cover_bad_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cover_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_large_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_prime_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_large_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_parameter_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_sign_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_dvd' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_normalize' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_normalized_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sFree_powerFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_exponent_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_n_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_v432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_scale_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_scale_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_scale_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_free432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_ord_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_unit_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_unit_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_unit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_mod_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_mod4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_mod9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_unit2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_unit3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_sign_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cubic_sign_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallDeltaSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallRootBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallRealBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallSexticCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallLiftNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallNormFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallEqualNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallCubeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallMinusTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallNoNegativeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallNoDivisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallResidueFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallNoIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallInfiniteFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallRadicalDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallRadicalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallScaling' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.hallScalingIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallInverseScalingWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallRadicalPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallSupportWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.form24_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.norm24_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.all24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.norm17_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.all17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.allNeg7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.n17parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.norm17_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallSeventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.descent_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.selmer_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cassels_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cassels_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.factor_count_barrier' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.one_factor_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7Lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7Factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7Unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7OddImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7CubicIdentity' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7EvenDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7Descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7Ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7Small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.m7CompleteEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.split17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.n17cube' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.n17choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.n17factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sixFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sixCubeNorm' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.sixProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sixParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sixDivisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.vuStep' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.uvStep' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbit_refl' does not depend on any axioms
+'QuarticAndSexticTwistsMordell.orbit_u' does not depend on any axioms
+'QuarticAndSexticTwistsMordell.orbit_v' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbit_trans' does not depend on any axioms
+'QuarticAndSexticTwistsMordell.tLinear.iter' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.uLinear' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.tNear.iter' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitPin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tDiv_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tRealRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tHeightLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tUScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tVScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.uNorm' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.vNorm' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.tScaleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.tHeightReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.trioEnd' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitExpansion' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitBoost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.orbitSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.parity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.negative_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.quartic_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sextic_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.quartic_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.pellShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.pellShorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.pellReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sixNoNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.norm24_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.hallTwentyFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.pairing_skew' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cycles_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.primary_exponent' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.primary_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.lift_primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.lift_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.lift_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.same_dimension_different_radical' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.dimension_cannot_exclude_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.kummer_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMapPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMap_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qFermatRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMinusOneAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMinusOneRankZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMakeIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qCyclicTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qKlein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qCyclicFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qFourNotKilled' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.qFourNotKlein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qFourNotTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qKleinNotTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTorsionClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTransCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTranslate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMapNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qVerticalAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMapAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qPhiAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDualAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qMapKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qParamNe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qSquarefreeRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qIntegralSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qOnlyFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qFullList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDegreeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qPrimeCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qKilledKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qNonsquareTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTwoCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDoubleZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qComposeCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qCompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDual_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qPhi_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qSecant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qVieta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTransformedLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTransformedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qSecantAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDifferent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qDxVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qImbalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.qTorsionTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankDescentAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankAtLeastThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankYNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNoTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankModObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNoHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankPQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankPR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankQR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankPQR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotPQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotPR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotQR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.rankNotPQR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.firstTwoZero' does not depend on any axioms
+'QuarticAndSexticTwistsMordell.firstThreeZero' does not depend on any axioms
+'QuarticAndSexticTwistsMordell.cFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cInverse' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.cInjective' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cChange' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cFourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cAll0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cAll1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cAll2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cAll3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cLeft' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.cRight' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.cLinear' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cNormStep' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.cProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cDecrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cOrbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.cHeightAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sIso_of_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sSameX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sPoint23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sPoint01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sPointNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sDouble23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sTriple23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sOrder23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sCyclicSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sCyclicExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sCyclicSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sCyclicCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sTrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sCyclic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sSix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sThree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sTwo_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sOne_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sRatInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sFree_pow' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.sFree_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sFree_ratExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sNormalMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sNormalPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sSqCu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sExceptional_not_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sExceptional_not_cu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sCu_squarefree' depends on axioms: [propext, Classical.choice]
+'QuarticAndSexticTwistsMordell.sSq_cubefree' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.sCu_of_y_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sSq_of_x_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sTorsion_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sNonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sFiniteOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sAbscissa_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sOrderTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sOrderThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sOrderSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sTorsion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sValTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sValFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sValFiftyFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sValOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sUnitEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sRegular_of_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sEscape_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.signBit_sq' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.quarticSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sexticSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.small_free' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.quartic_mod_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sextic_mod_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeCompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeDual_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePhi_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.mordellDual_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.mordellPhi_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.mordellPhi_nonzero_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeKummer_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeKummer_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeDual_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeQuadraticCube' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeDual_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeNoRationalRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePointTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeTwo_nonimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeZeroPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeMappedLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeNeg' depends on axioms: [propext, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeVertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeTwoTorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeDx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeTorsion_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeSourceSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeMapNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeAddSome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeMapAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePhi_kernel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePhi_geometric_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePhi_kernel_nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeTwo_nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeTwo_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeLineVieta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeLineSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePhi_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threePhi_nonzero_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeComposeOrdinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeComposeVertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeEight_not_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeEight_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeEight_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeQuadratic_fact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.threeEight_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue17first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue17second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue17third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue17fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue17excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue17_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.short24Check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.short24Orbit' depends on axioms: [propext]
+'QuarticAndSexticTwistsMordell.all24Orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue24_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.thue24_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.u17small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.u17shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.u17reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.unit17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.squarefree_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.grow_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.squarefree_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.window_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.sign_from_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.point409' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.point309' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.point15_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.quartic136_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticAndSexticTwistsMordell.factor_sign_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms 400/400 PASS
+leanchecker -v QuarticAndSexticTwistsMordell.QstCases
+replaying QuarticAndSexticTwistsMordell.QstCases
+leanchecker -v QuarticAndSexticTwistsMordell.QstCensusList
+replaying QuarticAndSexticTwistsMordell.QstCensusList
+leanchecker -v QuarticAndSexticTwistsMordell.QstCensusMasks
+replaying QuarticAndSexticTwistsMordell.QstCensusMasks
+leanchecker -v QuarticAndSexticTwistsMordell.QstCensusSieve
+replaying QuarticAndSexticTwistsMordell.QstCensusSieve
+leanchecker -v QuarticAndSexticTwistsMordell.QstComparison
+replaying QuarticAndSexticTwistsMordell.QstComparison
+leanchecker -v QuarticAndSexticTwistsMordell.QstCover
+replaying QuarticAndSexticTwistsMordell.QstCover
+leanchecker -v QuarticAndSexticTwistsMordell.QstCubicSigns
+replaying QuarticAndSexticTwistsMordell.QstCubicSigns
+leanchecker -v QuarticAndSexticTwistsMordell.QstCubicStrip
+replaying QuarticAndSexticTwistsMordell.QstCubicStrip
+leanchecker -v QuarticAndSexticTwistsMordell.QstCubicTorsion
+replaying QuarticAndSexticTwistsMordell.QstCubicTorsion
+leanchecker -v QuarticAndSexticTwistsMordell.QstCubicUnits
+replaying QuarticAndSexticTwistsMordell.QstCubicUnits
+leanchecker -v QuarticAndSexticTwistsMordell.QstHallBound
+replaying QuarticAndSexticTwistsMordell.QstHallBound
+leanchecker -v QuarticAndSexticTwistsMordell.QstHallMinusTwo
+replaying QuarticAndSexticTwistsMordell.QstHallMinusTwo
+leanchecker -v QuarticAndSexticTwistsMordell.QstHallObstruction
+replaying QuarticAndSexticTwistsMordell.QstHallObstruction
+leanchecker -v QuarticAndSexticTwistsMordell.QstHallRadical
+replaying QuarticAndSexticTwistsMordell.QstHallRadical
+leanchecker -v QuarticAndSexticTwistsMordell.QstHallScaling
+replaying QuarticAndSexticTwistsMordell.QstHallScaling
+leanchecker -v QuarticAndSexticTwistsMordell.QstIntegral
+replaying QuarticAndSexticTwistsMordell.QstIntegral
+leanchecker -v QuarticAndSexticTwistsMordell.QstIntegralSeventeen
+replaying QuarticAndSexticTwistsMordell.QstIntegralSeventeen
+leanchecker -v QuarticAndSexticTwistsMordell.QstInterfaces
+replaying QuarticAndSexticTwistsMordell.QstInterfaces
+leanchecker -v QuarticAndSexticTwistsMordell.QstKummer
+replaying QuarticAndSexticTwistsMordell.QstKummer
+leanchecker -v QuarticAndSexticTwistsMordell.QstMinusSevenNorm
+replaying QuarticAndSexticTwistsMordell.QstMinusSevenNorm
+leanchecker -v QuarticAndSexticTwistsMordell.QstMinusSevenThue
+replaying QuarticAndSexticTwistsMordell.QstMinusSevenThue
+leanchecker -v QuarticAndSexticTwistsMordell.QstNormSeventeen
+replaying QuarticAndSexticTwistsMordell.QstNormSeventeen
+leanchecker -v QuarticAndSexticTwistsMordell.QstNormSix
+replaying QuarticAndSexticTwistsMordell.QstNormSix
+leanchecker -v QuarticAndSexticTwistsMordell.QstOrbit
+replaying QuarticAndSexticTwistsMordell.QstOrbit
+leanchecker -v QuarticAndSexticTwistsMordell.QstOrbitCheck
+replaying QuarticAndSexticTwistsMordell.QstOrbitCheck
+leanchecker -v QuarticAndSexticTwistsMordell.QstOrbitHeight
+replaying QuarticAndSexticTwistsMordell.QstOrbitHeight
+leanchecker -v QuarticAndSexticTwistsMordell.QstOrbitLift
+replaying QuarticAndSexticTwistsMordell.QstOrbitLift
+leanchecker -v QuarticAndSexticTwistsMordell.QstParity
+replaying QuarticAndSexticTwistsMordell.QstParity
+leanchecker -v QuarticAndSexticTwistsMordell.QstPellSix
+replaying QuarticAndSexticTwistsMordell.QstPellSix
+leanchecker -v QuarticAndSexticTwistsMordell.QstPrimary
+replaying QuarticAndSexticTwistsMordell.QstPrimary
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticDescent
+replaying QuarticAndSexticTwistsMordell.QstQuarticDescent
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticFermat
+replaying QuarticAndSexticTwistsMordell.QstQuarticFermat
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticGroups
+replaying QuarticAndSexticTwistsMordell.QstQuarticGroups
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticHom
+replaying QuarticAndSexticTwistsMordell.QstQuarticHom
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticIntegral
+replaying QuarticAndSexticTwistsMordell.QstQuarticIntegral
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticKernel
+replaying QuarticAndSexticTwistsMordell.QstQuarticKernel
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticMaps
+replaying QuarticAndSexticTwistsMordell.QstQuarticMaps
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticSecant
+replaying QuarticAndSexticTwistsMordell.QstQuarticSecant
+leanchecker -v QuarticAndSexticTwistsMordell.QstQuarticValuation
+replaying QuarticAndSexticTwistsMordell.QstQuarticValuation
+leanchecker -v QuarticAndSexticTwistsMordell.QstRankDescent
+replaying QuarticAndSexticTwistsMordell.QstRankDescent
+leanchecker -v QuarticAndSexticTwistsMordell.QstRankObstruction
+replaying QuarticAndSexticTwistsMordell.QstRankObstruction
+leanchecker -v QuarticAndSexticTwistsMordell.QstRankPoints
+replaying QuarticAndSexticTwistsMordell.QstRankPoints
+leanchecker -v QuarticAndSexticTwistsMordell.QstSeventeenFilters
+replaying QuarticAndSexticTwistsMordell.QstSeventeenFilters
+leanchecker -v QuarticAndSexticTwistsMordell.QstSeventeenHeight
+replaying QuarticAndSexticTwistsMordell.QstSeventeenHeight
+leanchecker -v QuarticAndSexticTwistsMordell.QstSeventeenOrbit
+replaying QuarticAndSexticTwistsMordell.QstSeventeenOrbit
+leanchecker -v QuarticAndSexticTwistsMordell.QstSeventeenShort
+replaying QuarticAndSexticTwistsMordell.QstSeventeenShort
+leanchecker -v QuarticAndSexticTwistsMordell.QstSexticClass
+replaying QuarticAndSexticTwistsMordell.QstSexticClass
+leanchecker -v QuarticAndSexticTwistsMordell.QstSexticNormalize
+replaying QuarticAndSexticTwistsMordell.QstSexticNormalize
+leanchecker -v QuarticAndSexticTwistsMordell.QstSexticPoints
+replaying QuarticAndSexticTwistsMordell.QstSexticPoints
+leanchecker -v QuarticAndSexticTwistsMordell.QstSexticVal
+replaying QuarticAndSexticTwistsMordell.QstSexticVal
+leanchecker -v QuarticAndSexticTwistsMordell.QstSigns
+replaying QuarticAndSexticTwistsMordell.QstSigns
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeCompose
+replaying QuarticAndSexticTwistsMordell.QstThreeCompose
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeDescent
+replaying QuarticAndSexticTwistsMordell.QstThreeDescent
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeFibers
+replaying QuarticAndSexticTwistsMordell.QstThreeFibers
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeField
+replaying QuarticAndSexticTwistsMordell.QstThreeField
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeHom
+replaying QuarticAndSexticTwistsMordell.QstThreeHom
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeKernel
+replaying QuarticAndSexticTwistsMordell.QstThreeKernel
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeLines
+replaying QuarticAndSexticTwistsMordell.QstThreeLines
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeMap
+replaying QuarticAndSexticTwistsMordell.QstThreeMap
+leanchecker -v QuarticAndSexticTwistsMordell.QstThreeWall
+replaying QuarticAndSexticTwistsMordell.QstThreeWall
+leanchecker -v QuarticAndSexticTwistsMordell.QstThueSeventeen
+replaying QuarticAndSexticTwistsMordell.QstThueSeventeen
+leanchecker -v QuarticAndSexticTwistsMordell.QstThueTwentyFour
+replaying QuarticAndSexticTwistsMordell.QstThueTwentyFour
+leanchecker -v QuarticAndSexticTwistsMordell.QstUnitSeventeen
+replaying QuarticAndSexticTwistsMordell.QstUnitSeventeen
+leanchecker -v QuarticAndSexticTwistsMordell.QstWindow
+replaying QuarticAndSexticTwistsMordell.QstWindow
+leanchecker -v QuarticAndSexticTwistsMordell.QstWitnesses
+replaying QuarticAndSexticTwistsMordell.QstWitnesses
+Isolated root only
+leanchecker -v QuarticAndSexticTwistsMordell
+replaying QuarticAndSexticTwistsMordell
+leanchecker 66/66 PASS
+leanexport closed dependency export for 542 roots, 302092996 bytes
+Export SHA-256 4324226d7d8217979adf951a9b6fca2345c1b968d4aff5591df8991b61f8e858
+lake check --paranoid --from-export
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 2154
+[anonymous]:thmDecl _private.QuarticAndSexticTwistsMordell.QstSeventeenHeight.0.QuarticAndSexticTwistsMordell.cAll2._proof_1: lean4lean took 1147
+[anonymous]:thmDecl _private.QuarticAndSexticTwistsMordell.QstSeventeenHeight.0.QuarticAndSexticTwistsMordell.cAll0._proof_1: lean4lean took 1146
+[anonymous]:thmDecl _private.QuarticAndSexticTwistsMordell.QstSeventeenHeight.0.QuarticAndSexticTwistsMordell.cAll1._proof_1: lean4lean took 1147
+[anonymous]:thmDecl _private.QuarticAndSexticTwistsMordell.QstSeventeenHeight.0.QuarticAndSexticTwistsMordell.cAll3._proof_1: lean4lean took 1146
+checked 39536 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 39535 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 39535 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 kernels ACCEPT

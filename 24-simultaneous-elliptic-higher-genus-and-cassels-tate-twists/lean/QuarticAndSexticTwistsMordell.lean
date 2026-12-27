@@ -1,0 +1,20 @@
+module
+public import QuarticAndSexticTwistsMordell.QstQuarticDescent
+public import QuarticAndSexticTwistsMordell.QstPellSix
+public import QuarticAndSexticTwistsMordell.QstIntegralSeventeen
+public import QuarticAndSexticTwistsMordell.QstCases
+public import QuarticAndSexticTwistsMordell.QstComparison
+public import QuarticAndSexticTwistsMordell.QstCubicStrip
+public import QuarticAndSexticTwistsMordell.QstHallBound
+public import QuarticAndSexticTwistsMordell.QstHallMinusTwo
+public import QuarticAndSexticTwistsMordell.QstHallScaling
+public import QuarticAndSexticTwistsMordell.QstIntegral
+public import QuarticAndSexticTwistsMordell.QstQuarticFermat
+public import QuarticAndSexticTwistsMordell.QstRankDescent
+public import QuarticAndSexticTwistsMordell.QstThreeKernel
+public import QuarticAndSexticTwistsMordell.QstThreeWall
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

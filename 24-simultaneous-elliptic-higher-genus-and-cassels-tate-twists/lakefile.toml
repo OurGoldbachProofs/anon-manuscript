@@ -1,6 +1,6 @@
 name = "simultaneous-elliptic-higher-genus-and-cassels-tate-twists"
 version = "0.1.0"
-defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested", "AllGenusCasselsTate", "HigherAndOddCasselsTate", "EquivariantIwasawaTwists", "CongruentNumbersAndThetaLifting", "CubicTwistsAndSumOfTwoCubes"]
+defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested", "AllGenusCasselsTate", "HigherAndOddCasselsTate", "EquivariantIwasawaTwists", "CongruentNumbersAndThetaLifting", "CubicTwistsAndSumOfTwoCubes", "QuarticAndSexticTwistsMordell"]
 allowNonModules = true
 
 [[require]]
@@ -100,5 +100,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "CubicTwistsAndSumOfTwoCubes"
 srcDir = "lean"
 globs = ["CubicTwistsAndSumOfTwoCubes", "CubicTwistsAndSumOfTwoCubes.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "QuarticAndSexticTwistsMordell"
+srcDir = "lean"
+globs = ["QuarticAndSexticTwistsMordell", "QuarticAndSexticTwistsMordell.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
