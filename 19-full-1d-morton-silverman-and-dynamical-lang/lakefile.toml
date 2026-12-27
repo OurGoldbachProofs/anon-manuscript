@@ -1,6 +1,6 @@
 name = "morton_silverman_1d"
 version = "0.1.0"
-defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics", "HenonPlane", "HenonPlaneV2", "HenonPlaneV3", "HenonPlaneV4", "HenonPlaneV5", "HenonPlaneV6", "HenonPlaneV7", "HenonPlaneV8"]
+defaultTargets = ["MortonSilverman1D", "HigherDimSmallPoints", "HigherDimDynamics", "HenonPlane", "HenonPlaneV2", "HenonPlaneV3", "HenonPlaneV4", "HenonPlaneV5", "HenonPlaneV6", "HenonPlaneV7", "HenonPlaneV8", "UniformDynamicalOrbits"]
 allowNonModules = true
 
 [[require]]
@@ -91,3 +91,10 @@ srcDir = "lean/Harvested"
 roots = ["Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget"]
 globs = ["Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget"]
 allowNonModules = true
+
+[[lean_lib]]
+name = "UniformDynamicalOrbits"
+srcDir = "lean"
+globs = ["UniformDynamicalOrbits", "UniformDynamicalOrbits.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
