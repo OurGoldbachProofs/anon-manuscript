@@ -1,6 +1,6 @@
 name = "general_skolem_positivity"
 version = "0.1.0"
-defaultTargets = ["GeneralSkolemPositivity"]
+defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot"]
 allowNonModules = true
 
 [[require]]
@@ -12,5 +12,12 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 name = "GeneralSkolemPositivity"
 srcDir = "lean"
 globs = ["GeneralSkolemPositivity.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "EffectiveRothLehmerAndPisot"
+srcDir = "lean"
+globs = ["EffectiveRothLehmerAndPisot", "EffectiveRothLehmerAndPisot.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

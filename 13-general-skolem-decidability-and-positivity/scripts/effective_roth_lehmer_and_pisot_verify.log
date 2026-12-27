@@ -1,0 +1,1023 @@
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+EffectiveRothLehmerAndPisot.lean: OK
+EffectiveRothLehmerAndPisot/AbelianAbsolute.lean: OK
+EffectiveRothLehmerAndPisot/AbelianDescent.lean: OK
+EffectiveRothLehmerAndPisot/AbelianDyadic.lean: OK
+EffectiveRothLehmerAndPisot/AbelianFrobenius.lean: OK
+EffectiveRothLehmerAndPisot/AbelianGauss.lean: OK
+EffectiveRothLehmerAndPisot/AbelianHeight.lean: OK
+EffectiveRothLehmerAndPisot/AbelianLocal.lean: OK
+EffectiveRothLehmerAndPisot/AbelianMahler.lean: OK
+EffectiveRothLehmerAndPisot/AbelianWitness.lean: OK
+EffectiveRothLehmerAndPisot/DegenerateQuotient.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiConfluence.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiEstimate.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiFrobenius.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiMahler.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiPowers.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiPrimes.lean: OK
+EffectiveRothLehmerAndPisot/ExceptionalFractions.lean: OK
+EffectiveRothLehmerAndPisot/HurwitzLimit.lean: OK
+EffectiveRothLehmerAndPisot/PlaceFactors.lean: OK
+EffectiveRothLehmerAndPisot/PolynomialContact.lean: OK
+EffectiveRothLehmerAndPisot/QuotientCeiling.lean: OK
+EffectiveRothLehmerAndPisot/RealConjugates.lean: OK
+EffectiveRothLehmerAndPisot/RothLehmerInterfaces.lean: OK
+EffectiveRothLehmerAndPisot/SalemInterval.lean: OK
+EffectiveRothLehmerAndPisot/SharpMeasures.lean: OK
+EffectiveRothLehmerAndPisot/SmythBound.lean: OK
+EffectiveRothLehmerAndPisot/SmythCoefficients.lean: OK
+EffectiveRothLehmerAndPisot/SmythEnergy.lean: OK
+EffectiveRothLehmerAndPisot/SmythLongGap.lean: OK
+EffectiveRothLehmerAndPisot/SmythPlastic.lean: OK
+EffectiveRothLehmerAndPisot/SmythShortGap.lean: OK
+EffectiveRothLehmerAndPisot/SmythWindow.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannCount.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannDivision.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannNewton.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannOrbits.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannResidues.lean: OK
+EffectiveRothLehmerAndPisot/TraceLift.lean: OK
+EffectiveRothLehmerAndPisot/UnitDisk.lean: OK
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+All dependency revisions match the manifest
+EffectiveRothLehmerAndPisot.AbelianAbsolute 126 lines 5 proofs
+EffectiveRothLehmerAndPisot.abelian_arch_extension depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_finite_extension depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_height_extension depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_absolute_formula depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.amoroso_dvornicich_absolute depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianDescent 183 lines 9 proofs
+EffectiveRothLehmerAndPisot.abelian_twist depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_nontorsion_frobenius depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_fixed_descent depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_odd_reduction depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_cyclotomic_action depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_odd_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_even_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_cyclotomic_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.amoroso_dvornicich depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianDyadic 144 lines 5 proofs
+EffectiveRothLehmerAndPisot.abelian_frobenius_ring depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_integral_dyadic depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_local_denominator depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_dyadic_transfer depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_dyadic depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianFrobenius 157 lines 7 proofs
+EffectiveRothLehmerAndPisot.abelian_prime_power_sum depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_prime_ring depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_prime_nonzero depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_prime_transfer depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_prime_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_prime_frobenius depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_unramified_prime depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianGauss 150 lines 8 proofs
+EffectiveRothLehmerAndPisot.abelian_gauss_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_gauss_primitive depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_gauss_factor depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_gauss_product depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_arch_mahler depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_support depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_joint_height depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_mahler_identity depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianHeight 118 lines 5 proofs
+EffectiveRothLehmerAndPisot.abelian_infinite_prod depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_arch_conjugate depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_finite_conjugate depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_height_conjugate depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_product_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianLocal 149 lines 9 proofs
+EffectiveRothLehmerAndPisot.abelian_agm depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_max_power depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_max_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_parallelogram depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_arch_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_finite_difference depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_finite_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_unramified depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_ramified depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianMahler 101 lines 3 proofs
+EffectiveRothLehmerAndPisot.abelian_conjugate_roots depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_mahler_formula depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.amoroso_dvornicich_measure depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.AbelianWitness 172 lines 9 proofs
+EffectiveRothLehmerAndPisot.abelian_seventh depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_third depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_gauss_sum_cube depends on axioms: [propext, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_example_value depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_example_arch depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_example_finite depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_example_height depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_torsion_height depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.abelian_upper_witness depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DegenerateQuotient 109 lines 7 proofs
+EffectiveRothLehmerAndPisot.alternating_zero depends on axioms: [propext, Quot.sound]
+EffectiveRothLehmerAndPisot.unbounded_zeros depends on axioms: [propext, Quot.sound]
+EffectiveRothLehmerAndPisot.null_divisor depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.parity_quotient depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.pole_value depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.shifted_pole depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.odd_no_relation depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DobrowolskiConfluence 176 lines 8 proofs
+EffectiveRothLehmerAndPisot.dob_basis depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_split depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_confluent depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_det_ne depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_det_log depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_entry depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_det_upper depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_energy depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DobrowolskiEstimate 101 lines 5 proofs
+EffectiveRothLehmerAndPisot.dob_log_size depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_prime_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_simplify depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_lower_orbit depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DobrowolskiFrobenius 173 lines 12 proofs
+EffectiveRothLehmerAndPisot.dob_frob_dvd depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_fixed depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_separate depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_gap_ne depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_res_ne depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_res_fixed depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_res_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_frob_integral depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_res_dvd depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_pair_log depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_pair_nonneg depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_pair_prime depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DobrowolskiMahler 157 lines 7 proofs
+EffectiveRothLehmerAndPisot.dob_roots_ordered depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_stable depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_not_torsion depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_from_minpoly depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_as_mahler depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dobrowolski_constant_pos depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dobrowolski depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DobrowolskiPowers 133 lines 7 proofs
+EffectiveRothLehmerAndPisot.dob_mass_nonneg depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_mass_sum depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_repeat_sum depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_total_pairs depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_fibers depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_total_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_raw depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.DobrowolskiPrimes 195 lines 6 proofs
+EffectiveRothLehmerAndPisot.dob_companion depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_half depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_bad_count depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_pi depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_parameter depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dob_choose depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.ExceptionalFractions 68 lines 3 proofs
+EffectiveRothLehmerAndPisot.strict_cutoff depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.numerator_box depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.candidates_exact depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.HurwitzLimit 72 lines 4 proofs
+EffectiveRothLehmerAndPisot.hurwitz_identity depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.hurwitz_limit depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.roth_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.golden_interval depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.PlaceFactors 105 lines 8 proofs
+EffectiveRothLehmerAndPisot.two_minima depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.ridout_at_prime depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.ridout_product depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.zero_numerator depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.line_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.proximity_defect depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.ridout_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.remove_height depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.PolynomialContact 119 lines 9 proofs
+EffectiveRothLehmerAndPisot.coeffCost_pos depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.eval_majorant depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.arch_factor depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.complex_height depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.nonreal_separation depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.contact_log depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.arch_ridout depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.local_factor depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.finite_ridout depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.QuotientCeiling 83 lines 7 proofs
+EffectiveRothLehmerAndPisot.two_boundary_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.active_weights depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.derivative_relation depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.moving_unit_cost depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.log_index depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.index_square depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.quotient_ceiling depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.RealConjugates 130 lines 7 proofs
+EffectiveRothLehmerAndPisot.weighted_tangent depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.split_mass depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.schinzel_local depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.diskProduct_pos depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.sum_tangent depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.diffProduct_int depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.schinzel depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.RothLehmerInterfaces 89 lines 3 proofs
+EffectiveRothLehmerAndPisot.three_marks_transfer depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.disc_transfer depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.specialize_line depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SalemInterval 84 lines 4 proofs
+EffectiveRothLehmerAndPisot.quad_split depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.quad_inside depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.quad_outside depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.salem_interval depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SharpMeasures 87 lines 3 proofs
+EffectiveRothLehmerAndPisot.measure_sandwich depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.lehmer_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.golden_sharp depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythBound 110 lines 5 proofs
+EffectiveRothLehmerAndPisot.smReverse_map depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smConstant_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smReverse_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smyth_nonreciprocal depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smyth_algebraic_integer depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythCoefficients 131 lines 6 proofs
+EffectiveRothLehmerAndPisot.smLead depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smLead_difference depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smLead_shift depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smLift_zero depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPositive_lead depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smIntegral_quotient depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythEnergy 131 lines 8 proofs
+EffectiveRothLehmerAndPisot.smEnergy_const depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smEnergy_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smMajorant_const depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smMajorant_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smMajorant_mul depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smMajorant_all depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smNormalise depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smBound_sign depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythLongGap 103 lines 7 proofs
+EffectiveRothLehmerAndPisot.smTest_signed depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smTest_first depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smTest_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smTest_upper depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smTest_gap depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smLong_gap depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPlastic_upper depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythPlastic 117 lines 7 proofs
+EffectiveRothLehmerAndPisot.smPlastic_interval depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPlastic_minpoly depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPlastic_asymmetry depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPlastic_pair depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPlastic_factor depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smPlastic_measure depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smyth_sharp depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythShortGap 65 lines 3 proofs
+EffectiveRothLehmerAndPisot.smEarly_contradiction depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smEarly_gap depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smCoeff_strict depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.SmythWindow 93 lines 6 proofs
+EffectiveRothLehmerAndPisot.smWindow depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smEnergy_window depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smVec_energy depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smRe_vec depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smWindow_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.smTriple depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.StrassmannCount 129 lines 6 proofs
+EffectiveRothLehmerAndPisot.strassmann_decrement depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_no_zero depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_closed_disk depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_tate depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.padic_strassmann depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_scan_correct depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.StrassmannDivision 161 lines 11 proofs
+EffectiveRothLehmerAndPisot.strassmann_prefix depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_index depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.unitPowerNorm depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.shifted_tends depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dividedTail_le depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dividedTail_lt depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dividedTail_tends depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.restricted_summable depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.restricted_split depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.dividedTail_step depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_division depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.StrassmannNewton 140 lines 8 proofs
+EffectiveRothLehmerAndPisot.newton_zero_above depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newton_term_le depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newtonPower_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newtonPower_tends depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newton_summable depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newton_eval depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newton_interpolation depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.newton_root_bound depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.StrassmannOrbits 102 lines 7 proofs
+EffectiveRothLehmerAndPisot.orbit_difference depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.orbit_coeff depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.padic_factorial_lower depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.orbit_coeff_norm depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.orbit_coeff_tends depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_orbit_index depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_orbit_scan depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.StrassmannResidues 137 lines 6 proofs
+EffectiveRothLehmerAndPisot.residue_unit depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_period depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_orbit_count depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_residue_count depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_residue_scan depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.strassmann_shift_wall depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.TraceLift 84 lines 4 proofs
+EffectiveRothLehmerAndPisot.trace_eval depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.accumulate_linear depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.trace_factor depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.trace_lift depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.UnitDisk 83 lines 4 proofs
+EffectiveRothLehmerAndPisot.finitePowerOrbit depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.powerCollision depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.kronecker_iff depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.avoid_integer_root depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot 60 lines 2 proofs
+EffectiveRothLehmerAndPisot.index_from_measure depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectiveRothLehmerAndPisot.scan_from_height depends on axioms: [propext, Classical.choice, Quot.sound]
+250 declaration audits PASS
+EffectiveRothLehmerAndPisot.AbelianAbsolute
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianAbsolute
+leanchecker -v PASS
+5 theorems located in export
+Export SHA256 49980d0a1967a2360926497c10176c3fd4ccd5d48e8bbf515c00e83fcc98ce35
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 74091 declarations (--verified)
+con-ron: accepted 74091 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianDescent
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianDescent
+leanchecker -v PASS
+9 theorems located in export
+Export SHA256 d0ac2b5b51e5ec74efd53f59526713b5b9ddcab301b3b5c0ae6eb28a3d3c1e80
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 74078 declarations (--verified)
+con-ron: accepted 74078 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianDyadic
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianDyadic
+leanchecker -v PASS
+5 theorems located in export
+Export SHA256 406b5b830ebc2ee54270d69102b727039d0be878d243a7283bbe555f73a4ccb7
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 73520 declarations (--verified)
+con-ron: accepted 73520 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianFrobenius
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianFrobenius
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 239bbbe08d57748ddfcb85cd404070a64b3295b58b31e5732843706fe88d8549
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 73767 declarations (--verified)
+con-ron: accepted 73767 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianGauss
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianGauss
+leanchecker -v PASS
+8 theorems located in export
+Export SHA256 ced9ae94fb5a3b5a2d640cbe1c4cd018e04bc85746451d2f397eb883ba06d2e3
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 64596 declarations (--verified)
+con-ron: accepted 64596 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianHeight
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianHeight
+leanchecker -v PASS
+5 theorems located in export
+Export SHA256 ba5ab528feddd66804e74b6804e06cf77cd64fcaaa2ff1a0001193b0c77647be
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 59718 declarations (--verified)
+con-ron: accepted 59718 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianLocal
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianLocal
+leanchecker -v PASS
+9 theorems located in export
+Export SHA256 592181d0ca05d496e1e7df33aa5d8b13c0c29692c9fc88df2e51fc9cf3058f4b
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 60549 declarations (--verified)
+con-ron: accepted 60549 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianMahler
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianMahler
+leanchecker -v PASS
+3 theorems located in export
+Export SHA256 220a6d84eec29dabe92b45649f71e24da567d2811fad20e71d2200b0880e365b
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 77250 declarations (--verified)
+con-ron: accepted 77250 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.AbelianWitness
+lean PASS
+replaying EffectiveRothLehmerAndPisot.AbelianWitness
+leanchecker -v PASS
+9 theorems located in export
+Export SHA256 0f8d245cdc6f65011bf223a17dc1034cddeacd533489f788c10c5598bbe5cab0
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 65411 declarations (--verified)
+con-ron: accepted 65411 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DegenerateQuotient
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DegenerateQuotient
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 d258ce2566285464cc6a81cd4ea0a12f9d53e1cc7f24bd0a377140a0098dfe3e
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 16976 declarations (--verified)
+con-ron: accepted 16976 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DobrowolskiConfluence
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DobrowolskiConfluence
+leanchecker -v PASS
+8 theorems located in export
+Export SHA256 45f0fbdb6d4e790f61e4dfbe323ff006a4d96c6e4d480dfbd7710545dc78e38d
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 18571 declarations (--verified)
+con-ron: accepted 18571 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DobrowolskiEstimate
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DobrowolskiEstimate
+leanchecker -v PASS
+5 theorems located in export
+Export SHA256 d25c7a961679b6416718d6ef3a402096d7bfecb5fee675f1bc0b8cb072abd5b4
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 44160 declarations (--verified)
+con-ron: accepted 44160 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DobrowolskiFrobenius
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DobrowolskiFrobenius
+leanchecker -v PASS
+12 theorems located in export
+Export SHA256 41e484509c81dfb7ddae123173e5d0776ad413824bd20b608c581c31afd9799a
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 35436 declarations (--verified)
+con-ron: accepted 35436 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DobrowolskiMahler
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DobrowolskiMahler
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 a8aafe737035ba2681300308d2c6969813101fe45223627eb52dfdbb4bdd85d8
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 61951 declarations (--verified)
+con-ron: accepted 61951 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DobrowolskiPowers
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DobrowolskiPowers
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 5b55c3c3b08d05755090ec962d7f9e57df2f03920a7a9ee44c832e3d8f11e8f4
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 35920 declarations (--verified)
+con-ron: accepted 35920 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.DobrowolskiPrimes
+lean PASS
+replaying EffectiveRothLehmerAndPisot.DobrowolskiPrimes
+leanchecker -v PASS
+6 theorems located in export
+Export SHA256 0a55b34181fef65c42406bec44c1e9bf99039ea78190e00bfdfa9b5b8529e342
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 28771 declarations (--verified)
+con-ron: accepted 28771 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.ExceptionalFractions
+lean PASS
+replaying EffectiveRothLehmerAndPisot.ExceptionalFractions
+leanchecker -v PASS
+3 theorems located in export
+Export SHA256 9c6d8c045f50b0f8f411a47c3cd25e115f07951f07226a646808c99731d113b7
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 16225 declarations (--verified)
+con-ron: accepted 16225 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.HurwitzLimit
+lean PASS
+replaying EffectiveRothLehmerAndPisot.HurwitzLimit
+leanchecker -v PASS
+4 theorems located in export
+Export SHA256 d3e60e724edce92a4f571065e90fbbdeeed5293088aa1e1751c5c9fbafdfc23b
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 17323 declarations (--verified)
+con-ron: accepted 17323 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.PlaceFactors
+lean PASS
+replaying EffectiveRothLehmerAndPisot.PlaceFactors
+leanchecker -v PASS
+8 theorems located in export
+Export SHA256 b5e96ae54ea64b92b356c9c680940950fec176c202fd525f32efa23a3682915a
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 16521 declarations (--verified)
+con-ron: accepted 16521 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.PolynomialContact
+lean PASS
+replaying EffectiveRothLehmerAndPisot.PolynomialContact
+leanchecker -v PASS
+9 theorems located in export
+Export SHA256 7229d88c2c08b9021e251b67ac8fd2ab5af3c654fd2085cd9c3dfa83aaba1b53
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 16784 declarations (--verified)
+con-ron: accepted 16784 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.QuotientCeiling
+lean PASS
+replaying EffectiveRothLehmerAndPisot.QuotientCeiling
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 46e065d83b45f83d507dc76fbe08beddc8b1f425e2e543fb6c9a223aa6b59dab
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 16007 declarations (--verified)
+con-ron: accepted 16007 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.RealConjugates
+lean PASS
+replaying EffectiveRothLehmerAndPisot.RealConjugates
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 7a0715d867456e903f7d2a2b8d30b4f24ee4dde879e8add86c9ba67168ebb630
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 51959 declarations (--verified)
+con-ron: accepted 51959 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.RothLehmerInterfaces
+lean PASS
+replaying EffectiveRothLehmerAndPisot.RothLehmerInterfaces
+leanchecker -v PASS
+3 theorems located in export
+Export SHA256 1524e163c6c9dde191de6cc6fddc69b512f9bef8043c51395cfc7c522f13325f
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 6590 declarations (--verified)
+con-ron: accepted 6590 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SalemInterval
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SalemInterval
+leanchecker -v PASS
+4 theorems located in export
+Export SHA256 b2f3a50d1cc469ee75d7ea0a895b53442b2c7bd2029fe3d40f906367699b775a
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 52126 declarations (--verified)
+con-ron: accepted 52126 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SharpMeasures
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SharpMeasures
+leanchecker -v PASS
+3 theorems located in export
+Export SHA256 285882111d72f46ffd908cc4dcf79380c0ca80d722e1a0fee3e41d12d1c5514c
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 57398 declarations (--verified)
+con-ron: accepted 57398 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythBound
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythBound
+leanchecker -v PASS
+5 theorems located in export
+Export SHA256 37f07b22584418a26f5944c9679275fd6a5e6a62ad4f7650669e74a8d009d1fc
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 54481 declarations (--verified)
+con-ron: accepted 54481 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythCoefficients
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythCoefficients
+leanchecker -v PASS
+6 theorems located in export
+Export SHA256 3047a52778cce6e51d5e2835b714cf0c76ee6977f0c12816bd707f17b6c44855
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 13149 declarations (--verified)
+con-ron: accepted 13149 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythEnergy
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythEnergy
+leanchecker -v PASS
+8 theorems located in export
+Export SHA256 3b243f861c01165c06f92a0d4542841dcbeb88e78716890276091b7e613f6dd9
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 51902 declarations (--verified)
+con-ron: accepted 51902 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythLongGap
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythLongGap
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 038fd215d2b0013b2707f9395eb4a7991d590ead53fed33fc957ee7a9ee11334
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 12978 declarations (--verified)
+con-ron: accepted 12978 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythPlastic
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythPlastic
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 fe40f3ef112f8a02bb4765ae5986e45a6fb3f60dce96b4416ecc5c5d665ca0ec
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 54872 declarations (--verified)
+con-ron: accepted 54872 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythShortGap
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythShortGap
+leanchecker -v PASS
+3 theorems located in export
+Export SHA256 49e9076db3812f0ab902f452b1b7b0a1007e5a4e5f1a82c578dafd8cc1e359ee
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 13013 declarations (--verified)
+con-ron: accepted 13013 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.SmythWindow
+lean PASS
+replaying EffectiveRothLehmerAndPisot.SmythWindow
+leanchecker -v PASS
+6 theorems located in export
+Export SHA256 91afb91289c5d6e2341bf74cf95df4ffe4b508f6d4e4c70f9edc5b03005308c9
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 12806 declarations (--verified)
+con-ron: accepted 12806 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.StrassmannCount
+lean PASS
+replaying EffectiveRothLehmerAndPisot.StrassmannCount
+leanchecker -v PASS
+6 theorems located in export
+Export SHA256 d0ef1ec7ee7181ed1265b5c169f5b25da3399c249b783f9f520d16f734b23bba
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 15343 declarations (--verified)
+con-ron: accepted 15343 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.StrassmannDivision
+lean PASS
+replaying EffectiveRothLehmerAndPisot.StrassmannDivision
+leanchecker -v PASS
+11 theorems located in export
+Export SHA256 a8296a551ff18631c52c33a9854df15142840e6f0113290faee6dc226fdd20ac
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 13970 declarations (--verified)
+con-ron: accepted 13970 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.StrassmannNewton
+lean PASS
+replaying EffectiveRothLehmerAndPisot.StrassmannNewton
+leanchecker -v PASS
+8 theorems located in export
+Export SHA256 334fa132f7d018e5f15ab0ffaa431e4d39f9592a836906dc581521d46e653235
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 26258 declarations (--verified)
+con-ron: accepted 26258 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.StrassmannOrbits
+lean PASS
+replaying EffectiveRothLehmerAndPisot.StrassmannOrbits
+leanchecker -v PASS
+7 theorems located in export
+Export SHA256 8197de863e9e4bc94ce0896ca4439d7c62f9fc71c7e1c277861fea411a427752
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 27856 declarations (--verified)
+con-ron: accepted 27856 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.StrassmannResidues
+lean PASS
+replaying EffectiveRothLehmerAndPisot.StrassmannResidues
+leanchecker -v PASS
+6 theorems located in export
+Export SHA256 0dcc90221be7706f88c387e890edc72ad5be175f70257cdfdc10acd614e11042
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 28441 declarations (--verified)
+con-ron: accepted 28441 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.TraceLift
+lean PASS
+replaying EffectiveRothLehmerAndPisot.TraceLift
+leanchecker -v PASS
+4 theorems located in export
+Export SHA256 c380848a084c2169890eb1e1f34914e7fd99c479c860833de86ccdf58eed7b83
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 47561 declarations (--verified)
+con-ron: accepted 47561 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot.UnitDisk
+lean PASS
+replaying EffectiveRothLehmerAndPisot.UnitDisk
+leanchecker -v PASS
+4 theorems located in export
+Export SHA256 27826e204c883de6e53eda06ac7cb40f8d82ba9a99864f1477b893e93cb96212
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 56881 declarations (--verified)
+con-ron: accepted 56881 declarations (--verified)
+6/6 ACCEPT
+EffectiveRothLehmerAndPisot
+lean PASS
+replaying EffectiveRothLehmerAndPisot
+leanchecker -v PASS
+2 theorems located in export
+Export SHA256 8df9b1bf47b54c90f0583f4659b8d0f2272b40722cb22ab8fc420f644d62d557
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+con-leche: accepted 63847 declarations (--verified)
+con-ron: accepted 63847 declarations (--verified)
+6/6 ACCEPT
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+verify.sh: OK
+EffectiveRothLehmerAndPisot.lean: OK
+EffectiveRothLehmerAndPisot/AbelianAbsolute.lean: OK
+EffectiveRothLehmerAndPisot/AbelianDescent.lean: OK
+EffectiveRothLehmerAndPisot/AbelianDyadic.lean: OK
+EffectiveRothLehmerAndPisot/AbelianFrobenius.lean: OK
+EffectiveRothLehmerAndPisot/AbelianGauss.lean: OK
+EffectiveRothLehmerAndPisot/AbelianHeight.lean: OK
+EffectiveRothLehmerAndPisot/AbelianLocal.lean: OK
+EffectiveRothLehmerAndPisot/AbelianMahler.lean: OK
+EffectiveRothLehmerAndPisot/AbelianWitness.lean: OK
+EffectiveRothLehmerAndPisot/DegenerateQuotient.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiConfluence.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiEstimate.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiFrobenius.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiMahler.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiPowers.lean: OK
+EffectiveRothLehmerAndPisot/DobrowolskiPrimes.lean: OK
+EffectiveRothLehmerAndPisot/ExceptionalFractions.lean: OK
+EffectiveRothLehmerAndPisot/HurwitzLimit.lean: OK
+EffectiveRothLehmerAndPisot/PlaceFactors.lean: OK
+EffectiveRothLehmerAndPisot/PolynomialContact.lean: OK
+EffectiveRothLehmerAndPisot/QuotientCeiling.lean: OK
+EffectiveRothLehmerAndPisot/RealConjugates.lean: OK
+EffectiveRothLehmerAndPisot/RothLehmerInterfaces.lean: OK
+EffectiveRothLehmerAndPisot/SalemInterval.lean: OK
+EffectiveRothLehmerAndPisot/SharpMeasures.lean: OK
+EffectiveRothLehmerAndPisot/SmythBound.lean: OK
+EffectiveRothLehmerAndPisot/SmythCoefficients.lean: OK
+EffectiveRothLehmerAndPisot/SmythEnergy.lean: OK
+EffectiveRothLehmerAndPisot/SmythLongGap.lean: OK
+EffectiveRothLehmerAndPisot/SmythPlastic.lean: OK
+EffectiveRothLehmerAndPisot/SmythShortGap.lean: OK
+EffectiveRothLehmerAndPisot/SmythWindow.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannCount.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannDivision.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannNewton.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannOrbits.lean: OK
+EffectiveRothLehmerAndPisot/StrassmannResidues.lean: OK
+EffectiveRothLehmerAndPisot/TraceLift.lean: OK
+EffectiveRothLehmerAndPisot/UnitDisk.lean: OK
+All modules accepted
