@@ -1,0 +1,16 @@
+name = "kaplansky_char_zero_group_rings"
+version = "0.1.0"
+defaultTargets = ["KaplanskyCharZeroAndTorsionFreeGroupRings"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "KaplanskyCharZeroAndTorsionFreeGroupRings"
+srcDir = "lean"
+globs = ["KaplanskyCharZeroAndTorsionFreeGroupRings", "KaplanskyCharZeroAndTorsionFreeGroupRings.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

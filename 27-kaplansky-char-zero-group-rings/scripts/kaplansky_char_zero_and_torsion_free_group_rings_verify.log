@@ -1,0 +1,673 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+54 modules | 3138 lines | maximum 92
+359 named | 231 generated | 590 checked
+{'abbrev': 5, 'def': 77, 'inductive': 1, 'instance': 3, 'structure': 1, 'theorem': 272}
+Named | Classical.choice, Quot.sound, propext | 257
+Named | Quot.sound | 7
+Named | Quot.sound, propext | 32
+Named | none | 35
+Named | propext | 28
+All | Classical.choice, Quot.sound, propext | 303
+All | Quot.sound | 14
+All | Quot.sound, propext | 85
+All | none | 129
+All | propext | 59
+KaplanskyCharZeroAndTorsionFreeGroupRings.BinaryRing | abbrev | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.IndexP | abbrev | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.IntegralP | abbrev | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.binaryDomain | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.integralDomain | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.rationalDomain | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.separation | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.torsionFree | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.torsionFree._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.torsionFree._proof_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow.torsionFree._proof_3 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.Lattice | abbrev | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Level | abbrev | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P | structure | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P._sizeOf_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P._sizeOf_inst | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.casesOn | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.ctorIdx | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.mk | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.mk._flat_ctor | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.mk.inj | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.mk.injEq | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.mk.noConfusion | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.mk.sizeOf_spec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.noConfusion | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.noConfusionType | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.rec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.recOn | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.s | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.P.v | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet | inductive | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet._sizeOf_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet._sizeOf_inst | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.a | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.a.sizeOf_spec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.b | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.b.sizeOf_spec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.c | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.c.sizeOf_spec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.casesOn | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.e | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.e.sizeOf_spec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.noConfusion | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.noConfusionType | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.rec | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.Sheet.recOn | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.abelianDomain | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.abelianOrder | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.abelianTUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.abelianUnits | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionA | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionAtom | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionB | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionD | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionMul | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionTail | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionTest | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionX | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionX.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.actionY | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.actsP | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjAdd | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjCoeff | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjG | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjG._proof_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjMirror | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjMul | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjOne | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjScale | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjSingle | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjSingle._simp_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjSub | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjTwice | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.adjZero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.advanceAll | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.advanceScalar | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.advanceScalar._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.allBound | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.allPowers | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.approx | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.atom | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.atom.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.atomBase | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.atomCases | theorem | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.atomD | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.atomX | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.atomY | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.band | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.bandAtom | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.bandMono | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.bandProduct | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.basisP | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.basisP.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.basisPair | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.basisProduct | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.belowMono | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.belowP | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.belowShift | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.belowVanish | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binNeg | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binSquare | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binTwo | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binaryAppend | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binaryAt | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binaryDegree | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binarySound | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binarySum | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binarySum.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binarySupport | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binarySupport._simp_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.binaryTest | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.clearBand | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.clearBand._proof_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.clearBand._simp_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.codeSheet | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.codeSheet.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.codeSheet.eq_2 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.codeSheet.eq_3 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.codeSheet.eq_4 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.codeSheet.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.colFive | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.colFive.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.commutatorError | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.commutatorError._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.complexDirect | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_10 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_11 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_12 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_13 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_2 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_3 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_4 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_5 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_6 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_7 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_8 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.eq_9 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.compose.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.coordP | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.coordP.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.coreAdd | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.coreValue | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.coreValue.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet | instance | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_10 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_11 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_12 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_2 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_3 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_4 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_5 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_6 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_7 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_8 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.decSheet._proof_9 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.defectIdempotent | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.degreeBalance | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.denominator | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.diffShift | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.diffShift._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.directlyFinite | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.domainUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.doubleShift | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.dz | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.dz.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeBalance | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeWt | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeWt.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeWt.eq_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeWt.eq_3 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeWt.eq_4 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.edgeWt.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.energy | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energy.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyAdd | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyAdj | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyAtom | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyBound | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyCoeff | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyEq | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyNonneg | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyOne | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyPos | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyScale | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energySub | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.energyZero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsLe | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsLe._proof_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsLe._simp_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsLe._simp_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsP | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsP.eq_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.epsPos | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.evalFive | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.evalFive.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.evenAction | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.evenAction._proof_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.evenAction._proof_2 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.evenAction._proof_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.exactSheets | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.expandJet | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.expandJet._abel_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.five | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.five.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveAdd | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveAdd._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveBase | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveBase._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveCol | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveExpand | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveExpand._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveFour | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveLeft | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveLeftEven | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveLeftEven._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveRight | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveRightEven | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveRightEven._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveRow | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveSingle | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveTwo | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.fiveZero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.floorP | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.freeCharacter | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.freeSplit | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.freeTUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.freeUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamBackward | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamBackward._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamForward | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamForward._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamNoEight | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamNoFour | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamNoFour._proof_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamNontrivial | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamSize | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamSize._proof_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gardamUnit | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gaussianNoLift | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gaussianReduction | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gaussianReduction._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.generatedP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gi | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.gramNonzero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gridP | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gridP.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gridSum | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.gridSum._simp_2 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.groupUPtoTUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.hitFive | def | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.hitFive.eq_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.idempotentPositive | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.idempotentTrace | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.independentSum | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.initMem | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.initial | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.initialExists | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.initialNonzero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.initialProduct | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.instDecidableEqP | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.instDecidableEqP.decEq | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.instDecidableEqP.decEq._proof_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.instDecidableEqP.decEq._proof_2 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.instDecidableEqP.decEq._proof_3 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.instDecidableEqP.decEq.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.intScale | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.integralFromResidue | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.inverseG | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.involutionPair | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.involutionPair._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.iterTrace | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.iterTrace._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.jetCriterion | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.jetObstruction | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.jetScalarWall | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.kernelLift | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.kernelLift.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.largerVanish | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.latticeInj | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.latticeMap | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.latticeMap._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.latticeMap._proof_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.leftOrderTUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.level | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.level.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelBase | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelD | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelD._abel_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_11 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_12 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_13 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_14 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_15 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_16 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_17 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_18 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_19 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_20 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_21 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_22 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelInj._proof_23 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelX | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelX._abel_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelY | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.levelY._abel_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.liftEquation | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.liftEquation._abel_2 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.liftedNonzero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.liftedProduct | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.liftedResidue | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.lowExcluded | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.maxDescent | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.maxDescent._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.maxDescent._proof_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.maxDescent._proof_3 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.maxDescent._proof_4 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.maxDrop | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirror | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirror.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorExpands | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorExpands._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorSquare | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorSquare._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorSquare._abel_2 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorSquare._abel_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.mirrorSquare._abel_4 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.momentPair | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.momentQuad | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.nextD | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.nextD.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.nextX | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.nextX.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.nextY | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.nextY.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.noBackInverse | theorem | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.noSection | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.normalReduction | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.oddCancellation | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.onePair | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ontoSheet | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pExt | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup | instance | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._abel_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_10 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_2 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_3 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_4 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_5 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_6 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_7 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_8 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.pGroup._proof_9 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.pNormal | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pa | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.pa.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.paSq | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.paired | def | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pairedZero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pairedZero._f | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pb | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.pb.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.pbSq | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pc | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pc.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pcExpand | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pcExpand._abel_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pcSq | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.pencilRigid | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.perturb | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.plainGroup | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.planeZero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.polyBand | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.polyLeading | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.polyMem | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.polyMono | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.polyRepresentation | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.positiveKeep | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.positiveStep | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.positiveTranslate | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.presentationP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.primitiveAt | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.primitiveAt._proof_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.priorityP | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.priorityP.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.proj | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.proj._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.proj._proof_2 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.projectionTrace | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.promislowNotUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.raises | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.raisesMul | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.raisesTest | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ramified | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.ramifiedSquare | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rankOneMinor | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ratIn | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ratIn.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ratInInjective | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalDirect | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalFromIntegral | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalIdempotentTrace | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalNormal | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalPositive | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalReduction | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rationalSquares | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.redAt | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.redCoeff | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.redKernel | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.redSurjective | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.relX | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.relY | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.repP | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.repP.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.repValue | def | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.repValue.eq_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.repValue.eq_2 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.repValue.eq_3 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.repValue.eq_4 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.repValue.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.represented | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.representedAdd | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.revP | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.revP.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.rewriteBA | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rewriteCA | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rightLift | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.rightLift.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.rightOrderTUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rootSurvives | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rowFive | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.rowFive.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.sameStep | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.scalarAction | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.scaleCancel | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.scaleCancel._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.selfAdjointReduction | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.separatesP | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.sh | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.sh.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shAdd | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shAdd._proof_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shComm | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shStable | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shZero | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetBound | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup | instance | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_10 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_11 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_2 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_3 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_4 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_5 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_6 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_7 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_8 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.sheetGroup._proof_9 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.shiftInitial | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shiftNat | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shiftPlus | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shiftPower | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shiftRegular | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.shiftUp | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.signedCarry | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.slide | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.slideD | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.slideX | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.slideY | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stablePc | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.starts | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.startsV | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.startsYY | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepA | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepAdj | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepB | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepComm | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepContract | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepExists | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepG | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepG.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.stepTrace | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.sumEvenFive | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.supportG | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.swapError | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.swapError._abel_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.swapTwice | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailBound | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailP | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailP.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailP.eq_2 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailP.eq_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailP.eq_4 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailP.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.tailStarts | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tangentSurjective | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tangentSurjective._simp_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.times | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.times.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.tip | def | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tip.eq_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tipBasis | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tipBelow | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tipCoords | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tipInj | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.tipInj._proof_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.toggle | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.topBase | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.topCoeff | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.topCoeff._simp_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.topLift | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.topTerm | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceAdd | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceAdj | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceApprox | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceApprox._proof_1 | generated | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceCharP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceCycle | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceEnergy | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceG | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceG.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceOne | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceReal | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceScale | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceSquares | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.traceSub | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.transP | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.transP.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.translateMul | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.translationRelations | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.triangular | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.turn | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.turn.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.turn.eq_2 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.turn.eq_3 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.turn.eq_4 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.turn.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.turnAction | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.turnLaw | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.turnSum | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.twist | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.twist.match_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.twistLaw | theorem | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.twistLeft | theorem | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.twistRight | theorem | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.uSquare | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ua | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.ua.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.uniqueIdentity | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.unitBound | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.unitTUP | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.unitTUP._simp_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.unitTUP._simp_2 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.unitTUP._simp_3 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.unweightedWall | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.vSquare | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.varyingP | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.vb | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.vb.eq_1 | generated | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.vectorP | def | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.vectorP.eq_1 | generated | none
+KaplanskyCharZeroAndTorsionFreeGroupRings.wa | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wa.eq_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wb | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wb.eq_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wd | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wd.eq_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.weakRaise | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.weightedJetWall | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordMul | theorem | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordMul._simp_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordMul._simp_2 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordOnA | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordOnB | theorem | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordOnOne | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordStep | theorem | Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordValue | def | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wordValue.eq_1 | generated | propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.wx | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wx.eq_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wy | def | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.wy.eq_1 | generated | Quot.sound
+KaplanskyCharZeroAndTorsionFreeGroupRings.xa | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.yb | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.zSum | def | Classical.choice, Quot.sound, propext
+KaplanskyCharZeroAndTorsionFreeGroupRings.zSumCons | theorem | Classical.choice, Quot.sound, propext
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdAbelian PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdAdvance PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdAtoms PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdBand PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdBounds PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdBranches PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdBranchesB PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdClearing PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdCone PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdConstantTerm PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdContraction PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdDefect PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdDenominator PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdDirect PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdDomain PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdEnergy PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdFive PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdFree PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdGardam PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdGenerators PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdHalfEdges PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdHeights PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdIdempotent PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdIndependence PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdInvolution PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdIteration PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdJet PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdKlein PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdLattice PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdMoment PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdNormalForm PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdParity PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPencil PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPerturb PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPlane PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPolynomial PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPresentation PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPrimitive PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdPromislow PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdRamification PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdRational PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdRationalTrace PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdRelations PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdScalars PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdSelfAdjoint PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdTower PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdTrace PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdTranslate PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdTriangular PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdUnique PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdUnit PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdWeights PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings.KzdWindow PASS
+leanchecker -v and --fresh KaplanskyCharZeroAndTorsionFreeGroupRings PASS
+leanexport 590/590 covered
+Export SHA-256 1652ebcf786766ad2342ea2f9df2a5ec230c45ebe784fb71e6fc4bd54749573b
+checked 20423 declarations
+con-leche: accepted 20422 declarations (--verified)
+con-ron: accepted 20422 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS
