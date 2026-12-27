@@ -1,6 +1,6 @@
 name = "simultaneous-elliptic-higher-genus-and-cassels-tate-twists"
 version = "0.1.0"
-defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist"]
+defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested"]
 allowNonModules = true
 
 [[require]]
@@ -42,3 +42,26 @@ srcDir = "lean"
 globs = ["NonSplitAllGenusTwist", "NonSplitAllGenusTwist.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "Harvested"
+srcDir = "lean/Harvested"
+roots = [
+  "Conjectures.Erdos.Ms24AllgenusGrenieMolteniMultiquadraticChebotarev",
+  "Conjectures.Erdos.Ms24AllgenusQuadraticCharacterOrthogonalityAndPsiToPi",
+  "Conjectures.Erdos.Ms24AllgenusSchaeferDescentAndRealLagrangianImages",
+  "Conjectures.Erdos.Ms24AllgenusPadicHilbertSymbolAndTateDuality",
+  "Conjectures.Erdos.Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints",
+  "Conjectures.Erdos.Ms24AllgenusPoonenStollAlternatingParityAndRootNumber",
+  "Conjectures.Erdos.Ms24AllgenusStarInertiaSimplicityAndG2Polarization",
+]
+globs = [
+  "Conjectures.Erdos.Ms24AllgenusGrenieMolteniMultiquadraticChebotarev",
+  "Conjectures.Erdos.Ms24AllgenusQuadraticCharacterOrthogonalityAndPsiToPi",
+  "Conjectures.Erdos.Ms24AllgenusSchaeferDescentAndRealLagrangianImages",
+  "Conjectures.Erdos.Ms24AllgenusPadicHilbertSymbolAndTateDuality",
+  "Conjectures.Erdos.Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints",
+  "Conjectures.Erdos.Ms24AllgenusPoonenStollAlternatingParityAndRootNumber",
+  "Conjectures.Erdos.Ms24AllgenusStarInertiaSimplicityAndG2Polarization",
+]
+allowNonModules = true

@@ -1,0 +1,120 @@
+# Manuscript 24 (AllGenusPrimeTwist) Community Harvest & Glue Verification Log
+Toolchain: leanprover/lean4:v4.36.0 | Mathlib rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source commit (goldbach-proofs): 3b8f1ad34d94026562312ee51006f94244986cc4
+Command: lake build Harvested AllGenusPrimeTwist
+Build status: Build completed successfully (18399 jobs), exit code 0.
+Glue modules (6 files under AllGenusPrimeTwist/Community/): 0 errors, 0 warnings (warningAsError = true).
+Harvested modules (7 files under lean/Harvested/Conjectures/Erdos/, 5,861 lines): byte-for-byte verbatim, 0 errors.
+Note: Ms24AllgenusPadicHilbertSymbolAndTateDuality and Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints
+both declare internal helper namespace E7, so UltrametricBridge + VerifyUltrametricGlue are isolated in their own
+sibling Community modules so all 7 harvested files stay byte-for-byte unmodified.
+=== LEANCHECKER KERNEL AUDIT (13 modules) ===
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusGrenieMolteniMultiquadraticChebotarev ---
+replaying Conjectures.Erdos.Ms24AllgenusGrenieMolteniMultiquadraticChebotarev
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusQuadraticCharacterOrthogonalityAndPsiToPi ---
+replaying Conjectures.Erdos.Ms24AllgenusQuadraticCharacterOrthogonalityAndPsiToPi
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusSchaeferDescentAndRealLagrangianImages ---
+replaying Conjectures.Erdos.Ms24AllgenusSchaeferDescentAndRealLagrangianImages
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusPadicHilbertSymbolAndTateDuality ---
+replaying Conjectures.Erdos.Ms24AllgenusPadicHilbertSymbolAndTateDuality
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints ---
+replaying Conjectures.Erdos.Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusPoonenStollAlternatingParityAndRootNumber ---
+replaying Conjectures.Erdos.Ms24AllgenusPoonenStollAlternatingParityAndRootNumber
+--- leanchecker -v Conjectures.Erdos.Ms24AllgenusStarInertiaSimplicityAndG2Polarization ---
+replaying Conjectures.Erdos.Ms24AllgenusStarInertiaSimplicityAndG2Polarization
+--- leanchecker -v AllGenusPrimeTwist.Community.AnalyticBridge ---
+replaying AllGenusPrimeTwist.Community.AnalyticBridge
+--- leanchecker -v AllGenusPrimeTwist.Community.LocalAndParityBridge ---
+replaying AllGenusPrimeTwist.Community.LocalAndParityBridge
+--- leanchecker -v AllGenusPrimeTwist.Community.UltrametricBridge ---
+replaying AllGenusPrimeTwist.Community.UltrametricBridge
+--- leanchecker -v AllGenusPrimeTwist.Community.GlueAssembly ---
+replaying AllGenusPrimeTwist.Community.GlueAssembly
+--- leanchecker -v AllGenusPrimeTwist.Community.VerifyCommunityGlue ---
+replaying AllGenusPrimeTwist.Community.VerifyCommunityGlue
+--- leanchecker -v AllGenusPrimeTwist.Community.VerifyUltrametricGlue ---
+replaying AllGenusPrimeTwist.Community.VerifyUltrametricGlue
+=== AXIOMS: VerifyCommunityGlue ===
+'Conjectures.Erdos.Ms24AllgenusGrenieMolteniMultiquadraticChebotarev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms24AllgenusQuadraticCharacterOrthogonalityAndPsiToPi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms24AllgenusSchaeferDescentAndRealLagrangianImages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms24AllgenusPadicHilbertSymbolAndTateDuality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms24AllgenusPoonenStollAlternatingParityAndRootNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Erdos.Ms24AllgenusStarInertiaSimplicityAndG2Polarization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.tag_density_eq_inv_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.multiquadratic_conductor_average_lt_log_eight_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.chebotarev_of_grenie_molteni' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.short_window_eta_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.all_genus_prime_twist_short_window_eta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.nested_prime_twist_short_window_eta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.primes_card_character_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.prime_power_strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.primes_abel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.chebotarev_of_theta_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.even_two_rank_of_alternating_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.rank_one_of_alternating_sha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.all_genus_prime_twist_of_alternating_sha' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.marked_family_of_alternating_sha' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.gauss_sum_root_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.root_number_reverseSign_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.symbols_hilbert_eq_conic_isotropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.conic_isotropy_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.schaefer_real_complementary_lagrangians' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.star_inertia_commutant_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGenusPrimeTwist.Community.congruence_subgroup_mod_four_torsion_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.genus2_principal_polarization_splitting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.all_genus_prime_twist_community_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.nested_prime_twist_community_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== AXIOMS: VerifyUltrametricGlue ===
+'Conjectures.Erdos.Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.ultrametric_odd_cluster_orthogonal_splitting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.ultrametric_odd_val_endpoints_full_meet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AllGenusPrimeTwist.Community.ultrametric_even_val_equation_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ALL_13_LEANCHECKER_AND_AXIOMS_PASS ===
