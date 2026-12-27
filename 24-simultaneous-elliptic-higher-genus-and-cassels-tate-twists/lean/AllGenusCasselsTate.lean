@@ -1,0 +1,26 @@
+import AllGenusCasselsTate.Alternating
+import AllGenusCasselsTate.Blocks
+import AllGenusCasselsTate.Border
+import AllGenusCasselsTate.Campaign
+import AllGenusCasselsTate.Coupled
+import AllGenusCasselsTate.Extension
+import AllGenusCasselsTate.Family
+import AllGenusCasselsTate.Generic
+import AllGenusCasselsTate.HalfSplit
+import AllGenusCasselsTate.Incidence
+import AllGenusCasselsTate.Interpolation
+import AllGenusCasselsTate.Joint
+import AllGenusCasselsTate.Kummer
+import AllGenusCasselsTate.Laurent
+import AllGenusCasselsTate.NonSplit
+import AllGenusCasselsTate.Pfaffian
+import AllGenusCasselsTate.ShortWindow
+import AllGenusCasselsTate.Spanning
+import AllGenusCasselsTate.Thin
+import AllGenusCasselsTate.Transition
+import AllGenusCasselsTate.Weil
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

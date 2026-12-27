@@ -1,6 +1,6 @@
 name = "simultaneous-elliptic-higher-genus-and-cassels-tate-twists"
 version = "0.1.0"
-defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested"]
+defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested", "AllGenusCasselsTate"]
 allowNonModules = true
 
 [[require]]
@@ -67,3 +67,10 @@ globs = [
   "Conjectures.Erdos.Ms24NonsplitGrenieMolteniShortWindowV2",
 ]
 allowNonModules = true
+
+[[lean_lib]]
+name = "AllGenusCasselsTate"
+srcDir = "lean"
+globs = ["AllGenusCasselsTate", "AllGenusCasselsTate.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
