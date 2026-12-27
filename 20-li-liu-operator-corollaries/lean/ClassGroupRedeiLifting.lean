@@ -1,0 +1,20 @@
+import ClassGroupRedeiLifting.Artin
+import ClassGroupRedeiLifting.Borders
+import ClassGroupRedeiLifting.Campaign
+import ClassGroupRedeiLifting.Certificates
+import ClassGroupRedeiLifting.Coupling
+import ClassGroupRedeiLifting.Interfaces
+import ClassGroupRedeiLifting.Joint
+import ClassGroupRedeiLifting.Laurent
+import ClassGroupRedeiLifting.ManyPrimes
+import ClassGroupRedeiLifting.Milnor
+import ClassGroupRedeiLifting.Obstructions
+import ClassGroupRedeiLifting.Pell
+import ClassGroupRedeiLifting.ShortWindow
+import ClassGroupRedeiLifting.Sieve
+import ClassGroupRedeiLifting.Transition
+import ClassGroupRedeiLifting.UnitTest
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

@@ -1,6 +1,6 @@
 name = "li_liu_operator_corollaries"
 version = "0.1.0"
-defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates", "BlockTransfer", "CharacterBudget", "CofactorSteps", "LatticeThickness", "LayerRigidity", "MarkerBalance", "PrimeSignWindows", "RefundMultiplicity", "ShiftedCells", "StationarySlices", "TripleSieve", "AffineGridTrade", "AnchorReuse", "CentralWalkSwitch", "ShortWalkRanks", "TargetFibreMoments", "TransposedStars", "TwoModulusFibres", "GRHSynthesisV2Suite", "OddPrimeSelmerLifting", "HigherOrderTwists"]
+defaultTargets = ["LiLiuOperatorCorollaries", "CentralZeroDensity", "UniversalTwoTorsion", "Poisson", "ShortArcZeroDensity", "MultiModulus", "GRHClassicalSuite", "FixedResidueHughes", "LiLiuMultiMod", "GRHPillarsSuite", "AffineShiftedStrip", "PoissonMaster", "ShortArcSpectral", "SignedWindows", "PrimeArcBounds", "GRHApplicationsSuite", "SpacedSampling", "MovingEnergy", "CentralTests", "LayeredMoments", "GRHDeepSuite", "PrimeDilation", "GridIncidence", "PrimeFactorLayers", "RoughComparison", "SamplingLimits", "GRHDeepExtSuite", "ArcIncidence", "CapacityDual", "MovingMass", "PrimeRows", "SieveShapes", "SpectralBudget", "GRHApexSuite", "DilationWindows", "CofactorPrices", "DivisorLifts", "DoubleCompletion", "LocalPower", "LogarithmicLoss", "SparseSpectrum", "GRHCanonSuite", "PrimeWindowRefinement", "ArcBlocks", "CriticalGrid", "DegreeTransfer", "MarginalPacking", "MarkerShift", "MonotoneCharges", "RefundGeometry", "TripleCancellation", "TwistedFamily", "WindowOscillation", "CoupledArcBounds", "GRHSynthesisSuite", "SharedPrimeEstimates", "BlockTransfer", "CharacterBudget", "CofactorSteps", "LatticeThickness", "LayerRigidity", "MarkerBalance", "PrimeSignWindows", "RefundMultiplicity", "ShiftedCells", "StationarySlices", "TripleSieve", "AffineGridTrade", "AnchorReuse", "CentralWalkSwitch", "ShortWalkRanks", "TargetFibreMoments", "TransposedStars", "TwoModulusFibres", "GRHSynthesisV2Suite", "OddPrimeSelmerLifting", "HigherOrderTwists", "ClassGroupRedeiLifting"]
 allowNonModules = true
 
 [[require]]
@@ -542,5 +542,12 @@ allowNonModules = true
 name = "HigherOrderTwists"
 srcDir = "lean"
 globs = ["HigherOrderTwists", "HigherOrderTwists.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ClassGroupRedeiLifting"
+srcDir = "lean"
+globs = ["ClassGroupRedeiLifting", "ClassGroupRedeiLifting.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
