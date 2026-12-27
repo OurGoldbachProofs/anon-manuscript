@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG"]
 allowNonModules = true
 
 [[require]]
@@ -114,5 +114,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "LatticeEnvelopes"
 srcDir = "lean/LatticeEnvelopes"
 roots = ["CompactFaceHex0", "CompactFaceHex1", "CompactFaceHex2", "CompactFaceHex3", "CompactFaceHex4", "CompactFaceHex5", "CompactFaceHex6", "CompactFaceSep0", "CompactFaceSep1", "CompactFaceSep2", "CompactFaceSep3", "CompactFaceSep4", "CompactFaceSep5", "CompactFaceSep6", "CompactFaceSep7", "CompactPairHex0", "CompactPairHex1", "CompactPairHex2", "CompactPairHex3", "CompactPairHex4", "CompactPairHex5", "CompactPairHex6", "CompactPairSep0", "CompactPairSep1", "CompactPairSep2", "CompactPairSep3", "CompactPairSep4", "CompactPairSep5", "CompactPairSep6", "CompactPairSep7", "CompactPricing", "CompactRate6G0", "CompactRate6G4", "CompactRate7G0", "CompactRate7G4", "E6MomentLift", "E6RayTransfer", "E6RowSums", "E6WindowChain", "E7RayTransfer", "PowerCover", "ShellStability", "ThetaRay"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "AbelianArtinAllG"
+srcDir = "lean"
+globs = ["AbelianArtinAllG", "AbelianArtinAllG.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
