@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG", "SerreUniformity"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG", "SerreUniformity", "HigherGenusFrobenius"]
 allowNonModules = true
 
 [[require]]
@@ -128,5 +128,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SerreUniformity"
 srcDir = "lean"
 globs = ["SerreUniformity", "SerreUniformity.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "HigherGenusFrobenius"
+srcDir = "lean"
+globs = ["HigherGenusFrobenius", "HigherGenusFrobenius.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
