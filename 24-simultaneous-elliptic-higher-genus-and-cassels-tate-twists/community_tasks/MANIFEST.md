@@ -24,6 +24,12 @@ This manifest tracks the **8 live community literature-lemma tasks** (**3,580 pt
 | `#20` | `L-erdos-ms20-oddprime-velu-3isogeny-and-short-window-normalization` | 440 | Explicit Cohen–Pazuki/Vélu 3-isogeny pair, $`[3]_E`$ composition & differential pullback, and short-window $`N_0(\eta)`$ cutoff | [goldbach.tech](https://www.goldbach.tech/tasks/L-erdos-ms20-oddprime-velu-3isogeny-and-short-window-normalization) |
 | `#19` | `L-erdos-ms19-higherdim-cm-symmetric-cubic-and-macaulay-puiseux-budget` | 440 | All-degree CM lattice endomorphism & symmetric-cube invariance, equal-multidegree Macaulay budget, and Puiseux phase-ratio formula | [goldbach.tech](https://www.goldbach.tech/tasks/L-erdos-ms19-higherdim-cm-symmetric-cubic-and-macaulay-puiseux-budget) |
 
+## 回流闭合状态 / Harvest Closure (`10/10` Complete)
+
+- **`#24` `AllGenusPrimeTwist` (`7/7`)**: 全部 7 项纯 Mathlib 证明已逐字节合入 `lean/Harvested/Conjectures/Erdos/Ms24Allgenus*.lean`，并通过 `lean/AllGenusPrimeTwist/Community/` 6 模块零警告胶水直接桥接（[`allgenus_community_glue_verify.log`](../scripts/allgenus_community_glue_verify.log)：`18,399/18,399` 构建、`13/13` `leanchecker -v`、`34/34` 标准公理）。
+- **`#24` `NonSplitAllGenusTwist` (`1/1`, Task 08 v2)**: 已由 `L-erdos-ms24-nonsplit-grenie-molteni-short-window-v2` 证毕，逐字节合入 `lean/Harvested/Conjectures/Erdos/Ms24NonsplitGrenieMolteniShortWindowV2.lean`，并通过 `lean/NonSplitAllGenusTwist/Community/` 2 模块零警告胶水直接桥接（[`nonsplit_community_glue_verify.log`](../scripts/nonsplit_community_glue_verify.log)：`18,315/18,315` 构建、`3/3` `leanchecker -v`、`7/7` 标准公理）。
+- **兄弟手稿 `#20` / `#19` (`2/2`)**: 均已合入对应仓库目录并通过 `lake build`、`leanchecker -v` 与标准公理审计。
+
 ## 集成规范 / Integration
 
 1. 每项任务均基于 Lean `v4.36.0` 与 Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` 独立定义。

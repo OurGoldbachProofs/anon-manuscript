@@ -1,0 +1,13 @@
+import NonSplitAllGenusTwist.Community.GlueAssembly
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Erdos.Ms24NonsplitGrenieMolteniShortWindowV2
+#print axioms NonSplitAllGenusTwist.Community.dedekind_different_disc_bound
+#print axioms NonSplitAllGenusTwist.Community.prime_power_and_excluded_prime_deletion
+#print axioms NonSplitAllGenusTwist.Community.gm_constants_normalized
+#print axioms NonSplitAllGenusTwist.Community.endpoints_of_grenie_molteni
+#print axioms NonSplitAllGenusTwist.Community.window_lower_and_witness_of_gm
+#print axioms NonSplitAllGenusTwist.Community.nonSplit_all_genus_prime_twist_of_gm

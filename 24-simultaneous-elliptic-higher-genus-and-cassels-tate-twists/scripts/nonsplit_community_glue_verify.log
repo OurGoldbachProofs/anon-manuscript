@@ -1,0 +1,238 @@
+# Combined lake build & leanchecker -v verification log (Harvested + NonSplitAllGenusTwist)
+# Lean toolchain: leanprover/lean4:v4.36.0 | Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+## lake build
+⚠ [18248/18315] Replayed Conjectures.Erdos.Ms24AllgenusPadicHilbertSymbolAndTateDuality
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPadicHilbertSymbolAndTateDuality.lean:126:17: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPadicHilbertSymbolAndTateDuality.lean:1388:4: Unused tactic linter: there are no goals left for `all_goals congr! 90`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPadicHilbertSymbolAndTateDuality.lean:1392:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPadicHilbertSymbolAndTateDuality.lean:1395:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPadicHilbertSymbolAndTateDuality.lean:1388:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [18250/18315] Replayed Conjectures.Erdos.Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:131:17: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:942:0: automatically included section variable(s) unused in theorem `E12.dot_sw`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:943:21: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:945:23: This simp argument is unused:
+  ← sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, bVec, ite_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:946:0: automatically included section variable(s) unused in theorem `E12.dot_add`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:948:0: automatically included section variable(s) unused in theorem `E12.dot_decomp`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:952:0: automatically included section variable(s) unused in theorem `E12.dot_smul`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:954:0: automatically included section variable(s) unused in theorem `E12.zeroV`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1366:0: automatically included section variable(s) unused in theorem `E12.uprod`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1374:0: automatically included section variable(s) unused in theorem `E12.diff_ne`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1481:0: automatically included section variable(s) unused in theorem `E12.padic_diff`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1856:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1857:2: Unused tactic linter: there are no goals left for `all_goals
+  first
+  | rfl
+  | exact Subsingleton.elim _ _`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1857:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusUltrametricOddClusterSplittingAndEndpoints.lean:1958:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18252/18315] Replayed Conjectures.Erdos.Ms24AllgenusPoonenStollAlternatingParityAndRootNumber
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:51:19: This simp argument is unused:
+  mem_zmultiples_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:51:39: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mem_zmultiples_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:511:4: Unused tactic linter: there are no goals left for `all_goals congr! 65`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:515:4: Unused tactic linter: there are no goals left for `all_goals congr! 90`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:519:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:511:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusPoonenStollAlternatingParityAndRootNumber.lean:515:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [18256/18315] Replayed Conjectures.Erdos.Ms24AllgenusGrenieMolteniMultiquadraticChebotarev
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:22:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:22:43: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:168:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:221:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:222:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:276:58: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:276:68: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:276:58: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:276:68: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:340:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:342:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:340:45: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusGrenieMolteniMultiquadraticChebotarev.lean:342:45: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18260/18315] Replayed Conjectures.Erdos.Ms24AllgenusSchaeferDescentAndRealLagrangianImages
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusSchaeferDescentAndRealLagrangianImages.lean:375:10: Variable name `B` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _B
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: lean/Harvested/Conjectures/Erdos/Ms24AllgenusSchaeferDescentAndRealLagrangianImages.lean:377:10: Variable name `V` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _V
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18311/18315] Built NonSplitAllGenusTwist.Community.GlueAssembly (2.8s)
+ℹ [18313/18315] Built NonSplitAllGenusTwist.Community.VerifyCommunityGlue (2.5s)
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:7:0: 'Conjectures.Erdos.Ms24NonsplitGrenieMolteniShortWindowV2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:8:0: 'NonSplitAllGenusTwist.Community.dedekind_different_disc_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:9:0: 'NonSplitAllGenusTwist.Community.prime_power_and_excluded_prime_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:10:0: 'NonSplitAllGenusTwist.Community.gm_constants_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:11:0: 'NonSplitAllGenusTwist.Community.endpoints_of_grenie_molteni' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:12:0: 'NonSplitAllGenusTwist.Community.window_lower_and_witness_of_gm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/NonSplitAllGenusTwist/Community/VerifyCommunityGlue.lean:13:0: 'NonSplitAllGenusTwist.Community.nonSplit_all_genus_prime_twist_of_gm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (18315 jobs).
+LAKE_BUILD_EXIT=0
+
+## leanchecker -v
+--- leanchecker -v Conjectures.Erdos.Ms24NonsplitGrenieMolteniShortWindowV2 ---
+replaying Conjectures.Erdos.Ms24NonsplitGrenieMolteniShortWindowV2
+LEANCHECKER_EXIT=0 (Conjectures.Erdos.Ms24NonsplitGrenieMolteniShortWindowV2)
+--- leanchecker -v NonSplitAllGenusTwist.Community.GlueAssembly ---
+replaying NonSplitAllGenusTwist.Community.GlueAssembly
+LEANCHECKER_EXIT=0 (NonSplitAllGenusTwist.Community.GlueAssembly)
+--- leanchecker -v NonSplitAllGenusTwist.Community.VerifyCommunityGlue ---
+replaying NonSplitAllGenusTwist.Community.VerifyCommunityGlue
+LEANCHECKER_EXIT=0 (NonSplitAllGenusTwist.Community.VerifyCommunityGlue)
