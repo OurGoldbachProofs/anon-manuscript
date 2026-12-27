@@ -1,0 +1,326 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source integrity PASS
+lake --wfail build PASS
+28 modules | 3401 lines | 277 named declarations
+277 audited, 10 empty
+PosetBalanceOneThird.Frame | none
+PosetBalanceOneThird.Move | none
+PosetBalanceOneThird.aboveGap | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.above_atom | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.above_end | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.above_nonneg | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.above_votes | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.atMost | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.atlas | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.atom | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.attach | none
+PosetBalanceOneThird.attach_inj | propext
+PosetBalanceOneThird.awake | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.backwardsOrder | none
+PosetBalanceOneThird.balanced_by_vote | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.barrier | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.barrier_separation | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.barrier_value | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.base_entry | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.base_hyp | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.base_loss | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.blocks | none
+PosetBalanceOneThird.both | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.both_flip | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.boundary_limit | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.branch_low | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.branch_mesh | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.branch_pair | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.branch_tail | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.budget | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.bulk_limit | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.caseD | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.catWord | none
+PosetBalanceOneThird.cat_inj | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_connected | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_degree | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_loss | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_nonneg | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_off | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_pair | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_row | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_scale | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_symm | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chart_total | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.child | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.child_split | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.chord | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.coefficient_test | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.compatible | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.compose_full | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.connectedM | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.consecutive | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.consecutive_limit | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.constants | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.correct | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.correct_mean | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.correct_onto | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.countPath | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cross_zero | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cumulative | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cut | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cut_comm | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cut_lead_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cut_len | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cut_ne | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.cut_ready | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.detach | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.diag_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.diag_zero | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.direct | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.direct_correct | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.dual_ways | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.exactBalance | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.excess | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.excess_diff | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.excess_end | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.excess_step | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.exclusive_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.exists_ready | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ext_cons | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ext_decompose | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.extension | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.extension_length | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.extension_nodup | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.feasible | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_card | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_disjoint | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_inverse | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_minor | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_orders | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_out | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_total | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fence_vote_step | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fib_strict | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.filter_first | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.filtered | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.filters_product | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.first_le | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.first_only | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.first_row_test | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.first_vote | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fixed_rank | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.fixed_window_obstruction | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.form | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.form_comm | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.form_energy | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.form_expand | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.form_lin | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.forward | none
+PosetBalanceOneThird.frame_count | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.frame_spec | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.frames | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.gapCount | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.gap_at_cut | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.guard_swap | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.guarded | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.guarded_tail | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.guarded_three | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.hyp | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.hyp_of_slice | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ideals_product | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.inherit_row | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.initial | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.initial_fkg | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.initial_iff | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.initial_transfer | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.instBlocks | none
+PosetBalanceOneThird.instBoth | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.instReady | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.isolated | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.joinAt | none
+PosetBalanceOneThird.join_attach | propext
+PosetBalanceOneThird.join_order | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.join_step | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.jointRank | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.jointVotes | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.kahn_saks_cut | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.large_scale | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.lead | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.left_minor | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.localBalance | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.local_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.local_formula | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.local_numeric | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.loss | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.lowerClosed | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.lower_sum | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.macroscopic_if_slack | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mass | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mass_product | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mass_value | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mass_zero | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mean_pair | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mem_fence | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mem_orders | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.mem_series | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.minority | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.minority_comm | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.moment_line | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.negative_moment | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.newLeft | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.newLeft_pay | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.newRight | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.newRight_pay | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.newly | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.no_uniform_slack | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.obstruction | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.oldPair | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.oldPair_pay | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.oneBranch | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders_empty | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders_partition | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders_pos | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders_single | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders_stat | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.orders_sum | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.packed | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.pair_exact | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.pair_orders | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.path_constraint | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.path_log_concave | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.paths | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.paths_pos | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.pay | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.point | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.positive_chart | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.positive_pair | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.proj | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.pull_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.pull_squares | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rankCount | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rankEvent | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rank_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rank_ceiling | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rank_filter | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rank_path | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rank_separated | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ratio_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.reaches | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ready | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rescale | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rest | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.rest_up | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.right_minor | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.row | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.row_lin | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.row_zero | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.same_side | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.scalar_cap | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.second_mass | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.separated | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.series | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.series_bounds | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.series_exact | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.shape | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.shared_bound | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sharpA | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sharpB | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sharp_caseD | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sharp_histogram | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sharp_pair | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sharp_rows | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.shepp_xyz | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.shifted_comparison_fails | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.six | none
+PosetBalanceOneThird.six_exact | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.slope | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.slope_spec | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.small_scale | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.smooth | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.smooth_cont | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.smooth_zero | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.split_order | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.stanley | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.stanley_inside | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.start_after | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.starts | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.starts_erase | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.starts_mem | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.starts_sub | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.step | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sum_budget | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.sum_lead | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.symmM | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.threshold | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ticket | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.tile | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.tile_eq | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.tile_lt | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.tilt | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.totalRank | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.total_sum | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.transport | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.triple | Quot.sound, propext
+PosetBalanceOneThird.triple_exact | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.triple_orders | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.twoChains | Quot.sound, propext
+PosetBalanceOneThird.two_branches | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.two_vote | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.up_erase | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.up_inter | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.upper_sum | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.upwards | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.vote_total | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.votes | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.votes_left | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.votes_right | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.votes_self | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.votes_sum | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.walk | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.walk_mean | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.walk_row | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ways | Classical.choice, Quot.sound, propext
+PosetBalanceOneThird.ways_sum | Classical.choice, Quot.sound, propext
+Checked export coverage 277 including 196 proofs
+543 namespace constants incl. generated auxiliaries | 18 empty | 0 outside allowed set
+266 generated entries checked in aggregate
+leanchecker -v and --fresh PosetBalanceOneThird.PboAtlas PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboBase PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboBoundary PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboCorrelation PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboCriterion PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboDefect PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboExtremal PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboFence PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboFilters PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboGap PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboHeightThree PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboIdeals PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboInduction PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboMatrix PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboMean PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboOrdinal PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboPeel PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboPrefixes PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboSharp PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboSix PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboStanley PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboTails PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboThreshold PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboTransport PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboWalls PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboWidthThree PASS
+leanchecker -v and --fresh PosetBalanceOneThird.PboWords PASS
+leanchecker -v and --fresh PosetBalanceOneThird PASS
+leanexport whole
+d6e89ca45ec077f51ffff6db2d7830c993961b89fe40e3b19d780aac27e85cd1
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 23410 declarations
+con-leche: accepted 23409 declarations (--verified)
+con-ron: accepted 23409 declarations (--verified)
+6/6 PASS

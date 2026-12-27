@@ -1,0 +1,18 @@
+import PosetBalanceOneThird.PboStanley
+import PosetBalanceOneThird.PboWidthThree
+import PosetBalanceOneThird.PboHeightThree
+import PosetBalanceOneThird.PboCorrelation
+import PosetBalanceOneThird.PboDefect
+import PosetBalanceOneThird.PboGap
+import PosetBalanceOneThird.PboCriterion
+import PosetBalanceOneThird.PboSharp
+import PosetBalanceOneThird.PboSix
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
+namespace PosetBalanceOneThird
+
+end PosetBalanceOneThird
