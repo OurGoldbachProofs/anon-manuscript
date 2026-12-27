@@ -1,0 +1,334 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+56 existing source paths. No path, namespace directory or basename collisions.
+EffectiveDiscriminantsAndMalle/CubicClosures.lean 202 lines, 12 theorems, 12 definitions
+EffectiveDiscriminantsAndMalle/GeometryComparison.lean 132 lines, 7 theorems, 4 definitions
+EffectiveDiscriminantsAndMalle/Interfaces.lean 118 lines, 1 theorems, 10 definitions
+EffectiveDiscriminantsAndMalle/KernelPositivity.lean 168 lines, 15 theorems, 9 definitions
+EffectiveDiscriminantsAndMalle/KummerCount.lean 137 lines, 7 theorems, 1 definitions
+EffectiveDiscriminantsAndMalle/KummerSieve.lean 149 lines, 9 theorems, 1 definitions
+EffectiveDiscriminantsAndMalle/PermutationOrbits.lean 210 lines, 11 theorems, 30 definitions
+EffectiveDiscriminantsAndMalle/PrimeCycles.lean 133 lines, 10 theorems, 6 definitions
+EffectiveDiscriminantsAndMalle/QuadraticClassification.lean 375 lines, 23 theorems, 7 definitions
+EffectiveDiscriminantsAndMalle/QuadraticRegulators.lean 202 lines, 12 theorems, 5 definitions
+EffectiveDiscriminantsAndMalle/Rabinowitsch.lean 182 lines, 9 theorems, 2 definitions
+EffectiveDiscriminantsAndMalle/ReducedForms.lean 185 lines, 11 theorems, 13 definitions
+EffectiveDiscriminantsAndMalle/RelativeLimits.lean 99 lines, 7 theorems, 1 definitions
+EffectiveDiscriminantsAndMalle/SexticGrowth.lean 115 lines, 8 theorems, 7 definitions
+EffectiveDiscriminantsAndMalle/ZeroMajorant.lean 216 lines, 14 theorems, 14 definitions
+EffectiveDiscriminantsAndMalle.lean 93 lines, 5 theorems, 1 definitions
+Clean lake build EffectiveDiscriminantsAndMalle PASS
+'EffectiveDiscriminantsAndMalle.CubicClosures.characterTable' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.massIdentity' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.localExponent' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.signedClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.inertiaChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.wildLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.signedExamples' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.traceAndRelativeNorm' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.wildValuations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.indexCorrection' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.squareFailure' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.cubeFailure' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.factorial_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.exponential_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.tower_checks' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.finite_comparison' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.GeometryComparison.every_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.criticalOrdinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.cosine_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.wing_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.corr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.damped_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.spectral_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.density_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.density_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.prime_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.strip_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.preserve_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.drop_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.injectiveMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.sumBoxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.geometricStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.effectiveLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.noOriginalEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.densityEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.localSieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.packingConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.largeSieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.normBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.orderTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.coefficientBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.directionCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.rayUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.wreathGroup' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.cycleTypes' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.wreathIndex' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.rationalConjugacy' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.cyclotomicFibre' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.twistedPairs' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.axisGeneration' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.baseQuotient' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.regularActions' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.smallActions' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.checkedActions' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PrimeCycles.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.noFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.fullIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.minimumPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.primeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.powerCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.primeOrbitSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.rationalAndSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.fundamental_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.position_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.row_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.rows_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.card_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.square_mod_four' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.card_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.listed_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.byBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.field_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.ceilings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.signed_member' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.signed_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.sign_le_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.split_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.square_lift' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.odd_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.dyadic_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.localSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.firstSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.fundamentalMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.primeDiscriminants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.realExamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.classOneCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.regulatorGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.powerAmbiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.keepUnitAndValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.ambiguityExample' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.scalarThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.noScalarCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.fold_root' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.small_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.from_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.prime_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.centre_odd' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.unique_of_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.short_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.fundamental_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.reaches_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.from_scan' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.squareTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.valid_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.low' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.middle' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.high' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.lists_and_exclusions' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.RelativeLimits.classCut_of_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.RelativeLimits.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.RelativeLimits.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.RelativeLimits.upper_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.RelativeLimits.quartic_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.RelativeLimits.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.RelativeLimits.distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.subdirectCases' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.SexticGrowth.diagonal' depends on axioms: [Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.independent' depends on axioms: [Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.maximumTwisted' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.predicted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.originalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.noFiniteLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.decreasing_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.logtail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.power_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.single_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.ordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.sum_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.lower_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.lower_log_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.upper_log_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.imaginary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.quadratic_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.one_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.beyondTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.imaginaryList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.exactCutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.rootBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.logExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.cubicLoss' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.quadraticLoss' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.CubicClosures.sexticLoss' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.mass' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.twoGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.threeGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.fullGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.massTriple' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.CubicClosures.depressedDisc' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.CubicClosures.detThree' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.GeometryComparison.minkLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.GeometryComparison.table' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.GeometryComparison.valid' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.GeometryComparison.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.Continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.DedekindERH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.ArtinRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.archMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.primeTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.zeroTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.PoitouWeil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Interfaces.KummerBoxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.wing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.damped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.stripDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.lineIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.stripIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.logRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KernelPositivity.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerCount.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.KummerSieve.pairDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.act' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.pack' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.product' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.distinct' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.permutation' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.transitiveGroup' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.firstReturn' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.cycleLengths' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.index' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.minIndex' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.minimal' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.toPower' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.linked' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.leastInOrbit' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.b' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.cyclic' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.kleinFour' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.triangle' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.square' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.tetrahedron' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.fullFour' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.sextic' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.wreath' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.axis' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.fullPowers' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.twisted' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.splitPowers' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.baseGroup' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.spanAxis' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PermutationOrbits.profile' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.PrimeCycles.permutationIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.minReached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.reciprocalIndex' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.powerRelated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.PrimeCycles.primeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.Reduced' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.Forms' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.positions' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.toForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.toPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.gaussEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticClassification.negative' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.normTest' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.noEarlier' depends on axioms: [propext]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.localTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.QuadraticRegulators.unitValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.value' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.Rabinowitsch.principal' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ReducedForms.one' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.two' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.signs' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.row' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.rows' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.count' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.reaches' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.possible' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.check' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.scan' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.squareTest' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.base' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.ReducedForms.fundamental' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.RelativeLimits.classCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.subdirect' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.SexticGrowth.allowed' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.SexticGrowth.fibre' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.SexticGrowth.spectrum' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.SexticGrowth.originalA' depends on axioms: [propext, Quot.sound]
+'EffectiveDiscriminantsAndMalle.SexticGrowth.originalB' does not depend on any axioms
+'EffectiveDiscriminantsAndMalle.SexticGrowth.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.coefficientA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.coefficientB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.coefficientC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.gammaJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.ZeroMajorant.HadamardData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveDiscriminantsAndMalle.imaginaryInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+All printed dependencies PASS
+leanchecker -v EffectiveDiscriminantsAndMalle.CubicClosures ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.GeometryComparison ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.Interfaces ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.KernelPositivity ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.KummerCount ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.KummerSieve ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.PermutationOrbits ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.PrimeCycles ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.QuadraticClassification ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.QuadraticRegulators ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.Rabinowitsch ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.ReducedForms ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.RelativeLimits ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.SexticGrowth ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle.ZeroMajorant ACCEPT
+leanchecker -v EffectiveDiscriminantsAndMalle ACCEPT
+Checked export membership of all 161 theorems and 123 definitions/structures.
+Export SHA256 05e15b650e73c949b68a02e280b3fbfc77329c5e9bed09d26851504bd9874de7
+Export dependencies Classical.choice, Quot.sound, propext
+lean4lean kernel accepts the solution
+con-leche: accepted 50152 declarations (--verified)
+con-leche kernel accepts the solution
+con-ron: accepted 50152 declarations (--verified)
+con-ron kernel accepts the solution
+nanoda kernel accepts the solution
+Lean paranoid kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 ACCEPT
+PASS 16 modules, 161 named theorems
