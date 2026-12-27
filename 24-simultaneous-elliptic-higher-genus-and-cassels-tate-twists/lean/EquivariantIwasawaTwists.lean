@@ -1,0 +1,20 @@
+import EquivariantIwasawaTwists.Accounting
+import EquivariantIwasawaTwists.Blocks
+import EquivariantIwasawaTwists.Campaign
+import EquivariantIwasawaTwists.Coupled
+import EquivariantIwasawaTwists.Cyclotomic
+import EquivariantIwasawaTwists.Examples
+import EquivariantIwasawaTwists.Grid
+import EquivariantIwasawaTwists.Interfaces
+import EquivariantIwasawaTwists.Laurent
+import EquivariantIwasawaTwists.Parity
+import EquivariantIwasawaTwists.Pfaffian
+import EquivariantIwasawaTwists.Regular
+import EquivariantIwasawaTwists.Series
+import EquivariantIwasawaTwists.ShortWindow
+import EquivariantIwasawaTwists.Specialization
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

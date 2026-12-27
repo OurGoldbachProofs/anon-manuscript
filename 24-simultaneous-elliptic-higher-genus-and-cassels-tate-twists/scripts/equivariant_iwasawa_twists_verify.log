@@ -1,0 +1,209 @@
+EquivariantIwasawaTwists.lean: OK
+EquivariantIwasawaTwists/Accounting.lean: OK
+EquivariantIwasawaTwists/Blocks.lean: OK
+EquivariantIwasawaTwists/Campaign.lean: OK
+EquivariantIwasawaTwists/Coupled.lean: OK
+EquivariantIwasawaTwists/Cyclotomic.lean: OK
+EquivariantIwasawaTwists/Examples.lean: OK
+EquivariantIwasawaTwists/Grid.lean: OK
+EquivariantIwasawaTwists/Interfaces.lean: OK
+EquivariantIwasawaTwists/Laurent.lean: OK
+EquivariantIwasawaTwists/Parity.lean: OK
+EquivariantIwasawaTwists/Pfaffian.lean: OK
+EquivariantIwasawaTwists/Regular.lean: OK
+EquivariantIwasawaTwists/Series.lean: OK
+EquivariantIwasawaTwists/ShortWindow.lean: OK
+EquivariantIwasawaTwists/Specialization.lean: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+verify.sh: OK
+sources.sha256 OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source audit OK. Modules 16 maximum lines 176 declarations 133
+Clean lake build
+✔ [18250/18282] Built EquivariantIwasawaTwists.Interfaces (3.4s)
+✔ [18252/18282] Built EquivariantIwasawaTwists.Regular (3.4s)
+✔ [18254/18282] Built EquivariantIwasawaTwists.Cyclotomic (3.5s)
+✔ [18256/18282] Built EquivariantIwasawaTwists.Pfaffian (3.6s)
+✔ [18258/18282] Built EquivariantIwasawaTwists.Blocks (3.8s)
+✔ [18260/18282] Built EquivariantIwasawaTwists.Laurent (4.1s)
+✔ [18262/18282] Built EquivariantIwasawaTwists.Series (4.3s)
+✔ [18264/18282] Built EquivariantIwasawaTwists.Examples (4.4s)
+✔ [18266/18282] Built EquivariantIwasawaTwists.ShortWindow (3.5s)
+✔ [18268/18282] Built EquivariantIwasawaTwists.Parity (3.4s)
+✔ [18270/18282] Built EquivariantIwasawaTwists.Grid (3.2s)
+✔ [18272/18282] Built EquivariantIwasawaTwists.Accounting (3.5s)
+✔ [18274/18282] Built EquivariantIwasawaTwists.Specialization (3.6s)
+✔ [18276/18282] Built EquivariantIwasawaTwists.Coupled (3.1s)
+✔ [18278/18282] Built EquivariantIwasawaTwists.Campaign (2.9s)
+✔ [18280/18282] Built EquivariantIwasawaTwists (2.7s)
+Build completed successfully (18282 jobs).
+Clean lake build EquivariantIwasawaTwists passed: 0 warnings, 0 errors
+EquivariantIwasawaTwists.weighted_order [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.kato_boundary [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.EulerData.no_leak [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.EulerData.jump [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.KidaData.cyclic [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.KidaData.primitive [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.KidaData.two_layers [propext]
+EquivariantIwasawaTwists.transfer [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.weight_one [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.split [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.Stable [Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.transport [Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.cross [Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.orthogonal [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.pairing [Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.separates [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.duality [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Campaign.descend [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Campaign.no_growth [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Campaign.exact_rank [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Campaign.prescription [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Campaign.tuple [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Campaign.norm_surjective [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.cost [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.section_poly [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.shared [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.simultaneous [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.pfaffian_witness [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Cyclotomic.raise [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Cyclotomic.word [propext]
+EquivariantIwasawaTwists.Cyclotomic.commutator [propext]
+EquivariantIwasawaTwists.Cyclotomic.support [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Cyclotomic.line [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Cyclotomic.repair [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.Plane []
+EquivariantIwasawaTwists.Examples.wedge [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.i [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.j [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.quaternion [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.entry [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.unique_form [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.scalar_commutant [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.odd_allowed [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.shear [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.action [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.nonsplit [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.indecomposable [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.Standard []
+EquivariantIwasawaTwists.Examples.cycle [Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.flip []
+EquivariantIwasawaTwists.Examples.dot [Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.symmetric_group [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.root_sign [Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.grid_wall [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Examples.residual_trace [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.thin [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.wedge [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.choose [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.joint [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.descend [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.grid [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.sharp [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.height [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.primes [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.interval [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.theta [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.Endpoints [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.ArtinOrders [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.KatoAt [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.EulerData []
+EquivariantIwasawaTwists.KidaData [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Interpolation.shift [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Interpolation.add_row [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Interpolation.frozen [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Interpolation.expansion [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Interpolation.one [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.read [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.coefficient [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.affine [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.family [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.binary [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.quadratic [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.three_points [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.odd_cross [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.cross_wall [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Laurent.field_wall [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.even_of_skew [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.factor [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.sign [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.perfect [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Blocks.dichotomy [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.Mat []
+EquivariantIwasawaTwists.Pfaffian.front [Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.blocks [Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.nextBlock [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.available [Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.pf [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.diag [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.no_pivot [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.split [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Pfaffian.pf_sq [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.form [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.alt [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.linear [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.invariant [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.coefficient [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.radical [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.iterates [propext]
+EquivariantIwasawaTwists.Regular.odd [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Regular.cosets [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.Prepared [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.Good [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.first [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.product [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.unit [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.detect [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.constant [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.constant_unit [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.finite_layer_unit [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.layer [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.unique_exponent [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.small_reading [Quot.sound, propext]
+EquivariantIwasawaTwists.Series.ambiguity [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.member [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.budget [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.lower [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Window.witness [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.gluing [propext]
+EquivariantIwasawaTwists.integral_wall [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.odd_gluing [propext]
+EquivariantIwasawaTwists.Series.factors [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.compare [Classical.choice, Quot.sound, propext]
+EquivariantIwasawaTwists.Series.euler [Classical.choice, Quot.sound, propext]
+#print axioms OK 133 of 133 (100%)
+replaying EquivariantIwasawaTwists.Accounting
+replaying EquivariantIwasawaTwists.Blocks
+replaying EquivariantIwasawaTwists.Campaign
+replaying EquivariantIwasawaTwists.Coupled
+replaying EquivariantIwasawaTwists.Cyclotomic
+replaying EquivariantIwasawaTwists.Examples
+replaying EquivariantIwasawaTwists.Grid
+replaying EquivariantIwasawaTwists.Interfaces
+replaying EquivariantIwasawaTwists.Laurent
+replaying EquivariantIwasawaTwists.Parity
+replaying EquivariantIwasawaTwists.Pfaffian
+replaying EquivariantIwasawaTwists.Regular
+replaying EquivariantIwasawaTwists.Series
+replaying EquivariantIwasawaTwists.ShortWindow
+replaying EquivariantIwasawaTwists.Specialization
+replaying RootOnly
+leanchecker -v OK for EquivariantIwasawaTwists (byte-identical RootOnly) and all submodules
+Proof bodies 95 of 95 (100%)
+Named definitions and proofs with bodies 129 of 129
+Export records 4203503
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 35983 declarations
+con-leche: accepted 35982 declarations (--verified)
+con-ron: accepted 35982 declarations (--verified)
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 kernels passed
