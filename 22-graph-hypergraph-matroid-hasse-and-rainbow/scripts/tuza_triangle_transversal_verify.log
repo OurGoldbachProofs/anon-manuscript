@@ -1,0 +1,733 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+34 modules | 4918 lines | maximum 266
+351 named | 319 generated | 670 checked
+{'abbrev': 5, 'def': 75, 'instance': 2, 'theorem': 269}
+Named | Classical.choice, Quot.sound, propext | 322
+Named | Quot.sound | 1
+Named | Quot.sound, propext | 12
+Named | none | 13
+Named | propext | 3
+All | Classical.choice, Quot.sound, propext | 550
+All | Quot.sound | 3
+All | Quot.sound, propext | 39
+All | none | 23
+All | propext | 55
+TuzaTriangleTransversal.Active | def | none
+TuzaTriangleTransversal.Active.eq_1 | generated | none
+TuzaTriangleTransversal.Active.match_1 | generated | none
+TuzaTriangleTransversal.Alone | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Alone.apart | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ApartBlue | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ApartBlue.extend | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Attained | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.congr_simp | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.red_card | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.red_card._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.spokes | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.two_blue | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.unique | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Bicolor.unique._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.BinaryChain | abbrev | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.BlueSides | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Corners | def | Quot.sound, propext
+TuzaTriangleTransversal.Corners.match_1 | generated | none
+TuzaTriangleTransversal.Corners.third | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Corners.third._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Corners.third._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Corners.third._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Corners.third._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Corners.third._simp_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.Corners.turn | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Degenerate | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Edge | abbrev | none
+TuzaTriangleTransversal.Exclusive | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FaceClosed | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FaceClosed.rest_closed | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Family | abbrev | Quot.sound, propext
+TuzaTriangleTransversal.FanPair | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FanPair.congr_simp | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FractionalCover | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FractionalCover.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FractionalPacking | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.FractionalPacking.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Hits | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Hits.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Level | def | Quot.sound, propext
+TuzaTriangleTransversal.NextPiece | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs.add | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs.apart_blue | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs.away | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs.join | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Packs.sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Pairs | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Palette | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Piece | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Piece.rename | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Proper | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Proper.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Proper.self | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Proper.sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Quad | abbrev | none
+TuzaTriangleTransversal.Raised | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Raised.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Reducible | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Reducible.congr_simp | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Relaxed | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Relaxed._proof_1 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_10 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_11 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_12 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_13 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_14 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_15 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_16 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_17 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_18 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_19 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_2 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_20 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_21 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_22 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_23 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_24 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_3 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_4 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_5 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_6 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_7 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_8 | generated | propext
+TuzaTriangleTransversal.Relaxed._proof_9 | generated | propext
+TuzaTriangleTransversal.Reservoir | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Simplex | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Simplex.add | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Simplex.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Simplex.sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Spanned | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Spanned.eq_on | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Spanned.map | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Spanned.plus | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Spanned.weaken | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Thick | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ThreeParts | abbrev | none
+TuzaTriangleTransversal.Triangle | def | Quot.sound, propext
+TuzaTriangleTransversal.Triangle.congr_simp | generated | Quot.sound, propext
+TuzaTriangleTransversal.Triangle.size | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangle.size._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangle.size._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangle.size._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangles | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangles.clean | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangles.congr_simp | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangles.proper | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangles.sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Triangles.total | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Turn | def | Quot.sound, propext
+TuzaTriangleTransversal.Turn.congr_simp | generated | Quot.sound, propext
+TuzaTriangleTransversal.Turn.hits | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.Valid | def | none
+TuzaTriangleTransversal.activeDec | instance | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.activeVertices | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.activeVertices.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_clique._proof_7 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.active_neighbor | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.add_le | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.anchor | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.atom | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.atom.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.available_real | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.avoid_one_base | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.avoid_one_base._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.bipartite_transversal | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.bipartite_transversal._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.bisect | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.bisect._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.blue | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_bound | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_7 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_pair._proof_8 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.book_turns | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.boundary | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.boundary_atom | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.boundary_empty | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.boundary_insert | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.boundary_nonzero | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.bridge_vertex | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cancelChain | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cannot_double | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cannot_double._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.chain_strict | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.chain_strict._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.chain_strict._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.choices | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.choices.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.closed_faces | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_eight | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_eight._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_first | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_first._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_quarters | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_quarters._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_rows | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colored_rows._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colorful_chain | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colorful_chain._proof_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.colorful_chain._proof_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.colorful_chain._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.colorful_matching | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.common_point | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.completeThree | def | none
+TuzaTriangleTransversal.completeThree._proof_1 | generated | none
+TuzaTriangleTransversal.completeThree._proof_2 | generated | none
+TuzaTriangleTransversal.completeThree.eq_1 | generated | none
+TuzaTriangleTransversal.complete_tripartite | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.complete_tripartite._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cone | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cone_atom | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cone_identity | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.copies | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.copies.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.copies_exact | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.copies_exact._simp_4 | generated | Quot.sound, propext
+TuzaTriangleTransversal.copies_five | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.copies_four | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.corner | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.corner._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.corner._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.corner._simp_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.corners_exist | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.coverValues | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cover_le | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cover_lower | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cover_union | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cover_values_ne | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.crossing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.crossing._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cubic_support | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cubic_support._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cubic_support._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cubic_support._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cubic_support._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cut | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cut._proof_2 | generated | propext
+TuzaTriangleTransversal.cut._proof_3 | generated | propext
+TuzaTriangleTransversal.cutMixed | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cutMixed._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cutMixed._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cutMixed._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.cut_le | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.deficient_palette | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.deficient_palette._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.deficient_palette._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.deficient_palette._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.delete_le | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.dense_packing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.dense_packing._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.density | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.density._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.density._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.density._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.direction | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.direction._proof_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.direction._simp_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.drop_cost | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.dual_bound | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.dual_identity | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.dual_optimum | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.enabled | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ends | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ends_pair | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ends_pair._simp_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.ends_sum | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.entry_le_load | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.face | def | Quot.sound, propext
+TuzaTriangleTransversal.face.eq_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.face_flip | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.face_rotate | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.face_swap | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.face_swap._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.faces | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.faces.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.faces_tri | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.failed_link | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.failed_link._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.failed_link._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.failed_link._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.failed_link._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.failed_link._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_disjoint | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_disjoint._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_disjoint._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_disjoint._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_disjoint._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_disjoint._simp_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.fan_full | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_full._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_full._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_full._simp_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_full._simp_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fan_pair | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fill_cycle | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.finite_game | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.first_row | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five._proof_1 | generated | propext
+TuzaTriangleTransversal.five.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_degree | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_eq | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_exact | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_exact._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_neighbors | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_neighbors._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_neighbors._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_no_three | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_piece | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_piece._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.five_wall | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.flipAt | def | none
+TuzaTriangleTransversal.flipAt.congr_simp | generated | Quot.sound
+TuzaTriangleTransversal.flipAt.eq_1 | generated | none
+TuzaTriangleTransversal.flip_flip | theorem | Quot.sound, propext
+TuzaTriangleTransversal.force_paired | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.force_reduction | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.forced_bridge | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.forced_bridge._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.forced_bridge._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.forced_bridge._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.forced_bridge._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.forced_spokes | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four._proof_1 | generated | propext
+TuzaTriangleTransversal.four.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_colorable | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_degenerate | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_degenerate_family | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_degenerate_family._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_degree | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_eq | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_eq._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_eq._simp_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_exact | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_exact._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_faces | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_faces._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_piece | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_rows | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.four_wall | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fourth | def | propext
+TuzaTriangleTransversal.fourth._proof_1 | generated | propext
+TuzaTriangleTransversal.fourth_all | theorem | propext
+TuzaTriangleTransversal.fourth_symm | theorem | propext
+TuzaTriangleTransversal.fractional_mass | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fractional_mass._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.fractional_sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.general_rows._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glue_packing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glue_packing._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glued_five | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glued_five._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glued_four | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glued_four._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glued_pair | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.glued_pair._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.graded_contraction | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.graded_contraction._proof_3 | generated | Quot.sound, propext
+TuzaTriangleTransversal.graded_contraction._proof_4 | generated | Quot.sound, propext
+TuzaTriangleTransversal.graded_contraction._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.graphFamily | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.graphFamily.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.graph_bound | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.graph_tri | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.greedy_wall | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.greedy_wall._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.greedy_wall._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.half | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.half._simp_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.heavy_triangle | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.hit_rename | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.incidence_count | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.incidence_lower | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._proof_7 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.inside_clique._simp_3 | generated | propext
+TuzaTriangleTransversal.inside_clique._simp_4 | generated | Quot.sound, propext
+TuzaTriangleTransversal.intersecting_cover | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.joint_hit | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.joint_pack | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.krivelevich | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.krivelevich_cover | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.krivelevich_packing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.last_rows | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.last_rows._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.last_rows._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.last_rows._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.latinFace | def | Quot.sound, propext
+TuzaTriangleTransversal.latinFace.eq_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.latin_meet | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.latin_packing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.layer | def | Quot.sound
+TuzaTriangleTransversal.layer.eq_1 | generated | Quot.sound
+TuzaTriangleTransversal.level_orient | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.level_orient._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.level_orient._simp_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.level_packing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.liftChain | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.liftChain.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.lift_atom | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.load | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.load.congr_simp | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.load.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.load_nonneg | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.load_step | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.load_step._simp_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.lone | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.lone_clear | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.lone_sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.maximum | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.maximum_hits | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.maximum_hits._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.meet_one._simp_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_active | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_choices | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_face | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_faces | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_graphFamily | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_graphFamily._simp_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_lone | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_near | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_rest | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_supp | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.mem_tight | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.minimum | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.near | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.near.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.nu | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.nuStar | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.nuStar.congr_simp | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.nu_le_tau | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.opposite | def | none
+TuzaTriangleTransversal.opposite.eq_1 | generated | none
+TuzaTriangleTransversal.orient | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.orient._simp_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.pack_le | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.pack_rename | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.packingValues | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.packing_saddle | theorem | none
+TuzaTriangleTransversal.packing_three | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.packing_three_graph | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.packing_union | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.packing_union._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.padded | def | none
+TuzaTriangleTransversal.padded_pool | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.padded_pool._proof_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.padded_pool._proof_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.paired_ne | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.pairs_unique | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.partIndex | def | none
+TuzaTriangleTransversal.partIndex.eq_1 | generated | none
+TuzaTriangleTransversal.part_supp | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.partial_load | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.peel | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.peel._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.peel._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.perturb | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.primal_ray | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.private_cut | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.private_cut._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.private_group | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.private_spine | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.project_real | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.proper_disjoint | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.proper_rename | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.proper_union | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.pushChain | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_atom | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_boundary | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_cone | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_cone._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_cone._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_cone._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_cone._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.push_full | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rainbow_tuza | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rainbow_tuza._proof_2 | generated | propext
+TuzaTriangleTransversal.rainbow_tuza._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rainbow_tuza._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rainbow_tuza._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rainbow_tuza._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rainbow_tuza._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_10 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_11 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_12 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_13 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_14 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_15 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_16 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_17 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_2 | generated | propext
+TuzaTriangleTransversal.random_turns._proof_3 | generated | propext
+TuzaTriangleTransversal.random_turns._proof_4 | generated | propext
+TuzaTriangleTransversal.random_turns._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.random_turns._proof_7 | generated | propext
+TuzaTriangleTransversal.random_turns._proof_8 | generated | propext
+TuzaTriangleTransversal.random_turns._proof_9 | generated | propext
+TuzaTriangleTransversal.red | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.red.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.red_not | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.red_page | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.red_residual | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.reduce_one | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.reduction_step | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.reduction_step._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.refine_pair | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.refine_pair._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.regular_count | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.regular_count._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.regular_count._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.regular_count._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.regular_count._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.regular_count._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.renameEdges | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rename_invariant | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rename_invariant._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rename_invariant._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.representatives | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.residual_rows | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.residual_rows._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.residual_rows._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.residual_rows._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.residual_rows._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rest | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rest_disj | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rest_sub | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.round_support | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.rowEdge | def | none
+TuzaTriangleTransversal.rowEdge.eq_1 | generated | none
+TuzaTriangleTransversal.row_cover | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.row_cover._simp_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ryser_three | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ryser_three._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ryser_three._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same | def | Quot.sound, propext
+TuzaTriangleTransversal.same._proof_1 | generated | propext
+TuzaTriangleTransversal.sameDec | instance | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same_feet | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same_feet._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same_feet._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same_feet._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same_feet._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.same_mk | theorem | Quot.sound, propext
+TuzaTriangleTransversal.scale_cover | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.screen | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separate | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separate._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separate._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separated_centers | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separated_centers._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separated_centers._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separated_centers._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.separated_centers._simp_2 | generated | Quot.sound, propext
+TuzaTriangleTransversal.sharp_barrier | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.shift_cost | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.shift_cost._simp_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.sides_blue | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.sides_blue._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.sides_blue._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.single_pairs | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.singleton_contact | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.singleton_contact._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.small_faces | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.small_faces._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.small_faces._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.small_faces._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.small_group | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.small_group._proof_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.small_packing | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.span_atom | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.span_sum | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.span_zero | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.sparse_edges | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.split_hit | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.split_hit._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.spoke_distinct | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.star_le_cover | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.star_test | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.star_test._proof_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.star_test._proof_3 | generated | propext
+TuzaTriangleTransversal.star_test._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.star_test._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.star_test._simp_3 | generated | propext
+TuzaTriangleTransversal.strong_duality | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.sum_incidence | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.sum_levels | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp_insert | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp_mono | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp_union | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp_union._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.supp_union._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.switch_cover | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.switch_cover._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.tau | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.tauStar | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.thick_of_irreducible | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.three_colors_on | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.three_degenerate | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.three_eighths | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.three_eighths._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.three_eighths._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.three_eighths._simp_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ticket | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ticket.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ticket_cross | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ticket_left | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ticket_left._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.ticket_right | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.tight | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.tight.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.triangle_exact | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.tripartite | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.tripleBound | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.triple_pages | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.triple_pages._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.turn_active | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.turn_active._proof_1 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_10 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_11 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_12 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.turn_active._proof_13 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.turn_active._proof_14 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_15 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_16 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_2 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_3 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.turn_active._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.turn_active._proof_6 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_7 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_8 | generated | propext
+TuzaTriangleTransversal.turn_active._proof_9 | generated | propext
+TuzaTriangleTransversal.twice_atom | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.two_degenerate | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.two_degenerate._proof_1 | generated | Quot.sound, propext
+TuzaTriangleTransversal.two_pages | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.twos | def | Quot.sound, propext
+TuzaTriangleTransversal.uniform_fraction | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.unusedBlue | def | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.unusedBlue.eq_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.unused_card | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.unused_card._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.valid_corners | theorem | Quot.sound, propext
+TuzaTriangleTransversal.valid_face | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_graph | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._proof_3 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._proof_4 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._proof_5 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._proof_6 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._simp_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_rows._simp_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_saddle | theorem | none
+TuzaTriangleTransversal.wang_strict | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_strict._proof_1 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.wang_strict._proof_2 | generated | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.weak_duality | theorem | Classical.choice, Quot.sound, propext
+TuzaTriangleTransversal.zero_forces_large | theorem | Classical.choice, Quot.sound, propext
+leanchecker -v and --fresh TuzaTriangleTransversal.TttBarrier PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttBooks PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttChains PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttClasses PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttColored PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttComponents PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttCorners PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttCut PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttDefect PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttDense PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttDuality PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttExtremal PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttFill PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttFractional PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttGeneral PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttGeometry PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttGluing PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttIntersections PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttLinks PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttPacking PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttPeeling PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttPerturb PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttRainbow PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttRandom PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttRounding PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttRyser PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttSeparation PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttSheets PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttSmall PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttThird PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttTriples PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttWalls PASS
+leanchecker -v and --fresh TuzaTriangleTransversal.TttWang PASS
+leanchecker -v and --fresh TuzaTriangleTransversal PASS
+leanexport 670/670 covered
+Export SHA-256 9070166e5409c1ba781576f90960261709485bb8441779dee9be0b276280619e
+checked 26464 declarations
+con-leche: accepted 26463 declarations (--verified)
+con-ron: accepted 26463 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS

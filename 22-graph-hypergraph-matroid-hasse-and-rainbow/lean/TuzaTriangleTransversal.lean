@@ -1,0 +1,14 @@
+import TuzaTriangleTransversal.TttWang
+import TuzaTriangleTransversal.TttDense
+import TuzaTriangleTransversal.TttFractional
+import TuzaTriangleTransversal.TttGluing
+import TuzaTriangleTransversal.TttWalls
+import TuzaTriangleTransversal.TttBarrier
+import TuzaTriangleTransversal.TttLinks
+import TuzaTriangleTransversal.TttTriples
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
