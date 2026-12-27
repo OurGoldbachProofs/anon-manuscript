@@ -530,3 +530,10 @@ srcDir = "lean"
 globs = ["OddPrimeSelmerLifting", "OddPrimeSelmerLifting.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "Harvested"
+srcDir = "lean/Harvested"
+roots = ["Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization"]
+globs = ["Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization"]
+allowNonModules = true

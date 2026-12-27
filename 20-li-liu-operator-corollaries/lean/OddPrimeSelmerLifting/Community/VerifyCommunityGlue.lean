@@ -1,0 +1,14 @@
+import OddPrimeSelmerLifting.Community.GlueAssembly
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization
+#print axioms OddPrimeSelmerLifting.Community.velu_3isogeny_package
+#print axioms OddPrimeSelmerLifting.Community.mordell_velu_3isogeny
+#print axioms OddPrimeSelmerLifting.Community.factorial_and_degree_bound
+#print axioms OddPrimeSelmerLifting.Community.gm_normalized_error_le_100
+#print axioms OddPrimeSelmerLifting.Community.chebotarev_short_window_of_gm
+#print axioms OddPrimeSelmerLifting.Community.short_prime_of_explicit_eta_cutoff
+#print axioms OddPrimeSelmerLifting.Community.moving_short_of_explicit_eta_cutoff

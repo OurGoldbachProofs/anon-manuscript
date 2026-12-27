@@ -84,3 +84,10 @@ srcDir = "lean"
 globs = ["HenonPlaneV8.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "Harvested"
+srcDir = "lean/Harvested"
+roots = ["Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget"]
+globs = ["Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget"]
+allowNonModules = true

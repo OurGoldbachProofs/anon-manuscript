@@ -1,0 +1,11 @@
+import HigherDimDynamics.Community.GlueAssembly
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+
+#print axioms Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget
+#print axioms HigherDimDynamics.Community.cm_lattice_and_boundary_invariance
+#print axioms HigherDimDynamics.Community.symmetric_cube_and_unbounded_degree
+#print axioms HigherDimDynamics.Community.equal_multidegree_macaulay_budget
+#print axioms HigherDimDynamics.Community.puiseux_phase_ratio_and_alldimsuite_bridge

@@ -1,0 +1,35 @@
+# Combined lake build & leanchecker -v verification log (ms20)
+# Lean toolchain: leanprover/lean4:v4.36.0 | Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+## lake build
+✔ [6187/6191] Built OddPrimeSelmerLifting.Community.GlueAssembly (4.3s)
+ℹ [6189/6191] Built OddPrimeSelmerLifting.Community.VerifyCommunityGlue (1.2s)
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:7:0: 'Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:8:0: 'OddPrimeSelmerLifting.Community.velu_3isogeny_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:9:0: 'OddPrimeSelmerLifting.Community.mordell_velu_3isogeny' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:10:0: 'OddPrimeSelmerLifting.Community.factorial_and_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:11:0: 'OddPrimeSelmerLifting.Community.gm_normalized_error_le_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:12:0: 'OddPrimeSelmerLifting.Community.chebotarev_short_window_of_gm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:13:0: 'OddPrimeSelmerLifting.Community.short_prime_of_explicit_eta_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/OddPrimeSelmerLifting/Community/VerifyCommunityGlue.lean:14:0: 'OddPrimeSelmerLifting.Community.moving_short_of_explicit_eta_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (6191 jobs).
+LAKE_BUILD_EXIT=0
+
+## leanchecker -v
+--- leanchecker -v Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization ---
+replaying Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization
+LEANCHECKER_EXIT=0 (Conjectures.Erdos.Ms20OddprimeVelu3isogenyAndShortWindowNormalization)
+--- leanchecker -v OddPrimeSelmerLifting.Community.GlueAssembly ---
+replaying OddPrimeSelmerLifting.Community.GlueAssembly
+LEANCHECKER_EXIT=0 (OddPrimeSelmerLifting.Community.GlueAssembly)
+--- leanchecker -v OddPrimeSelmerLifting.Community.VerifyCommunityGlue ---
+replaying OddPrimeSelmerLifting.Community.VerifyCommunityGlue
+LEANCHECKER_EXIT=0 (OddPrimeSelmerLifting.Community.VerifyCommunityGlue)

@@ -1,0 +1,109 @@
+# Combined lake build & leanchecker -v verification log (ms19)
+# Lean toolchain: leanprover/lean4:v4.36.0 | Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+## lake build
+⚠ [4011/5004] Replayed Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget
+warning: lean/Harvested/Conjectures/Erdos/Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget.lean:567:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: lean/Harvested/Conjectures/Erdos/Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget.lean:571:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [18251/18275] Replayed HigherDimDynamics.ProductVojtaPN
+info: lean/HigherDimDynamics/ProductVojtaPN.lean:87:0: 'HigherDimDynamics.ProductVojtaPN.gridAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/ProductVojtaPN.lean:88:0: 'HigherDimDynamics.ProductVojtaPN.filtration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/ProductVojtaPN.lean:89:0: 'HigherDimDynamics.ProductVojtaPN.denseWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/ProductVojtaPN.lean:90:0: 'HigherDimDynamics.ProductVojtaPN.gridObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/ProductVojtaPN.lean:91:0: 'HigherDimDynamics.ProductVojtaPN.denseThreshold' depends on axioms: [propext, Quot.sound]
+ℹ [18253/18275] Replayed HigherDimDynamics.BakerIteratePN
+info: lean/HigherDimDynamics/BakerIteratePN.lean:57:0: 'HigherDimDynamics.BakerIteratePN.permLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BakerIteratePN.lean:58:0: 'HigherDimDynamics.BakerIteratePN.detPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BakerIteratePN.lean:59:0: 'HigherDimDynamics.BakerIteratePN.denseDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18255/18275] Replayed HigherDimDynamics.LocalExpansion
+info: lean/HigherDimDynamics/LocalExpansion.lean:89:0: 'HigherDimDynamics.LocalExpansion.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/LocalExpansion.lean:90:0: 'HigherDimDynamics.LocalExpansion.countByWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/LocalExpansion.lean:91:0: 'HigherDimDynamics.LocalExpansion.leastDepth' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/LocalExpansion.lean:92:0: 'HigherDimDynamics.LocalExpansion.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/LocalExpansion.lean:93:0: 'HigherDimDynamics.LocalExpansion.localBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18257/18275] Replayed HigherDimDynamics.CanonicalFamilies
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:87:0: 'HigherDimDynamics.CanonicalFamilies.orbitMap' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:88:0: 'HigherDimDynamics.CanonicalFamilies.descend' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:89:0: 'HigherDimDynamics.CanonicalFamilies.fibreReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:90:0: 'HigherDimDynamics.CanonicalFamilies.scale' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:91:0: 'HigherDimDynamics.CanonicalFamilies.blockStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:92:0: 'HigherDimDynamics.CanonicalFamilies.repeatedZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/CanonicalFamilies.lean:93:0: 'HigherDimDynamics.CanonicalFamilies.boundedOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18259/18275] Replayed HigherDimDynamics.AllDegreePhase
+info: lean/HigherDimDynamics/AllDegreePhase.lean:96:0: 'HigherDimDynamics.AllDegreePhase.peak' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:97:0: 'HigherDimDynamics.AllDegreePhase.noDoublingOdd' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:98:0: 'HigherDimDynamics.AllDegreePhase.liftPrimePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:99:0: 'HigherDimDynamics.AllDegreePhase.rotations' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:100:0: 'HigherDimDynamics.AllDegreePhase.criticalSpend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:101:0: 'HigherDimDynamics.AllDegreePhase.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:102:0: 'HigherDimDynamics.AllDegreePhase.jointStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:103:0: 'HigherDimDynamics.AllDegreePhase.finalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:104:0: 'HigherDimDynamics.AllDegreePhase.nestedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:105:0: 'HigherDimDynamics.AllDegreePhase.singleSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:106:0: 'HigherDimDynamics.AllDegreePhase.sixthContraction' depends on axioms: [propext]
+info: lean/HigherDimDynamics/AllDegreePhase.lean:107:0: 'HigherDimDynamics.AllDegreePhase.sixthBound' depends on axioms: [propext, Quot.sound]
+ℹ [18261/18275] Replayed HigherDimDynamics.BoundaryDichotomy
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:118:0: 'HigherDimDynamics.BoundaryDichotomy.parityLabel' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:119:0: 'HigherDimDynamics.BoundaryDichotomy.imaginaryRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:120:0: 'HigherDimDynamics.BoundaryDichotomy.swapTranslate' depends on axioms: [propext]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:121:0: 'HigherDimDynamics.BoundaryDichotomy.swapDegree' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:122:0: 'HigherDimDynamics.BoundaryDichotomy.primitiveOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:123:0: 'HigherDimDynamics.BoundaryDichotomy.graphPrecision' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:124:0: 'HigherDimDynamics.BoundaryDichotomy.markedRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:125:0: 'HigherDimDynamics.BoundaryDichotomy.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:126:0: 'HigherDimDynamics.BoundaryDichotomy.noHigherGenus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:127:0: 'HigherDimDynamics.BoundaryDichotomy.normProduct' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:128:0: 'HigherDimDynamics.BoundaryDichotomy.chooseSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:129:0: 'HigherDimDynamics.BoundaryDichotomy.labelExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:130:0: 'HigherDimDynamics.BoundaryDichotomy.ellipticDegree' depends on axioms: [propext]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:131:0: 'HigherDimDynamics.BoundaryDichotomy.unboundedDegree' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/BoundaryDichotomy.lean:132:0: 'HigherDimDynamics.BoundaryDichotomy.jetReject' depends on axioms: [propext, Quot.sound]
+ℹ [18263/18275] Replayed HigherDimDynamics.AllDimSuite
+info: lean/HigherDimDynamics/AllDimSuite.lean:71:0: 'HigherDimDynamics.AllDimSuite.expansionGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDimSuite.lean:72:0: 'HigherDimDynamics.AllDimSuite.productBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/AllDimSuite.lean:73:0: 'HigherDimDynamics.AllDimSuite.noSevenTurn' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/AllDimSuite.lean:74:0: 'HigherDimDynamics.AllDimSuite.strictImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18265/18275] Built HigherDimDynamics.Community.GlueAssembly (1.7s)
+ℹ [18269/18275] Replayed HigherDimDynamics.MacaulayHeight
+info: lean/HigherDimDynamics/MacaulayHeight.lean:117:0: 'HigherDimDynamics.Height.stepOfMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:118:0: 'HigherDimDynamics.Height.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:119:0: 'HigherDimDynamics.Height.macaulay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:120:0: 'HigherDimDynamics.Height.sectionDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:121:0: 'HigherDimDynamics.Height.degreeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:122:0: 'HigherDimDynamics.Height.cycleIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:123:0: 'HigherDimDynamics.Height.maxDegreeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:124:0: 'HigherDimDynamics.Height.commonRepeat' depends on axioms: [propext, Quot.sound]
+info: lean/HigherDimDynamics/MacaulayHeight.lean:125:0: 'HigherDimDynamics.Height.countOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18273/18275] Built HigherDimDynamics.Community.VerifyCommunityGlue (1.1s)
+info: lean/HigherDimDynamics/Community/VerifyCommunityGlue.lean:7:0: 'Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/HigherDimDynamics/Community/VerifyCommunityGlue.lean:8:0: 'HigherDimDynamics.Community.cm_lattice_and_boundary_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/HigherDimDynamics/Community/VerifyCommunityGlue.lean:9:0: 'HigherDimDynamics.Community.symmetric_cube_and_unbounded_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/HigherDimDynamics/Community/VerifyCommunityGlue.lean:10:0: 'HigherDimDynamics.Community.equal_multidegree_macaulay_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: lean/HigherDimDynamics/Community/VerifyCommunityGlue.lean:11:0: 'HigherDimDynamics.Community.puiseux_phase_ratio_and_alldimsuite_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (18275 jobs).
+LAKE_BUILD_EXIT=0
+
+## leanchecker -v
+--- leanchecker -v Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget ---
+replaying Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget
+LEANCHECKER_EXIT=0 (Conjectures.Erdos.Ms19HigherdimCmSymmetricCubicAndMacaulayPuiseuxBudget)
+--- leanchecker -v HigherDimDynamics.Community.GlueAssembly ---
+replaying HigherDimDynamics.Community.GlueAssembly
+LEANCHECKER_EXIT=0 (HigherDimDynamics.Community.GlueAssembly)
+--- leanchecker -v HigherDimDynamics.Community.VerifyCommunityGlue ---
+replaying HigherDimDynamics.Community.VerifyCommunityGlue
+LEANCHECKER_EXIT=0 (HigherDimDynamics.Community.VerifyCommunityGlue)
