@@ -1,0 +1,22 @@
+import HigherAndOddCasselsTate.Alternating
+import HigherAndOddCasselsTate.Assembly
+import HigherAndOddCasselsTate.Campaign
+import HigherAndOddCasselsTate.Fiber
+import HigherAndOddCasselsTate.Four
+import HigherAndOddCasselsTate.Grid
+import HigherAndOddCasselsTate.Incidence
+import HigherAndOddCasselsTate.Interfaces
+import HigherAndOddCasselsTate.Laurent
+import HigherAndOddCasselsTate.Pfaffian
+import HigherAndOddCasselsTate.Primary
+import HigherAndOddCasselsTate.Relations
+import HigherAndOddCasselsTate.ShortWindow
+import HigherAndOddCasselsTate.Sieve
+import HigherAndOddCasselsTate.Stack
+import HigherAndOddCasselsTate.Transfer
+import HigherAndOddCasselsTate.Walls
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

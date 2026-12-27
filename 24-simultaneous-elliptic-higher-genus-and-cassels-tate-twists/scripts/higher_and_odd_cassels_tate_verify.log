@@ -1,0 +1,217 @@
+HigherAndOddCasselsTate.lean: OK
+HigherAndOddCasselsTate/Alternating.lean: OK
+HigherAndOddCasselsTate/Assembly.lean: OK
+HigherAndOddCasselsTate/Campaign.lean: OK
+HigherAndOddCasselsTate/Fiber.lean: OK
+HigherAndOddCasselsTate/Four.lean: OK
+HigherAndOddCasselsTate/Grid.lean: OK
+HigherAndOddCasselsTate/Incidence.lean: OK
+HigherAndOddCasselsTate/Interfaces.lean: OK
+HigherAndOddCasselsTate/Laurent.lean: OK
+HigherAndOddCasselsTate/Pfaffian.lean: OK
+HigherAndOddCasselsTate/Primary.lean: OK
+HigherAndOddCasselsTate/Relations.lean: OK
+HigherAndOddCasselsTate/ShortWindow.lean: OK
+HigherAndOddCasselsTate/Sieve.lean: OK
+HigherAndOddCasselsTate/Stack.lean: OK
+HigherAndOddCasselsTate/Transfer.lean: OK
+HigherAndOddCasselsTate/Walls.lean: OK
+lakefile.toml: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+verify.sh: OK
+sources.sha256 OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source audit OK. Modules 18 maximum lines 176 declarations 135
+Clean lake build
+✔ [18250/18286] Built HigherAndOddCasselsTate.Interfaces (4.1s)
+✔ [18252/18286] Built HigherAndOddCasselsTate.Fiber (4.1s)
+✔ [18254/18286] Built HigherAndOddCasselsTate.Pfaffian (4.7s)
+✔ [18256/18286] Built HigherAndOddCasselsTate.Alternating (4.8s)
+✔ [18258/18286] Built HigherAndOddCasselsTate.Laurent (5.2s)
+✔ [18260/18286] Built HigherAndOddCasselsTate.ShortWindow (4.5s)
+✔ [18262/18286] Built HigherAndOddCasselsTate.Walls (4.7s)
+✔ [18264/18286] Built HigherAndOddCasselsTate.Primary (5.1s)
+✔ [18266/18286] Built HigherAndOddCasselsTate.Grid (4.3s)
+✔ [18268/18286] Built HigherAndOddCasselsTate.Stack (4.7s)
+✔ [18270/18286] Built HigherAndOddCasselsTate.Relations (5.2s)
+✔ [18272/18286] Built HigherAndOddCasselsTate.Sieve (5.7s)
+✔ [18274/18286] Built HigherAndOddCasselsTate.Campaign (4.6s)
+✔ [18276/18286] Built HigherAndOddCasselsTate.Four (5.5s)
+✔ [18278/18286] Built HigherAndOddCasselsTate.Transfer (4.3s)
+✔ [18280/18286] Built HigherAndOddCasselsTate.Incidence (5.2s)
+✔ [18282/18286] Built HigherAndOddCasselsTate.Assembly (4.6s)
+✔ [18284/18286] Built HigherAndOddCasselsTate (3.9s)
+Build completed successfully (18286 jobs).
+Clean lake build HigherAndOddCasselsTate passed: 0 warnings, 0 errors
+HigherAndOddCasselsTate.skew [Quot.sound, propext]
+HigherAndOddCasselsTate.swap_zero [Quot.sound, propext]
+HigherAndOddCasselsTate.hyperplane [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.rad [Quot.sound, propext]
+HigherAndOddCasselsTate.Alt [Quot.sound, propext]
+HigherAndOddCasselsTate.smaller [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.alternating_rank [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.rk [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.even_rank [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Joint.Chart [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Joint.polynomial [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Joint.odd_campaign [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Border.terminal [Quot.sound, propext]
+HigherAndOddCasselsTate.Cubic.rank_one_from_isogeny [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.F []
+HigherAndOddCasselsTate.Campaign.Vec []
+HigherAndOddCasselsTate.Campaign.State [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.Move [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.target [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.step [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.Box [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.choices [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.many [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.bundle [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.distinct [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.Route [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.walk [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Campaign.grow [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Fiber.lift [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Fiber.two_three [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Fiber.character_wall [propext]
+HigherAndOddCasselsTate.Fiber.entangled [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.twice [propext]
+HigherAndOddCasselsTate.Primary.twice_size [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.in_kernel [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.Binary []
+HigherAndOddCasselsTate.Primary.Quaternary []
+HigherAndOddCasselsTate.Primary.lift_basis [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.supplement [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.assemble [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.four_shape [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.thin [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.wedge [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.choose [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.joint [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.descend [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.grid [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.sharp [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.eight [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.incidence [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.alternating_count [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.height [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.primes [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.interval [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.theta [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.Endpoints [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Signs [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Layers [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Perfect [Quot.sound, propext]
+HigherAndOddCasselsTate.Interpolation.shift [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Interpolation.add_row [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Interpolation.frozen [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Interpolation.expansion [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Interpolation.one [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.read [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.coefficient [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.affine [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.family [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.binary [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.quadratic [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.three_points [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.odd_cross [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.cross_wall [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Laurent.field_wall [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.Mat []
+HigherAndOddCasselsTate.Pfaffian.front [Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.blocks [Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.nextBlock [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.available [Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.pf [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.diag [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.no_pivot [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.split [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Pfaffian.pf_sq [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.layer [propext]
+HigherAndOddCasselsTate.Primary.collapse [propext]
+HigherAndOddCasselsTate.Primary.no_longer_chain_4 [propext]
+HigherAndOddCasselsTate.Primary.from_empty [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.size_of_killed [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.linear_model [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.elementary [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.small_tail [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.rank_one [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.two_layers [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Isogeny.dimension [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Isogeny.restriction [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Isogeny.full_from_one_side [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Growth.plus [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Growth.residual [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.member [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.budget [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.lower [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.witness [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.sift [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.mass [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.after_tests [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.row [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Window.injective_count [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.pencil [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.reduced [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.factor [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.leading [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.lower [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.nonsingular [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.detect [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.skew_leading [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.stacked [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.iterated [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Stack.three_layers [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.card_identity [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.image_size [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.transfer [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Primary.stacked_shape [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.product [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.incompatible [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.forced_minus [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.sign_of_update [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.kummer_cycle [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.lift_criterion [propext]
+HigherAndOddCasselsTate.Walls.upper_diag [Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.lift_independent [Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.nonalternating [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.isogeny_plane [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.linear_term [Classical.choice, Quot.sound, propext]
+HigherAndOddCasselsTate.Walls.schur_wall [Classical.choice, Quot.sound, propext]
+#print axioms OK 135 of 135 (100%)
+replaying HigherAndOddCasselsTate.Alternating
+replaying HigherAndOddCasselsTate.Assembly
+replaying HigherAndOddCasselsTate.Campaign
+replaying HigherAndOddCasselsTate.Fiber
+replaying HigherAndOddCasselsTate.Four
+replaying HigherAndOddCasselsTate.Grid
+replaying HigherAndOddCasselsTate.Incidence
+replaying HigherAndOddCasselsTate.Interfaces
+replaying HigherAndOddCasselsTate.Laurent
+replaying HigherAndOddCasselsTate.Pfaffian
+replaying HigherAndOddCasselsTate.Primary
+replaying HigherAndOddCasselsTate.Relations
+replaying HigherAndOddCasselsTate.ShortWindow
+replaying HigherAndOddCasselsTate.Sieve
+replaying HigherAndOddCasselsTate.Stack
+replaying HigherAndOddCasselsTate.Transfer
+replaying HigherAndOddCasselsTate.Walls
+replaying RootOnly
+leanchecker -v OK for HigherAndOddCasselsTate (byte-identical RootOnly) and all submodules
+Proof bodies 94 of 94 (100%)
+Named definitions and proofs with bodies 127 of 127
+Export records 4310705
+lake check --paranoid --from-export
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 35027 declarations
+con-leche: accepted 35026 declarations (--verified)
+con-ron: accepted 35026 declarations (--verified)
+Uses axioms: propext, Quot.sound, Classical.choice
+6/6 kernels passed

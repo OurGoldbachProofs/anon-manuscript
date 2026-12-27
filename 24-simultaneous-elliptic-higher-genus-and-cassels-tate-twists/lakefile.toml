@@ -1,6 +1,6 @@
 name = "simultaneous-elliptic-higher-genus-and-cassels-tate-twists"
 version = "0.1.0"
-defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested", "AllGenusCasselsTate"]
+defaultTargets = ["CasselsTateHyperelliptic", "TwistCompatibility", "DescentAudit", "AllGenusPrimeTwist", "NonSplitAllGenusTwist", "Harvested", "AllGenusCasselsTate", "HigherAndOddCasselsTate"]
 allowNonModules = true
 
 [[require]]
@@ -72,5 +72,12 @@ allowNonModules = true
 name = "AllGenusCasselsTate"
 srcDir = "lean"
 globs = ["AllGenusCasselsTate", "AllGenusCasselsTate.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "HigherAndOddCasselsTate"
+srcDir = "lean"
+globs = ["HigherAndOddCasselsTate", "HigherAndOddCasselsTate.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
