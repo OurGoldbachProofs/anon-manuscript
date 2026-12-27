@@ -1,6 +1,6 @@
 name = "non_cm_elliptic_artin"
 version = "0.1.0"
-defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG"]
+defaultTargets = ["EllipticArtin", "HarvestedConjectures", "Harvested", "VerifyAll", "ArtinCore", "LaguerreCert", "GSpOrbits", "ProductGoursat", "ArtinCeSurface", "PointReduction", "AxialEnergy", "TwinShellEnergy", "ShellRigidity", "E6E7Rigidity", "LatticeEnvelopes", "AbelianArtinAllG", "SerreUniformity"]
 allowNonModules = true
 
 [[require]]
@@ -121,5 +121,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "AbelianArtinAllG"
 srcDir = "lean"
 globs = ["AbelianArtinAllG", "AbelianArtinAllG.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SerreUniformity"
+srcDir = "lean"
+globs = ["SerreUniformity", "SerreUniformity.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
