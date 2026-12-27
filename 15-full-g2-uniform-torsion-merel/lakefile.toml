@@ -1,6 +1,6 @@
 name = "all_g_merel"
 version = "0.1.0"
-defaultTargets = ["AllGMerel", "UniformLangHeight"]
+defaultTargets = ["AllGMerel", "UniformLangHeight", "EffectiveShafarevich"]
 allowNonModules = true
 
 [[require]]
@@ -19,5 +19,12 @@ leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit
 name = "UniformLangHeight"
 srcDir = "lean"
 globs = ["UniformLangHeight", "UniformLangHeight.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "EffectiveShafarevich"
+srcDir = "lean"
+globs = ["EffectiveShafarevich", "EffectiveShafarevich.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
