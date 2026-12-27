@@ -1,6 +1,6 @@
 name = "fouvry_iwaniec_bv_artin"
 version = "0.1.0"
-defaultTargets = ["FouvryIwaniecBV", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinPrimeBV", "ArtinPrimeDistribution", "NonAbelianChebotarevPrimes"]
+defaultTargets = ["FouvryIwaniecBV", "HarvestedConjectures", "Harvested", "VerifyAll", "ThinPrimeBV", "ArtinPrimeDistribution", "NonAbelianChebotarevPrimes", "ExplicitLValuesAndPrimeBiases"]
 allowNonModules = true
 
 [[require]]
@@ -56,5 +56,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "NonAbelianChebotarevPrimes"
 srcDir = "lean"
 globs = ["NonAbelianChebotarevPrimes", "NonAbelianChebotarevPrimes.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ExplicitLValuesAndPrimeBiases"
+srcDir = "lean"
+globs = ["ExplicitLValuesAndPrimeBiases", "ExplicitLValuesAndPrimeBiases.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
