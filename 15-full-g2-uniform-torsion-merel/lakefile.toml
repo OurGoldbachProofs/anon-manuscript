@@ -1,6 +1,6 @@
 name = "all_g_merel"
 version = "0.1.0"
-defaultTargets = ["AllGMerel"]
+defaultTargets = ["AllGMerel", "UniformLangHeight"]
 allowNonModules = true
 
 [[require]]
@@ -14,3 +14,10 @@ srcDir = "lean"
 globs = ["AllGMerel", "AllGMerel.+"]
 allowNonModules = true
 leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "UniformLangHeight"
+srcDir = "lean"
+globs = ["UniformLangHeight", "UniformLangHeight.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
