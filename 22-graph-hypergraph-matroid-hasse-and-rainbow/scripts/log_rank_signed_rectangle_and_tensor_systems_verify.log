@@ -1,0 +1,625 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+61 modules | 4784 lines | maximum 183
+380 named | 156 generated | 536 checked
+{'abbrev': 3, 'def': 75, 'inductive': 1, 'theorem': 301}
+Named | Classical.choice, Quot.sound, propext | 356
+Named | Quot.sound, propext | 4
+Named | none | 12
+Named | propext | 8
+All | Classical.choice, Quot.sound, propext | 428
+All | Quot.sound | 1
+All | Quot.sound, propext | 35
+All | none | 46
+All | propext | 26
+LogRankSignedRectangleAndTensorSystems.AdjacentCross | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Axes | abbrev | none
+LogRankSignedRectangleAndTensorSystems.Binary | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.BoxSum | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can.constant | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can.empty | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can.mono | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can.pull | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can.splitCols | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Can.splitRows | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Computes | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.CoversOnes | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.D | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.D_le | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.D_linear | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.D_spec | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.DistinctSums | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Fooling | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.HasSignedTiles | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.HasSumTiles | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Hereditary | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.JointIndex | abbrev | none
+LogRankSignedRectangleAndTensorSystems.Large | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Outside | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Outside.join | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.ProtocolTree | inductive | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree._sizeOf_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree._sizeOf_inst | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.below | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.brecOn | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.brecOn.eq | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.brecOn.go | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.casesOn | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.col | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.col.inj | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.col.injEq | generated | propext
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.col.noConfusion | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.col.sizeOf_spec | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.leaf | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.leaf.inj | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.leaf.injEq | generated | propext
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.leaf.noConfusion | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.leaf.sizeOf_spec | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.noConfusion | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.noConfusionType | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.rec | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.recOn | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.row | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.row.inj | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.row.injEq | generated | propext
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.row.noConfusion | generated | none
+LogRankSignedRectangleAndTensorSystems.ProtocolTree.row.sizeOf_spec | generated | none
+LogRankSignedRectangleAndTensorSystems.RankToLarge | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.RankToPartition | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.RankToProtocol | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Shrinks | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Shrinks.relax | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.Shrinks.twice | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.SignTable | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.SignedToPartition | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.SpansByDifferences | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.SpectralBudget | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.TableLaw | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.TwoLevelCross | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.active_restriction | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.add_signedTiles | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.add_sumTiles | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.adjacentOverlap | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.adjacent_implies_rank | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.affineTable | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.affineTable.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.affine_large | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.affine_rank_le | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.amplificationReceipt | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.amplificationReceipt._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.amplificationReceipt._simp_2 | generated | none
+LogRankSignedRectangleAndTensorSystems.anchorPair | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.appendBox | def | none
+LogRankSignedRectangleAndTensorSystems.axisBox | def | none
+LogRankSignedRectangleAndTensorSystems.axisFinite | abbrev | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.axisFinite._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balancedCut | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balancedCut._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balancedMassStep | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balancedMassStep._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balancedMassStep._simp_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balanced_phase | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balanced_phase._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.balanced_phase._simp_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.balanced_phase._simp_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.binaryTestSymmetry | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.binary_col_count | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.binary_energy | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.binary_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.binary_row_count | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.binary_sum_code | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.bit | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.bit.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.bit_of_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.bit_of_mem | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.bit_of_notMem | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.bit_prod_set | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.block | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.block.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.block_le | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.block_linear | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.block_mono | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.box_difference | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.box_family | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.box_slice_lift | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.box_summation | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.channelVariance | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.chi | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.chi.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.chi_budget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.chi_budget._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.chi_large | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.chi_le_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.code_count | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.collision_on_insert | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.column_frame | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.commonCoupling | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.commutatorEntry | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.commutatorHS | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.complementaryDeficit | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.complementaryDeficit._simp_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.complementaryDeficit._simp_2 | generated | propext
+LogRankSignedRectangleAndTensorSystems.compress_protocol | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.compressed_size | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.compressed_size._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.conditionalLeastSquares | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.conditionalLeastSquares._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.constant_intersection | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cornerIndex | def | none
+LogRankSignedRectangleAndTensorSystems.cornerIndex._proof_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.cornerIndex.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.coverNumber | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cover_le_partition | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cover_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cover_spec | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.covers_of_partition | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.covers_of_partition._simp_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.crossTable | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.crossTable.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cross_implies_adjacent | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cross_normalize | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cross_rank_le | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cross_table_sum | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.crossing | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.crossing.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.crossing_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cubeChain | def | propext
+LogRankSignedRectangleAndTensorSystems.cubeChain._proof_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.cube_chain_comparable | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cube_chain_comparable._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cutSum | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cut_probability | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycleBit | def | propext
+LogRankSignedRectangleAndTensorSystems.cycleBit._proof_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.cycleBit.eq_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.cycle_antichain | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_arbitrary_gap | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_arithmetic | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_fooling | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_partition_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_power_gap | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_rank | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_rank_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_signed_not_multiplicative | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.cycle_signed_partition | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.decrementDuration | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.decrementDuration._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.decrementDuration._proof_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.decrementExtraction | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.densityStopping | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.depth | def | none
+LogRankSignedRectangleAndTensorSystems.depth.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.diagonalTable | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.diagonalTable.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.diagonal_rank | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.digit | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.digit.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.disc | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.disc_le_of_law | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.disc_srr_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.discrepancy_wall | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.distinct_count | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.distinct_size | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.double_steps | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.dyadic_protocol | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.dyadic_protocol._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.dyadic_protocol._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.endWeight | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.entryPair | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.entryPair.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.errorSet | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.errorSet_correct | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.exact_positive_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.exceptionalChannelMass | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.exists_distinct_spanning | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.expansion_layers | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.factor_by_columns | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.finiteAmplification | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.finiteKL | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.finiteKL_density | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.finiteKL_nonneg | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.finiteMI | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.flat_rank | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.flipTable | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.flipTable.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.flip_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.flip_budget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.flip_rank | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.fooling_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.fooling_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.fooling_nrr | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.fooling_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.fooling_power_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.freeChannelBudget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.frobeniusLower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.frobenius_wall | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.halfspace_wall | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.halve_area | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.halve_area._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.halvingSideLength | theorem | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hereditary_col_count | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hereditary_col_count._simp_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hereditary_row_count | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hereditary_transpose | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hlsCost | def | none
+LogRankSignedRectangleAndTensorSystems.hlsCost.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.hlsCost_mono | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hlsCost_poly | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_adjacent_equivalence | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_adjacent_levels | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_cross_equivalence | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_partition_equivalence | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_power._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_signed_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.hls_tensor | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.identity_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.identity_disc | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.informationSum | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.inverseContrast | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_nrr | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_pairs | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_rank | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_signed_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_signed_lower._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_signed_lower._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_signed_upper | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_signed_upper._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.joined_signed_upper._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.klAtom | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.kron_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.kron_product | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.large_increase | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.large_of_cover | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.large_to_protocol | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.law_srr_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.leafCount | def | none
+LogRankSignedRectangleAndTensorSystems.leafCount.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.leaf_capacity | theorem | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.leaf_capacity._proof_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.leftContrast | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lift_large | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lightRows | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lightRows._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lightRows._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lindseyCut | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.linear_protocol | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.log_budget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.log_budget._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lovettAmplification | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lovettArea | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lovettBiasedRectangle | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lovettExtraction | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lovettExtraction._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.lovettExtraction._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_add | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_const | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_cs | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_first_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_mono | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_product_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_scale | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.meanOf_sub | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.mehlhorn_schmidt | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.mixedFourCorner | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.mixedListIdentity | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.mixedListIdentity._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.monochromeSpectralArea | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.neg_signedTiles | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nisan_wigderson | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nisan_wigderson_absorb | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nisan_wigderson_absorb._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nisan_wigderson_hereditary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nisan_wigderson_hereditary._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nrr | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nrr_le | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nrr_le_chi | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nrr_spec | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nrr_subadditive | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nrr_submultiplicative | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nw_constant | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.nw_rank_one | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.one_removal | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.orthogonalBudget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.orthogonalBudget._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.output | def | none
+LogRankSignedRectangleAndTensorSystems.output.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.overlapScale | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.overlapScale._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.overlapScale._proof_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.overlapScale._proof_3 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.overlapScale._proof_4 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.overlapTransportCost | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.partition_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.partition_to_large | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_3 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_4 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_5 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_6 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_7 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.phase_budget._proof_8 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.polyLogBits | def | propext
+LogRankSignedRectangleAndTensorSystems.polyLogBits_mono | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.polyLogBits_scale | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.polyLogBits_scale._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.positive_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.positive_product | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.positive_restrict | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.power_sandwich | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.predictionBudgetWall | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.predictionIteration | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.predictionPrecision | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.predictionStep | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.predictionThreshold | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.productDivergence | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.productDivergence._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.productDivergence._simp_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.productInformationBound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_iff_cross | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_iff_large | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_iff_partition | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_iff_signed | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_large | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_partition | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.protocol_to_partition | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.pullTree | def | none
+LogRankSignedRectangleAndTensorSystems.pullTree.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.pull_cost | theorem | propext
+LogRankSignedRectangleAndTensorSystems.pull_output | theorem | propext
+LogRankSignedRectangleAndTensorSystems.pureArray | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.pure_scale | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.random_cut_identity | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.random_cut_identity._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.random_cut_identity._simp_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rankExpansion | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rank_factor | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rank_implies_cross | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rank_kron | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rank_le_signedTiles | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rank_le_srr | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rank_tensorPower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectMass | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectMass_nonneg | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectMass_univ | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectangleNorm | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectangleNorm._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectangleNorm_attained | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rectangleNorm_ge | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.remove_cols | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.remove_rows | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.representatives | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.residualColumns | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.residualColumns._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.residualColumns._proof_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.residualColumns._proof_3 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.restrictedWeight | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.restrictedWeight.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.restrictedWeight_nonneg | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.restrictionIntersection | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.restrictionIntersection._simp_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.restriction_balance | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.retunedChannel | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rightContrast | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rigid_right | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rigid_split | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rigid_split._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rigid_split._simp_2 | generated | none
+LogRankSignedRectangleAndTensorSystems.rootDecrement | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.rowTests | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.row_sum_test | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.row_sum_test._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.same_budget | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sendRow | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.shiftedWeight | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signEnergy | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signEnergy._proof_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.signEnergy.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signTableMixed | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signTable_of_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signedDual | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signedTiles_of_family | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_bit_mono | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_bit_mono._simp_2 | generated | propext
+LogRankSignedRectangleAndTensorSystems.signed_cross_encode | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_iff_adjacent | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_of_sumTiles | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_pair | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_product | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_restrict | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_row_antichain | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_row_antichain._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.signed_shift | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.simultaneousTail | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.simultaneousTensorExclusion | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sixCol | def | propext
+LogRankSignedRectangleAndTensorSystems.sixCol.eq_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.sixMask | def | propext
+LogRankSignedRectangleAndTensorSystems.sixMask.eq_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.sixRow | def | propext
+LogRankSignedRectangleAndTensorSystems.sixRow.eq_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.six_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_chi | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_cost | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_fooling | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_power | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_rank_lower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_signed | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.six_signed._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.slice_sum | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.slice_sum._simp_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.small_strip | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.small_strip._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.songZhangRatio | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spanAgrees | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spanVanishes | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spanning_signed | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sparseBasisRectangle | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sparseZeroRectangle | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spectralCut | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spectralCut._simp_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spectralDelta | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spectralDelta._proof_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.spectralEntry | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spectralMixedIdentity | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.spectralTailSeries | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.squareCycle | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.squareCycle.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.squareRootCoupling | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.square_savings | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr_difference | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr_le | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr_le_nrr | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr_spec | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr_subadditive | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.srr_submultiplicative | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.strict_triple | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.strip_rank_sum | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.strip_rank_sum._proof_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sub_signedTiles | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.subset_entropy_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.subset_entropy_bound._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.subset_entropy_bound._proof_2 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sumTiles_iff_cross | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sumTiles_of_family | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.sumTiles_rows | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.survivalPower | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.switchBit | def | none
+LogRankSignedRectangleAndTensorSystems.switchBit.congr_simp | generated | Quot.sound
+LogRankSignedRectangleAndTensorSystems.switchBit.eq_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.switch_twice | theorem | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensorCrossEstimate | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensorDirection | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensorLossCertified | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensorPairFloor | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensorPower | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensorPower.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tensor_succ | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.testPolynomial | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.testPolynomial._proof_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.testPolynomial_binary | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.testPolynomial_symm | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tight_diagonal | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tile | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tile_apply | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.tile_preimage | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.trace_bound | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.trace_bound._simp_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.trace_bound._simp_2 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.trace_bound._simp_3 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.trace_bound._simp_4 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_10 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_11 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_12 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_13 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_14 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_15 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_16 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_17 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_3 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_4 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_5 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_6 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_7 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_8 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.transcript_sum._proof_9 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.twice_le_two_pow | theorem | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.twice_le_two_pow._proof_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.uniformTableLaw | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.uniformTableLaw._simp_1 | generated | none
+LogRankSignedRectangleAndTensorSystems.weightedSign | def | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.weightedSign._proof_1 | generated | propext
+LogRankSignedRectangleAndTensorSystems.weightedSign.eq_1 | generated | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.weightedSign_mass | theorem | Classical.choice, Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.weightedSign_mass._simp_1 | generated | Quot.sound, propext
+LogRankSignedRectangleAndTensorSystems.zero_power_tile | theorem | Classical.choice, Quot.sound, propext
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsAmortize PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsBase PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCAmplification PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCBalance PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCChannel PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCCommutator PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCDiscrepancy PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCDual PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCEntropy PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCIteration PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCLindsey PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCLovett PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCMixed PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCMonochrome PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCPrune PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCScale PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCSingular PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCSudakov PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCTensor PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCTransfer PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCWeight PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsComplement PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsCover PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsDimension PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsEquality PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsEquivalences PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsFoolingPower PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsHalving PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsJoined PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsLeaves PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsNisanWigderson PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsPartition PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsPigeonhole PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsProtocol PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsRankRecursion PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsRemoval PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsResidual PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsRigid PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsRounding PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsRowCode PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSBoxes PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSCounting PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSCross PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSCycle PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSFactor PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSHls PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSIndependent PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSIntersection PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSKronecker PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSLog PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSOrder PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSPower PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSQuasi PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSShift PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSSperner PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSSum PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSTensor PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSigned PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsSix PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems.LrsStripRank PASS
+leanchecker -v and --fresh LogRankSignedRectangleAndTensorSystems PASS
+leanexport 536/536 covered
+Export SHA-256 6db53da36ef463072ee54111e33d36f0c3d74be92832c32f92ea071ca1363c2a
+checked 27767 declarations
+con-leche: accepted 27766 declarations (--verified)
+con-ron: accepted 27766 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS
