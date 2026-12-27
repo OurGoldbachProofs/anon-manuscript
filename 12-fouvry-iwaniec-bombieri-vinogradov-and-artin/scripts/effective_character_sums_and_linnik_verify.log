@@ -1,0 +1,215 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source hashes, strict elaboration and declaration dependencies PASS
+23 modules | 2095 lines | 177 named declarations
+EffectiveCharacterSumsAndLinnik.twistThree | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sine_third | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.cosine_half | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.twisted_third | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.residualMass | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.harmonic_split | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.half_harmonic | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.third_harmonic | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.parity_ratio | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.residual_error | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.even_to_odd_error | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.log_cutoff | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.log_sq_below | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.double_log_floor | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.b_envelope | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.gap_polynomial | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.strict_weight_gap | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.delayTerm | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.correction | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.delay_continuous | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.correction_deriv | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_continuous | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.correction_zero | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_unit | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_second | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_third | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_deriv | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_delay | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_early_pos | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_decreases | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.log_two_interval | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.log_ratio_interval | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.correction_interval | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_two | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_three | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.dickman_positive | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.slopeCoeff | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.slopePoly | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.areaPoly | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.logPoly | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.slope_recurrence | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.area_deriv | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.coord | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.coord_deriv | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.coord_bounds | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.log_approx | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.area_error | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.cosine_telescopes | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sine_telescopes | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.grid_trig | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.grid_sine_nonzero | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sine_endpoint | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.cosine_difference_endpoint | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.binaryPower | propext
+EffectiveCharacterSumsAndLinnik.binaryPower_spec | Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.residueRun | propext
+EffectiveCharacterSumsAndLinnik.firstFailure | propext
+EffectiveCharacterSumsAndLinnik.residueRun_sound | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.leastWitness | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.firstFailure_sound | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_forty_three | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_sixty_one | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_forty_one | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_forty_seven | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_fifty_three | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_fifty_nine | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_sixty_seven | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.first_eighty_three | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.weighted_no_prime | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.main_character | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.explicit_linnik | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.masked | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.siftedPrefix | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.mask_product | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sieve_step | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sifted_bound | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.mask_coprime | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.induced_prefix | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.imprimitive_bound | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.prime_detected | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.power_character | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.kth_nonresidue | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.quadratic_nonresidue | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.logTest | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.linearTest | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.ZetaWeights | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.TwistedWeights | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.primeTest | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.pole | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.PrimeSpectrum | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.PsiEstimate | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.apWeight | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.weightedTest | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.secondaryPowers | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.spectralBudget | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.CosetEstimates | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.power_projection | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.weighted_deficit | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.linnik_unit | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.weight_positive | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.logPrimitive | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.logPrimitive_deriv | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.log_mellin | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.spectral_mass | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.zero_domination | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcingModulus | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_positive | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_restrict | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_mod_eight | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_large | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_prime | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.quadCharacter | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.quad_value | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_odd | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_primitive | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_values | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.long_initial_segment | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.unbounded_nonresidue | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_paley | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.forcing_log | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.progression_size | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.paley_family | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.range_gauss | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.grid_phase | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.grid_gauss_sine | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.small_values | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.paley_identity | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.grid_bound | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.paley_lower | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.samplePrefix | propext
+EffectiveCharacterSumsAndLinnik.sample_correct | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sample_one | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.sample_two | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.even_center | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.orthogonal_phase | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.primitive_inversion | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.primitive_magnitude | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.angle | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.positive_phase | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.negative_phase | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.prefixSum | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.finite_fourier | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.parity_pair | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.even_fourier | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.odd_fourier | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangleCos | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangleSin | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangle_increment | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.cosine_reflect | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.fejer_square | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.fejer_nonnegative | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangle_deriv | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.fejer_monotone | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.angleGrid | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangle_end | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangle_variation | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangleMass | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.triangle_log | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.normalizedError | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.error_at_power | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.normalized_limit | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.rankinLog | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.saddle_minimum | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.smoothMass | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.smooth_cover | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.smooth_step | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.euler_upper | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.smoothCount | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.rankin | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.saddle_support | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.smoothScale | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.scale_formula | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.subcritical | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.supercritical | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.at_boundary | Classical.choice, Quot.sound, propext
+EffectiveCharacterSumsAndLinnik.stars_bars_exponent | Classical.choice, Quot.sound, propext
+leanchecker -v EffectiveCharacterSumsAndLinnik.CharacterSharpnessWalls PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.ConductorInequalities PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.DickmanFunction PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.DickmanIntervals PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.DickmanSeries PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.DiscreteEndpoints PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.EulerCertificates PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.GRHLinnik PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.InducedCharacterTransfer PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.LeastNonResidue PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.LinnikCharacterInterfaces PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.LinnikUnitConstant PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.LogMellinKernel PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.PaleyDiscriminants PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.PaleyGrowth PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.PaleyLowerBound PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.PaleySamples PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.PolyaVinogradovParity PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.PositiveTrigonometricKernel PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.SmoothErrorControl PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.SmoothNumbers PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik.SmoothThreshold PASS
+leanchecker -v EffectiveCharacterSumsAndLinnik PASS
+leanexport covered 177 bodies including 133 proofs
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+checked 71280 declarations
+con-leche: accepted 71279 declarations (--verified)
+con-ron: accepted 71279 declarations (--verified)
+6/6 PASS
