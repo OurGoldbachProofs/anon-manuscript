@@ -1,0 +1,306 @@
+QuarticDelPezzoFinalClosure | verification record
+Lean 4.36.0 | commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 | read-only dependencies, clean before and after
+15 source files | sources.sha256 relative to this directory | before/after identical
+lake --wfail build QuarticDelPezzoFinalClosure PASS
+Fresh project build | 15/15 target modules rebuilt | 18280 jobs | 0 warnings | 0 errors
+verify.py source checks PASS
+
+Module replay | each invocation targets one module in its own process
+RootOnly = QuarticDelPezzoFinalClosure (byte-identical .olean, .olean.server and .olean.private in an isolated search directory)
+No timeout applied to the complete replays. Times are elapsed seconds per invocation.
+Module   |  private-inclusive declarations  |  leanchecker -v  |  leanchecker -v --fresh
+QuarticDelPezzoFinalClosure.QdfBridge | 3 | PASS 4.55s | PASS 1459.42s
+QuarticDelPezzoFinalClosure.QdfCensus | 9 | PASS 3.12s | PASS 83.93s
+QuarticDelPezzoFinalClosure.QdfCommutator | 24 | PASS 2.56s | PASS 178.46s
+QuarticDelPezzoFinalClosure.QdfCoordinates | 28 | PASS 2.46s | PASS 82.98s
+QuarticDelPezzoFinalClosure.QdfCoupling | 9 | PASS 2.70s | PASS 341.03s
+QuarticDelPezzoFinalClosure.QdfInterfaces | 39 | PASS 3.92s | PASS 1446.29s
+QuarticDelPezzoFinalClosure.QdfInterpolation | 8 | PASS 2.53s | PASS 151.60s
+QuarticDelPezzoFinalClosure.QdfLaurent | 13 | PASS 2.73s | PASS 340.01s
+QuarticDelPezzoFinalClosure.QdfModels | 13 | PASS 2.43s | PASS 83.13s
+QuarticDelPezzoFinalClosure.QdfPairing | 7 | PASS 2.36s | PASS 91.28s
+QuarticDelPezzoFinalClosure.QdfPfaffian | 13 | PASS 2.57s | PASS 180.13s
+QuarticDelPezzoFinalClosure.QdfProgress | 30 | PASS 2.38s | PASS 68.53s
+QuarticDelPezzoFinalClosure.QdfRadical | 14 | PASS 2.59s | PASS 178.42s
+QuarticDelPezzoFinalClosure.QdfVisibility | 6 | PASS 2.62s | PASS 180.10s
+RootOnly | 0 | PASS 3.92s | PASS 1478.45s
+15/15 leanchecker -v PASS | 15/15 leanchecker -v --fresh PASS
+
+Declaration audit | #print axioms
+Source-module ownership in the imported environment matched the last part of all 15 module data files.
+216/216 unique declarations, including generated auxiliaries (187 Qdf.*, 29 module-private).
+Allowed subset {propext, Classical.choice, Quot.sound} | 0 exceptions
+28 with no axioms, 63 propext only, 1 Quot.sound only, 39 propext + Quot.sound, 85 all three.
+
+Scoped export and kernel checks
+leanexport QuarticDelPezzoFinalClosure -- <all 216 declaration names printed below>
+lean4export 3.1.0 | 105707343 bytes | SHA-256 36be065a58649345ec6f16ec4f163a485ee7f56ab04bd5a165fc63aeab18e8ce
+216/216 requested names present | 20745 unique names | 19530 top-level declaration records
+13634 theorems, 5313 definitions, 574 inductive blocks (574 types, 639 constructors, 576 recursors), 4 quotient records, 2 opaque, 3 axioms.
+Export axioms {propext, Classical.choice, Quot.sound} | 0 unsafe or partial declarations
+Every checker read the same export, verified by digest before and after checking.
+Counts below follow each tool. The two Lean executables emit the same success text.
+leanchecker executable SHA-256 2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798
+leanchecker-paranoid executable SHA-256 cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6
+Lean default PASS | leanchecker --from-export | Lean default kernel accepts the solution
+Lean paranoid PASS | leanchecker-paranoid --from-export | Lean default kernel accepts the solution
+lean4lean PASS | lean4lean --import | checked 19527 declarations
+nanoda_bin PASS | nanoda_bin (strict axiom allowlist) | Checked 20745 declarations with no errors
+con-leche PASS | con-leche --verified --jobs=6 | con-leche: accepted 19526 declarations (--verified)
+  con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+  con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron PASS | con-ron --verified --jobs=6 | con-ron: accepted 19526 declarations (--verified)
+  con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+  con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+6/6 ACCEPT
+
+#print axioms | verbatim results grouped by source module (line wraps joined)
+
+QuarticDelPezzoFinalClosure.QdfBridge (3)
+'Qdf.descent_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.three_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfCensus (9)
+'Qdf.cardinality' depends on axioms: [propext]
+'Qdf.codes' does not depend on any axioms
+'Qdf.codes.eq_1' does not depend on any axioms
+'Qdf.covers' depends on axioms: [propext, Quot.sound]
+'Qdf.direct' does not depend on any axioms
+'Qdf.lifts' does not depend on any axioms
+'Qdf.previous' does not depend on any axioms
+'Qdf.tally' does not depend on any axioms
+'Qdf.triplets' does not depend on any axioms
+
+QuarticDelPezzoFinalClosure.QdfCommutator (24)
+'Qdf.Bit' does not depend on any axioms
+'Qdf.commute_word' depends on axioms: [propext]
+'Qdf.crossed' depends on axioms: [propext, Quot.sound]
+'Qdf.crossed._proof_1' depends on axioms: [propext, Quot.sound]
+'Qdf.cup_word' depends on axioms: [propext, Quot.sound]
+'Qdf.diagonal_twin' depends on axioms: [propext, Quot.sound]
+'Qdf.difference' depends on axioms: [propext, Quot.sound]
+'Qdf.fixed_word' depends on axioms: [propext, Quot.sound]
+'Qdf.mixed' depends on axioms: [propext, Quot.sound]
+'Qdf.prescribe_column' depends on axioms: [propext, Quot.sound]
+'Qdf.square_value' depends on axioms: [propext, Quot.sound]
+'Qdf.word' depends on axioms: [propext]
+'Qdf.word.eq_1' depends on axioms: [propext]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_1' does not depend on any axioms
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_2' does not depend on any axioms
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_3' depends on axioms: [propext]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_4' does not depend on any axioms
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_5' depends on axioms: [propext]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_6' depends on axioms: [propext]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.commute_word._simp_7' depends on axioms: [propext]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.cup_word._abel_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.difference._abel_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.prescribe_column._abel_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfCommutator.0.Qdf.prescribe_column._abel_2' depends on axioms: [propext, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfCoordinates (28)
+'Qdf.admissible' depends on axioms: [propext]
+'Qdf.boundary_check' depends on axioms: [propext]
+'Qdf.branch_choice' does not depend on any axioms
+'Qdf.choiceOK' does not depend on any axioms
+'Qdf.differences' depends on axioms: [propext]
+'Qdf.extra_switch' depends on axioms: [propext]
+'Qdf.first' depends on axioms: [propext]
+'Qdf.free_change' depends on axioms: [propext]
+'Qdf.graph' depends on axioms: [propext]
+'Qdf.has' depends on axioms: [propext]
+'Qdf.hyperplanes' depends on axioms: [propext]
+'Qdf.independent' depends on axioms: [propext]
+'Qdf.inertia' depends on axioms: [propext]
+'Qdf.klein' depends on axioms: [propext]
+'Qdf.marks' depends on axioms: [propext]
+'Qdf.normalized' depends on axioms: [propext]
+'Qdf.permutation_kernels' depends on axioms: [propext, Quot.sound]
+'Qdf.ray' depends on axioms: [propext]
+'Qdf.rotate' depends on axioms: [propext]
+'Qdf.scalar' does not depend on any axioms
+'Qdf.second' depends on axioms: [propext]
+'Qdf.separation' depends on axioms: [propext]
+'Qdf.swapA' depends on axioms: [propext]
+'Qdf.swapB' depends on axioms: [propext]
+'Qdf.tau1' depends on axioms: [propext]
+'Qdf.tau2' depends on axioms: [propext]
+'Qdf.two_switches' does not depend on any axioms
+'Qdf.valid' depends on axioms: [propext]
+
+QuarticDelPezzoFinalClosure.QdfCoupling (9)
+'Qdf.base_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.column.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.indeterminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.indeterminate.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.linked' depends on axioms: [propext, Quot.sound]
+'Qdf.linked_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.linked_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.terminal_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfInterfaces (39)
+'Qdf.DescentData' depends on axioms: [propext]
+'Qdf.DescentData._sizeOf_1' depends on axioms: [propext]
+'Qdf.DescentData._sizeOf_inst' depends on axioms: [propext]
+'Qdf.DescentData.casesOn' depends on axioms: [propext]
+'Qdf.DescentData.ctorIdx' depends on axioms: [propext]
+'Qdf.DescentData.exact' depends on axioms: [propext]
+'Qdf.DescentData.kappa' depends on axioms: [propext]
+'Qdf.DescentData.last' depends on axioms: [propext]
+'Qdf.DescentData.mk' depends on axioms: [propext]
+'Qdf.DescentData.mk._flat_ctor' depends on axioms: [propext]
+'Qdf.DescentData.mk.inj' depends on axioms: [propext]
+'Qdf.DescentData.mk.injEq' depends on axioms: [propext]
+'Qdf.DescentData.mk.noConfusion' depends on axioms: [propext]
+'Qdf.DescentData.mk.sizeOf_spec' depends on axioms: [propext]
+'Qdf.DescentData.noConfusion' depends on axioms: [propext]
+'Qdf.DescentData.noConfusionType' depends on axioms: [propext]
+'Qdf.DescentData.obstruction' depends on axioms: [propext]
+'Qdf.DescentData.rec' depends on axioms: [propext]
+'Qdf.DescentData.recOn' depends on axioms: [propext]
+'Qdf.PrimaryPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair._sizeOf_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.leftFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.PrimaryPair.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfInterpolation (8)
+'Qdf.Interpolation.add_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.shift.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.shift.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Interpolation.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfLaurent (13)
+'Qdf.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.charSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.family' depends on axioms: [propext, Quot.sound]
+'Qdf.family.eq_1' depends on axioms: [propext, Quot.sound]
+'Qdf.familyDiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.familySym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.laurent_pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.pinned.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.pinned_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.stepDiag' depends on axioms: [propext, Quot.sound]
+'Qdf.stepForm' depends on axioms: [propext, Quot.sound]
+'Qdf.stepSym' depends on axioms: [propext, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfModels (13)
+'Qdf.binarySteps' depends on axioms: [propext]
+'Qdf.binarySteps.match_1' does not depend on any axioms
+'Qdf.evaluate' does not depend on any axioms
+'Qdf.model153' depends on axioms: [propext]
+'Qdf.model154' depends on axioms: [propext]
+'Qdf.model162' depends on axioms: [propext]
+'Qdf.model163' depends on axioms: [propext]
+'Qdf.model177' depends on axioms: [propext]
+'Qdf.model178' depends on axioms: [propext]
+'Qdf.model186' depends on axioms: [propext]
+'Qdf.model49' depends on axioms: [propext]
+'Qdf.model65' depends on axioms: [propext]
+'Qdf.model80' depends on axioms: [propext]
+
+QuarticDelPezzoFinalClosure.QdfPairing (7)
+'Qdf.balance' depends on axioms: [propext, Quot.sound]
+'Qdf.doubled_rad' depends on axioms: [propext, Quot.sound]
+'Qdf.image_tiny' depends on axioms: [propext, Quot.sound]
+'Qdf.no_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.twoRad' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfPairing.0.Qdf.no_singleton._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfPairing.0.Qdf.no_singleton.match_1' depends on axioms: [propext]
+
+QuarticDelPezzoFinalClosure.QdfPfaffian (13)
+'Qdf.Matching.match_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.perfect' depends on axioms: [Quot.sound]
+'Qdf.Matching.pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.pf.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.pf_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.reverse_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.sum_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.Matching.weight.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfPfaffian.0.Qdf.Matching.match_sq._simp_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfPfaffian.0.Qdf.Matching.match_sq._simp_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfProgress (30)
+'Qdf.Law' does not depend on any axioms
+'Qdf.Law.balance' does not depend on any axioms
+'Qdf.Law.bound' does not depend on any axioms
+'Qdf.Law.casesOn' does not depend on any axioms
+'Qdf.Law.fresh' does not depend on any axioms
+'Qdf.Law.mk' does not depend on any axioms
+'Qdf.Law.mk._flat_ctor' does not depend on any axioms
+'Qdf.Law.parity' does not depend on any axioms
+'Qdf.Law.rec' does not depend on any axioms
+'Qdf.Law.recOn' does not depend on any axioms
+'Qdf.consume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.drop' does not depend on any axioms
+'Qdf.exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.four_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.four_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.klein_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.twin' depends on axioms: [propext, Quot.sound]
+'Qdf.two_pairs_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.two_pairs_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.consume._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.four_choice._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.four_cut._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.klein_progress._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.replacement._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.stationary._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.twin._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.two_pairs_cut._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfProgress.0.Qdf.two_pairs_growth._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfRadical (14)
+'Qdf.border' depends on axioms: [propext, Quot.sound]
+'Qdf.border._proof_1' depends on axioms: [propext, Quot.sound]
+'Qdf.border._proof_2' depends on axioms: [propext, Quot.sound]
+'Qdf.border.eq_1' depends on axioms: [propext, Quot.sound]
+'Qdf.equations' depends on axioms: [propext, Quot.sound]
+'Qdf.exact_cut' depends on axioms: [propext, Quot.sound]
+'Qdf.is_alt' depends on axioms: [propext, Quot.sound]
+'Qdf.noEscape' depends on axioms: [propext, Quot.sound]
+'Qdf.pin' depends on axioms: [propext, Quot.sound]
+'Qdf.pinned_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.zero_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfRadical.0.Qdf.equations._simp_1' depends on axioms: [propext]
+'_private.QuarticDelPezzoFinalClosure.QdfRadical.0.Qdf.pin._simp_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfRadical.0.Qdf.pin._simp_2' depends on axioms: [propext, Quot.sound]
+
+QuarticDelPezzoFinalClosure.QdfVisibility (6)
+'Qdf.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.fresh_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.from_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdf.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfVisibility.0.Qdf.from_test._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoFinalClosure.QdfVisibility.0.Qdf.retain._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+QuarticDelPezzoFinalClosure (0)
+
+PASS

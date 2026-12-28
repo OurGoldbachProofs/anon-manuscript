@@ -1,0 +1,19 @@
+module
+public import QuarticDelPezzoFinalClosure.QdfBridge
+public import QuarticDelPezzoFinalClosure.QdfCensus
+public import QuarticDelPezzoFinalClosure.QdfCommutator
+public import QuarticDelPezzoFinalClosure.QdfCoordinates
+public import QuarticDelPezzoFinalClosure.QdfCoupling
+public import QuarticDelPezzoFinalClosure.QdfInterpolation
+public import QuarticDelPezzoFinalClosure.QdfLaurent
+public import QuarticDelPezzoFinalClosure.QdfModels
+public import QuarticDelPezzoFinalClosure.QdfPairing
+public import QuarticDelPezzoFinalClosure.QdfPfaffian
+public import QuarticDelPezzoFinalClosure.QdfProgress
+public import QuarticDelPezzoFinalClosure.QdfRadical
+public import QuarticDelPezzoFinalClosure.QdfVisibility
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
