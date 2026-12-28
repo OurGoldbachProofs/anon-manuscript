@@ -1,6 +1,6 @@
 name = "graph-hypergraph-matroid-hasse-and-rainbow"
 version = "0.1.0"
-defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture", "DiagonalRamseyBookDescent", "TuzaTriangleTransversal", "AlonTarsiAndRotaBasisSystems", "RotaLorentzianAndAbsorption", "TutteFlowBoundaryPotentialSystems", "CaccettaHaggkvistFlagAlgebraSystems", "GracefulTreeLabelingAndDecompositions"]
+defaultTargets = ["GraphMatroid", "GraphMatroidExt", "GraphMatroidFrontier", "GraphMatroidApex", "GraphMatroidUltimate", "GraphMatroidZenith", "HassePolynomialMethod", "ZeroSumSliceRank", "LorentzianMatroidExpansion", "InterlacingAndEntropy", "BooleanFourierAndSunflowers", "ExpandersDiscrepancyAndTucker", "StructuralGraphsAndMatroidFlow", "SymmetricTableauxAndCodingBounds", "FranklUnionClosedEntropy", "OddCoveringSystemsDistortion", "ErdosGyarfasPowerOfTwoCycles", "PosetBalanceOneThird", "TotalColoringConjecture", "DiagonalRamseyBookDescent", "TuzaTriangleTransversal", "AlonTarsiAndRotaBasisSystems", "RotaLorentzianAndAbsorption", "TutteFlowBoundaryPotentialSystems", "CaccettaHaggkvistFlagAlgebraSystems", "GracefulTreeLabelingAndDecompositions", "ConwayThrackleFigureEightSystems"]
 allowNonModules = true
 
 [leanOptions]
@@ -242,5 +242,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "GracefulTreeLabelingAndDecompositions"
 srcDir = "lean"
 globs = ["GracefulTreeLabelingAndDecompositions", "GracefulTreeLabelingAndDecompositions.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ConwayThrackleFigureEightSystems"
+srcDir = "lean"
+globs = ["ConwayThrackleFigureEightSystems", "ConwayThrackleFigureEightSystems.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

@@ -1,0 +1,14 @@
+import ConwayThrackleFigureEightSystems.CtfCharge
+import ConwayThrackleFigureEightSystems.CtfCore
+import ConwayThrackleFigureEightSystems.CtfEight
+import ConwayThrackleFigureEightSystems.CtfPath
+import ConwayThrackleFigureEightSystems.CtfParity
+import ConwayThrackleFigureEightSystems.CtfRedTeam
+import ConwayThrackleFigureEightSystems.CtfRibbon
+import ConwayThrackleFigureEightSystems.CtfSeparator
+import ConwayThrackleFigureEightSystems.CtfWitness
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
