@@ -1,0 +1,720 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+91 modules | 4601 lines | maximum 95
+387 named | 216 generated | 603 checked
+{'def': 76, 'theorem': 311}
+Named | Classical.choice, Quot.sound, propext | 372
+Named | Quot.sound, propext | 4
+Named | none | 11
+All | Classical.choice, Quot.sound, propext | 546
+All | Quot.sound, propext | 34
+All | none | 13
+All | propext | 10
+VizingCartesianDominationSystems.AdditiveLayer | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Aggregate | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Alone | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Assignment | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.BandLP | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.BandLP.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.BothOrders | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Boundary | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Chordal | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.CliquePartition | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Covers | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Direction | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Dominates | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Dual | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Eligible | def | none
+VizingCartesianDominationSystems.Fair | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Feasible | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Free | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Free.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Hits | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Hits.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Inside | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Joined | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Limited | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Link | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Link.match_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Meet | def | none
+VizingCartesianDominationSystems.Near | def | none
+VizingCartesianDominationSystems.Near.eq_1 | generated | none
+VizingCartesianDominationSystems.OneLayer | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.OneLayer.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Pack | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Peelable | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Request | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Satisfied | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Saved | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Sealed | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Sees | def | none
+VizingCartesianDominationSystems.Sharp | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Sharp.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Simplicial | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.SixSide | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.SixSide._proof_1 | generated | propext
+VizingCartesianDominationSystems.SixSide._proof_2 | generated | propext
+VizingCartesianDominationSystems.SixSide._proof_3 | generated | propext
+VizingCartesianDominationSystems.Supplies | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Tariff | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.TwoLoad | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.Unsplit | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.additive_boundary | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.additive_dual | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.additive_limit | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.aggregate_dual | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.aggregate_primal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.aharoni_szabo | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_asymmetric | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_correction | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_correction._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_direct | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_dual | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_partition | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_partition._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_primal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_steiner | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ak_steiner._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.aliabadi_krop | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.all_atoms | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.anchor_points | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.assign | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom_ball | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom_ball._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom_bound | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom_norm | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.atom_value | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ball | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.ball.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.band_dual | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.band_strict | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.band_vertex | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.barcalkin_german | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.belowGain | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.belowGain.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bestLimited | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.best_two | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.best_two._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bill | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit_ball | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit_ball._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit_ball._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit_ball._simp_3 | generated | propext
+VizingCartesianDominationSystems.bit_no | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit_total | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.bit_yes | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.box_mono | theorem | Quot.sound, propext
+VizingCartesianDominationSystems.bresar | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.capacity | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.capped_price | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.capped_price._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.capped_second | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.capped_second._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.capped_sum | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cell | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.chord_bound | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.chord_bound._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.chordal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.chordal_target | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clark_boundary | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clark_dual | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clark_suen | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clean_extract | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clean_extract._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clean_row | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clean_set | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clean_set._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.clique_fair | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cloud | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cloud.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.color_pair | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.color_pair._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.color_pair._proof_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.comm_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.complete | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.const_sum | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_cap | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_cap._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_card | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_join | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_mono | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_two | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cost_two._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.count_cells | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.count_cells._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.count_hits | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.count_incidence | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.count_incidence._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.count_swap | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cover_exists | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.credit | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.credit_sum | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.credit_sum._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.credit_sum._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cross_price | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cross_price._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_close | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_close._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_close._proof_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_close._proof_3 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_close._proof_4 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_diff | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_diff._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_pack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_pack._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_pack._proof_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_pack._proof_3 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_square | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_step | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_step._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_step._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_step._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_step._proof_4 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_upper | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycle_upper._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_upper._proof_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.cycle_upper._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycles | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.cycles._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.debt | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.debt_bound | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.debt_rows | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.decimal_gap | theorem | none
+VizingCartesianDominationSystems.diagonal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.dual_optimum | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.dual_tensor | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.dual_tensor._simp_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.dual_tensor._simp_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.earned | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.earnings | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.edge_separator | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.edgeless_pack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.eighths | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.eligible_bound | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.eligible_bound._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.eligible_swap | theorem | none
+VizingCartesianDominationSystems.enlarge | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.excess_term | theorem | Quot.sound, propext
+VizingCartesianDominationSystems.exchanged | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.exchanged._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.excluded_diagonal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.extend_cost | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.extractPack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.extractPack._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.extractPack._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.few_vertices_aux | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.few_vertices_aux._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.few_vertices_aux._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.few_vertices_aux._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.few_vertices_aux._proof_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.few_vertices_aux._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_10 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_5 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_8 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._proof_9 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._simp_5 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._simp_6 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._simp_7 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.find_triple._simp_8 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.first_count | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.fixed_diagonal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.flipSet | def | Quot.sound, propext
+VizingCartesianDominationSystems.flipSet.eq_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.flip_card | theorem | Quot.sound, propext
+VizingCartesianDominationSystems.flip_flip | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.flip_mem | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.four_split | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.four_split._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.four_split._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.frac_floor | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.frac_integral | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.frac_nonnegative | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.fractional | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.fractional_exact | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.fractional_vizing | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.from_matching | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.from_matching._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.full_axis | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gain | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gain.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gain_add | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gain_add._simp_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.gain_convex | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gain_open | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gamma | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gamma.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gamma_anti | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gamma_comm | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gamma_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.gamma_pos | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.global_count | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.global_count._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.global_count._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.half_single | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.half_single._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.half_single._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.half_single._simp_2 | generated | propext
+VizingCartesianDominationSystems.half_size | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.half_sum | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.hall_cover | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.hits_self | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.hou_lu | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.hou_lu_split | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.hou_lu_split._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.improved | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.improved_placement | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.improved_placement._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.improved_placement._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_ball | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_ball._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_cloud | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_missed | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_rest | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_rest._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_row | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.in_row._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.income | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.income_eq | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.independent_ceiling | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.independent_fair | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.independent_fair._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.independent_target | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.inside_center | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.inside_clear | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.inside_extend | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.joined_add | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.joined_delete | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.joined_neighbor | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.joined_one | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.joined_one._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.large_orders | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.layer | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.left_count | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.left_count._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.left_price | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.left_price._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.limited_cover | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.limited_cover._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.limited_cover._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.limited_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.limited_le._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.loadAt | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.loadAt.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.lonely | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.lower_band | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.lower_band._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.marker | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_cover | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_nonneg | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_point | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_sum | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_sum._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_trace | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_trace._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_trace._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.marker_trace._simp_3 | generated | propext
+VizingCartesianDominationSystems.mass | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.mass_all | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.mass_mono | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.mass_rows | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.mass_split | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.matrix_count | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.matrix_count._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.matrix_count._simp_2 | generated | propext
+VizingCartesianDominationSystems.matrix_count._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.maximalFree | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.maximalFree._proof_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.maximal_graph | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.maximumPack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.min_order | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.minimumSet | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.missed | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.missed.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.missingCount | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.mixed_fisher | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.multipartite | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.multipartite._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.near_mono | theorem | none
+VizingCartesianDominationSystems.near_self | theorem | none
+VizingCartesianDominationSystems.necessary_four | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.necessary_four._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.necessary_four._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.necessary_four._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.no_center | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.no_center._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.no_pair | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.no_pair._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.no_single | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.no_single._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.nonisolated | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.nonisolated._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.not_gain | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.oldExpression | def | none
+VizingCartesianDominationSystems.oldExpression.eq_1 | generated | none
+VizingCartesianDominationSystems.one_deletion | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.one_deletion._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.one_deletion._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.one_deletion._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.optimal | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.orderPrice | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.orderPrice._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.outside | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.outside_total | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pack_dual | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pack_frac | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pack_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pack_unique | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pack_weight | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pack_weight._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.packed_mass | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.packing_bound | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.packing_gain | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.packing_max | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.paid | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pair_tariff | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.pairs | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.partition_count | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.partition_count._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.path_five_failure | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.path_five_failure._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.path_five_failure._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.path_five_failure._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.path_five_failure._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.path_square | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.paths | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.peel | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.peel._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.peel_pack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.peel_pack._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.piece | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.piece_box | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.piece_cost | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.piece_lower | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.piece_near | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.piece_upper | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.plus_one | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.plus_one._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.plus_one._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.plus_one._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price_eq | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price_eq._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price_functional | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price_ge | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.price_ge._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.primal_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.product_near | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.product_near._simp_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.project | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.project.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.project_ball | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.project_size | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.projects | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.radical | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_four_pack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_four_pack._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_one | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_one._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_one._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_two | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_two._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_two._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_two._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_two._proof_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_two.match_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rank_zero | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reachSet | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.receive | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reception | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.remain | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.remain_card | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.replace_cover | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.replace_global | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.replace_global._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.replace_local | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.replace_local._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.request_cost | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.request_cost._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.request_cost._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.request_exclusive | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.request_fresh | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.request_pos | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.request_pos._proof_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.requested_sees | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.requested_sees._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reserve | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reserve._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reserve_one | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reserve_one._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.reserve_one._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.residual | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.residual.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rest | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rest.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rest_sealed | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rho | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rho_le | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rook_exact | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rook_not_tight | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.rook_upper | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.row | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.row.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_cap | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_cost | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_cost._simp_1 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.sample_cost._simp_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.sample_empty | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_empty._proof_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_empty._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_empty._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_empty._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_empty._simp_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_mass | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._proof_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._proof_5 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._proof_6 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sample_near._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.save_block | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.second | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.second._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.second_count | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.select | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.select.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.selected | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.seven_vertices | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sharp_comm | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sharp_pack | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.signal_cost | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.signal_self | theorem | none
+VizingCartesianDominationSystems.single_tariff | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.singleton_proj | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.singleton_proj._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.singleton_proj._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.singleton_proj._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.small | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.small._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.spanning | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.spanning_cliques | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sparse_tariff | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sparse_tariff._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.split_card | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.split_card._simp_2 | generated | Quot.sound, propext
+VizingCartesianDominationSystems.split_gamma | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.split_graph | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.split_sharp | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sqrt_band | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steinerConstant | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steinerConstant._proof_1 | generated | propext
+VizingCartesianDominationSystems.steinerConstant._proof_2 | generated | propext
+VizingCartesianDominationSystems.steinerConstant._proof_3 | generated | propext
+VizingCartesianDominationSystems.steiner_between | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_blocks | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_boundary | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_cross | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_equation | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_min | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_tariff | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.steiner_tariff._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.strip | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sub_select | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.suen_tarr | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.suen_tarr._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.suen_tarr._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.suen_tarr._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_atoms | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_bit | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_cells | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_fibers | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_missing | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_missing._simp_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_part | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sum_select | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.sun | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.supplement | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.supports | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.supports._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.surplus_intermediate | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.surplus_two | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.surplus_two._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.surplus_two._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.survives | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.survivor | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.survivor._simp_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.survivor._simp_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.survivor._simp_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.swap_integer | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.swap_real | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tariff_bill | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tariff_bill._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tensor_estimate | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.thin_inequality | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.thousand_one | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.three_layer | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.three_layer._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.three_packing | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tight_square | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tight_square._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.total_load | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.toward_root | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.toward_root._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.traceNear | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.traceNear.eq_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.transpose | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tree_peel | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tree_peel._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tree_peel._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tree_peel._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tree_peel._proof_4 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.trees | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.trim | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.trim._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.trim._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tripleEstimate | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.tripleEstimate._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.triple_tariff | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.triple_tariff._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.turn | theorem | none
+VizingCartesianDominationSystems.twoMass | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.two_bound | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.two_limit | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.two_max | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.two_thirds_placement | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.unit_gamma | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.upper_band | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.values | def | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.values_bdd | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.values_ne | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.vertical | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.weak | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.weighted_surplus | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.weighted_surplus._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.withdrawn_failure | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.zerbib | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.zerbib._proof_1 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.zerbib._proof_2 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.zerbib._proof_3 | generated | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.zero_sees | theorem | Classical.choice, Quot.sound, propext
+VizingCartesianDominationSystems.zero_sees.match_1 | generated | Classical.choice, Quot.sound, propext
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdAggregate PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdAliabadi PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdAnchors PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdAssign PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdAtomic PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdBilling PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdBonus PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCapCost PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCapacityTwo PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdChordal PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdClark PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCleanRows PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCliqueCover PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdColors PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdComponents PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCountsLP PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCover PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCreditUpper PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCritical PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCutLP PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCutPieces PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdCycles PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdDualTensor PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdDualWeight PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdEarnings PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdEight PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdExchange PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdExtensions PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdExtract PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdFairCount PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdFilters PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdFisher PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdFour PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdFractional PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdFullProfile PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdGainCone PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdGapOne PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdHalfSample PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdHallCover PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdImprovement PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdIndependent PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdIsolates PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdJoined PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdLayers PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdMatchCenters PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdMultipartite PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdNoSmall PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdOrders PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdPackBound PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdPackSurplus PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdPacking PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdPairBudget PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdRanks PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdRatioBand PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdReach PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdReception PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdRegion PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdReplace PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdRequests PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdReserve PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdReserveBlocks PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdResidual PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdRooks PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdRows PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSampleMass PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSamplePrice PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSeparation PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSeparator PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSets PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSeven PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSignals PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSparse PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSplitMass PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSplitPacking PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSquares PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSteiner PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSteinerProfile PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdStrongDual PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSun PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdSurds PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdTariffCost PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdThirdColor PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdTranspose PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdTreeStep PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdTrees PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdTwoBudget PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdWeakDual PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdWeights PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdWithdrawal PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems.VcdWitnesses PASS
+leanchecker -v and --fresh VizingCartesianDominationSystems PASS
+leanexport 603/603 covered
+Export SHA-256 5227ae053c3097954cb33a3e885eaa4401c40dc5e5dde123b6a04c8fbb5c66d8
+checked 24720 declarations
+con-leche: accepted 24719 declarations (--verified)
+con-ron: accepted 24719 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS
