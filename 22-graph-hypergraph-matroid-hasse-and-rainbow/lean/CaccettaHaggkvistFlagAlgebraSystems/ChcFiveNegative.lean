@@ -1,0 +1,51 @@
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck00
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck01
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck02
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck03
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck04
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck05
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck06
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck07
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck08
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck09
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck10
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck11
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck12
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck13
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck14
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck15
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck16
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck17
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck18
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck19
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck20
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck21
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck22
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck23
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck24
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck25
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck26
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck27
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck28
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck29
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck30
+import CaccettaHaggkvistFlagAlgebraSystems.ChcFiveCheck31
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
+namespace Chc.Five
+
+theorem negative : Negative score :=
+  ⟨verify0, verify1, verify2, verify3,
+    verify4, verify5, verify6, verify7,
+    verify8, verify9, verify10, verify11,
+    verify12, verify13, verify14, verify15,
+    verify16, verify17, verify18, verify19,
+    verify20, verify21, verify22, verify23,
+    verify24, verify25, verify26, verify27,
+    verify28, verify29, verify30, verify31⟩
+
+end Chc.Five
