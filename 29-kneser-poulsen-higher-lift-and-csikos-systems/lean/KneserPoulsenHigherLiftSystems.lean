@@ -1,0 +1,29 @@
+import KneserPoulsenHigherLiftSystems.KphBarriers
+import KneserPoulsenHigherLiftSystems.KphBoundary
+import KneserPoulsenHigherLiftSystems.KphCayley
+import KneserPoulsenHigherLiftSystems.KphChart
+import KneserPoulsenHigherLiftSystems.KphGaussian
+import KneserPoulsenHigherLiftSystems.KphMoments
+import KneserPoulsenHigherLiftSystems.KphNineVolume
+import KneserPoulsenHigherLiftSystems.KphPencil
+import KneserPoulsenHigherLiftSystems.KphRankOne
+import KneserPoulsenHigherLiftSystems.KphRaw
+import KneserPoulsenHigherLiftSystems.KphSmoothing
+import KneserPoulsenHigherLiftSystems.KphSplice
+import KneserPoulsenHigherLiftSystems.KphTransforms
+import KneserPoulsenHigherLiftSystems.KphUniform
+import KneserPoulsenHigherLiftSystems.KphWallDeriv
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+
+noncomputable section
+
+namespace KneserPoulsenHigherLiftSystems
+
+/- Public entry point. The direct volume comparison uses the smooth kernel
+and the rank-minimal motion. The separate variation interface is optional. -/
+
+end KneserPoulsenHigherLiftSystems

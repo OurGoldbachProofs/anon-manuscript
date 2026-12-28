@@ -1,0 +1,16 @@
+name = "kneser_poulsen_higher_lift_and_csikos_systems"
+version = "0.1.0"
+defaultTargets = ["KneserPoulsenHigherLiftSystems"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "KneserPoulsenHigherLiftSystems"
+srcDir = "lean"
+globs = ["KneserPoulsenHigherLiftSystems", "KneserPoulsenHigherLiftSystems.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

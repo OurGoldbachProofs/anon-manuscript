@@ -1,0 +1,13 @@
+Lean 4.36.0 | Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lake --wfail build PASS
+Modules 47 | lines 4991 | longest 174
+Reachability, strict options, syntax exclusions PASS
+Named 403 | generated 238 | total 641
+Source abbrev=7 def=103 theorem=293
+Export def=111 thm=530
+Base Classical.choice,Quot.sound,propext
+Dependencies Classical.choice,Quot.sound,propext=511 Quot.sound,propext=9 none=9 propext=112
+#print axioms 641/641 PASS
+leanexport 641/641 PASS
+Export SHA-256 7ba592caaeeed9cd128575e5db24be8acfd5a44dc3ecc8aee183e0ab284d5060
+lake check --paranoid --from-export PASS | 6/6
