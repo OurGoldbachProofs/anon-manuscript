@@ -1,6 +1,6 @@
 name = "general_skolem_positivity"
 version = "0.1.0"
-defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot", "LehmerHedgehogAndHankelSystems", "CharTwoPadicLittlewoodNumberWalls", "IdealWaringMahlerThreeHalvesAndAbcSystems", "SingmasterPascalAndErdosMoserSystems"]
+defaultTargets = ["GeneralSkolemPositivity", "EffectiveRothLehmerAndPisot", "LehmerHedgehogAndHankelSystems", "CharTwoPadicLittlewoodNumberWalls", "IdealWaringMahlerThreeHalvesAndAbcSystems", "SingmasterPascalAndErdosMoserSystems", "ErdosStrausSierpinskiAndEgyptianSystems"]
 allowNonModules = true
 
 [[require]]
@@ -47,5 +47,12 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = 
 name = "SingmasterPascalAndErdosMoserSystems"
 srcDir = "lean"
 globs = ["SingmasterPascalAndErdosMoserSystems", "SingmasterPascalAndErdosMoserSystems.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "ErdosStrausSierpinskiAndEgyptianSystems"
+srcDir = "lean"
+globs = ["ErdosStrausSierpinskiAndEgyptianSystems", "ErdosStrausSierpinskiAndEgyptianSystems.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

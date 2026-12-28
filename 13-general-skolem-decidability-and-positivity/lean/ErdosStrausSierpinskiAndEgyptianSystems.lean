@@ -1,0 +1,10 @@
+module
+
+public import ErdosStrausSierpinskiAndEgyptianSystems.EseAssembly
+public import ErdosStrausSierpinskiAndEgyptianSystems.EseOmega
+public import ErdosStrausSierpinskiAndEgyptianSystems.EseRates
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
