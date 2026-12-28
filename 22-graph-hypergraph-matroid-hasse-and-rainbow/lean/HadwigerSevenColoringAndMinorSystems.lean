@@ -1,0 +1,10 @@
+module
+
+public import HadwigerSevenColoringAndMinorSystems.HscAssembly
+public import HadwigerSevenColoringAndMinorSystems.HscWitness
+public import HadwigerSevenColoringAndMinorSystems.HscTriangles
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true

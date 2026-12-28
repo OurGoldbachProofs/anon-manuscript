@@ -1,0 +1,190 @@
+source HscAssembly.lean lines 139 theorems 6 ee88f79385e0f48f643c7882270c5602a34eb1113621a1ee75582f0d105a0caa
+source HscColor.lean lines 192 theorems 21 ff8c233a6d61ae32a0f4b52a6dba7686607107230d83caa39c7900f5de24db16
+source HscCompression.lean lines 240 theorems 15 87b3bb2d0821d6818e2e65fca41ad076f4a301a9afff8192a4a2d5bf22151ed0
+source HscCuts.lean lines 112 theorems 8 978d82cffae42c1b35035b69c8a7845a7c6abcc6d13742a5a4e04d5d3dc59c66
+source HscDoubleStar.lean lines 279 theorems 10 87ee3c9647601ede1c5f89c7529821bf6147c1c15567afc1e1ee1093450542b6
+source HscGlue.lean lines 168 theorems 8 842a7fc15b0d37066e575e7ed68d1963c74d476c71a01a740afa47a8d1d7ceb2
+source HscLinear.lean lines 101 theorems 7 48dc09b30f1ed07c47e6a780e10364d230af5c73c1a36c9b3f769c9c48d55eaf
+source HscModels.lean lines 119 theorems 8 be098a0f92d1a574b1c6c13bfec296633e701bf8f481327f77744435a9490b8b
+source HscOdd.lean lines 208 theorems 9 2a87c1497b4cb35c3fc56de019582b8f6f1a72b22aa46af41097b2cb8a10d8c8
+source HscReduction.lean lines 144 theorems 6 48fb2447ebf763c101962e7cfdfb16feb018d7fe1a2fe1c1ec1ad2694197077c
+source HscSampling.lean lines 87 theorems 2 18577ae394f3f24dfae6cc6263e8d84638a4d08be3dcaf7a8ce8c807d0a473e7
+source HscTriangles.lean lines 220 theorems 8 b8f469dfadb4cde11bf0145d425e32d984689f724f1e6795aacf75ed5092dbcd
+source HscWidth.lean lines 136 theorems 7 b85584f198beda6c4e721e983464bad726e681d27374715bb3beac5d44eb4416
+source HscWitness.lean lines 117 theorems 12 500078f0c8e8507bf845dfb9bc5fb300397d978ad8e64fcd9bd304c1baa4cd90
+source HadwigerSevenColoringAndMinorSystems.lean lines 10 theorems 0 ed5b89952552f85592451dcc54c8c03b9ec85e2e74cf737fe5a81dc405a3c737
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS lake build, zero warnings and errors
+axioms HadwigerSevenColoringAndMinorSystems.add_apices Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.align_palette Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.alpha_two_floor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.apex_exclusion Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.bipartite_no_odd_three Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.block_count none
+axioms HadwigerSevenColoringAndMinorSystems.box_limit Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.cheaper_step Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.common_pair Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.contraction_excludes Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.contraction_minor none
+axioms HadwigerSevenColoringAndMinorSystems.critical_cut Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_degree Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_degree6_clique Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_exact Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_loss Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_low_stable Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_minor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_seven Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.critical_six Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.cross_unique none
+axioms HadwigerSevenColoringAndMinorSystems.cycle_alpha Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.cycle_chromatic Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.cycle_critical Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.cycle_regular Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.degenerate_color Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.degree_floor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.degree_identity Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.degree_load Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.deletion_budget Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.dirac_saving Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.dom_stars Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.double_star_obstruction Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.double_star_trace Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.edge_tables propext
+axioms HadwigerSevenColoringAndMinorSystems.excludes_of_small Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.exclusion_mono Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.exponent_schedule propext
+axioms HadwigerSevenColoringAndMinorSystems.extend_color Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.extend_small_degree Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.exterior_full Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.exterior_proper propext
+axioms HadwigerSevenColoringAndMinorSystems.fill_slots Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.girth_seven_degenerate Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.girth_seven_six Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.glue_clique Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.handshaking Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.independent_neighborhood_bound Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.induced_minor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.join_components Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.linked_neighbor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.linked_pair propext
+axioms HadwigerSevenColoringAndMinorSystems.local_test_six Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.low_vertex Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.mader_five Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.mader_nine Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.mader_strict Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.mader_ten Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.matching_charge Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.middle_budget Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.middle_density Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.middle_induced Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.middle_six Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.minimal_obstruction Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.minimum_seven Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.minor_refl none
+axioms HadwigerSevenColoringAndMinorSystems.minor_size Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.minor_trans none
+axioms HadwigerSevenColoringAndMinorSystems.missing_edge_five Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.mixed_pairing Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.mono_charge Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.near_mem Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.no_clique_cut Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.no_triangle_short Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.nonedge_pair Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.nonempty_critical Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.odd_obstruction Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.odd_to_ordinary Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.one_third none
+axioms HadwigerSevenColoringAndMinorSystems.orient_edge none
+axioms HadwigerSevenColoringAndMinorSystems.outside_capacity Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.outside_minor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.paint_mono Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.paint_of_induced Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.paint_univ Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.pair_extension Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.pairing_transfer Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.palette_injective Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.product_palette Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.remove_simplicial Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.rim_mem Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.rim_size Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.rotate_edge none
+axioms HadwigerSevenColoringAndMinorSystems.separator_coefficients Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.seven_outside_independent Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.shade_unique Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.short_cycle_barrier Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.short_induced Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.single_cross Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.singleton_forces Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.singleton_lists_block propext
+axioms HadwigerSevenColoringAndMinorSystems.six_center_forces_seven Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.small_dominator Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.small_sample Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.spare Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.sparse_degenerate Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.sparse_six Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.square_separates Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.stable_trace_bound Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.star_connected none
+axioms HadwigerSevenColoringAndMinorSystems.star_density Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.star_edge_count Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.star_minor none
+axioms HadwigerSevenColoringAndMinorSystems.star_trace Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.subgraph_minor none
+axioms HadwigerSevenColoringAndMinorSystems.third_palette Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.trace_gap Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.triangle_star_count Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.two_apex Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.vertex_of_minor Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.weighted_cycle_barrier Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.weighted_cycles Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.width_colors Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.width_excludes Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.width_five Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.width_two Classical.choice,Quot.sound,propext
+axioms HadwigerSevenColoringAndMinorSystems.woven_scale Quot.sound,propext
+PASS axiom inventory 127
+PASS export roots 130 bytes 36735681 sha256 97c74b07bfca8720272327fdb038d11bd611d88edebaff03aa942d21746089f8
+PASS leanchecker-paranoid --silent --from-export exit 0
+PASS lean4lean --import exit 0
+checked 7489 declarations
+PASS nanoda_bin exit 0
+]
+PASS con-leche --verified exit 0
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+PASS con-ron --verified exit 0
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+PASS leanchecker --from-export exit 0
+Lean default kernel accepts the solution
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscAssembly exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscColor exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscCompression exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscCuts exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscDoubleStar exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscGlue exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscLinear exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscModels exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscOdd exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscReduction exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscSampling exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscTriangles exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscWidth exit 0
+PASS leanchecker -v HadwigerSevenColoringAndMinorSystems.HscWitness exit 0
+PASS replayFromImports HadwigerSevenColoringAndMinorSystems exit 0
+Fresh replay, individual timeout 420 seconds
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscAssembly exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscColor exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscCompression exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscCuts exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscDoubleStar exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscGlue exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscLinear exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscModels exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscOdd exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscReduction exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscSampling exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscTriangles exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscWidth exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems.HscWitness exit 0
+PASS leanchecker --fresh -v HadwigerSevenColoringAndMinorSystems exit 0
+PASS 127 named theorems, 15 modules including root, six kernels
