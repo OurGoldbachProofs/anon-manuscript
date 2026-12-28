@@ -1,0 +1,1344 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+95 modules | 8171 lines | maximum 356
+708 named | 512 generated | 1220 checked
+{'abbrev': 6, 'def': 178, 'structure': 2, 'theorem': 522}
+Named | Classical.choice, Quot.sound, propext | 606
+Named | Quot.sound | 21
+Named | Quot.sound, propext | 35
+Named | none | 14
+Named | propext | 32
+All | Classical.choice, Quot.sound, propext | 951
+All | Quot.sound | 25
+All | Quot.sound, propext | 117
+All | none | 49
+All | propext | 78
+GraphReconstructionDeckAndAlgebraicSystems.AlgAllPairCards | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.AlgDeckVia | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.AlgDirectedDeck | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.AlgDirectedIso | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.AlgHyperDeck | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.AlgHyperIso | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.AlgMatching | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.AlgTour | def | none
+GraphReconstructionDeckAndAlgebraicSystems.AlgUniformThree | def | none
+GraphReconstructionDeckAndAlgebraicSystems.AssignCopies | abbrev | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.BlockIso | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.CardIso | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.EdgeAgreement | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.EdgeAgreement.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.EdgeFamily | abbrev | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.EdgeReconstructible | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.GoodPaint | def | none
+GraphReconstructionDeckAndAlgebraicSystems.Hypomorphic | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.IndependentPart | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.IndependentPart.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.Joint | abbrev | none
+GraphReconstructionDeckAndAlgebraicSystems.LocalWeight | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.OrderedParts | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.OrderedParts.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.OrderedParts.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.SameEDeck | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.SameVDeck | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.SameVDeck.eq_1 | generated | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.Transports | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreeCardMap | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.TreeCensusEvent | def | none
+GraphReconstructionDeckAndAlgebraicSystems.TreeCensusEvent.eq_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePeakBranches | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces | structure | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.D | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Kind | abbrev | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Locality | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Rel | def | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Rel.eq_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid | structure | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.casesOn | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.cross | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.eqv | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.mk | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.mk._flat_ctor | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.rec | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.Valid.recOn | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces._sizeOf_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces._sizeOf_inst | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.absent | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.active | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.active_balance | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.assemble | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.block | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.block._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.block_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.block_pos | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.blocks | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.blocks_equiv | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.branchSupport | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.branchSupport.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.branchSupport_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.cancel | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.casesOn | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.ctorIdx | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.deleted_part | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.descend | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.descend._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.dist | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.ecc | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.factor_vote | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.frequency | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.frequency.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.frequency_step | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.glue | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.inside | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.inside.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.inside.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.inside_transfer | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.inside_zero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.inside_zero._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key_card | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key_self | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key_subset | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key_swap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.key_width | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.live | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.live.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.live_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.live_part_map | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.locals | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.map_live | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mass_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mem_part | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mk | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mk._flat_ctor | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mk.inj | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mk.injEq | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mk.noConfusion | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.mk.sizeOf_spec | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.noConfusion | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.noConfusionType | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside_add | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside_key | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside_key._simp_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside_key._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.outside_pos | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.part | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.part.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.part_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.rec | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.recOn | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.self_part | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.split_votes | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.tally | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.tally.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.tally.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.tally_balance | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.tally_balance._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.transfer_tally | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.vote | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.vote.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.vote_key | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.vote_nonzero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.weighted_sum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TreePieces.weighted_sum._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TwistColor | abbrev | none
+GraphReconstructionDeckAndAlgebraicSystems.TwistFlat | abbrev | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.TwistLink | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.VertexReconstructible | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.algAdj | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algAdjEq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algAdjugateDiag | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algAdjugatePrincipal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algArc | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algAtMostOne | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algAtMostOne._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algAtMostOne._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartite | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartite._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartite._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartite.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartiteAdj | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartiteChi | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algBipartiteCospectral | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCardChi | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCardChi.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCardChi.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCardPrincipal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCharacteristicEquivalence | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCharacteristicSingular | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCharmatrixColumn | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCharmatrixPrincipal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCharpolyDerivative | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algChi | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algChi.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algChiAdj | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algChiCoefficients | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algClaw | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algClaw.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algClawDeletes | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algClawGraph | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algClawGraph.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algClosedWalkRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algColumnBlocks | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommon | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommon.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonCardCut | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonCardCut._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonCardCut._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonCardCut._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonCardCut._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonCardCut._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonMove | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonMove._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonMove._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonMove._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonOne | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonOne._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonOrbit | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonPositive | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonPositive._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonSingle | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCommonSingle._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algCospectralWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDeckFromRows | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDerivativeDet | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDerivativeReconstructible | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDerivativeTerm | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDerivativeTerm._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDerivativeTraceAdjugate | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDifferenceConstant | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDouble | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDouble._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algDouble.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDoubleDeletes | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDoubleDeletes._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDoubleDeletes._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDoubleGraph | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algDoubleGraph.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algEdgeCoordinates | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algEdgeWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algErasePositive | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algExtend | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algExtend.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algExtendErase | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algExtendImage | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algFinal | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algFinal.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algFixExtend | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algFixedCount | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algFromFamily | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algHyperA | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algHyperB | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algHyperRows | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algHyperRows._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algHyperWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algLeft | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algLeft._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algLeft.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMaskUniform | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.algMaskUniform._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algMaskUniform._simp_3 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algMaskUniform._simp_4 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchMonomial | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchMonomial.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingCongr | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingDeckCoeff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingDeckDerivative | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingDeletion | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingDerivative | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingExtend | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingIdentity | theorem | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingPolyCongr | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingPolynomial | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingPolynomial.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingPolynomial.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchingShape | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchings | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMatchings.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algMemMatchings | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algOnes | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.algOnes.eq_1 | generated | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.algOrbitConstant | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algOrbitSmall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algOrbitSmall._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algOrbitSmall._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algOrthogonal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algPairCardsOfStar | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algPileReindex | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algPolyCardIso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algPositiveCoefficients | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algPositiveCoefficients._simp_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algPositiveCoefficients._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRight | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algRight.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsEight | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsEight._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsFive | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsFive._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsFour | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsFour._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsSix | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algRowsSix._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algShortOrbit | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algShortOrbit._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSide | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSide.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSide.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSideSquare | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallCollisionIff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallIso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallObstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallObstruction._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallObstruction._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallObstruction._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallObstruction._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallObstruction._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSmallPile | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSquareIsolate | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSquareIsolate._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algSquareIsolate._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algStarFive | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algStarFive._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algSupportCongr | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTag | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTag.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTagCounts | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTagIso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTagIso._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTagMoments | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTagSubset | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algThreeEdgePair | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algThreeEdgePair._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algThreeEdgePair._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algThreeEdgeWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTinyCommon | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTinyCommon._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTinyCommon._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourEightA | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourEightB | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourFiveA | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourFiveB | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourFourA | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourFourB | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourSixA | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTourSixB | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTournamentEight | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTournamentFive | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTournamentFour | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTournamentSix | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTournamentTest | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTraceExpansion | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTraceExpansion._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTraceExpansion._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTraceRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTraceRecovery._simp_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.algTriangle | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTriangle.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTriangleDeletes | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTriangleGraph | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTriangleGraph.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTriangleShape | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTripleMask | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTripleMask.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleLocal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleLocal._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleTotal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleVanish | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleWeight | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTupleWeight.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTutteDerivative | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoDeck | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoDeckFormula | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoDeckFormula._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoDeckFormula._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoDeckIff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoDeckWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoEdgeWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoStep | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algTwoStepCongr | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algUncoveredPair | theorem | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.algWalkCountRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWalkSumRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWalkTraceRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWalkWeight | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWedge | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWedge.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWedgeDeletes | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWedgeGraph | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWedgeGraph.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWord | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWord._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.algWord.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.algWordStep | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.augmentedWall | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.bidegreeReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.bidegreeReconstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.blockLocal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.blockMove | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.blockRefl | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.blockSize | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.blockWeight | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.blockWeight.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardComplement | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardComplement._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardLabel | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.cardLabel_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardMass | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardMass.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardMass_paired | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardMass_paired._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardMass_restore | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardRefl | theorem | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.cardSymm | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardSymm._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.cardTrans | theorem | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.chromaticEvaluation | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.chromaticExpansion | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.chromaticPolynomial | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.chromaticPolynomial.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.chromaticReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coDisconnectedReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coloringRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.complementDeck | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.complementReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.connectedRecognizable | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.copiesLocal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.copiesOn | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.copiesWrongSize | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.copyGraphs | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.copyGraphsIso | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.copyGraphsIso._simp_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.copyGraphsIso.match_1 | generated | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.copyGraphsIso.match_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coverLocal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coverLocal._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coverNumber | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coverProduct | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coverWeight | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coveredEdges | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.coveredEdges_subset | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.dartMass | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.dartMass.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.dartMass_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.degreeSequence | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.deletedDegree | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.deletedDegree._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.deletedLayer | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.disconnectedReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.disconnectedReconstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.dropIndex | def | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.dropIndex.eq_1 | generated | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.dropProduct | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.dropTransport | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.eDeck | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAgreement_flip | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAgreement_iso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAgreement_loop | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAlternative | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount_le | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount_lower | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutCount_pos | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAutEquiv._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAut_obstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway_mem | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway_move | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway_move._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway_proper | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeAway_transfer | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeBaseline_density | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeBaseline_density._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeBaseline_density._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeBaseline_factorial | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_average | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_iso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_iso._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_iso._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_match | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_move | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCardMark_sum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCount_vDeck | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCount_vDeck._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeCoverPartition | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDeck_size | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree.congr_simp | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_budget | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_5 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_7 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_8 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_contribution._proof_9 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_delete | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_le | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_move | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_move._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_pos_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeDegree_pos_iff._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFactorial_cut | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFactorial_cut._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFamily | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFamily_adj | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFamily_bound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFamily_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFamily_iso_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFan_exponential | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFan_low_budget | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFan_low_budget._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFan_low_budget._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFan_low_budget._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFan_low_budget._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_degree_iso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_degree_iso._simp_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_lift | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_realign | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_10 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_7 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_8 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFour_switch._proof_9 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeFull_hits | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeGreenwell | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeGreenwell_deck | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeGreenwell_pair | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHit | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHit.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHit.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHit_of_oversize | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHits | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHits.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHits_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHits_eq._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeHits_zero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeKelly | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeKellyRaw | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan | def | none
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan._proof_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan._proof_2 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan.match_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_aut | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_baselines | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_count | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_lower | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_reconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_split | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_threshold | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_threshold._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafFan_threshold._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafPair | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafPair._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafPerm | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafPerm_injective | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLeafPerm_stable | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLovasz | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLovasz._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeLovasz._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMark | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMark_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMark_move | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMark_move._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove_mem | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove_refl | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove_size | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove_stable | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove_sub_top | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMove_trans | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMuller | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMuller_action | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMuller_lower | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeMuller_refined | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrbit | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrbit.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrbit_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrbit_mem | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrderFour | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrderFour._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrderThree | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrderThree._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeOrder_match | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePackingBound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePackingBound._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeParity | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile_size | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile_transfer | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile_transfer_count | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile_transfer_invariant | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePile_transfer_nat | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePositive_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgePositive_transfer | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_balance | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_bound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_isolates | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_move | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_no_surplus | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_no_surplus._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_no_surplus._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_no_surplus._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_recurrence | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_zero_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeProfile_zero_iff._simp_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeRestriction_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeRestriction_proper | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeRival_hits | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_characterization | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_floor | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_floor._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_gap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_integral | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_integral._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_mass | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_mass._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_mass._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_nonneg | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_sum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_sum._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_sum._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlice_sum._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices_invert | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices_mass | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices_nonneg | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSlices_zero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSmallOrders | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeSmallOrders._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeThree_degree_iso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeThree_degree_iso._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeThree_degree_iso._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeThree_degree_iso._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgeValence_balanced | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgelessMass | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.edgelessMass._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.fiberParts | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.fiberPermutation | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.fixingOp | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.fullFromInclusion | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.graphTransport | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.graphTransport._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.graphTransport._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.graphTransport_le | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.isolatedReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointAdj | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointAdjCompl | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointCompl | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointCompl.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointDeck | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointDegree | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointDegreeIso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointEdge | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointEdge.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointGraph | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointGraph._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointGraph._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointLeftWitness | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointLeftWitness._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointLoop | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointLoop._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointMatrix | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointNoniso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointProfile | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointProfile_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointRightWitness | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointRightWitness._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.jointSeidel | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyExact | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyInvariant | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyLayer | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyLemma | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyNat | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyQuotient | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kellyRecover | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kocayLemma | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kocaySpanning | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.kocaySubgraphs | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.labelMultiset | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.layer | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link_congr | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link_flip | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link_le_one | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link_one | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.link_self | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.massSum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.ontoPaint | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.ontoRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.orderedRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintBound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintChoose | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintChoose._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintChoose._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintChoose._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintChoose._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_7 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._proof_8 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintEquiv._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintFibers | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintFibers.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintFibers.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paintSum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.pairedBlocks | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.pairedBlocks._simp_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.pairedBlocks._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.pairedBlocks._simp_3 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.paletteCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.paletteInvariant | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.partColor | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.partColor.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.partColor_eq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.partSurjective | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.partValid | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.profile | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.profile._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.profile.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.profileTotal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.profileTotal._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.profileTotal._simp_4 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.properKocay | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.properSum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.regularReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.regularReconstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.residual | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.residual.congr_simp | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.residual_paired | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.residual_paired._simp_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.restorePoint | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.restrictPaint | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.restrictPaint._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.restrictValid | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameMass | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameMass._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameMass._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameMass._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameVDeck_iff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameVDeck_iff._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.sameVDeck_iff._simp_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.separatedCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.separatedCard._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.separatedDegrees | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.separatedDegrees._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.spanningCoverSum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.spliceBlocks | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableLocal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableLocal._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableLocal._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableWeight | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableWeight.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableWhole | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableWhole._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.stableWhole._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.stableWhole._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.subgraphCardCount | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.subgraphCount | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchAdj | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchAdj._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchCardClosed | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchClosed | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchComplement | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchComplement._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchFixes | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchFixes._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchOp | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchPairedCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchSeidel | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchSeidelCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchSpectrum | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchSquare | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.switchSquare._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.transportChar | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.transportDet | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.transportPower | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.transportTrace | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeActiveCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeActiveMove | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeActiveMove._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeActiveMove._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeActiveMove._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeActiveMove._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeAlmostRegular | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeAlmostRegular._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmMetric | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmMirror | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_5 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_6 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_7 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmNoBranch._proof_8 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmPreserve | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmPreserve._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmShellStep | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmShellStep._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmShellStep._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmShellStep._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmShellStep._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeArmShellStep._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeAtLimit | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeAtLimit._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeAtMostOneFork | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeBadTransfer | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeBadUnique | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeBadValue | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeBound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCardSeparation | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCard_balance | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCard_balance._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensus | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusAvoid | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusAvoid._simp_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusIff | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusIso | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusIso._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusMap | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusTotal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCensusTotal._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCenter | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCenter._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCenter._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCenter._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCenter._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCenter._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCrossExact | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCut | def | none
+GraphReconstructionDeckAndAlgebraicSystems.treeCut._proof_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.treeCut._proof_2 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.treeCut_leg | theorem | none
+GraphReconstructionDeckAndAlgebraicSystems.treeCut_move | theorem | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.treeCut_root | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCut_root._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeCut_unique | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeD | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeD_attain | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDeckSwap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegreeOutlier | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegree_exchange | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegree_exchange._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegree_exchange._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegree_exchange._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegree_exchange._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDegree_exchange._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDiamLe | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDiameterFour | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDist_le | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDistance_first | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDistance_split | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeDistance_toward | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_attain | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_cross | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_cross._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_diam | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_diam._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_extend | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_extend._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_extend._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_half | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_half._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_le | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leaf | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leaf._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leaf._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leaf._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leafEnd | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leafEnd._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_leafEnd._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_opposite | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_opposite._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_opposite._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_outward | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_outward._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_same | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_same._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_tip | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_tip._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_top | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_trans | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_trans._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeE_tri | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_10 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_11 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_5 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_6 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_7 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_8 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFindLeg._proof_9 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFork_distance | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFork_distance._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFour | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFour._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFour._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFour._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFour._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeFour._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeGood | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeGoodMove | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeGoodTwin | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairObstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairObstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairObstruction._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairObstruction._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairSparse | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairSparse._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairSparse._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeHighPairSparse._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeImprove | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeImproveLocal | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeJoinCenter | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafAvoid | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafAvoid._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafReach | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafShell | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafShell._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafStep | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeafUnique | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_7 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_neighbors._proof_8 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLeg_unique | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLevel | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLevel.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLevel_bound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLevel_bound._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLevel_bound._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLevel_mem | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLocalActive | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLocalActive._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLongDiameter | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLongDiameter._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLongDiameter._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairDense | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairDense._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairDense._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairDense._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairObstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairObstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairObstruction._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeLowPairObstruction._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMandatory | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeManyParts | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeManyParts._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeManyParts._simp_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.treeManyParts._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMaxDegreeTwo | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMaxDegreeTwo._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMetricCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMetricPath | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMetricStep | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMetricStep._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMetricZero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror.match_1 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror_card | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror_card._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror_step | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror_step._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMirror_step._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeMulti | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOfDegreeBound | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOfDegreeBound._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOneLeafOneFork | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOneLeafOneFork._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_7 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_8 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOnePart._proof_9 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOppositeValue | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOppositeValue._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOptimizeCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeOutlier_ambiguity | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePairRecovery | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePairs | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePairsSplit | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeParts | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeParts.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_length | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_length._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_length._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_length._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_length._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_length._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_middle | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_middle._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_middle._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_middle._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePath_middle._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePeakReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePeak_branch | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePeak_branch._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePeak_no_high | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePeak_no_high._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treePeak_no_high_reverse | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuiet | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietAttach | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietAttach._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietAttach._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietAttach._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietAttach._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietFar._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietShell | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietShell._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietShell._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietValue | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietValue._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietValue._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietValue._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeQuietValue._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeRadiusTwo | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeRadius_two_shell | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeRadius_two_shell._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeRecognizable | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeReconstruction | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeReconstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeReconstruction._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeReweight | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShell | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShell.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellExists | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellPositive | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellPositive._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellShort | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellShort._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellSingleton | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellSingleton._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellSingleton._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeShellSingleton._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeSingleFork | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeSingleFork._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeSpider | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeThroughSeven | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeThroughSeven._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoDegreesOffRoot | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoDegreesOffRoot._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoLayers | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoLayers._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoNeighbors | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoNeighbors._simp_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoOutliers | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoOutliers._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeTwoOutliers._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeValence_positive | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeValid | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeValid._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.treeValid._simp_3 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.treeWalk_avoids | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistActive | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistActive.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistActiveMap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistAllRanks | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistBitLeft | theorem | none
+GraphReconstructionDeckAndAlgebraicSystems.twistBitRight | theorem | none
+GraphReconstructionDeckAndAlgebraicSystems.twistCheck | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistCheck._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistCheckOne | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistCheckShift | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistCheckZero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColorEquiv._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColors | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColors._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistColors.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistComponents | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistComponents.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistDeletedEnds | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistDeletedEnds.eq_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistDistinctVertexDeck | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEdges | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEdges._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEdges.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEnds | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEnds.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEndsList | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEndsList._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEval | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEval.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEvalTransport | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEvenOverlap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistEvenOverlap._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistExtendFlat._proof_7 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistFlatCount | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForget | def | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForget._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForget._proof_2 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForget._proof_3 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForget._proof_4 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForgetLift | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistForgetLift._proof_1 | generated | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIndex | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIndex._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIndex.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIndexInvolution | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIndexInvolution._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIsolateRank | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistIsolateTutte | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointCardIncidence | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointCardIncidence._simp_2 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointCardIncidence._simp_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointCardIncidence._simp_4 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointCardUnique | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointIncidence | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistJointIncidence._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistKeep | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistKeep.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistKeepIndex | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistKeepIndex._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistLiftEdge | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistMapPower | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistNoMatchingCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistNoReplacement | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistOne | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistOne.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistOneZero | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistOrderedTriangles | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistOrderedTrianglesMove | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistPerm | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistProfileOnly | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistProfileTriangles | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistRank | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistRank.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistRankOfColors | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistReplacement | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistReplacement._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistSetEmbedding | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistSetEmbedding._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistSetEmbedding.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistShift | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistShift.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistShiftShift | theorem | Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistSimpleIndices | theorem | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistSimpleIndices._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrim | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrim.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimDegree | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimDegreeMap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimLeft | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimLeft._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimMap | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimMap._simp_2 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimRight | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTrimRight._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutte | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutte._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutteCard | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutteDeck | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutteDeckEq | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutteDeleted | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistTutteTransport | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistWholeTutte | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistWholeTutte._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.twistZero | def | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistZero._proof_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistZero.eq_1 | generated | propext
+GraphReconstructionDeckAndAlgebraicSystems.twistZeroOne | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.uniquePart | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.usedPalette | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.vDeck | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.vDeck.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.valence | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.valence.eq_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.valence_degree | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.valence_restore | theorem | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv | def | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv._proof_1 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv._proof_2 | generated | none
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv._proof_3 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv._proof_4 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv._proof_5 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.validColorEquiv._proof_6 | generated | Classical.choice, Quot.sound, propext
+GraphReconstructionDeckAndAlgebraicSystems.vertexIsoDeck | theorem | Quot.sound
+GraphReconstructionDeckAndAlgebraicSystems.weightTransfer | theorem | Classical.choice, Quot.sound, propext
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgBipartite PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgCardTables PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgCommon PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgDerivative PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgEdgeCoordinates PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgGraphPoly PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgIncidence PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgMatchDeletion PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgMatchIso PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgMatchings PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgPairShapes PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgSmallClassification PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgSmallEdges PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgTagIso PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgTournament PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgTripleSystem PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgTwoDeck PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgWalkDeck PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgWalkExpansion PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdAlgWordSupport PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdBlock PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdChromaticBasis PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdConjugacy PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdCopies PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdDeck PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdDegreeDeck PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdDisconnected PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeComparison PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeCoverCount PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeDeck PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeFanBounds PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeFanSize PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeGreenwell PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeInversion PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeKelly PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeLabels PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeLeafFan PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeMask PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeMass PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeOrderFour PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgePacking PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeParity PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeProfile PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeRecurrence PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeRestriction PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeRootSum PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeSwitch PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeSymmetries PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdEdgeTransfer PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdExtension PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdIndependent PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdKelly PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdOrdered PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdPalette PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdPartColor PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdPrincipalTransport PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdProperWeights PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdSeparated PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdSpectralWall PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdSplice PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdSwitchGraph PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdSwitchObstruction PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdSwitchOperator PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeArmMirror PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeBranch PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeBranchPeak PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeDegreeTwo PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeException PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeForkCount PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeFour PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeGeodesic PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeImprove PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeLeg PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeLocalCounts PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeMetric PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeMirror PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreePeak PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreePieces PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeRadius PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeRecognition PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeReweight PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeTightPair PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTreeTransfer PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistBase PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistColors PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistComponents PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistDeck PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistIncidence PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistIsolate PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistReplacement PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistSeparation PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdTwistTutte PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdValence PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems.GrdVertex PASS
+leanchecker -v and --fresh GraphReconstructionDeckAndAlgebraicSystems PASS
+leanexport 1220/1220 covered
+Export SHA-256 1eafc9f2c59022eca20a47f93116b54986eca358e577c79d0dadb2456e3fb422
+checked 18487 declarations
+con-leche: accepted 18486 declarations (--verified)
+con-ron: accepted 18486 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS
