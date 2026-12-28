@@ -1,0 +1,18 @@
+module
+public import QuarticDelPezzoTwoGroupClosure.QdtBridge
+public import QuarticDelPezzoTwoGroupClosure.QdtClassification
+public import QuarticDelPezzoTwoGroupClosure.QdtCycles
+public import QuarticDelPezzoTwoGroupClosure.QdtDuplicate
+public import QuarticDelPezzoTwoGroupClosure.QdtKummer
+public import QuarticDelPezzoTwoGroupClosure.QdtMarked
+public import QuarticDelPezzoTwoGroupClosure.QdtRadical
+public import QuarticDelPezzoTwoGroupClosure.QdtSeparation
+public import QuarticDelPezzoTwoGroupClosure.QdtSimpleRoots
+public import QuarticDelPezzoTwoGroupClosure.QdtSwitch
+public import QuarticDelPezzoTwoGroupClosure.QdtTwins
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+set_option warningAsError true
+

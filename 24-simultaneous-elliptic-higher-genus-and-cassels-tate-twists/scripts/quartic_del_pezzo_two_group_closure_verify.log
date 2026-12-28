@@ -1,0 +1,300 @@
+Lean 4.36.0
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+lake --wfail build QuarticDelPezzoTwoGroupClosure PASS
+strict source checks PASS
+isolated root olean replay via SingleImport PASS
+QuarticDelPezzoTwoGroupClosure.QdtAssembly   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtBridge   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtCharacters   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtClassification   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtCycles   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtDuplicate   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtInterfaces   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtKummer   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtLaurent   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtLocal   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtMarked   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtMinimum   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtPairing   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtPencil   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtPencilCount   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtPinned   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtRadical   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtSeparation   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtSimpleRoots   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtSwitch   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtTwins   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure.QdtWitness   -v PASS   --fresh PASS
+QuarticDelPezzoTwoGroupClosure   -v PASS   --fresh PASS
+Fresh checks in three batches (18 + 3 + 1 and the root). Unchanged sources matched by SHA-256.
+23/23 replayed in both modes
+259/259 declarations checked with #print axioms including auxiliaries
+closed export 29835 names, SHA-256 45e2af6798564a078b7f9f43417cbee8664a77243e511facb649919845f33a69
+Lean default PASS  Lean default kernel accepts the solution
+Lean paranoid PASS  Lean default kernel accepts the solution
+lean4lean PASS  checked 28410 declarations
+nanoda PASS  Checked 29835 declarations with no errors
+con-leche PASS  con-leche: accepted 28409 declarations (--verified)
+con-ron PASS  con-ron: accepted 28409 declarations (--verified)
+6/6 ACCEPT
+
+'Qdt.cyclic_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.leftFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPinned.0.Qdt.reduction._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.oneChange_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.two_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.noConfusion' depends on axioms: [propext]
+'Qdt.simple_7' depends on axioms: [propext, Quot.sound]
+'Qdt.travel.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.mk._flat_ctor' depends on axioms: [propext]
+'Qdt.diagonal_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.twin_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.ambient' does not depend on any axioms
+'_private.QuarticDelPezzoTwoGroupClosure.QdtCharacters.0.Qdt.mass_iff._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.changed.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.tag' does not depend on any axioms
+'Qdt.param_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.shortMixed' does not depend on any axioms
+'Qdt.ray_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtRadical.0.Qdt.switch_width._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.single_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.impose.eq_1' depends on axioms: [propext, Quot.sound]
+'Qdt.phase_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.bordered_alt' depends on axioms: [propext, Quot.sound]
+'Qdt.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPinned.0.Qdt.impose_mem._simp_3' depends on axioms: [propext]
+'Qdt.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPairing.0.Qdt.no_singleton.match_1' depends on axioms: [propext]
+'Qdt.positive_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.noConfusion' does not depend on any axioms
+'Qdt.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtTwins.0.Qdt.full_cut._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.pinned_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.energy.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.t' does not depend on any axioms
+'Qdt.PrimaryPair.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.orbits._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.prescribed_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.models' does not depend on any axioms
+'Qdt.bordered._proof_1' depends on axioms: [propext, Quot.sound]
+'Qdt.oneChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtCharacters.0.Qdt.mass_iff._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.tally' does not depend on any axioms
+'Qdt.radical_border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.oneChange._proof_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.changed._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.unramified_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.impose' depends on axioms: [propext, Quot.sound]
+'Qdt.Stats._sizeOf_1' does not depend on any axioms
+'Qdt.two_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.image_tiny' depends on axioms: [propext, Quot.sound]
+'Qdt.records' does not depend on any axioms
+'_private.QuarticDelPezzoTwoGroupClosure.QdtMinimum.0.Qdt.budget_iff._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.shifted' does not depend on any axioms
+'Qdt.repeated' depends on axioms: [propext, Quot.sound]
+'Qdt.PrimaryPair.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.simple_18' depends on axioms: [propext, Quot.sound]
+'Qdt.Meets._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.no_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.cut' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPinned.0.Qdt.single_cost._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.target.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.twin_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.exact_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.changed._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.checkStats.match_1' does not depend on any axioms
+'_private.QuarticDelPezzoTwoGroupClosure.QdtRadical.0.Qdt.radical_border._simp_1' depends on axioms: [propext, Quot.sound]
+'Qdt.grid._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.pinInside.eq_1' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtSwitch.0.Qdt.choose_rows._simp_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.jacobian_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.selectStats' does not depend on any axioms
+'Qdt.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.oneChange._proof_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.constant_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Bit' does not depend on any axioms
+'Qdt.even_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.perturbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.radial_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.sylvester' does not depend on any axioms
+'Qdt.switch_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.strict_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.obstruction' depends on axioms: [propext]
+'Qdt.Stats.mk.injEq' depends on axioms: [propext]
+'Qdt.PrimaryPair._sizeOf_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.joint_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.mk.inj' does not depend on any axioms
+'Qdt.DescentData.noConfusionType' depends on axioms: [propext]
+'Qdt.changed._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.local_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.missed' does not depend on any axioms
+'Qdt.lower_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.phase.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.cut.eq_1' depends on axioms: [propext, Quot.sound]
+'Qdt.grid._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.recOn' does not depend on any axioms
+'Qdt.PrimaryPair.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtKummer.0.Qdt.collapse._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.oneChange._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.ctorIdx' does not depend on any axioms
+'Qdt.DescentData.rec' depends on axioms: [propext]
+'Qdt.odd_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.twice' does not depend on any axioms
+'Qdt.Stats.casesOn' does not depend on any axioms
+'Qdt.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.simple_154' depends on axioms: [propext, Quot.sound]
+'Qdt.duplicate_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.triangle' does not depend on any axioms
+'Qdt.simple_80' depends on axioms: [propext, Quot.sound]
+'Qdt.tint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.lineFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.oneChange._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.marked' does not depend on any axioms
+'Qdt.DescentData._sizeOf_inst' depends on axioms: [propext]
+'Qdt.marked_targets' does not depend on any axioms
+'Qdt.PrimaryPair.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.marked_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.matrix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtCharacters.0.Qdt.orthogonal._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.mk.noConfusion' does not depend on any axioms
+'Qdt.oneChange._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.br' does not depend on any axioms
+'Qdt.swap_missed' depends on axioms: [propext]
+'Qdt.PrimaryPair.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.descent_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.pinned_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.duplicate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats._sizeOf_inst' does not depend on any axioms
+'Qdt.pencil_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.extra' does not depend on any axioms
+'_private.QuarticDelPezzoTwoGroupClosure.QdtMinimum.0.Qdt.thin_rows._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.line.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.thin_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.tint._proof_1' depends on axioms: [propext]
+'Qdt.cycle_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtSeparation.0.Qdt.swap_missed._abel_1' depends on axioms: [propext]
+'Qdt.inertia_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData' depends on axioms: [propext]
+'Qdt.DescentData.recOn' depends on axioms: [propext]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPinned.0.Qdt.quotient_balance._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.invariant_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtSwitch.0.Qdt.choose_rows._simp_2' depends on axioms: [propext]
+'Qdt.oneChange._proof_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.evenCycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.glue' does not depend on any axioms
+'Qdt.laurent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.grid_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.twice.eq_1' does not depend on any axioms
+'Qdt.Stats.mk._flat_ctor' does not depend on any axioms
+'Qdt.Five' does not depend on any axioms
+'Qdt.trim_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtTwins.0.Qdt.full_cut._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.mk.sizeOf_spec' does not depend on any axioms
+'Qdt.separating_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.same_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.eqs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.noConfusionType' does not depend on any axioms
+'Qdt.repeated.eq_1' depends on axioms: [propext, Quot.sound]
+'Qdt.flatten' depends on axioms: [propext, Quot.sound]
+'Qdt.DescentData.casesOn' depends on axioms: [propext]
+'Qdt.DescentData.last' depends on axioms: [propext]
+'Qdt.DescentData._sizeOf_1' depends on axioms: [propext]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtLocal.0.Qdt.difference._abel_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtKummer.0.Qdt.rank_one._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.residual.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.travel_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.incompatible_signs' does not depend on any axioms
+'Qdt.DescentData.mk.injEq' depends on axioms: [propext]
+'Qdt.oneChange._proof_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.from_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.fibre' depends on axioms: [propext, Quot.sound]
+'Qdt.doubled_rad' depends on axioms: [propext, Quot.sound]
+'Qdt.checkStats' does not depend on any axioms
+'Qdt.exact_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.mk' depends on axioms: [propext]
+'Qdt.twoRad' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtKummer.0.Qdt.collapse._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.mk' does not depend on any axioms
+'Qdt.DescentData.mk.noConfusion' depends on axioms: [propext]
+'Qdt.bordered.eq_1' depends on axioms: [propext, Quot.sound]
+'Qdt.choose_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.bordered' depends on axioms: [propext, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtLocal.0.Qdt.even_fixed._abel_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.split' does not depend on any axioms
+'Qdt.difference._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.pinInside' depends on axioms: [propext, Quot.sound]
+'Qdt.single_sheet_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.mk.sizeOf_spec' depends on axioms: [propext]
+'Qdt.Stats' does not depend on any axioms
+'Qdt.difference._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.exact' depends on axioms: [propext]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtCharacters.0.Qdt.mass_iff._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.simple_5' depends on axioms: [propext, Quot.sound]
+'Qdt.pin_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.all_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.rec' does not depend on any axioms
+'Qdt.evalInt' does not depend on any axioms
+'Qdt.PrimaryPair.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.entries.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtSwitch.0.Qdt.exact_one._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.impose_mem' depends on axioms: [propext, Quot.sound]
+'Qdt.param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtKummer.0.Qdt.radial_collapse._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.Stats.invisible' does not depend on any axioms
+'Qdt.marked_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtSwitch.0.Qdt.marked_cut._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtTwins.0.Qdt.full_cut._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.PrimaryPair.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtKummer.0.Qdt.exact_accounting._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.param.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPinned.0.Qdt.lower_cost._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.odd_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.diffInt' does not depend on any axioms
+'_private.QuarticDelPezzoTwoGroupClosure.QdtPairing.0.Qdt.no_singleton._proof_1' depends on axioms: [propext, Quot.sound]
+'Qdt.quotient_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.full_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.mk.inj' depends on axioms: [propext]
+'Qdt.zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.ctorIdx' depends on axioms: [propext]
+'Qdt.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.degree_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qdt.DescentData.kappa' depends on axioms: [propext]
+'Qdt.constraint_counts' does not depend on any axioms
+'Qdt.balance' depends on axioms: [propext, Quot.sound]
+'Qdt.Stats.defect' does not depend on any axioms
+PASS
