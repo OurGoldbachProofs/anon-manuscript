@@ -1,0 +1,1483 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources.sha256 PASS
+lake --wfail build PASS
+95 modules | 4538 lines | maximum 270
+409 named | 950 generated | 1359 checked
+{'abbrev': 1, 'def': 85, 'inductive': 5, 'structure': 9, 'theorem': 309}
+Named | Classical.choice, Quot.sound, propext | 256
+Named | Quot.sound | 4
+Named | Quot.sound, propext | 87
+Named | none | 54
+Named | propext | 8
+All | Classical.choice, Quot.sound, propext | 497
+All | Quot.sound | 5
+All | Quot.sound, propext | 673
+All | none | 151
+All | propext | 33
+GracefulTreeLabelingAndDecompositions.Alpha | def | none
+GracefulTreeLabelingAndDecompositions.Alpha.graceful | theorem | none
+GracefulTreeLabelingAndDecompositions.Balanced | def | none
+GracefulTreeLabelingAndDecompositions.BananaBranches | structure | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.leaves | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.mk | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.order | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.size | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.sorted | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.span | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.stem | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.BananaBranches.tree | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Band | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.C5_not_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.C6_not_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Caterpillar | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Covers | def | none
+GracefulTreeLabelingAndDecompositions.Crosses | def | none
+GracefulTreeLabelingAndDecompositions.Decomposes | def | none
+GracefulTreeLabelingAndDecompositions.Distinct | def | none
+GracefulTreeLabelingAndDecompositions.Endpoint | def | none
+GracefulTreeLabelingAndDecompositions.Feasible | def | none
+GracefulTreeLabelingAndDecompositions.FireSequence | inductive | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.below | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.below.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.below.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.below.start | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.below.step | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.brecOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.start | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.FireSequence.step | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Graceful | def | none
+GracefulTreeLabelingAndDecompositions.IsAlpha | structure | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.casesOn | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.complemented | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.complemented._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.complemented._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.cross | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.cut | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.inverse | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.inverse._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.inverse._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.inverse._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.inverse._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.inverse._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.mk | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.mk._flat_ctor | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.rec | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.recOn | generated | none
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.starters._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsAlpha.toIsGraceful | generated | none
+GracefulTreeLabelingAndDecompositions.IsBanana | inductive | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsBanana.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsBanana.even | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsBanana.odd | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsBanana.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsBanana.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful | structure | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.bound | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.casesOn | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.complemented | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.complemented._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.covers | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.edge_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.edge_count._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.extremes | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.extremes._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.extremes._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.gracesize_eq | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.inj | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.mk | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.mk._flat_ctor | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.oriented | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.oriented._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.oriented._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.parity | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.parity._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.positive | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.rec | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.recOn | generated | none
+GracefulTreeLabelingAndDecompositions.IsGraceful.rigid | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.rigid._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.rigid._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.starters | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.sum_lengths | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.sum_lengths._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.sum_lengths._simp_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.sum_lengths._simp_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.sum_lengths._simp_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.twice_sum | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.IsGraceful.unique | generated | none
+GracefulTreeLabelingAndDecompositions.Joint | abbrev | none
+GracefulTreeLabelingAndDecompositions.K5_not_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.K6_not_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Mark | def | none
+GracefulTreeLabelingAndDecompositions.Matches | def | Quot.sound
+GracefulTreeLabelingAndDecompositions.Model | structure | none
+GracefulTreeLabelingAndDecompositions.Model._sizeOf_1 | generated | none
+GracefulTreeLabelingAndDecompositions.Model._sizeOf_inst | generated | none
+GracefulTreeLabelingAndDecompositions.Model.carrier | generated | none
+GracefulTreeLabelingAndDecompositions.Model.casesOn | generated | none
+GracefulTreeLabelingAndDecompositions.Model.ctorIdx | generated | none
+GracefulTreeLabelingAndDecompositions.Model.graph | generated | none
+GracefulTreeLabelingAndDecompositions.Model.mk | generated | none
+GracefulTreeLabelingAndDecompositions.Model.mk._flat_ctor | generated | none
+GracefulTreeLabelingAndDecompositions.Model.mk.inj | generated | none
+GracefulTreeLabelingAndDecompositions.Model.mk.injEq | generated | propext
+GracefulTreeLabelingAndDecompositions.Model.mk.noConfusion | generated | none
+GracefulTreeLabelingAndDecompositions.Model.mk.sizeOf_spec | generated | none
+GracefulTreeLabelingAndDecompositions.Model.noConfusion | generated | none
+GracefulTreeLabelingAndDecompositions.Model.noConfusionType | generated | none
+GracefulTreeLabelingAndDecompositions.Model.rec | generated | none
+GracefulTreeLabelingAndDecompositions.Model.recOn | generated | none
+GracefulTreeLabelingAndDecompositions.Off | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Off.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.OrderedLoads | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides | structure | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.axis | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.leaves | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.leftStem | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.mk | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.order | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.pair | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.rightStem | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.size | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.sorted | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.span | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.PairedSides.tree | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo | inductive | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo.even | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo.odd | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo.point | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RadiusTwo.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RankedPath | structure | none
+GracefulTreeLabelingAndDecompositions.RankedPath.bound | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.casesOn | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.cover | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.inj | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.mk | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.mk._flat_ctor | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.rec | generated | none
+GracefulTreeLabelingAndDecompositions.RankedPath.recOn | generated | none
+GracefulTreeLabelingAndDecompositions.RegularLevels | inductive | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.below | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.below.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.below.layer | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.below.point | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.below.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.brecOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.layer | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.point | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RegularLevels.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.RootZero | def | none
+GracefulTreeLabelingAndDecompositions.Run | def | none
+GracefulTreeLabelingAndDecompositions.Same | def | none
+GracefulTreeLabelingAndDecompositions.Same.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.Shift | structure | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.edges | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.fresh | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.mk | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.old | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Shift.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches | structure | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.leaves | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.mk | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.mk._flat_ctor | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.order | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.size | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.sorted | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.span | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.stem | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ShortBranches.tree | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine | inductive | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.advance | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.below | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.below.advance | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.below.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.below.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.below.start | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.below.stay | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.brecOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.casesOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.rec | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.recOn | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.start | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Spine.stay | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters | structure | none
+GracefulTreeLabelingAndDecompositions.Starters.bound | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.casesOn | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.cover | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.inj | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.mk | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.mk._flat_ctor | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.orbit_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.orbit_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.orbit_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.rec | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.recOn | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.rigid | generated | none
+GracefulTreeLabelingAndDecompositions.Starters.short_cover | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.short_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.short_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.short_cover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.short_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.short_unique | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.Starters.short_unique._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.TwoDeep | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.UnitStep | def | none
+GracefulTreeLabelingAndDecompositions.Uses | def | none
+GracefulTreeLabelingAndDecompositions.ZeroPath | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ZeroPath._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ZeroPath._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.addLeaf | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.addLeaf.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.all_bananas | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_15 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_16 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.allocate._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.alpha_decomposition | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.amalgamate_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.amalgamate_max | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.amalgamate_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.arm | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.arm_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.attach_pair | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bananaBranch | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bananaBranch._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.banana_branch_end | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_15 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_16 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_17 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_18 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_19 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_20 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_21 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_22 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_23 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_24 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_25 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_6 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_branches_zero._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_diameter_six | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.banana_one_exception | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_reflect | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_reflect._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_reflect._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_reflect._simp_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_10 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_11 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_12 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_13 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_7 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_8 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.band_trim._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.base_spokes._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.blockLabel | def | none
+GracefulTreeLabelingAndDecompositions.blockLabel.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.blockLabel.eq_2 | generated | none
+GracefulTreeLabelingAndDecompositions.blockLabel.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.bouquet | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_connected | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_diameter_six | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_inner | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_radius | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_radius._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_spoke | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_step._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bouquet_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_bound._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_bound._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_bound._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_connected | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_inj | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_inj._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_inj._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_left | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_link | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_match | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_match._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.bridge_right | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.broomLabel | def | none
+GracefulTreeLabelingAndDecompositions.broomLabel.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.broom_arithmetic | theorem | none
+GracefulTreeLabelingAndDecompositions.broom_arithmetic._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.broom_forbidden | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_forbidden._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_graceful | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_graceful._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.broom_graceful._proof_2 | generated | none
+GracefulTreeLabelingAndDecompositions.broom_graceful._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_graceful._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_no_zero | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_no_zero._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_no_zero._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_no_zero._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.broom_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.budget_union | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.caterpillar_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.caterpillar_decomposition | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.caterpillar_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_four | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_four._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.clique_four._proof_2 | generated | none
+GracefulTreeLabelingAndDecompositions.clique_four._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_four._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_obstruction | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_three | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_three._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.clique_three._proof_2 | generated | none
+GracefulTreeLabelingAndDecompositions.clique_three._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.clique_three._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complement | def | none
+GracefulTreeLabelingAndDecompositions.complement.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.complement_gap | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complement_gap._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complement_margin | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complement_margin._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complement_twice | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_10 | generated | none
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_11 | generated | none
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_12 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_13 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_2 | generated | none
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_3 | generated | none
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_6 | generated | none
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_7 | generated | none
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_8 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff._proof_9 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.complete_iff.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.cycleEven | def | none
+GracefulTreeLabelingAndDecompositions.cycleOdd | def | none
+GracefulTreeLabelingAndDecompositions.cycle_adj | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_adj._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_adj._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_adj._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_adj._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_classification | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_classification._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_classification._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_classification._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_cover._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_degree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_degree._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_edges | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_edges._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_15 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_16 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_17 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_18 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_19 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_20 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_21 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_22 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_23 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_24 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_25 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_26 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_27 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_28 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_29 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_30 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_31 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_32 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_33 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_34 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_35 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_36 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_37 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_38 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_39 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_40 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_41 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_42 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_43 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_44 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_45 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_46 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_47 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_48 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_alpha._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_four_decomposition | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_obstruction | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_one_mod | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_one_mod._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_one_mod._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_scheme | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_decomposition | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_15 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_16 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_17 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_18 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_19 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_20 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_21 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_22 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_23 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_24 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_25 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_26 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_27 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_28 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_29 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_30 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_31 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_32 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_33 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_three_mod._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_two_mod | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_two_mod._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.cycle_two_mod._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.degree_ends_sum | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.deltaLabel | def | propext
+GracefulTreeLabelingAndDecompositions.deltaLabel.eq_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.delta_color | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_cover._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_cover._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_cover._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_cover._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_cover._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_horizontal | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.delta_vertical | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth | def | none
+GracefulTreeLabelingAndDecompositions.depth.congr_simp | generated | Quot.sound
+GracefulTreeLabelingAndDecompositions.depth.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.depth_le | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_le._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_le._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_le._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_3 | generated | propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_6 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_7 | generated | propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_8 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.depth_step._proof_9 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.diameter_certificate | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.diameter_certificate._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.diameter_six_family | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.distinct_iff | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.doubleStar | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.doubleStar._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.doubleStar._proof_2 | generated | propext
+GracefulTreeLabelingAndDecompositions.double_star_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.edge_budget | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.edge_ends_sum | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.edge_ends_sum._simp_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.eight_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.eight_alpha._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.eight_alpha._proof_2 | generated | none
+GracefulTreeLabelingAndDecompositions.eight_alpha._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.eight_alpha._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.eight_alpha._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_prepend | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_reverse | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_reverse._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_10 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.endpoint_small._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ends | def | Quot.sound
+GracefulTreeLabelingAndDecompositions.ends._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.ends_identity | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ends_identity._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.equalLegs | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.equalLegs._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.equal_legs | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.equal_legs_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.equal_legs_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.equal_odd_extension | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.equal_odd_extension._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exceptionalBanana | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_high | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_high._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_low | theorem | propext
+GracefulTreeLabelingAndDecompositions.exit_parity | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_parity._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_parity._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_parity._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_parity._simp_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.exit_parity._simp_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.extend | def | none
+GracefulTreeLabelingAndDecompositions.extend.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.extend.eq_2 | generated | none
+GracefulTreeLabelingAndDecompositions.extend.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.extend_obstruction | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.extend_obstruction._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.extraBranch | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.extra_branch_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fanLabel | def | propext
+GracefulTreeLabelingAndDecompositions.fanLabel.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.fan_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_cover._proof_7 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_multiple | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_multiple._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fan_multiple._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fin_star | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fin_star._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fin_star._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fire_card | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fire_card._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fire_connected | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fire_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.firecracker | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.firecracker._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.first_row | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.first_row._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.forbidden_every_order | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.forbidden_every_order.match_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.forbidden_root_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.forkLabel | def | none
+GracefulTreeLabelingAndDecompositions.forkLabel.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.fork_graceful | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_graceful._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.fork_graceful._proof_2 | generated | none
+GracefulTreeLabelingAndDecompositions.fork_graceful._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_graceful._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_low_impossible._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_not_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_not_alpha._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_sum | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_sum._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_sum._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_sum._simp_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_sum._simp_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_sum._simp_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.fork_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_arm_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_obstruction | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_obstruction._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_obstruction._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_obstruction._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_obstruction._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.four_spider._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.from_inverse | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.from_inverse._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.from_inverse._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gap | def | none
+GracefulTreeLabelingAndDecompositions.gap.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.gap_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gap_bound._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gap_comm | theorem | none
+GracefulTreeLabelingAndDecompositions.gap_of_le | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gap_of_le._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gap_pos | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gap_pos._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.generalized_delta | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.generalized_delta._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_decomposition | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_iff_size | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_budget | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_budget._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_cover._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_distinct | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_distinct._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_finite | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_finite._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_finite._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.graceful_of_tree._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gracesize | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.gracesize_le | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid | def | propext
+GracefulTreeLabelingAndDecompositions.grid.eq_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.grid_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_bound._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_internal | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_internal._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_internal._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_shift | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_shift._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.grid_shift._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.high_three | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.high_three._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.hits_all | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.hub_color | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.hub_color._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.hub_color._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.hub_color._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.hub_color._proof_4 | generated | propext
+GracefulTreeLabelingAndDecompositions.inflate | def | none
+GracefulTreeLabelingAndDecompositions.inflate.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.inflate_collision | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_collision._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_collision._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_cross | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_cross._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_cross._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_cross._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_cross._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_gap | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_gap._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_gap._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_gap._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_gap._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inflate_inj._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.interiorEight | def | none
+GracefulTreeLabelingAndDecompositions.interiorEight.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.inverseLabel | def | none
+GracefulTreeLabelingAndDecompositions.inverseLabel.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.inverse_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_bound._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_bound._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_gap | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_gap._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_gap._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_gap._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_gap._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_low | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_low._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_low._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_twice | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_twice._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_twice._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_twice._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.inverse_twice._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.joinLabel | def | none
+GracefulTreeLabelingAndDecompositions.joinLabel.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.joinLabel.eq_2 | generated | none
+GracefulTreeLabelingAndDecompositions.joinLabel.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.join_at_cut | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_bound._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_bound._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_bound._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cross | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cross._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_cross._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_inj | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_right | theorem | propext
+GracefulTreeLabelingAndDecompositions.join_unequal | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.join_unequal._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.label_crown | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.label_crown._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.label_crown._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.label_crown._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.label_crown._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_alpha._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_alpha._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_connected | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_forces_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_forces_zero._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_graceful._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_graceful._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_graceful._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_only | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_only._simp_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_restrict | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_tree._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_two_deep | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_two_deep._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_two_deep._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.leaf_two_deep._simp_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.low_four | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.low_four._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.lowerEnd | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.lowerEnd._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.margin | def | none
+GracefulTreeLabelingAndDecompositions.margin.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.margin_growth | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.margin_growth._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mark_bound | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_cover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_join | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_necessary | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.marked_necessary._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass_even | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass_even._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass_even._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass_idle | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass_step | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mass_zero | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mate | def | none
+GracefulTreeLabelingAndDecompositions.mem_spectrum | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mirror_difference._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.mixed_socket_lobster | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.near_end | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.near_end._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.near_end._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.near_end._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.new_edge | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.nextStar | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.nextStar._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.no_duplicate | theorem | none
+GracefulTreeLabelingAndDecompositions.no_long_ruler | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.no_long_ruler._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.offset_bound | theorem | none
+GracefulTreeLabelingAndDecompositions.old_edge | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.old_port_lost | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.old_port_lost._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.onPair | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.onPair._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.onPair._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.opposite_spoke._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.orbit | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.orbit._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.orbit._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_extension | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_extension._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_extension_five | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_15 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_16 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_17 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_18 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_19 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_20 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_21 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_22 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_23 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_24 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_25 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_26 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_five._simp_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.paired_leaves_five | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_10 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_11 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_12 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_7 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._proof_9 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_alpha._simp_7 | generated | propext
+GracefulTreeLabelingAndDecompositions.path_equal_odd | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_equal_odd._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_equal_odd._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_equal_odd._proof_3 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_gap | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_gap._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_gap._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_gap._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_gap._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.path_socket._proof_7 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.peel_top | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.peel_top._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.peel_top._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.peel_top._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.peel_top._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.point_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.potential | def | propext
+GracefulTreeLabelingAndDecompositions.potential._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.potential.eq_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.potential.eq_2 | generated | propext
+GracefulTreeLabelingAndDecompositions.potential.match_1 | generated | none
+GracefulTreeLabelingAndDecompositions.prependRanks | def | none
+GracefulTreeLabelingAndDecompositions.prependRanks.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.prepend_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_bound._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_bound._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_bound._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_15 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_cover._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prepend_inj._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prescribed_endpoint | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.prescribed_endpoint._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.pull_alpha | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.pull_graceful | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.quadruple | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.quadruple._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.quadruple._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.radius_two_graceful | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.radix_split | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.radix_split._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rankedLabel | def | none
+GracefulTreeLabelingAndDecompositions.rankedLabel.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.ranked_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_alpha._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_alpha._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_alpha._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_alpha._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_cover._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_firecracker | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_inj._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_sides | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_sides._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranked_sides._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_forward | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_forward._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_forward._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_forward._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_prepend | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_reverse | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_reverse._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_reverse._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_reverse._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_reverse._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ranks_reverse._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.realize_model | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.realize_row | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.realize_row._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.realize_row._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.regular_root | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.replicated_root | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.reverseRanks | def | none
+GracefulTreeLabelingAndDecompositions.rightLeg | def | none
+GracefulTreeLabelingAndDecompositions.rightLeg.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.right_inj | theorem | propext
+GracefulTreeLabelingAndDecompositions.root_peel | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_copy_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_cyclic | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_edge_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_kfold | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_parity | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_residues | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_residues._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rosa_total | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.rotation_of_forward._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row | def | propext
+GracefulTreeLabelingAndDecompositions.row._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.row.eq_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.row_eq | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_eq._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_injective | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_injective._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_injective._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_injective._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_le | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.row_le._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_four._proof_9 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_forced_two._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_normalize | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_normalize._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_normalize._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_normalize._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_normalize._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.ruler_normalize._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.second_row | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.second_row._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.second_row._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.second_row._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.separate_intervals | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.separate_intervals._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.separate_intervals._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.separate_intervals._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_adj | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_deleted | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_disjoint | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_unique | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_unique._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_unique._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_unique._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_weight | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shift_weight._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.shortBranch | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_arc | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_arc._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branch_end | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_10 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_11 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_12 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_13 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_14 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_15 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_16 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_17 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_18 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_5 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_8 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._proof_9 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.short_branches_zero._simp_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.smallRuler | def | none
+GracefulTreeLabelingAndDecompositions.spectrum | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spectrum.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spectrum_card | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spectrum_le_gracesize | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spectrum_of_cover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spectrum_subset | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spider_decomposition | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spine_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spine_end_extension | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spine_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.split_interval | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.split_interval._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.split_interval._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.split_interval._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.split_interval._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.split_interval._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.spokeLabels | def | none
+GracefulTreeLabelingAndDecompositions.spokeLabels.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.stanton_zarnke | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.starChain | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.starChain._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.star_alpha | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_7 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_alpha._proof_8 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_chain_connected.match_4 | generated | none
+GracefulTreeLabelingAndDecompositions.star_chain_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_seed | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_seed._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_step | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_step._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.star_step._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.starters_decompose | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.step_walk | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.step_walk._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch | def | none
+GracefulTreeLabelingAndDecompositions.stretch_forward | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_forward._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_forward._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_forward._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_forward._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_inj._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_recover | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_recover._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_recover._proof_2 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_recover._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stretch_recover._proof_4 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strict_separation | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strips | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strips.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strips_card | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strips_card._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strips_card._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.strips_card._simp_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.stubs | def | none
+GracefulTreeLabelingAndDecompositions.sum_labels | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.sum_lengths_even | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.sum_lengths_even._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.sum_lengths_even._simp_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.symmetrical_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.three_arm_tree | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.three_spider | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.three_spider._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.three_spider._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.three_spider._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.tip | def | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.tip._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.tip._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.tip.eq_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.transfer | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.transfer_root | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.tree_gracesize | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.tree_gracesize._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.triple | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.triple._proof_1 | generated | propext
+GracefulTreeLabelingAndDecompositions.turn | def | none
+GracefulTreeLabelingAndDecompositions.turn_cancel | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_cancel._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_cancel._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_cancel._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_cancel._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_lt | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_lt._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_unturn | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_unturn._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_unturn._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_unturn._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.turn_unturn._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.two_anomalies | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.type_one_transfer | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.type_one_transfer._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.type_one_transfer._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.type_two_transfer | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.type_two_transfer._proof_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.type_two_transfer._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.uniform_banana | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.uniform_firecracker | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn | def | none
+GracefulTreeLabelingAndDecompositions.unturn_cancel | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_cancel._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_cancel._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_cancel._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_cancel._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_5 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_6 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_forward._proof_7 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_lt | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_lt._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_lt._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_reverse | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_reverse._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_reverse._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_reverse._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_reverse._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_turn | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_turn._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_turn._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_turn._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.unturn_turn._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.uses_symm | theorem | none
+GracefulTreeLabelingAndDecompositions.wedge | def | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.wedge.eq_1 | generated | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.wedge_count | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.wedge_left | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.wedge_right | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.weight | def | Quot.sound
+GracefulTreeLabelingAndDecompositions.weight._proof_1 | generated | none
+GracefulTreeLabelingAndDecompositions.weight_pair | theorem | Quot.sound
+GracefulTreeLabelingAndDecompositions.zag | def | none
+GracefulTreeLabelingAndDecompositions.zag.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.zag_zig | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zag_zig._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zag_zig._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zag_zig._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zag_zig._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zero_by_prefix | theorem | Classical.choice, Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zero_by_prefix._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zero_by_prefix._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zero_by_prefix._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zero_by_prefix._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig | def | none
+GracefulTreeLabelingAndDecompositions.zig.eq_1 | generated | none
+GracefulTreeLabelingAndDecompositions.zig_bound | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_bound._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_bound._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_gap | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_gap._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_gap._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_gap._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_gap._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_inj | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_inj._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_inj._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_inj._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_inj._proof_4 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_zag | theorem | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_zag._proof_1 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_zag._proof_2 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_zag._proof_3 | generated | Quot.sound, propext
+GracefulTreeLabelingAndDecompositions.zig_zag._proof_4 | generated | Quot.sound, propext
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlAlphaInverse PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlAmalgamation PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlBananaDiameter PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlBridgeGraph PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlBridgeLabel PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlBroom PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlBudget PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCaterpillar PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCaterpillarIso PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlClawExtension PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCliqueForcing PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCliqueLabels PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCliqueLimit PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlComplement PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCopiesOfTrees PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCycleDichotomy PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCycleEdges PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCycleEven PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCycleOdd PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCycleScheme PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCycleWalls PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlCyclicShift PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDeltaArithmetic PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDeltaCover PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDeltaGraph PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDeltaGrid PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDeltaLabel PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDepth PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlDoubleStar PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlEdgeCount PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlEvenDegree PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlFanCover PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlFanGraph PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlFanLabels PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlFireSequence PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlForbiddenFamily PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlFork PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlForkBarrier PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlForkRanks PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlForkSum PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlFourClique PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlGracesize PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlIncidence PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlInflation PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlIntervalMoves PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlJoinAlpha PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlJoinLabels PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlLabels PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlLeaf PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlLeafAlpha PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlLeafRestriction PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlLengthSum PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlManyLegs PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlMarkedBridge PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlMixedLobsters PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlModels PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlPathAlpha PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlPathCopies PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlPathSocket PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlPortParity PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlPotential PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlQuadruple PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRankAlpha PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRankEndpoint PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRankException PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRankPrefix PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRanks PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRanksAfterJoin PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRelabel PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlReplication PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlResidues PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRootBarrier PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRootPeel PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaBase PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaCyclic PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaIndex PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaMultiple PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaOrbit PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaParity PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRosaStretch PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlRotations PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlSixDiameter PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlSizeCriterion PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlSmallCertificate PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlSpiderPair PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlStars PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlSymmetricStars PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlSymmetry PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlTransfer PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlTransferFrame PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlTriple PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlVariableBanana PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlWedge PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions.GtlWeights PASS
+leanchecker -v and --fresh GracefulTreeLabelingAndDecompositions PASS
+leanexport 1359/1359 covered
+Export SHA-256 dff19dd4ce12d0b362798b36aa98591506d3444bc245e78a022303a939f61970
+checked 12542 declarations
+con-leche: accepted 12541 declarations (--verified)
+con-ron: accepted 12541 declarations (--verified)
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+6/6 PASS
