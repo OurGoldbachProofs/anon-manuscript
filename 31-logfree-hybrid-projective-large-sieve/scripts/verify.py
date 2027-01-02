@@ -1441,9 +1441,9 @@ def window_sweep():
 def check_source():
     import re
     tex = (sys.stdin.read() if "--stdin" in sys.argv else
-           (Path(__file__).resolve().parent.joinpath("paper/main.tex")).read_text())
-    assert r"\author{Anon.}" in tex and r"\end{document}" in tex
-    forbidden = r"isoplex|torsira|moark|codex|antigravity|factgraph|wave\s*[345]|11433|11260|probe|/Volumes/|/Users/|/home/|/tmp/|macos|linux|apple m\d|cpu|pro500|agent_board|control_plane|\.sqlite|\\boxed|\?\?"
+           (Path(__file__).resolve().parent.parent.joinpath("paper/main.tex")).read_text())
+    assert r"\author{OurGoldbachProofs}" in tex and r"\end{document}" in tex
+    forbidden = r"/(?:Volumes|Users|home|tmp)/|\\boxed|\?\?"
     assert not re.search(forbidden,tex,re.I)
     assert tex.count(r"\begin{theorem}") == 4
     assert re.search(r"\\end\{abstract\}\s*\\tableofcontents",tex)

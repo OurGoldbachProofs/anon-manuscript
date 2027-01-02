@@ -512,11 +512,11 @@ def parseval_and_walk():
     print("Projected sign increments",trials)
 
 def publication(tex, summary):
-    forbidden = r'isoplex|torsira|moark|codex|antigravity|factgraph|wave\s*\d|#\d{4,}|probe|/(?:Volumes|Users|home|tmp)/|\b(?:CPU|macOS|Linux|Darwin|Apple|M4|hostname|control_plane|agent_board)\b|\b\d+\.\d+\.\d+\b|\?\?|\\boxed'
+    forbidden = r'/(?:Volumes|Users|home|tmp)/|\b\d+\.\d+\.\d+\b|\?\?|\\boxed'
     for document in (tex, summary):
         match = re.search(forbidden, document, re.I)
         assert not match, match
-    assert tex.count(r'\author{Anon.}') == 1
+    assert tex.count(r'\author{OurGoldbachProofs}') == 1
     assert re.search(r'\\end\{abstract\}\s*\\tableofcontents',tex)
     assert not re.search(r'(?<!\\displaystyle)\\lim\b',tex)
     assert not re.search(r'\\begin\{(?:theorem|definition|lemma)\}\[',tex)

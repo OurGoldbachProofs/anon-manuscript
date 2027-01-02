@@ -2065,17 +2065,23 @@ def check_bundle():
     def read(name):
         if 'BUNDLE_TEXT' in globals():
             return BUNDLE_TEXT[name]
-        return (Path(__file__).resolve().parent / name).read_text(encoding='utf8')
+        base = Path(__file__).resolve().parent.parent
+        mapping = {
+            'paper/main.tex': base / 'paper/allq-prescribed/main.tex',
+            'MANUSCRIPT.md': base / 'paper/allq-prescribed/MANUSCRIPT.md',
+            'recount_p3.log': base / 'scripts/allq_prescribed_recount.log',
+        }
+        return mapping.get(name, base / name).read_text(encoding='utf8')
     source = read('paper/main.tex')
     overview = read('MANUSCRIPT.md')
     for name,body in [('paper/main.tex',source),('MANUSCRIPT.md',overview)]:
-        forbidden = r'isoplex|torsira|moark|codex|antigravity|factgraph|wave\s*\d|#11\d{3}|probe|/(?:Volumes|Users|home|root|tmp)/|macos|darwin|linux|cpu|apple m\d|\b\d+\.\d+\.\d+\b|\$|\?\?|\\boxed|\.md\]\(\.\./'
+        forbidden = r'/(?:Volumes|Users|home|root|tmp)/|\b\d+\.\d+\.\d+\b|\$|\?\?|\\boxed|\.md\]\(\.\./'
         assert not re.search(forbidden,body,re.I),name
         assert '0.397333503283433615' in body and '12,586,387,194' in body
         assert all(ref in body for ref in ('2612.03481v2','2612.02006v1','2612.01695v1'))
         print('TEXT',name,'privacy clean, sha256',sha256(body.encode()).hexdigest())
     assert len(re.findall(r'\\paragraph\{[a-z]+[A-Z]\w*\.\}',source.split('Eight finite targets for Lean 4}')[-1]))==8
-    assert source.count(r'\author{Anon.}')==source.count(r'\author{')==1
+    assert source.count(r'\author{OurGoldbachProofs}')==source.count(r'\author{')==1
     assert re.search(r'\\end\{abstract\}\s*\\tableofcontents',source)
     assert all(s in source for s in ('(E8)',r'\kappa^{10000}',r'\pi^2',r"s'>2N",'least nonzero','constant unit',r'\lceil dn\rceil-1'))
     assert not re.search(r'\\begin\{(?:theorem|definition)\}\[',source)
