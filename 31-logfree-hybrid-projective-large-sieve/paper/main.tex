@@ -1,0 +1,1150 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,tikz}
+\usepackage[margin=29mm,a4paper]{geometry}
+\usepackage[hidelinks,pdfauthor={Anon.},pdftitle={A log-free hybrid large sieve for rational numbers}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newenvironment{again}[1]{\par\medskip\noindent\textbf{Theorem~\ref{#1}.}\enspace\itshape}{\par\medskip}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Qf}{\mathcal Q}
+\newcommand{\F}{\mathcal F}
+\newcommand{\Lw}{\mathcal L}
+\newcommand{\ps}{\varphi}
+\newcommand{\projthm}{For every family in Definition~\ref{def:p}, $R\ge1$ and $b>0$,
+\[
+ \sum_{r\sim R}\frac1b\int_{-b}^b\langle P_r c(\theta),c(\theta)\rangle\,d\theta
+ \ll \left(R+\frac{A^2}{Rb}\right)\|c\|_2^2.
+\]
+The same bound holds with the integrand replaced by
+\[
+ \frac1r\sum_{w\bmod r}^{*}
+ \left|\sum_{(a_i,r)=1}c_i e(wt_i\bar a_i/r+\theta x_i)\right|^2 .
+\]
+Both constants are absolute and either interval may be translated.}
+\newcommand{\hyth}{For $Q,N,T\ge1$, every positive integer $K$ and every interval $I$ of length at most $2T$,
+\[
+ \Delta_I\ll\ps(K)(Q^2T+N/K)
+\]
+with an absolute constant.}
+\newcommand{\sharpth}{For $Q=1$ as $L,T$ both tend to infinity, uniformly in $K$,
+\[
+ \displaystyle\lim_{T/L\to0}\mathcal R=2\pi,\qquad
+ \displaystyle\lim_{L/T\to0}\mathcal R=\tfrac12 .
+\]
+Consequently the constant on $[T/2,T]$ is at least $2\pi$.
+For every odd prime $Q\ge5$ with $b_Q$ binary digits there are integers $K,N$ with
+$(1+Q^{-2})^{-1}\le N/K<1$ for which at $T=Q^{-2}$,
+\[
+ \mathcal R>\frac{9(Q-2)}{256b_Q}.
+\]}
+\newcommand{\momth}{Under Definition~\ref{def:m}, uniformly for $A,T,R\ge1$ and $J>0$,
+\begin{equation*}
+ P^{2k}K_{2k}\ll_k R(P^k+E_0\Lw^{B+1})
+   +\frac{A^{2k}}{Rb}(P^k+E_0\Lw^{B'}).
+ \tag*{(S1)}
+\end{equation*}
+For $T\le A/\Lw^{(B+1)/(k-1)}$ this gives
+\[
+ K_{2k}\ll_k \frac{R}{P^k}+\frac{(A/T)^{k-1}}{RJ}.
+\]
+The latter estimate fails at $T=A$ even with all coefficients equal to one.}
+\title{A log-free hybrid large sieve for rational numbers}
+\author{OurGoldbachProofs}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We remove the subpower factor in Young's continuous hybrid large sieve for self-dual Eisenstein series and gain a totient factor at the fixed modulus.
+We prove a projective large sieve by two symmetric averages of dilations, one continuous and one dyadic.
+A single residue class forces a constant of at least $2\pi$, and arbitrarily short spectral intervals violate the uniform estimate.
+We also obtain lossless even moments for primitive fractions up to a logarithmic distance from full height.
+\end{abstract}
+\tableofcontents
+\section{Introduction}
+How much can primitive characters and real powers distinguish fractions of bounded product height?
+Young \cite[Theorem 1.1]{Y} obtained the bound
+$(QKTN)^\varepsilon(Q^2KT+N)$ up to a constant depending on $\varepsilon$.
+Here $Q$ measures the varying conductor, $K$ the fixed modulus, $T$ the spectral parameter and $N$ the product height.
+The difficulty in removing the small power already appears in the geometry of the inputs.
+A product interval meets many denominator scales. On a short interval in $\log(m/n)$ it meets only a bounded number.
+We first prove an estimate on one denominator scale that respects changes of projective coordinates.
+
+Write $e(x):=\exp(2\pi i x)$, $r\sim R$ for $R\le r<2R$, and
+$C_r(u):=\sum_{w\bmod r}^{*}e(wu/r)$, where the star selects units.
+A bar over a denominator denotes its modular inverse.
+Define $T_1(u):=1$ and extend multiplicatively in the modulus from
+\[
+ T_p(u):=C_p(u)+1/(p+1),\qquad T_{p^j}(u):=C_{p^j}(u)\quad(j\ge2).
+\]
+\begin{definition}\label{def:p}
+For a finite family of distinct reduced fractions $x_i:=t_i/a_i$ with $t_i\in\Z$ and $0<A\le a_i<2A$ define
+\[
+ N_{ij}:=t_i a_j-t_j a_i,\qquad
+ P_r:=\big(T_r(N_{ij})/r\big)_{ij},\qquad
+ c(\theta)_i:=c_i e(\theta x_i)
+\]
+for arbitrary complex coefficients $c_i$.
+\end{definition}
+The determinant detects equality of projective points at each prime power.
+At a prime the extra point at infinity changes the subtraction of the mean from $1/p$ to $1/(p+1)$.
+Figure~\ref{fig:lines} shows how this choice continues to the next level.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \x/\a/\b/\c in {0/0/0/2,3/1/1/3,6/\infty/{[1:0]}/{[1:2]}}{
+ \draw[thick,teal!70!black] (\x-.67,0)--(\x,1)--(\x+.67,0);
+ \fill (\x,1) circle (2pt) node[above] {$\a$};
+ \fill (\x-.67,0) circle (2pt) node[below] {$\b$};
+ \fill (\x+.67,0) circle (2pt) node[below] {$\c$};}
+\node[left] at (-1.45,1) {$\mathbf P^1(\Z/2\Z)$};
+\node[left] at (-1.45,0) {$\mathbf P^1(\Z/4\Z)$};
+\end{tikzpicture}
+\caption{Reduction modulo two. A finite label $u$ stands for $[u:1]$. At level four each sibling pair carries the projection off its mean.}
+\label{fig:lines}
+\end{figure}
+
+\subsection{Main results}
+\begin{again}{th:p}\projthm\end{again}
+For $A=2$, $R=b=1$, the fractions $1/2,1/3$ with unit coefficients give
+$\int_{-1}^1(2+2\cos(\pi\theta/3))\,d\theta=4+6\sqrt3/\pi$.
+The comparison scale is $(1+4)2=10$.
+The proof uses a symmetric divisor weight. Complementary divisors cancel every off-diagonal entry at the correct determinant scale.
+A subtraction makes the diagonal summable, and relative derivative bounds allow the scale to vary.
+
+\begin{definition}\label{def:y}
+For $Q,N\ge1$ and $K$ a positive integer, let
+$\mathcal B_N:=\{(m,n)\in\Z_{>0}^2:N/2<mn\le N,\ (m,n)=1\}$.
+For a real interval $I$ define the squared norm
+\[
+ \Delta_I:=\sup_{\|c\|_2=1}\int_I
+ \sum_{\substack{Q/2<q\le Q\\(q,K)=1}}
+ \sum_{\chi\bmod q}^{*}\sum_{\psi\bmod K}
+ \left|\sum_{(m,n)\in\mathcal B_N} c_{m,n}
+ (\chi\psi)(m)\overline{(\chi\psi)(n)}(m/n)^{it}\right|^2dt .
+\]
+The star on characters selects primitive characters. Characters vanish on nonunits, and the character modulo one is primitive.
+For $T>0$ put $L:=N/K$ and
+$\mathcal R:=\Delta_{[T/2,T]}/(\ps(K)(Q^2T+L))$.
+\end{definition}
+This is the convention of \cite[(1.3)]{Y} on Young's interval.
+\begin{again}{th:y}\hyth\end{again}
+Thus the right side of \cite[(1.6)]{Y} loses its factor $(QKTN)^\varepsilon$ and gains $\ps(K)/K$.
+For $Q=K=1$, $N=2/\log 2$, $T=\pi/\log 2$, the two input pairs give
+$\Delta_{[T/2,T]}=(\pi+2)/(2\log 2)$, hence $\mathcal R=1/2$.
+The next result measures the size of this ratio at opposite ends of the spectral range.
+\begin{again}{th:s}\sharpth\end{again}
+
+For the moment problem $T$ now bounds numerators. The real frequency radius is independent of this bound.
+\begin{definition}\label{def:m}
+Fix an integer $k\ge2$, $A,T,R\ge1$ and $J>0$. Put
+\[
+ P:=AT,\; b:=AJ/T,\; E_0:=AT^{2k-1},\;
+ \Lw:=\log(3A),\quad B:=2^{2k}-1-4k,\quad B':=(k-1)^2 .
+\]
+Let $\mathcal S:=\{(a,t)\in\Z_{>0}^2:A\le a<2A,\ t\le T,\ (a,t)=1\}$.
+For fixed complex coefficients $|c_{a,t}|\le1$ put
+\[
+ Z_{r,w}(\theta):=\frac1P\sum_{\substack{(a,t)\in\mathcal S\\(a,r)=1}}
+ c_{a,t} e(wt\bar a/r+\theta t/a),\qquad
+ K_{2k}:=\sum_{r\sim R}\frac1{rb}\sum_{w\bmod r}^*\int_{-b}^b|Z_{r,w}(\theta)|^{2k}d\theta .
+\]
+\end{definition}
+\begin{again}{th:m}\momth\end{again}
+For $k=2$ the exponents are $B=7$ and $B'=1$, so the short estimate reaches $A/\log^8(3A)$.
+The additional logarithm in the first term of (S1) pays for the possible scales of the reduced sum denominator.
+
+Relative greatest common divisors and the count of odd zero sums occur in Bloom and Kuperberg \cite[Theorem 3 and Appendix A]{BK}.
+For a minimal signed zero sum of length $j$ with $1\le T\le A$, their odd bound saves $(T/A)^{1/2}$ over $(AT)^{j/2}$ up to logarithms.
+Nouar's bounds for $j=4$ and even $j\ge6$ \cite[Theorem 1.4]{N4}, \cite[Theorem 1.3]{N} save $T/A$ up to $A^\varepsilon$.
+Indeed one may enlarge the denominator bound to $\lceil2A\rceil$ and use $\lfloor T\rfloor$ for the numerator bound.
+Partitioning into minimal zero sums gives either cancelling pairs throughout, an even block of size at least four, or at least two odd blocks.
+Multiplying the estimates for a fixed partition and summing over the bounded number of partitions gives
+$O_{k,\varepsilon}(P^k(T/A)A^\varepsilon)$ nonpermutations.
+Keraitis \cite[Theorem 1.1 and Corollary 1.2]{K} also gives a saving by a power of $T/A$ for minimal rational blocks of length at least four, up to logarithms.
+We give a direct proof of the saving needed below. Pouly \cite[Proposition 4.1]{P} integrates a real frequency in modular moments with variation bounds on the rows. Here the primitive array is arbitrary subject to the pointwise bound. The moment estimate also requires uniform control of the primes lost upon reduction.
+
+At full height de la Bret\`eche \cite{dB} obtained an asymptotic for stochastic matrices with rational entries of bounded height.
+The link with a single row is explicit. At $T=A$ send the first $k$ fractions $x$ of a coincidence to $x/k$ and the last $k$ to $(1-x)/k$.
+Their sum is one and the map is injective into rows of height at most $\lceil2kA\rceil$.
+Our estimates keep the denominator interval, the numerator bound and the modular restrictions separate.
+
+\section{Projective points and complementary divisors}
+For a primitive integer vector $(t,a)$ its line modulo $p^j$ is its orbit under multiplication by units.
+Two such lines agree precisely when the determinant vanishes modulo $p^j$.
+Indeed, if one coordinate of the first vector is a unit, determinant divisibility forces the corresponding coordinate of the other to be a unit, and normalising these coordinates gives equality.
+
+\begin{lemma}\label{lem:charts}
+The matrix $P_r$ is positive semidefinite. It dominates in positive semidefinite order both
+\[
+ \left(\frac{\one_{(a_i a_j,r)=1}}r C_r(N_{ij})\right)_{ij},
+ \qquad
+ \left(\frac1{\ps(r)}\sum_{\chi\bmod r}^{*}
+ \chi(t_i)\overline{\chi(a_i)\chi(t_j)}\chi(a_j)\right)_{ij}.
+\]
+\end{lemma}
+\begin{proof}
+At $p$, $C_p(u)=p\one_{p\mid u}-1$, so the matrix on the $p+1$ lines is the orthogonal projection off constants.
+The additive matrix projects onto mean-zero functions on the finite chart, extended by zero.
+Character orthogonality after removing the principal character gives the analogous projection on the nonzero finite chart.
+Both ranges lie in the first range.
+
+At $p^j$, $j\ge2$, each parent line modulo $p^{j-1}$ has $p$ lifts by varying the unnormalised coordinate.
+The formula
+$C_{p^j}(u)=p^j\one_{p^j\mid u}-p^{j-1}\one_{p^{j-1}\mid u}$
+gives on each family of lifts the projection $I-\mathbf1\mathbf1^*/p$.
+Both charts are unions of whole families. On the unit chart subtracting the characters induced from $p^{j-1}$ gives exactly this projection since $\ps(p^{j-1})/\ps(p^j)=1/p$.
+Tensor products preserve the comparisons by expanding each larger factor as the smaller plus a positive matrix.
+The Chinese remainder theorem gives the required products, since primitivity holds componentwise.
+Pullback along the list of lines preserves positivity even with repetitions.
+At one all entries equal one.
+\end{proof}
+
+Write $\psi_0(q):=\prod_{p\mid q}(p+1)$. The prime correction gives
+\begin{equation}\label{eq:unitary}
+ C_r(u)=\sum_{\substack{q\mid r\\(q,r/q)=1}}
+ \frac{\mu(q)}{\psi_0(q)}T_{r/q}(u).
+\end{equation}
+At exponent one this subtracts $1/(p+1)$ and at higher exponents only $q=1$ contributes locally.
+The same local formulae give $|T_r(u)|,|C_r(u)|\le(r,u)$.
+
+Suppose $g$ on the positive half-line satisfies $g(y)=g(1/y)$ and $|g(y)|\ll\min(y,y^{-1})$.
+Put $W(y):=\sum_{j\ge1}g(jy)/j$.
+For $u\in\Z\setminus\{0\}$ and $V>0$,
+\begin{equation}\label{eq:reflection}
+ \sum_{r\ge1}\frac{C_r(u)}r W(r/V)
+ =\sum_{m\mid |u|}g(m/V)
+ =\sum_{m\mid |u|}g(mV/|u|).
+\end{equation}
+Indeed $C_r(u)=\sum_{m\mid(r,u)}m\mu(r/m)$ by inclusion-exclusion.
+Writing $r=ml$ gives the coefficient $\sum_{l\mid n}\mu(l)/n$ at $g(mn/V)$, where $n=lj$.
+Absolute convergence follows from $|g(y)|\ll y^{-1}$ and the finite divisor sum.
+The last equality pairs $m$ with $|u|/m$.
+Thus the difference at $V$ and $|u|/V$ kills the off-diagonal.
+We need $W$ to decay fast enough to sum the diagonal while preserving positivity after \eqref{eq:unitary}.
+
+\section{Two symmetric divisor weights}
+Use $\widehat f(\xi):=\int_{\R} f(s)e(-s\xi)\,ds$ and $E:=x\partial_x$.
+Start with
+\[
+ g_0(y):=\frac{y}{1+y^2},\quad W_0(y):=\sum_{j\ge1}g_0(jy)/j,\quad
+ G_0(s):=\pi/2-W_0(1/|s|),\quad G_0(0):=\pi/2 .
+\]
+For any such pair of functions use the inversions
+\[
+ G^\#(s):=\sum_{n\ge1}\frac{\mu(n)}{n^2}G(s/n),\qquad
+ W^\#(y):=\sum_{n\ge1}\frac{\mu(n)}{n^2}W(ny).
+\]
+They correspond to an initial correction at all primes. We restore the exact factors of \eqref{eq:unitary} in Section~\ref{sec:proof}.
+
+\subsection{Positivity after inversion}
+Periodising $y/(1+y^2t^2)$ gives Fourier coefficients $\pi e^{-2\pi |n|/y}$ by the elementary exponential transform.
+Evaluation at zero gives $W_0(y)=(\pi/2)\coth(\pi/y)-y/2$ and
+\[
+ G_0(s)=\frac1{2|s|}-\frac{\pi}{e^{2\pi|s|}-1}\quad(s\ne0).
+\]
+On $s>0$, with $t:=\pi s$, we have $s^3G_0''(s)=1-t^3\cosh t/\sinh^3t>0$.
+Indeed the ratio decreases from one since
+$t(3+2\sinh^2t)-3\sinh t\cosh t$ starts at zero and has derivative
+$4\sinh t(t\cosh t-\sinh t)>0$.
+Twice integrating from infinity gives
+\[
+ G_0(s)=\int_0^\infty (1-|s|/v)_+\,vG_0''(v)\,dv .
+\]
+Each triangle has density $v\sinc^2(\pi vx)$ of integral one, where $\sinc z:=\sin(z)/z$ and $\sinc 0:=1$.
+Thus $h_0:=\widehat G_0$ is an even nonnegative integrable density.
+It is continuous off zero and $O(x^{-2})$ there by $\int_0^\infty G_0''=-G_0'(0+)=\pi^2/6$.
+
+\begin{lemma}\label{lem:convex}
+For $x>0$, $E^2 h_0(x)>0$. For $0\le j\le3$,
+\[
+ E^{2+j}h_0(x)=
+ \begin{cases}O_j(x^2),&0<x\le1,\\
+ (-2)^j/(3x^2)+O_j(x^{-4}),&x\ge1 .
+ \end{cases}
+\]
+Also $Eh_0(x)=-1+O(x^2)$ at zero.
+\end{lemma}
+\begin{proof}
+Multiplication by $\exp(-\varepsilon |s|)$ convolves the density with an approximate identity.
+The cosine integral tails converge uniformly in the damping for fixed nonzero frequency by monotonicity of $G_0$.
+After substituting $t:=2\pi s$ the cosine integrand has factor $1/t-1/(e^t-1)$.
+For $x,y>0$ this yields
+\[
+ h_0(x)-h_0(y)=\log(y/x)+
+ \sum_{n\ge1}\left(\frac n{n^2+y^2}-\frac n{n^2+x^2}\right).
+\]
+For the first term integrate the damped sine transform in frequency and remove the damping.
+For the other term the cosine difference vanishes quadratically at zero, allowing absolute expansion of the geometric series.
+Locally uniform differentiation gives the asserted slope and
+\[
+ E^2 h_0(x)=4x^2\sum_{n\ge1}\frac{n(n^2-x^2)}{(n^2+x^2)^3}
+ =\frac4x\sum_{n\ge1} V(n/x),\qquad
+ V(t):=\frac{t(t^2-1)}{(1+t^2)^3}.
+\]
+The first sum also gives all small-$x$ bounds and positivity for $x\le1$.
+For $1\le x^2\le2$ its first four summands before the factor $4x^2$ total at least
+$-1/27+4/216+21/1331+56/5832>0$ and all later terms are positive.
+
+We have $\int_0^\infty V=V(0)=0$, $V'(0)=-1$ and $V'''(0)=24$.
+From $V(t)=\frac12\Re(t-i)^{-3}+\frac14\Im(t-i)^{-2}$,
+\[
+ \int_0^\infty |V^{(4)}|\le180\cdot8/15+30\cdot3\pi/16<120
+\]
+by integrating the absolute powers with $t=\tan u$.
+Euler--Maclaurin with $|B_4(\{t\})|\le1/30$ gives
+\[
+ \left|\frac14 E^2h_0(x)-\frac1{12x^2}-\frac{24}{720x^4}\right|
+ \le\frac{120}{720x^4}.
+\]
+Hence $E^2 h_0(x)\ge1/(15x^2)$ for $x^2\ge2$.
+For $j$ derivatives apply the same formula to $V_j:=(-1-t\partial_t)^jV$.
+It has zero integral by parts, vanishes at zero, has slope $-(-2)^j$ there and has integrable fourth derivative by its rational expression.
+\end{proof}
+
+Since $h_0$ vanishes at infinity and its second log derivative is integrable there in log measure, the limiting slope is zero.
+Integration twice gives
+\[
+ h_0(x)=\int_1^\infty E^2 h_0(xv)\log v\,\frac{dv}v,\qquad
+ E^j h_0(x)=\frac{(-2)^j}{12x^2}+O_j(x^{-4})\quad(x\ge1,\ 0\le j\le3).
+\]
+For inversion we need a signed logarithmic sum.
+Put $B_1(v):=\sum_{n\le v}\mu(n)\log(v/n)/n$ for $v\ge1$.
+We show
+\begin{equation}\label{eq:mertens}
+ B_1(v)\ge0,\qquad B_1(v)\ge1/6\ (v\ge2),\qquad
+ B_1(v)=1+O_M((1+\log v)^{-M})\quad(M>0).
+\end{equation}
+Let $H_m:=\sum_{j\le m}1/j$ and let $\gamma$ be Euler's constant.
+On $m\le s<m+1$ put
+$D(s):=s(H_m-\log s-\gamma)+\gamma\{s\}$.
+Its derivative $H_m-\log s-1$ is nonpositive by integral comparison.
+At $m$, $D(m)\le1/2$ by the trapezoid bound on $\int_m^n dt/t$ followed by passage to infinity.
+At the right endpoint the left limit exceeds $\gamma-1$ since $H_{m+1}-\log(m+1)>\gamma$.
+The bounds $1/2<\gamma<2/3$ follow, for instance, from $H_{10}-\log 10-1/20\le\gamma\le H_{10}-\log 10$.
+Both $\sum_{n\le v}\mu(n)\lfloor v/n\rfloor$ and
+$\sum_{n\le v}\mu(n)H_{\lfloor v/n\rfloor}/n$ equal one by divisor summation. Hence
+\[
+ B_1(v)=1-\gamma/v-v^{-1}\sum_{n\le v}\mu(n)D(v/n).
+\]
+This gives the lower bound for $v\ge2$, and on $[1,2]$ the sum is $\log v$.
+For the asymptotic we use the classical unconditional Mertens estimate
+$\sum_{n\le v}\mu(n)\ll_H v(1+\log v)^{-H}$ for every $H>0$, for example \cite{LL}.
+Partial summation gives tails saving any log power for the series of $\mu(n)/n$ and $\mu(n)\log n/n$.
+Their sums are $0,-1$ by taking $s$ down to one in $1/\zeta(s)$ and its derivative, since the residue of $\zeta$ is one.
+Expanding $\log(v/n)$ proves \eqref{eq:mertens}.
+
+By scaling, the density $p_0:=\widehat{G_0^\#}$ satisfies
+\begin{equation}\label{eq:inverse}
+ p_0(x)=\sum_{n\ge1}\frac{\mu(n)}n h_0(nx)
+ =\int_1^\infty E^2h_0(xv) B_1(v)\,\frac{dv}v>0\qquad(x>0).
+\end{equation}
+The series converges absolutely in $L^1$ by scaling and at each $x>0$ by decay.
+The same absolute bound justifies inserting the integral for $h_0$ and changing variables.
+For $0\le j\le3$,
+\begin{equation}\label{eq:ends}
+ E^jp_0(x)=
+ \begin{cases}
+ \one_{j=0}+O_j((1+|\log x|)^{-6}),&0<x\le1,\\
+ (-2)^j/(12\zeta(3)x^2)+O_j(x^{-4}),&x\ge1 .
+ \end{cases}
+\end{equation}
+The series gives the second line. For the first, differentiate the integral using Lemma~\ref{lem:convex}.
+Replacing $B_1$ by one costs $O_j(x)$ up to $v=x^{-1/2}$.
+Above that point use \eqref{eq:mertens} against the bounded integral of $|E^{2+j}h_0(xv)|$ in log measure.
+The remaining integral equals $-E^{j+1}h_0(x)$.
+
+\subsection{Continuous and dyadic dilations}
+The diagonal sum of $W_0(r/B)$ diverges since $yW_0(y)$ tends to $\zeta(2)$ at infinity.
+We cancel this leading term with an even measure $\rho$ satisfying $\int e^u\,d\rho(u)=1$.
+For a large fixed integer $D$ use either of the following measures.
+\begin{align*}
+ d\rho(u)&:=Z_D^{-1}e^{-|u|}(1+|u|/D)^{-3}\,du,\qquad
+ Z_D:=\int_{\R}e^{u-|u|}(1+|u|/D)^{-3}\,du,\\
+ \rho&:=\sum_{j\ge1}\frac{u_j}{2^j+2^{-j}}
+  (\delta_{j\log 2}+\delta_{-j\log 2}),\qquad
+ u_j:=\frac{2D(D+1)}{(D+j-1)(D+j)(D+j+1)} .
+\end{align*}
+Here $\delta_v$ denotes unit point mass at $v$.
+In the first case $D/2\le Z_D\le(D+1)/2$.
+In the second, telescoping gives $\sum_{j>m}u_j=D(D+1)/((D+m)(D+m+1))$ for integers $m\ge0$.
+Both have the prescribed exponential moment and mass less than one.
+Set
+\[
+ g(y):=g_0(y)-\int g_0(ye^u)\,d\rho(u),\quad
+ C:=\tfrac\pi2(1-\rho(\R)),\qquad G(s):=C-W(1/|s|),\quad G(0):=C.
+\]
+Evenness preserves inversion symmetry and $|g(y)|\le2\min(y,y^{-1})$.
+In fact for $z>1$,
+\[
+ 1-\frac{g_0(zy)+g_0(y/z)}{(z+z^{-1})g_0(y)}
+ =\frac{y^2(z-z^{-1})^2}{(1+z^2 y^2)(1+z^{-2}y^2)}>0.
+\]
+Pairing opposite dilations gives $0<g\le g_0$.
+By absolute convergence $W$ is the same subtraction on $W_0$, and $G$ on $G_0$ with argument $se^{-u}$.
+Scaling commutes with the inversion and preserves the $L^1$ norm of the transformed densities.
+With $d\nu(u):=e^u d\rho(u)$ we get
+\[
+ p(x):=\widehat{G^\#}(x)=p_0(x)-\int p_0(xe^u)\,d\nu(u).
+\]
+
+\begin{lemma}\label{lem:sub}
+For either choice and sufficiently large fixed $D$, writing $\ell(y):=1+\log y$ for $y\ge1$, we have
+\[
+ p(x)\asymp\frac{\min(1,x^{-2})}{(1+|\log x|)^2},\quad
+ |E^j p(x)|\ll p(x)\ (x>0,\ 1\le j\le3),\quad
+ W(y)\ll\frac1{y\ell(y)^2}\quad(y\ge1).
+\]
+\end{lemma}
+\begin{proof}
+Let $r_D(u):=(1+|u|/D)^{-3}$.
+In either case $\nu([m,m+1))\ll D^{-1}r_D(m)$ for every integer $m$ by the displayed masses.
+For $a\ge0$ we have $\nu((a,\infty))\asymp(1+a/D)^{-2}$ by integration or the telescoping formula with $m=\lfloor a/\log 2\rfloor$, since the positive masses there are $u_j/(1+4^{-j})$.
+All constants here are uniform for $D\ge2$.
+
+Suppose $F$ is positive and continuous and $F(v)-c\one_{v\ge0}=O((1+|v|)^{-6})$ with $c>0$.
+Writing $\nu*F(a):=\int F(a-u)d\nu(u)$ gives, for $a\ge0$,
+\[
+ F(a)-\nu*F(a)=c\nu((a,\infty))
+ +O_F((1+a)^{-6}+D^{-1}r_D(a)).
+\]
+Indeed $r_D(m)\le r_D(a)(1+|m-a|)^3$ and the remaining unit interval sum converges.
+For sufficiently large $a$ the main term dominates once $D$ is large.
+On the remaining fixed compact interval $\nu*F(a)=O_F(D^{-1})$ by the same estimate for the remainder and the exponentially decaying negative tail of $\nu$ of mass $O(D^{-1})$.
+The positive minimum of $F$ suffices there.
+Thus the difference is comparable to $(1+a/D)^{-2}$.
+For derivatives decaying as $(1+|v|)^{-6}$ at both ends the upper bound follows by applying the remainder estimate directly to each derivative.
+
+Apply this argument to $p_0(e^{-a})$ and $e^{2a}p_0(e^a)$.
+Evenness of $\rho$ changes the second subtraction into the same convolution after $u$ is replaced by $-u$.
+The hypotheses follow from \eqref{eq:inverse} and \eqref{eq:ends}.
+Finally $e^aW_0(e^a)=\zeta(2)+O(e^{-2a})$ for $a\ge0$ by summation and is $O(e^a)$ for $a<0$ since $W_0\le\pi/2$.
+The same change of sign gives the upper bound for $W$.
+Fix $D$ henceforth, absorbing its powers in the absolute constants.
+\end{proof}
+
+\section{The projective inequality}\label{sec:proof}
+We now turn the divisor identity into a positive majorant. The parameter $d$ records the product of two denominators relative to $(2A)^2$.
+First we hold $d$ fixed so that every frequency contributes a positive quadratic form.
+
+\subsection{Fourier comparison}
+Let $f(z):=e^{-|z|}$ and $P(\xi):=\widehat f(\xi)=2/(1+4\pi^2\xi^2)$ in this section.
+For $B,L_0,r>0$, $1/8\le d\le2$ and $\lambda:=r/L_0$, put
+\[
+ F_{r,d}(z):=f(z)\big[W(r/B)-W(\lambda/(d|z|))\big],\quad W(\infty):=0,
+\]
+\[
+ F^\#_{r,d}(z):=\sum_{n\ge1}\frac{\mu(n)}{n^2}F_{nr,d}(z)
+ =f(z)\big[G^\#(dz/\lambda)-G^\#(B/r)\big].
+\]
+Write $\partial:=d\partial_d$.
+
+\begin{lemma}\label{lem:fourier}
+There is an absolute $C_1$ such that for sufficiently large $B/L_0$,
+\[
+ \widehat F^\#_{r,d}\ge0,\qquad
+ |\partial^j\widehat F^\#_{r,d}|\ll\widehat F^\#_{r,d}\quad(1\le j\le3),
+ \qquad
+ \widehat F^\#_{r,d}\gg P\quad(\lambda\ge C_1,\ r\le B).
+\]
+\end{lemma}
+\begin{proof}
+The even density $k_d(z):=(\lambda/d)p(\lambda z/d)$ satisfies
+$|\partial^j k_d|\ll k_d$ by Lemma~\ref{lem:sub}. Its mass is $G^\#(0)$, independent of $d$.
+The bounds of that lemma are comparable on bounded dilations, justifying differentiation under the integral. Hence
+\[
+ \widehat F^\#_{r,d}=P*k_d-G^\#(B/r)P .
+\]
+We shall use
+\begin{equation}\label{eq:tails}
+ |G^\#(s)|\ll\frac1{s\ell(s)^2}\quad(s\ge1),\qquad
+ W^\#(y)\gg
+ \begin{cases}1,&0<y\le1,\\1/(y\ell(y)^2),&y\ge1.\end{cases}
+\end{equation}
+For the first estimate integrate the density absolutely to $1/s$ on the positive axis and integrate twice by parts above it.
+The boundary terms are $O(1/(s\ell(s)^2))$ by Lemma~\ref{lem:sub}.
+Since $|p''(x)|\ll p(x)/x^2$, the remaining term is bounded by a constant times
+$s^{-2}(1+\int_1^s dt/\ell(t)^2)\ll1/(s\ell(s)^2)$ by splitting at $\sqrt s$.
+For the second use
+\[
+ W^\#(y)=G^\#(0)-G^\#(1/y)
+ =\int_{\R}(1-\cos(2\pi x/y))p(x)\,dx .
+\]
+Restrict to $[y/4,y/2]$ for $y\ge1$.
+For $y\le1$ use the positive minimum of $p$ on $[1,2]$, where the cosine integral has magnitude at most $y/\pi$.
+
+For $\lambda\le C_1$, restriction to $1\le z\le2$ gives
+$P*k_d\gg_{C_1} P\lambda/(1+|\log\lambda|)^2$, since $P(\xi-z)\gg P(\xi)$ there.
+By \eqref{eq:tails} the subtraction costs at most half this amount once $B/L_0$ is sufficiently large in terms of $C_1$, as $B/r=(B/L_0)/\lambda$.
+The derivative bounds follow by domination inside the convolution.
+
+For $\lambda\ge C_1\ge4$ we claim
+\[
+ |P*k_d-G^\#(0)P|+\sum_{j=1}^3|P*\partial^j k_d|
+ \ll\frac{P}{\lambda\ell(\lambda)^2}.
+\]
+All positive-order derivatives have zero mass. By evenness one may therefore use the half second difference of $P$ centred at $\xi$ in each term.
+For $|z|\le1$ this is $O(z^2P(\xi))$ by the rational formula for $P$.
+Changing variables to $\lambda z/d$ bounds the truncated second moment by
+$O(\lambda^{-2}(1+\int_1^{8\lambda}dt/\ell(t)^2))$.
+Outside this interval in $z$ the density is $O(1/(\lambda\ell(\lambda)^2z^2))$.
+Convolution of $(1+z^2)^{-1}$ with $P$ is $O(P)$ by splitting where $|z|$ or $|\xi-z|$ exceeds $|\xi|/2$.
+This proves the claim.
+
+The main term in $\widehat F^\#_{r,d}$ is now $W^\#(r/B)P$.
+For $r\le B$ choose $C_1$ large using \eqref{eq:tails}.
+For $r>B$ the relative error is $O(L_0/B)$ since $1<r/B<\lambda$.
+The same estimates control all three derivatives.
+\end{proof}
+
+For a positive integer $s$ put
+\[
+ \F_{s,d}:=\sum_{(q,s)=1}\frac{\mu(q)}{q\psi_0(q)} F_{sq,d}.
+\]
+The conclusions of Lemma~\ref{lem:fourier} hold for $\F_{s,d}$ with $r=s$.
+Indeed use the commuting dilations $U_pF(r):=F(pr)$.
+The quotient of the desired inversion by the initial one is
+\[
+ \prod_{p\mid s}(1-U_p/p^2)^{-1}
+ \prod_{p\nmid s}\frac{1-U_p/(p(p+1))}{1-U_p/p^2}.
+\]
+Its power series has constant coefficient one, nonnegative coefficients by $1/p^2>1/(p(p+1))$, and total mass at most $\zeta(2)$.
+Thus $\F_{s,d}$ is a positive combination of $F^\#_{ns,d}$ including $n=1$.
+The expansions converge absolutely for bounded kernels and in Fourier $L^1$ by the uniform mass bound for $k_d$, integrability of $P$ and boundedness of $G^\#$.
+The same domination applies to the derivatives, also pointwise since $P$ is bounded.
+Integrating the first derivative inequality in $\log d$ now gives
+\begin{equation}\label{eq:rel}
+ |\partial^j\widehat\F_{s,d}(\xi)|\ll\widehat\F_{s,d_*}(\xi)
+ \qquad(0\le j\le3,\quad 1/8\le d,d_*\le2).
+\end{equation}
+The frequency and modulus stay fixed in this comparison.
+
+\subsection{Varying the determinant scale}
+\begin{theorem}\label{th:p}\projthm\end{theorem}
+\begin{proof}
+Put $H:=A^2/b$, $B:=C_2(R+H/R)$ and $L_0:=4H/B$.
+Then $B/L_0\ge C_2^2$, $R/L_0\ge C_2/4$ and $2R\le B$ for sufficiently large absolute $C_2$.
+For fixed $1/4\le d_*\le1$ form
+\[
+ \Qf(c):=\sum_{s\ge1}\int_{\R}\widehat\F_{s,d_*}(\xi)
+   \langle P_s c(b\xi),c(b\xi)\rangle\,d\xi .
+\]
+By the two lemmas on positivity and $P(\xi)\gg1$ on $[-1,1]$, this dominates the required projective sum up to an absolute factor.
+Each diagonal entry costs at most
+\[
+ \sum_{q\ge1}q^{-2}\sum_{s\ge1}W(sq/B)\ll B,
+\]
+since $T_s(0)/s\le1$ and Fourier inversion at zero gives $\F_{s,d_*}(0)$.
+For fixed $q$, boundedness below argument one and the decreasing integrable majorant of Lemma~\ref{lem:sub} above one give $O(B/q)$ by integral comparison.
+The support is finite, so finite trace and positivity give entrywise absolute convergence.
+
+In the expanded matrix replace $d_*$ in entry $i,j$ by $d_{ij}:=a_i a_j/(2A)^2$.
+The diagonal stays unchanged because $F_{r,d}(0)=W(r/B)$.
+Off the diagonal set $z:=b(x_i-x_j)$ and $u:=N_{ij}$.
+Then $|u|=4H d_{ij}|z|>0$ and
+\[
+ F_{r,d_{ij}}(z)=f(z)[W(r/B)-W(rB/|u|)] .
+\]
+Fourier inversion and \eqref{eq:unitary} turn the entry into
+$\sum_{r\ge1} C_r(u) F_{r,d_{ij}}(z)/r$, which vanishes by \eqref{eq:reflection}.
+For fixed $u\ne0$ the rearrangement is absolute since $|T_s(u)|\le |u|$, $1/(q\psi_0(q))\le q^{-2}$ for squarefree $q$, and $W(y)\ll1/y$.
+The new matrix is therefore diagonal of norm $O(B)$.
+
+Restrict the support to an interval of denominators of length $\delta A$ and take $a_*$ from that support, $d_*:=(a_*/(2A))^2$.
+Let $M$ be the operator norm of $\Qf$ on this support.
+The difference of Fourier weights is the integral of $\partial\widehat\F_{s,d}$ along
+\[
+ \log d=\log d_*+v(\log(a_i/a_*)+\log(a_j/a_*)),\qquad 0\le v\le1,
+\]
+multiplied by the sum of the two logarithms.
+Each logarithm has magnitude at most $\delta$.
+Multiply the derivative in the variable $\log d$ by a smooth cutoff equal to one on $[\log(1/4),0]$ and supported in $(\log(1/8),\log 2)$.
+By \eqref{eq:rel}, two integrations by parts bound its Fourier transform at $\omega$ by
+$O((1+\omega^2)^{-1}\widehat\F_{s,d_*}(\xi))$.
+
+Inverting this last transform, the phase at each $v,\omega$ separates into two unit multipliers on the input indices and a scalar phase.
+Conjugate the multiplier in the conjugated slot. Each term has one further multiplier of size at most $\delta$.
+For the two resulting vectors $u_1,u_2$, Cauchy's inequality first in $P_s$ and then in the positive measure of $\Qf$ bounds the contribution by
+\[
+ \ll (1+\omega^2)^{-1}\sqrt{\Qf(u_1)\Qf(u_2)}
+ \le (1+\omega^2)^{-1} M\delta\|c\|_2^2
+\]
+up to an absolute factor.
+This integrable bound applies also to every finite partial sum.
+Integrating gives $M\le C_3B+C_4\delta M$.
+Take $\delta$ fixed with $C_4\delta<1/2$.
+Partitioning $[A,2A)$ into a bounded number of these intervals and using Cauchy's inequality in the original positive form proves the assertion.
+Lemma~\ref{lem:charts} gives the additive version, and translation multiplies $c_i$ by unit phases.
+\end{proof}
+
+For $1/2,1/3$ at $R=b=1$ the matrix is all ones.
+The difference of frequencies is $1/6$, so the cross term integrates to
+$2[\sin(\pi\theta/3)/(\pi/3)]_{-1}^1=6\sqrt3/\pi$, giving the value in the introduction.
+More generally, at $A=R=1$, $b=1/H$, take coefficients one at the integers $1,\ldots,\lfloor H/10\rfloor$.
+Their phases have real part at least $\cos(\pi/5)$ throughout the interval. The quotient by the energy is $\gg H$.
+A singleton at denominator one gives $2\sum_{r\sim R}\ps(r)/r\asymp R$ by expanding $\ps(r)/r=\sum_{d\mid r}\mu(d)/d$.
+Thus both terms occur already in the additive estimate.
+
+\section{From projective points to characters}
+If the $x_i$ lie in an interval of length $D>0$, then
+\begin{equation}\label{eq:narrow}
+ \left\|\sum_{r\sim R}P_r\right\|\ll R+A^2D/R .
+\end{equation}
+Indeed choose $V$ with $V^*V=\sum P_r$ and a unit vector $u$ attaining $\|V\|$.
+For the midpoint $x_0$ and $|\theta|\le1/(8D)$, the vector with entries
+$e(\theta(x_i-x_0))u_i$ differs from $u$ in norm by at most $\pi/8$.
+Its image has norm at least $\|V\|/2$.
+Integration and Theorem~\ref{th:p} with $b:=1/(8D)$ give \eqref{eq:narrow}.
+
+\begin{theorem}\label{th:y}\hyth\end{theorem}
+\begin{proof}
+A translation in $t$ is a diagonal unitary, so it suffices to use $[-T,T]$.
+Summing over $\psi$ removes $(mn,K)>1$ and yields $\ps(K)$ times a sum of squares over disjoint classes $m\equiv cn\bmod K$ with $c$ a unit.
+For $K=1$ take $c:=0$.
+
+Write $x_j:=m_j/n_j$, $y_j:=\log x_j$.
+For arbitrary coefficients $d_j$ we have
+\[
+ \int_{-T}^T\left|\sum_jd_j e^{ity_j}\right|^2dt
+ \le8\pi T^2\int_{\R}\left|\sum_{|y_j-z|\le1/(2T)}d_j\right|^2dz .
+\]
+The centred indicator of length $1/T$ has angular transform $T^{-1}\sinc(t/(2T))$, of modulus at least $1/(2T)$ here.
+Apply Plancherel to its translates.
+Use this inequality with the character values included in $d_j$.
+
+In a nonempty window the ratio of extreme denominators is at most
+$\sqrt{2e^{1/T}}<4$ by $n^2=mn/x$.
+Beginning at the smallest denominator gives at most two dyadic blocks, separated by Cauchy's inequality at cost two.
+Within $A\le n<2A$ the width in $x$ is at most
+$(e^{1/T}-1)N/A^2\le2N/(A^2T)$.
+Choose an integer representative for the class $c$. The fractions
+\[
+ m'/n,\qquad m':=(m-cn)/K
+\]
+are distinct, reduced since $(m,n)=1$, and have width at most $2N/(KA^2T)$.
+
+Apply the character comparison of Lemma~\ref{lem:charts} on the original coordinates. This accounts for the zeros on nonunits.
+The old determinant is $K$ times the transformed one, so the projective matrix is unchanged for $(q,K)=1$.
+After this change enlarge the sum by positivity and bound $\ps(q)\le Q$.
+For $Q\ge2$ the two blocks starting at $Q/2,Q$ cover the required moduli, including the upper endpoint. For $1\le Q<2$ use the block starting at one.
+By \eqref{eq:narrow} the cost on each denominator block is
+$\ll Q^2+N/(KT)$ times its coefficient energy.
+Each coordinate occurs for a set of centres of length exactly $1/T$.
+Thus integration and summation over classes cost
+$\ll\ps(K)T^2 T^{-1}(Q^2+N/(KT))\|c\|_2^2$, as required.
+\end{proof}
+
+For $Q=K=1$, $N=2/\log2$ only product two occurs.
+In the order $(1,2),(2,1)$, $T=\pi/\log2$ gives the Gram matrix
+\[
+ \frac1{2\log2}\begin{pmatrix}\pi&-2i\\2i&\pi\end{pmatrix}
+\]
+where $c^*Gc:=\int_{T/2}^T|\sum_j c_j x_j^{it}|^2\,dt$.
+Its upper right entry integrates $\exp(2it\log2)$ from $T/2$ to $T$.
+The vector $(1,i)$ gives the larger eigenvalue $(\pi+2)/(2\log2)$.
+Dividing by $T+N$ gives $1/2$.
+
+\section{The normalisation and the spectral cutoff}
+\begin{theorem}\label{th:s}\sharpth\end{theorem}
+\begin{proof}
+Take $Q=1$, $I:=[T/2,T]$, $\ell:=T/2$, $c_I:=3T/4$.
+After orthogonality modulo $K$, distinct inputs in one class satisfy
+\[
+ K\le|m_i n_j-m_j n_i|
+ =2\sqrt{m_i n_i m_j n_j}\sinh(|y_i-y_j|/2)
+ \le2N\sinh(|y_i-y_j|/2).
+\]
+Thus their angular frequencies are separated by $\delta:=2\operatorname{arsinh}(1/(2L))$, with $\displaystyle\lim_{L\to\infty} L\delta=1$.
+The angular transform of $F(s):=\sinc^2(\delta s/2)$ equals
+$(2\pi/\delta)(1-|y|/\delta)_+$ by convolution of two interval indicators.
+All off-diagonal terms therefore vanish against $F(t-c_I)$.
+When $\delta\ell/4\le1$, monotonicity gives
+\begin{equation}\label{eq:upper}
+ \Delta_I\le\ps(K)\frac{2\pi}{\delta\sinc^2(\delta\ell/4)} .
+\end{equation}
+This gives the upper limit for $T=o(L)$.
+For $L=o(T)$ normalise $F$ to mass one by multiplying by $\delta/(2\pi)$.
+Its mass outside $[-h,h]$ is at most $4/(\pi\delta h)$ by the inverse square bound.
+Convolve it with the indicator of $I+[-h,h]$. Its transform still vanishes at all nonzero gaps and its value on $I$ is at least $1-4/(\pi\delta h)$.
+With $h:=\sqrt{\ell/\delta}$ we obtain
+\[
+ \Delta_I\le\ps(K)\frac{\ell+2h}{1-4/(\pi\delta h)}
+ =(1+o(1))\ps(K)\ell .
+\]
+A single pair with $n=1$, $m\equiv1\bmod K$ exists for $L>2$ and gives the matching lower bound.
+
+For the other regime take $1\le M<L/2$ integral, $\alpha:=\{(N-1)/K\}$ and
+$m_j:=N-K(j+\alpha)$ for $0\le j<M$.
+These integers are in the band and congruent to one modulo $K$.
+Use $M^{-1/2}e^{-ic_I\log m_j}$ on $(m_j,1)$ and zero elsewhere.
+Substitution of $u:=(t-c_I)M/L$ gives
+\[
+ \frac{\Delta_I}{\ps(K)L}\ge
+ \int_{-TM/(4L)}^{TM/(4L)}
+ \left|\frac1M\sum_{j<M,\ j\ge0}
+ \exp\left(iu\frac LM\log(1-(j+\alpha)/L)\right)\right|^2du .
+\]
+For $j/M\le s\le(j+1)/M$ the coefficient of $iu$ differs from $-s$ by at most $1/M+M/L$, since $0\le-\log(1-x)-x\le x^2$ for $0\le x\le1/2$.
+The squared modulus differs from $|\int_0^1 e^{-ius}ds|^2$ by at most $2|u|(1/M+M/L)$.
+Plancherel gives integral $2\pi$ for this last squared transform, with tail at most $8/H$ beyond $|u|=H$.
+Thus for $4HL\le TM$,
+\begin{equation}\label{eq:witness}
+ \mathcal R\ge\frac L{T+L}\left(2\pi-\frac8H-2H^2(1/M+M/L)\right).
+\end{equation}
+Take $M:=\lfloor L/\sqrt T\rfloor$ when $T=o(L)$.
+For fixed $H$ the error involving $M$ vanishes and $TM/L$ grows without bound.
+Letting $H$ increase proves the first limit.
+
+At the transition $T=L$, taking $M:=\lfloor\sqrt L\rfloor$ in \eqref{eq:witness} and using \eqref{eq:upper} gives
+\[
+ \pi\le\displaystyle\liminf_{L\to\infty}\mathcal R
+ \le\displaystyle\limsup_{L\to\infty}\mathcal R
+ \le\pi\,\sinc(1/8)^{-2}.
+\]
+For finite parameters with $L\ge1$, $\ell\le4L$, integration of the derivative of $\operatorname{arsinh}$ gives
+$1-1/(8L^2)\le L\delta\le1$.
+Using $\sinc z\ge1-z^2/6$ for $0\le z\le1$ in \eqref{eq:upper} yields
+\[
+ \mathcal R\le\frac{2\pi L}{(T+L)(1-1/(8L^2))(1-\ell^2/(96L^2))^2}.
+\]
+
+Finally fix the prime $Q$, take the largest power of two $d\le Q^2/b_Q$ and set
+\[
+ U_0:=0,\quad U_1:=1,\quad U_{j+1}:=Q U_j+U_{j-1},\quad
+ K:=U_d/Q,\quad N:=U_{d-1},\quad T:=Q^{-2}.
+\]
+Induction gives $U_{2j}\equiv jQ$ and $U_{2j+1}\equiv1\bmod Q^2$.
+Thus $K$ is integral and coprime to $Q$ since $d/2$ is a power of two.
+Also $K=N+U_{d-2}/Q$ gives the asserted range of $N/K$.
+For odd $1\le i<d$ take $(m_i,n_i):=(U_{d-i},U_i)$.
+Induction by the recurrence gives
+\[
+ \begin{pmatrix}Q&1\\1&0\end{pmatrix}^j
+ =\begin{pmatrix}U_{j+1}&U_j\\ U_j&U_{j-1}\end{pmatrix}\quad(j\ge1).
+\]
+Multiplying the powers of indices $d-i,i$, then using the inverse of the latter, gives
+\[
+ N=m_i n_i+U_{d-i-1}U_{i-1},\qquad
+ N U_i-U_dU_{i-1}=(-1)^{i-1}U_{d-i}.
+\]
+The correction in the first identity is at most $m_i n_i/Q^2$.
+The second gives $m_i\equiv N n_i\bmod QK$.
+Consecutive terms are coprime, so
+$U_{a+b}=U_a U_{b+1}+U_{a-1}U_b$ reduces $(U_{a+b},U_b)$ to $(U_a,U_b)$.
+Euclidean division gives $(U_a,U_b)=U_{(a,b)}$.
+As $(i,d)=1$ the pairs are reduced and both coordinates are units modulo $QK$.
+They are distinct by growth of $U_i$.
+
+Give these $d/2$ pairs coefficient one and retain only $q=Q$.
+Every character product evaluates the same unit $N$ on these ratios.
+Since $U_j\le(Q+1)^{j-1}$ for $j\ge1$ by induction,
+$|t\log(m_i/n_i)|\le Td b_Q\log2\le\log2<7/10$ on $I$.
+The real part of each phase exceeds $3/4$ by $\cos z\ge1-z^2/2$.
+There are $Q-2$ primitive characters at $Q$.
+Integrating, dividing by energy $d/2$ and using $Q^2T+L\le2$ gives
+\[
+ \mathcal R\ge\frac{9(Q-2)d}{128Q^2}>\frac{9(Q-2)}{256b_Q}.
+\]
+This grows without bound along the primes.
+\end{proof}
+For instance $Q=5$ gives $d=8$, $N=18901$ and $K=19629$.
+The four pairs are $(18901,1),(701,26),(26,701),(1,18901)$,
+and $701\cdot26=18226>N/2$.
+For every $T>0$ we have $\Delta_I\ll\ps(K)(Q^2\max(1,T)+N/K)$ for $|I|\le2T$, by applying Theorem~\ref{th:y} with spectral parameter one when $T<1$.
+
+\section{Coincidences of primitive fractions}
+Return to Definition~\ref{def:m}. Write $n:=2k$ and give the first $k$ positions sign $\epsilon_i:=1$ and the others sign $\epsilon_i:=-1$.
+A coincidence is an ordered tuple of slots in $\mathcal S$ satisfying
+$\sum_i\epsilon_i t_i/a_i=0$.
+Denote the reduced denominator of the common sum by $v$ and the products of denominators on the two sides by $D_+,D_-$.
+In this and the next section constants may depend on $k$.
+
+\subsection{Prime powers and short numerators}
+Put $D:=\operatorname{lcm}_i a_i$.
+For each $p^j\mid D$ with $j\ge1$ place a factor $p$ in the label $d_S$ of the set $S:=\{i:p^j\mid a_i\}$, starting all labels at one.
+A unique maximal positive valuation would leave just one unit modulo $p$ upon multiplication of the equation by $D$.
+Thus $|S|\ge2$ throughout and the number of available labels is $M:=2^n-1-n$.
+We have
+\[
+ a_i=\prod_{S\ni i}d_S,\qquad D=\prod_S d_S,\qquad
+ Z:=\frac{\prod_i a_i}{D^2}=\prod_S d_S^{|S|-2}\ge1 .
+\]
+We call an opposite-sign pair crossing.
+Each prime layer of $v$ must occur on both sides.
+A layer supported on a same-sign pair therefore contributes nothing to $v$.
+A crossing pair layer forces every higher layer at that prime to have the same support by nesting.
+The maximal valuation on each side is then unique, so the entire prime power survives in $v$.
+Consequently
+\begin{equation}\label{eq:weight}
+ Y:=\frac{(2A)^k}{v}\ \ge\ \frac{(\prod_i a_i)^{1/2}}v
+ \ \ge\prod_{\substack{|S|=2\\S\ \text{same sign}}}d_S
+ \prod_{|S|\ge3}d_S^{|S|/2-1}.
+\end{equation}
+
+For $d:=d_{\{i,j\}}$ write $a_i=du$, $a_j=dz$.
+Then
+\begin{equation}\label{eq:pair}
+ d\mid \epsilon_i t_i z+\epsilon_j t_j u .
+\end{equation}
+Indeed if $p^b\parallel d$ and $p^e\parallel D$ (exact prime powers), the two valuations equal $e$ and all others are at most $e-b$.
+Multiplying the original equation by $a_i a_j/d$ makes every other term divisible by $p^b$ in the rationals with denominator prime to $p$.
+The displayed integer vanishes only for identical fractions of opposite signs.
+
+In any ordering put $D_i:=\operatorname{lcm}(a_1,\ldots,a_i)$, $D_0:=1$, $b_i:=D_i/D_{i-1}$.
+Fixing later numerators and multiplying the remaining equation by $D_i$ gives an integral right side whenever a completion exists.
+Earlier coefficients vanish modulo $b_i$, whereas $D_i/a_i=D_{i-1}/(D_{i-1},a_i)$ is a unit modulo $b_i$.
+Thus there are at most $1+T/b_i$ choices at step $i$ in reverse order, with the first numerator determined exactly.
+For $T\le A$ put $\tau:=\log T/\log(2A)$.
+The inequality $\max(1,b_i/T)\le b_i^{1-\tau}$ follows from $1\le b_i\le2A$.
+Even counting the first numerator by its residue gives
+\begin{equation}\label{eq:chord}
+ \#\{\text{numerators}\}\le\frac{2^n T^n}D D^{1-\tau}
+ \ll_k \frac{P^{n/2}}D Z^{-(1-\tau)/2},
+\end{equation}
+using $D^2\le(2A)^n/Z$ and $(2A)^\tau=T$.
+
+\begin{lemma}\label{lem:short}
+For fixed $0<\delta\le1$ and $1\le T\le A^{1-\delta}$ the number of coincidences other than permutations is $O_{k,\delta}(P^k A^{-\eta})$ for some $\eta=\eta(k,\delta)>0$.
+\end{lemma}
+\begin{proof}
+Remove identical opposite pairs, at cost $O_k(P)$ per pair including placements.
+Use $n,M$ temporarily for the remaining even length, at least four, and its label count.
+Assume $A\ge2$ and put $\alpha:=\delta/(100M)$, $\beta:=1/(8n^2)$.
+For $Z\ge A^\alpha$, \eqref{eq:chord} saves $A^{-\alpha\delta/2}$ over $P^{n/2}/D$.
+Summing $1/D$ over labels up to $2A$ costs $O_k(\Lw^M)$.
+
+Otherwise the product of labels of size at least three is bounded by $Z<A^\alpha$.
+The pair labels at a vertex have product at least $A^{1-\alpha}$, so some pair label $d$ is at least $A^{1/n}$.
+By \eqref{eq:pair} and absence of cancelling pairs, $d\le4AT/d$.
+Also $(a_i,a_j)\le dZ$ by the common layers.
+Place $j,i$ first. Then $b_i\ge A^{\delta/2-\alpha}/2$ and $2A/b_i\ge d$.
+If $T\ge A^\beta$, then $\tau\ge\beta/2$ and the factor saved in \eqref{eq:chord} is
+\[
+ \frac{b_i^{1-\tau}}{\max(1,b_i/T)}
+ =\min(b_i^{1-\tau},(2A/b_i)^\tau)
+ \gg A^{\min(\delta(\delta/2-\alpha),\beta/(2n))}.
+\]
+This absorbs the same harmonic cost.
+
+If $T<A^\beta$, fix all numerators and all labels except $d$.
+The other labels have product at most $(2A)^{n/2}A^{-1/n}$.
+There are at most $A^{n/2-1/n+o(1)}$ choices by summing the fixed-order divisor function.
+Here and below the divisor bound $\tau_m(l)\ll_{m,\varepsilon}l^\varepsilon$ follows from
+$\tau_m(p^e)=\binom{e+m-1}{m-1}\le m^e$ for large primes and polynomial growth in $e$ at the finitely many small ones.
+The nonzero integer in \eqref{eq:pair} is independent of $d$ and has size at most $4AT$ for a feasible choice.
+It allows only $A^{o(1)}$ divisors.
+The excess $T^{n/2}$ over the target numerator power costs at most $A^{1/(16n)}$.
+All savings are strict, so taking half the smallest exponent over the finite list of lengths suffices.
+\end{proof}
+
+\subsection{Components and the weighted count}
+Fix $\gamma:=1/(4M+4)$ and $U:=\max(1,A/T)$.
+For $T>A^{1-\gamma}$ we have $U\le A^\gamma$.
+Join every two vertices sharing a label $d_S>2U$ and denote the number of connected components by $c$.
+For sufficiently large $A$ there are no singletons since $(2U)^M<A$.
+Hence $c\le k$. For bounded $A$ there are boundedly many denominator tuples and solving one numerator exactly costs at most $T^{n-1}$ for each.
+
+Order each component starting at one vertex and adding neighbours of earlier vertices.
+Every noninitial vertex of its component shares a divisor greater than $2U$ with a predecessor and has $b_i\le T$.
+For starts we have $b_i/T\le2U$.
+Thus the reverse count gives
+\begin{equation}\label{eq:comp}
+ \prod_{i=2}^n(1+T/b_i)\ll_k T^{n-1}a_1 U^{c-1}/D
+ \ll_k E_0 U^{c-1}/D .
+\end{equation}
+For $c=k$ all components are pairs.
+Call a label exterior if it meets more than one component, and let $J_*$ be the largest exterior label, including one as an option.
+Begin with a component meeting this label and start the second at another vertex of the label in a different component.
+The second start costs at most $1+2U/J_*\le4U/J_*$ relative to $T/b_i$, so \eqref{eq:comp} gains $1/J_*$.
+For fixed exterior labels each internal pair label lies in an interval of ratio at most two by the denominator conditions.
+Its harmonic sum is bounded. On $2^j\le J_*<2^{j+1}$ the exterior harmonic sums cost $O_k((1+j)^M)$.
+Thus even a further weight $J_*^{1/2}$ is affordable by geometric summation.
+
+For $c<k$, exterior labels cost $O_k((1+\log(2U))^M)$ harmonically.
+In a component of size $s\ge3$ the incidence matrix of the internal labels has rank $s$.
+Use a triangle of pair columns with determinant of magnitude two, then one edge from the first vertex to each remaining vertex.
+After fixing all other labels, the logarithms of the row products lie in intervals of length $\log2$.
+Inverting this fixed minor restricts each chosen label to an interval of bounded ratio, costing $O_k(1)$ harmonically.
+Thus at most $B(s):=2^s-1-2s$ logarithms remain. Put $B(2):=0$ since the sole pair column has rank one.
+
+With weight $Y^{-1/2}$, \eqref{eq:weight} makes all internal labels except crossing pairs summable against $1/d_S$ by a further power at least $1/4$.
+For $l,r>0$ vertices on the two sides, the crossing columns have rank $l+r-1$.
+Changing the signs of one set of rows gives oriented incidence columns. Their row sum vanishes, and a spanning tree gives independent columns by removing leaves.
+Consequently at most $(l-1)(r-1)\le(s-2)^2/4$ logarithms remain. With either side absent none remain.
+
+The sums of these internal exponents over $c$ components are at most
+\[
+ B(2(k-c+1))\quad\text{and}\quad (k-c)^2
+\]
+respectively. Indeed moving a vertex from a smaller component of size at least three to a largest one increases each sum by convexity of the two sequences, including the step from two to three.
+For $1<c<k$ we will use
+\begin{equation}\label{eq:gaps}
+ \frac{c-1}{k-1}+\frac{B(2(k-c+1))+1}{B+1}<1,\qquad
+ \frac{c-1}{k-1}+\frac{(k-c)^2}{B'}<1 .
+\end{equation}
+For the first, $(4^j-4j)/(j-1)$ increases strictly for $j\ge2$, since the cross difference is $(3j-4)4^j+4>0$.
+The second follows from $0<k-c<k-1$.
+For $a>0$ and $u,v\ge0$ with $u/(k-1)+v/a\le1$ we have
+$U^u\Lw^v\le\max(U^{k-1},\Lw^a)$.
+Strict gaps allow absorption of any fixed logarithmic power of $2U$ by an arbitrarily small extra power of $U$.
+
+\begin{lemma}\label{lem:weighted}
+Summing over coincidences gives
+$\sum Y^{-1/2}\ll_k P^k+E_0\Lw^{B'}$.
+\end{lemma}
+\begin{proof}
+For $T\le A^{1-\gamma}$ use Lemma~\ref{lem:short} and the $O_k(P^k)$ permutations.
+Otherwise use \eqref{eq:comp}.
+For $c=k$ the improved summation above costs $O_k(E_0U^{k-1})$.
+For $c=1$ there are no exterior labels and the weighted cost is $O_k(E_0\Lw^{B'})$.
+For the intermediate cases apply the second inequality of \eqref{eq:gaps} to
+$E_0 U^{c-1}\Lw^{(k-c)^2}(1+\log(2U))^M$.
+Finally $E_0U^{k-1}=\max(E_0,P^k)$.
+\end{proof}
+
+\section{Modulus restrictions and the moment estimate}
+A tuple can have a reduced sum whose denominator loses a prime dividing an original denominator.
+For example $1/2+1/2=1$ loses the prime two.
+We retain the original unit conditions by inclusion-exclusion and count the resulting congruences.
+
+\subsection{A sieve on multiples and a second residue condition}
+For distinct reduced inputs $u/v$ with $v\sim V$, impose $h\mid r$ in the additive assertion of Theorem~\ref{th:p}.
+The resulting bound per unit coefficient energy is
+\begin{equation}\label{eq:lift}
+ \ll R/h+V^2/(Rb).
+\end{equation}
+Indeed discard $(v,h)>1$, write $r=hq$ and enlarge the unit sum to all $w=w_0+qj$ with $w_0$ a unit representative modulo $q$ and $j\bmod h$ arbitrary.
+In the class $u\equiv zv\bmod h$ write $u=zv+hu'$.
+For $(v,q)=1$ we have
+\[
+ e(wu\bar v/(hq))=e(w_0z/(hq)+jz/h)e(w_0u'\bar v/q).
+\]
+Summing over $j$ separates classes by orthogonality, cancelling $1/h$ in the normalisation.
+The real phase becomes $e(\theta z)e(h\theta u'/v)$.
+In each class the transformed fractions are distinct and reduced.
+Apply Theorem~\ref{th:p} at $R/h,hb$ and sum the disjoint energies.
+If $R/h<1$ and the block is nonempty then $R/h>1/2$ and only $q=1$ occurs, so starting at one costs at most a factor two.
+
+For dyadic $V=2^j$, $j\ge0$, $V\le(2A)^k$, put
+\[
+ w(V):=\min\{\Lw,(1+\min_{0\le i\le k}|\log(V/A^i)|)^2\},
+\]
+where $i$ ranges over integers.
+Then $\sum_V1/w(V)\ll_k1$ by counting $O_k(\Lw)$ dyads and summing the inverse squares about the $k+1$ centres.
+In the $k$th power of $PZ_{r,w}(\theta)$ reduce each sum to $u/v$, retain $(v,r)=1$, and insert
+$\sum_{h\mid(r,D_+)}\mu(h)$.
+This is exactly the indicator of the original unit conditions, and on that support the sum of modular phases is the reduced modular phase by clearing denominators.
+Group equal fractions for fixed $h,V$, requiring $h\mid D_+$, $(h,v)=1$ and $v\sim V$.
+Their coefficients are independent of $r$.
+
+For $\xi>0$ use Cauchy's inequality over $h,V$ with reciprocal weights
+$1/(w(V)h^{1+\xi})$, whose sum is bounded in terms of $k,\xi$.
+Apply \eqref{eq:lift} and expand the squared grouped coefficients in absolute value.
+Each coincidence costs at most a constant times
+\begin{equation}\label{eq:cost}
+ w(V)\sum_{\substack{h\mid(D_+,D_-)\\h\ \mathrm{squarefree}\\(h,v)=1}}
+ h^\xi\left(R+\frac{h V^2}{Rb}\right)
+\end{equation}
+in the upper bound for $P^{2k}K_{2k}$.
+Since $h\mid D_+/v\le Y$ and $w(V)\ll_k(1+\log Y)^2$, the divisor bound for $\xi<1/8$ gives
+$w(V)\sum h^{1+\xi}\ll_k Y^{3/2}$.
+Now $V^2Y^{3/2}\le(2A)^{2k}Y^{-1/2}$.
+Lemma~\ref{lem:weighted} thus handles the second term.
+
+For the first term choose $0<\alpha<1/2$ so small that
+\[
+ \frac{\alpha}{k-1}+\frac B{B+1}<1,\qquad
+ \frac{c-1+\alpha}{k-1}+\frac{B(2(k-c+1))+1}{B+1}<1\quad(1<c<k),
+\]
+possible by \eqref{eq:gaps}.
+With $\eta$ from Lemma~\ref{lem:short} at $\delta=\gamma$ choose
+\[
+ 0<\xi<\min\left\{\frac{\alpha}{4k^2},\frac1{16M},\frac{\eta}{4k},
+ \frac1{12\binom{k}{2}},\frac18\right\}.
+\]
+For fixed denominators write $d:=d_{\{1,\ldots,n\}}$ and let $N_h$ count numerator solutions with $(h,v)=1$.
+Define $\Omega(m):=\prod_{p\mid m}(1+p^{-\xi})$.
+
+\begin{lemma}\label{lem:extra}
+In the component range $T>A^{1-\gamma}$ for sufficiently large $A$,
+\[
+ \sum_{\substack{h\mid(D_+,D_-)\\ h\ \mathrm{squarefree}}}h^\xi N_h
+ \ll_k\frac{E_0U^{c-1}}D\Omega(D)
+ \begin{cases}1,&d\ge U^2,\\ U^\alpha,&d<U^2.\end{cases}
+\]
+\end{lemma}
+\begin{proof}
+For each prime of $h>1$ choose one position of maximal valuation on each side, resolving ties by index.
+Order them as $i,j$ with the larger valuation first.
+Among at most $2k^2$ ordered choices, one accounts for a product $s$ of primes at least $h^{1/(2k^2)}$ by adding their logarithms.
+Both $a_i,a_j$ are divisible by $s$.
+Place these two first in the reverse-count ordering, growing their components by neighbours and starting untouched components afterwards.
+Besides these two positions at most $c-1$ further starts are needed.
+
+When solving for $t_j$ we already have one residue modulo $b_j=a_j/(a_i,a_j)$.
+For each $p\mid s$, the sum on the side containing $j$ has denominator prime to $p$.
+Multiply that side by its own least common multiple and reduce modulo $p$.
+The right side vanishes and the coefficient of $t_j$ is a unit by maximality on its side.
+All other numerators on that side are known since $i$ is opposite.
+This gives one residue modulo $p$, and $p\nmid b_j$ by the ordering.
+The combined modulus is $s b_j$.
+Relative to $T/b_j$ the cost is at most
+\[
+ 1/s+b_j/T\le1/s+2U/\max(d,s).
+\]
+Solving $t_i$ exactly and comparing also with \eqref{eq:comp} gives the factor $\ll\min(1,U/s)$ beyond $E_0 U^{c-1}/D$.
+If $d\ge U^2$ the factor is $\ll s^{-1/2}$ since $\max(d,s)\ge\sqrt{ds}$.
+Otherwise use $\min(1,U/s)\le(U/s)^\alpha$.
+The choice of $\xi$ leaves a saving of at least $h^{-\xi}$ after multiplication by $h^\xi$.
+Use \eqref{eq:comp} for $h=1$ and sum over squarefree divisors of $D$.
+\end{proof}
+
+\subsection{Summation and the full-height obstruction}
+\begin{theorem}\label{th:m}\momth\end{theorem}
+\begin{proof}
+It remains to sum the coefficient of $R$ in \eqref{eq:cost}.
+For bounded $A$ all weights are bounded and solving one numerator exactly suffices.
+For $T\le A^{1-\gamma}$ the cost per nonpermutation is
+$\ll_k\Lw(2A)^{2k\xi}$ by the divisor bound, absorbed by Lemma~\ref{lem:short}.
+On a permutation $Y\le2^k D_+/v$ and hence the cost is $\ll_k(D_+/v)^{3\xi}$.
+We have
+\[
+ D_+/v\le\prod_{1\le i<j\le k}(a_i,a_j)^2 .
+\]
+Indeed for valuations $e_1\ge\cdots\ge e_k$ a unique maximum survives in $v$.
+If $e_1=e_2$, then $2\sum_{j\ge2}(j-1)e_j\ge\sum_j e_j$.
+These two cases prove the inequality prime by prime.
+For $0<t<1$ the average of $(a,a')^t$ over the denominator interval is
+$\ll\sum_{l\le2A}l^{t-2}$ by counting multiples.
+H\"older's inequality over the $\binom{k}{2}$ pairs applies since $6\xi\binom{k}{2}<1$.
+The $T^k$ numerator bound now gives total $O_k(P^k)$.
+
+Suppose $T>A^{1-\gamma}$ and $c=k$.
+For each prime dividing $h$ the maximum on each side must be repeated since $(h,v)=1$.
+Thus the lowest layer has size at least four and $h\mid\prod_{|S|\ge4}d_S\le J_*^M$.
+Every internal pair label is at least $A/J_*^M$.
+If $j$ of the pairs cross, the layer description places $v$ between
+$A^j J_*^{-kM}$ and $(2A)^j J_*^M$.
+It follows that $w(V)\ll_k(1+\log J_*)^2$.
+The divisor bound gives total weight $\ll_k(1+\log J_*)^2J_*^{2M\xi}\ll_k J_*^{1/2}$ per coincidence.
+The gain following \eqref{eq:comp} pays this cost.
+
+For $c<k$ use $w(V)\le\Lw$ and Lemma~\ref{lem:extra}.
+We have $\Omega(D)\le\prod_S\Omega(d_S)$.
+Since $\Omega(m)=\sum_{a\mid m}\mu^2(a)a^{-\xi}$, the sum of $\Omega(m)/m$ on any interval of bounded ratio is bounded by summing over multiples of $a$ first and using $\sum a^{-1-\xi}<\infty$.
+Through $X\ge1$ it costs $O_k(1+\log X)$ by dyadic subdivision.
+The incidence minor counts therefore apply with exactly the same logarithmic exponents.
+
+For $c=1$ and $d\ge U^2$ the cost is $O_k(E_0\Lw^{B+1})$.
+If $d<U^2$, the pair minor avoids the all-vertex label since $n\ge4$.
+Summing that label costs only $O_k(1+\log U)$ in place of one $\Lw$.
+The bound is $O_k(E_0 U^\alpha\Lw^B(1+\log U))$.
+For $1<c<k$ we obtain
+\[
+ \ll_k E_0 U^{c-1+\alpha}\Lw^{B(2(k-c+1))+1}(1+\log(2U))^M .
+\]
+By the strict inequalities for $\alpha$ both costs are
+$O_k(E_0(U^{k-1}+\Lw^{B+1}))$.
+There are boundedly many partitions of the positions.
+Combining with the second term of \eqref{eq:cost} proves (S1).
+Since $E_0/P^k=(T/A)^{k-1}$ and $B'\le B+1$, division by $P^{2k}$ gives the short estimate in the stated range.
+
+We finish with a family at $T=A$.
+We shall construct $\gg_k A^n\Lw^B$ coincidences.
+Take all $M$ labels active, squarefree and pairwise coprime.
+In log coordinates set all labels initially equal in size so that each row product is $\sqrt2 A$.
+This is possible since each row contains $2^{n-1}-1$ labels.
+Vary the $M-n=B$ coordinates outside the triangle minor and its appended edges independently on a grid of spacing one within distance $\varepsilon\log A$ of their initial logarithms.
+Solve the $n$ row equations for the minor coordinates.
+Since the inverse minor is fixed, choosing $\varepsilon>0$ sufficiently small leaves all logarithms above $2\rho\log A$ for some fixed $\rho>0$.
+Around these centres take disjoint boxes of log radius less than $\min(1/4,\log(2)/(4M))$.
+All row products then lie in $[A,2A)$ and all labels exceed $A^\rho$ for large $A$.
+
+In each box a positive proportion of choices have the required coprimality and squarefreeness, with every prime greater than $2n$ and
+$\sum_{p\mid D}1/p<1/100$.
+To see this, choose independently and uniformly in the integer intervals.
+For fixed $P_0>2n$ the proportion avoiding all primes through $P_0$ tends uniformly to $\prod_{p\le P_0}(1-1/p)^M\gg_k(\log P_0)^{-M}$ by periodicity and Mertens' product estimate.
+For completeness, the product lower bound has an elementary proof.
+For $X\ge3$, $\sum_{p\le X}\log p\ll X$ by summing the bound $\sum_{m<p\le2m}\log p\le\log\binom{2m}m\le2m\log2$ over dyads.
+Thus $\sum_{p\le X}(\log p)/p\ll\log X$ by partial summation.
+Comparing the logarithms of the Euler products at one and $1+1/\log X$ costs $O(1)$ by $1-e^{-u}\le u$, and $\zeta(1+1/\log X)\le1+\log X$.
+This proves the stated lower bound.
+In each fixed-ratio interval the probability of divisibility by $l$ is $O_k(1/l)$ by counting multiples from one.
+The probability of a common large prime or large prime square, and the expected sum of reciprocal large prime divisors, are each $O_k(\sum_{p>P_0}p^{-2})$.
+Markov's inequality and a sufficiently large fixed $P_0$ prove the assertion.
+The same positive proportion holds in reciprocal weight since each coordinate varies by bounded ratio.
+The prime supports recover the labels uniquely. Summing over the boxes therefore gives $\sum 1/D\gg_k\Lw^B$ over distinct denominator tuples.
+
+Fix such a tuple and choose unit residues $t_i\bmod a_i$ satisfying
+$\sum_i\epsilon_i t_i/a_i=0\bmod1$.
+By the Chinese remainder theorem, at $p\mid d_S$ the local coordinates
+$z_i:=t_i(a_i/p)^{-1}\bmod p$ for $i\in S$ satisfy $\sum_{i\in S}\epsilon_i z_i=0$.
+Of $p^{|S|-1}$ solutions at most $|S|p^{|S|-2}$ have a zero coordinate.
+Multiplication gives $\gg_k\prod_i a_i/D$ solutions since
+$\prod_{p\mid D}(1-n/p)\ge\exp(-2n\sum_{p\mid D}1/p)$.
+
+Consider the uniform measure on the resulting points $(t_i/a_i\bmod1)_i$ of the torus.
+For a frequency $\mathbf m\in\Z^n$ outside $\Z\boldsymbol\epsilon$, some pair $i,j$ has
+$l:=\epsilon_i m_i-\epsilon_j m_j\ne0$.
+At each prime of $d_{\{i,j\}}$ the local average is one if $p\mid l$ and $-1/(p-1)$ otherwise, by summing over the nonzero first coordinate.
+All other local factors have magnitude at most one.
+Writing $d':=d_{\{i,j\}}$, the Fourier coefficient thus has magnitude at most
+\[
+ \frac{\ps((d',|l|))}{\ps(d')}\le\frac{|l|}{\ps(d')}
+ \ll_k A^{-\rho}\|\mathbf m\|_\infty .
+\]
+Here $\ps(d')\gg d'$ by the reciprocal prime condition.
+On $\Z\boldsymbol\epsilon$ the coefficient is one.
+These are the Fourier coefficients of uniform measure on the signed zero subtorus up to the preceding error, as one sees by choosing the first $n-1$ coordinates freely.
+
+Use a fixed smooth product of nonnegative bumps bounded by one, supported within $1/(16n)$ of $1/4$ in every coordinate and positive near the centre.
+Its integral on the subtorus is positive by varying the first $n-1$ coordinates in a sufficiently small neighbourhood.
+Its Fourier coefficients have summable first absolute moment by repeated integration by parts.
+Consequently the discrete average differs from that integral by $O_k(A^{-\rho})$.
+A positive proportion of solutions therefore have representatives $0<t_i\le A$ and signed sum of magnitude less than one, hence exactly zero.
+This proves the claimed lower count after summing over $D$.
+
+For integer $A$ tending to infinity choose all coefficients one, $R:=1$ and
+$J:=b:=\operatorname{lcm}(1,\ldots,2A)$.
+Only modulus one occurs. Every nonzero frequency difference integrates to zero over $[-b,b]$ since its denominator divides $b$.
+Each coincidence contributes two before normalisation, so
+$K_{2k}\gg_k P^{-k}\Lw^B$.
+The short bound would be $O_k(P^{-k}+1/b)=O_k(P^{-k})$.
+Indeed $b$ contains the highest powers up to $2A$ of any fixed $2k+1$ distinct primes and so exceeds a constant times $A^{2k+1}$.
+This proves the failure at full height.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{BK} T. F. Bloom and V. Kuperberg,
+\emph{Odd moments and adding fractions}, \href{https://arxiv.org/abs/2312.09021v2}{arXiv:2312.09021v2}.
+\bibitem{dB} R. de la Bret\`eche,
+\emph{Sur le nombre de matrices al\'eatoires \`a coefficients rationnels},
+\href{https://doi.org/10.1093/qmath/hax006}{Quart. J. Math. \textbf{68} (2017), 935--955}.
+\bibitem{K} G. Keraitis,
+\emph{Weighted Resonance Elimination for General Denominators and Non-degenerate Fraction Sums},
+\href{https://doi.org/10.5281/zenodo.25451450}{Zenodo 25451450}.
+\bibitem{LL} E. S. Lee and N. Leong,
+\emph{New explicit bounds for Mertens function and the reciprocal of the Riemann zeta-function},
+\href{https://arxiv.org/abs/2208.06141}{arXiv:2208.06141}.
+\bibitem{N4} N. E. Nouar,
+\emph{The fourth moment of reduced residues in short intervals},
+\href{https://doi.org/10.5281/zenodo.25109588}{Zenodo 25109588}.
+\bibitem{N} N. E. Nouar,
+\emph{Non-degenerate sums of fractions and a symmetric equation with reciprocals},
+\href{https://hexagonmath.org/pdf/2612.12721v1}{Hexagon 2612.12721v1}.
+\bibitem{P} B. Pouly,
+\emph{Moments of modular fractions and the Brun--Titchmarsh inequality for almost all moduli},
+\href{https://hexagonmath.org/pdf/2612.06898v1}{Hexagon 2612.06898v1}.
+\bibitem{Y} M. P. Young,
+\emph{The large sieve for self-dual Eisenstein series of varying levels},
+Acta Arith. \textbf{214} (2024), 39--88.
+Equation numbers refer to \href{https://arxiv.org/abs/2208.03358v2}{arXiv:2208.03358v2}.
+\end{thebibliography}
+\end{document}

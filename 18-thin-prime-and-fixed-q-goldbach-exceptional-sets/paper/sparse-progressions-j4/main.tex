@@ -1,0 +1,915 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,tikz}
+\usepackage[colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\F}{\mathrm F}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\upperstatement}{%
+Assume Dirichlet GRH. Uniformly over the prescribed segments with $v\le1$,
+\[
+ \frac1L\sum_m\left|\frac{R(H_m)}{X\Sg(H_m)}-C(H_m/X)\right|^2
+ \ll_f v^{1/5}\log^{4/5}(3/v)\ll v^{1/7}\log(2/v).
+\]
+If $\displaystyle\lim_{X\to\infty}LT^2/J^4=\infty$, then
+\[
+ \displaystyle\lim_{X\to\infty}\frac1L\sum_m
+ \left|\frac{J^2r(H_m)}{H_m\Sg(H_m)}-1\right|^2=0.
+\]
+If $LT\ge C_0J^2$ for a sufficiently large absolute $C_0$, then
+$r(H_m)\gg X\Sg(H_m)/J^2$ for $\gg L$ indices.
+For the complete list all three conclusions hold with $M$ in place of $L$ throughout, including in $v$.}
+\newcommand{\lowerstatement}{%
+Assume Dirichlet GRH. Prescribe any sequence of segments with
+$\displaystyle\lim_{X\to\infty}L=\infty$ and any one member $H_*$ of each.
+In each case below there is a single multiplier $w$ on both inputs,
+satisfying \eqref{point} and \eqref{band} at all scales, and an infinite subsequence.
+\begin{enumerate}
+\item If $LT^2\le A J^4$, one can take $w(p)\in\{0,2\}$ at odd primes.
+Then $r_w(H_*)=0$ and for every fixed $c>0$, eventually on this subsequence,
+\[
+ \#\{m:r_w(H_m)<cX\Sg(H_m)/J^2\}\gg_{A,c} L .
+\]
+\item If $LT\le A J^2$, for any fixed $B_0>2$ one can take $0\le w\le B_0$
+and have $r_w(H_m)=0$ throughout each selected segment.
+For complete lists the cap can be $2$.
+\end{enumerate}
+For complete lists either hypothesis may use $M$ in place of $L$.
+The input constants may depend on $A$ and the cap.}
+\title{Binary Goldbach sums on sparse arithmetic progressions}
+\author{OurGoldbachProofs}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Under Dirichlet GRH we prove a relative mean-square formula for binary Goldbach sums on every segment of an even arithmetic progression.
+The length times the square of the local singular product need only exceed the fourth power of the logarithm by a factor tending to infinity.
+A positive proportion of targets have the expected order of representations once the length times the local product exceeds a sufficiently large multiple of the squared logarithm.
+Both scales are sharp for bounded changes to the two prime inputs preserving the squared residue estimates used in the proof.
+\end{abstract}
+\tableofcontents
+
+\section{Introduction}
+How short can a prescribed progression be while still sampling the Goldbach main term?
+The common difference can force many favourable local conditions on every target.
+The length needed to see a positive proportion of sums and the length needed to recover their asymptotic depend differently on these conditions.
+
+\subsection{Targets and local factors}
+Throughout, Dirichlet GRH means that the nontrivial zeros of primitive Dirichlet $L$-functions, including the Riemann zeta function, have real part $1/2$.
+Write $e(t):=\exp(2\pi it)$ and $\T:=\R/\Z$ with probability measure.
+All pair counts are ordered.
+\begin{definition}
+Let $X$ be large, $Q>0$ and $0\le h<Q$ even integers,
+$J:=\log X$ and $M:=X/Q$. A segment consists of $L$ terms
+$H_m:=h+Qm\in[X,2X]$, $m_0\le m<m_0+L$.
+The complete list contains all such targets and has $L=M+O(1)$.
+Put
+\[
+ K:=Q/\varphi(Q),\quad U:=\{r\bmod Q:(r(h-r),Q)=1\},
+ \quad T:=K^2|U|/Q,\quad v:=J^2/(T\sqrt L).
+\]
+For even $H$ put
+\[
+ \sigma_p(H):=\begin{cases}p/(p-1)&p\mid H,\\
+ 1-(p-1)^{-2}&p\nmid H,\end{cases}
+ \qquad \Sg(H):=\prod_p\sigma_p(H).
+\]
+\end{definition}
+Counting the excluded residues $0,h$ gives $T=\prod_{p\mid Q}\sigma_p(h)$.
+The convergent product over odd primes gives $1\ll T\ll\Sg(H_m)$.
+Also $T\le K$ and $T\le H_m/\varphi(H_m)\ll\log(2J)$ by Mertens' theorem.
+Both sufficient conditions force $L$ to grow, so $Q\le X$ and $K\ll\log(2J)$.
+For the complete list with $Q>X$, the bound
+$MK^j\ll X(\log\log(3Q))^j/Q\ll(\log(2J))^j$ for $j=1,2$ excludes both conditions.
+
+\begin{definition}
+For fixed $f_i\in C_c^\infty((0,\infty))$ extended by zero put $C:=f_1*f_2$.
+For bounded nonnegative prime weights $w_i$ set
+\[
+ r_{w_1,w_2}(H):=\sum_{p+q=H}w_1(p)w_2(q),\quad
+ R_{w_1,w_2}(H):=\sum_{p+q=H}w_1(p)w_2(q)\log p\log q\,f_1(p/X)f_2(q/X).
+\]
+A single subscript means equal weights and no subscript means unit weights.
+\end{definition}
+
+\subsection{Results}
+\noindent\textbf{Theorem \ref{upper}.} \upperstatement
+
+\smallskip
+\noindent\textit{Example.}
+Take $Q=30\cdot 2^a$ with $a\ge0$. At $h=0$ the three factors give
+$T=2(3/2)(5/4)=15/4$. At $h=2$ they give $T=2(3/4)(15/16)=45/32$.
+Thus the ratio of the two fourth-power length scales, in order $h=2,0$, is
+$(8/3)^2=64/9$, while that for positive proportion is $8/3$.
+For powers of two alone $T=2$ for every even residue.
+For a growing primorial and $h=0$ one has $T=K$ unbounded, so even $L\asymp J^4$ suffices for convergence.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1.12cm,y=.78cm,thick]
+\foreach \i/\r in {0/1,1/7,2/11,3/13,4/17,5/19,6/23,7/29}{
+ \node at (\i,0) {$\r$};
+ \fill[teal!75!black] (\i,.35) circle (2pt);
+}
+\foreach \i in {0,1,2,3}{
+ \pgfmathtruncatemacro{\j}{7-\i}
+ \draw[teal!75!black] (\i,.35) .. controls (\i,{2.6-.58*\i}) and
+ (\j,{2.6-.58*\i}) .. (\j,.35);
+}
+\foreach \i in {0,3,5}{\fill[blue!65!black] (\i,-.35) circle (2pt);}
+\draw[blue!65!black] (3,-.35) .. controls (3,-1.25) and (5,-1.25) .. (5,-.35);
+\draw[blue!65!black] (0,-.35) .. controls (-.6,-1.2) and (.6,-1.2) .. (0,-.35);
+\node[left] at (-.45,1) {$h=0$};
+\node[left] at (-.45,-.7) {$h=2$};
+\end{tikzpicture}
+\caption{Orbits of $r\mapsto h-r$ on admissible units modulo $30$.
+For $h=2$ only the fixed point $1$ and the pair $13,19$ remain.}
+\label{fig:orbit}
+\end{figure}
+
+\begin{definition}
+For $q\le2X$, a fixed smooth test $f$ as above and a multiplier $w$,
+let $\mathcal E_q(\alpha)$ have coordinates indexed by units $a\bmod q$,
+\[
+ \mathcal E_{q,a}(\alpha):=
+ \sum_{p\equiv a\bmod q}w(p)\log p\, f(p/X)e(\alpha p)
+ -\frac1{\varphi(q)}\int f(y/X)e(\alpha y)\,dy.
+\]
+The two estimates in the comparison class are
+\begin{align}
+ \|\mathcal E_q(u/X)\|_2^2&\ll_f XJ^2(1+|u|)\qquad (|u|\le2X),\label{point}\\
+ \int_{-R}^R\|\mathcal E_q(\alpha)\|_2^2\,d\alpha&\ll_f RXJ^2\qquad(R>0).\label{band}
+\end{align}
+They hold uniformly in the displayed ranges for every fixed test.
+\end{definition}
+Character orthogonality identifies the left side of \eqref{point} with the
+average squared character error. The complete list uses only \eqref{point}.
+For a segment we use \eqref{band} to average over the positions of the summands.
+
+\smallskip
+\noindent\textbf{Theorem \ref{lower}.} \lowerstatement
+
+\smallskip
+The second theorem concerns the information in the two aggregate estimates.
+Both inputs change together. We take $w(2)=1$ throughout. In particular the first assertion contradicts mean-square convergence in this class by taking $c<1/2$.
+For nonnegative smooth tests with $\min_{[1,2]}C>0$, use $R_w\ll_f J^2r_w$ and choose $c$ smaller still.
+The examples concern weighted pairs and give no exceptions for the primes themselves.
+
+\subsection{Comparison with previous bounds}
+Karalis and Cleveland \cite{KC} state in the abstract of version 5 that on a progression of $m$ terms in $[N,2N]$ the number of even targets with
+absolute deviation greater than $\theta H$ in the full logarithmically weighted count is
+$O(\theta^{-2}\sqrt m\log^3 N)$ for $0<\theta\le1$, uniformly in the step.
+For fixed tolerance this gives density one when $m/\log^6 N$ tends to infinity.
+At $L=\lceil J^4\log\log J\rceil$ the bound divided by $L$ grows, and the additional long-list hypothesis
+$\log L\ge(1+\log\log(3X))^{2+\delta}$ fails for fixed $\delta>0$.
+Section~\ref{proofupper} gives density one here also at fixed absolute tolerance for bounded $T$.
+The $T$-dependent threshold and the two arbitrary-step boundaries extend beyond these stated estimates.
+Priority remains subject to comparison with the full text of version 5.
+
+\section{Prime sums and admissible rows}
+\subsection{The two residue estimates}
+For $w=1$ we derive both estimates from Dirichlet GRH.
+For a character $\chi\bmod q$ write $E_\chi:=\sum_a\chi(a)\mathcal E_{q,a}$
+over units. Orthogonality gives
+$\|\mathcal E_q\|^2=\varphi(q)^{-1}\sum_\chi|E_\chi|^2$.
+We give the frequency dependence explicitly.
+
+For $1\le V\le 2X$, $|\alpha|X\le V$, and a sufficiently large constant $c_f$,
+\begin{equation}\label{zeros}
+ E_\chi(\alpha)=-\sqrt X\int f(t)t^{-1/2} e(X\alpha t)
+ \sum_{|\gamma|\le c_f V}(Xt)^{i\gamma}\,dt+O_f(\sqrt XJ),
+\end{equation}
+where $1/2+i\gamma$ runs over the zeros of the primitive inducing function with multiplicity.
+Indeed apply Mellin inversion to the von Mangoldt sum with the primitive character, using
+$-L'/L(s)$ on $\Re s=2$ and transform
+$X^s\int f(t)e(X\alpha t)t^{s-1}dt$.
+The pole at one supplies the subtracted integral.
+For clarity, the Hadamard product of the completed function with poles removed gives
+$\sum_\gamma(1+(u-\gamma)^2)^{-1}\ll\log(2q(2+|u|))$
+by taking real parts at $2+iu$. The real constant in the partial fractions cancels by reflection across the critical line (functional equation and conjugation), and the gamma derivative has logarithmic growth by Stirling's formula.
+Thus unit intervals contain $O(\log(2q(2+|u|)))$ ordinates.
+Choose horizontal sides tending to both infinities at distance at least a small constant divided by this logarithm from all ordinates.
+Subtracting the partial fractions at $2+iu$ gives a squared logarithmic bound along these sides in $-1/2\le\Re s\le2$ by summing the distant differences with inverse-square decay.
+Repeated integration by parts in $\log t$ removes the horizontal integrals.
+On $\Re s=-1/2$ the functional equation gives a logarithmic bound, and the integral costs $O_f(X^{-1/2}(1+V)J)$.
+Indeed for $|u|>c_fV$ the phase derivative in $\log t$ has magnitude $\gg |u|$ and higher derivatives are $O_f(|u|)$, giving arbitrary inverse powers. The same estimate bounds the omitted zero tail by $O_f(\sqrt XJ)$.
+The possible trivial zero at zero costs $O_f(1)$.
+Removing prime powers costs $O_f(\sqrt XJ)$ by Chebyshev's bound, and the primes lost on induction cost $O_f(\log(2q))$.
+This proves \eqref{zeros}.
+
+Take $V=\max(1,|X\alpha|)$. The second derivative test in $\log t$ bounds each integral by $O_f(V^{-1/2})$ when $V>1$, and the trivial bound suffices otherwise. Summation proves \eqref{point}.
+For $1\le V=RX\le X$, Plancherel on the whole line bounds the squared integral of the main sum in \eqref{zeros} by
+\[
+ \int |f(t)|^2\left|\sum_{|\gamma|\le c_fV}(Xt)^{i\gamma}\right|^2
+ \frac{dt}{t}\ll_f\sum_{|\gamma|,|\gamma'|\le c_fV}
+ (1+|\gamma-\gamma'|)^{-2}\ll_f VJ^2 .
+\]
+Here the first inequality follows by twice integrating in $\log t$ and the last by the unit counts.
+For smaller $R$ use \eqref{point}, and for $R\ge1$ use periodic Parseval on the prime sum and real Plancherel on the integral.
+Averaging proves \eqref{band}.
+
+\subsection{Sieve estimates}
+Write $g(n):=|n|/\varphi(|n|)$ for $n\ne0$.
+We record the upper sieve in a form also valid on translated intervals.
+Let $X^{1/9}\le Y\ll X$ and take $d=1,2,4$ distinct integer shifts $t_i$, one zero, of size $O(X)$.
+For a base integer $p$ in an interval of length $O(Y)$, require $p\bmod Q\in U$ and all $p+Qt_i$ prime of size $O(X)$.
+Then
+\begin{equation}\label{sieve}
+ \sum_p\prod_i\log(p+Qt_i)
+ \ll YTK^{d-2}\prod_{i<j}g(t_i-t_j)^{e_d},
+ \qquad e_2:=1,\quad e_1=e_4:=4 .
+\end{equation}
+
+Here are details of the sieve used throughout.
+With $\rho_\ell\le4$ forbidden classes at each prime $\ell\le z:=Y^\eta$, the count avoiding them is
+$\ll Y\prod_{\ell\le z}(1-\rho_\ell/\ell)+O(Y^{1/5})$
+for sufficiently small fixed $\eta>0$.
+If any factor vanishes the count is zero.
+Treat primes up to 8 exactly and group the others by
+$z^{2^{-j-1}}<\ell\le z^{2^{-j}}$, $j\ge0$.
+On each block truncate inclusion-exclusion after $2j+10$ factors.
+These even truncations majorize the nonnegative indicators.
+In the independent residue model the excess is bounded by the first omitted elementary symmetric sum, at most $C^{2j+11}/(2j+11)!$, since Mertens bounds the block sum of $\rho_\ell/\ell$.
+The exact block products are bounded below, so multiplication costs a bounded factor.
+All moduli in the expansion are $\ll z^{\sum_j(2j+10)2^{-j}}\le Y^{1/10}$ after decreasing $\eta$.
+The Chinese remainder theorem gives endpoint errors bounded in total by $\sum_{d\le Y^{1/10}}4^{\omega(d)}\ll Y^{1/5}$, with $\omega$ counting distinct prime factors.
+A form equal to a sieving prime costs at most $O(z)$ extra positions.
+
+For \eqref{sieve} divide the local survival fractions by $(1-1/\ell)^d$, whose product absorbs the logarithms.
+At $\ell\mid Q$ the forbidden set is $\{0,h\}$, giving $TK^{d-2}$ in product.
+Missing divisors above $z$ change it by a bounded factor since $Q\le X$.
+Elsewhere distinct roots give a ratio at most one, and coincidences require $\ell\mid t_i-t_j$.
+For two shifts one root remains, giving exactly $\ell/(\ell-1)$ at a collision.
+For four shifts the trivial ratio suffices.
+The endpoint cost is absorbed even for $d=1$ since $K\ll\log(2J)$.
+The same proof with forms $p,H-p$ on an interval of length $W\ll X$ and $z=X^\eta$ gives
+\begin{equation}\label{pair}
+ \#\{p+q=H:p\text{ in the interval}\}
+ \ll W\Sg(H)/J^2+X^{1/4}.
+\end{equation}
+Indeed there are two roots except for the single root at divisors of $H$.
+The omitted factors have product bounded below. The constant is independent of $W$.
+
+\subsection{A finite Fourier estimate}
+Use probability measure on rows indexed by $r$ and on $n\in\Z/N\Z$, and counting measure on frequencies $j$.
+For row functions $F_r$ put
+\[
+ a_r(j):=\E_n F_r(n)e(jn/N),\quad s_j:=\E_r|a_r(j)|^2,\quad
+ A_r:=\E_n|F_r(n)|,\quad C_b:=\E_{r,n}F_r(n+b)\overline{F_r(n)}.
+\]
+Take signed representatives of differences. For height $P\ge2$ suppose
+\begin{equation}\label{row}
+ \|F\|_\infty\ll P,\quad \E_r(A_r+A_r^2)\ll1,\quad
+ |C_b|\ll g(b)\ (b\ne0),\quad \E_r\sum_j|a_r(j)|^4\ll1 .
+\end{equation}
+Then $s_j=\E_b C_be(jb/N)$, $\sum s_j=C_0\ll P$ and $\sum s_j^2\ll1$.
+Here $C_0$ denotes the zero correlation only within this calculation.
+
+\begin{lemma}\label{levels}
+Under \eqref{row}, if $N\ge P^4$ and $0<u\le1$, then
+\[
+ \sum_{s_j\le u}s_j^2\ll u^{1/5}\log^{4/5}(3/u)\ll u^{1/7}\log(2/u).
+\]
+For $N\ge P^{79/20}$ one has $\sum_j s_j^{2-1/48}\ll1$.
+\end{lemma}
+\begin{proof}
+For $k\ge2$ the normalized off-zero $k$-norm of $C_b$ is $\ll\log(2k)$.
+Indeed expanding $g(n)^k$ over squarefree divisors bounds its mean on $1\le n\le N$ by
+$\prod_\ell(1+((1-1/\ell)^{-k}-1)/\ell)$.
+Up to $2k$ use Mertens and beyond use $\exp(O(k\sum_{n>2k}n^{-2}))$.
+This also proves bounded means for every fixed power of $g$.
+
+Consider a level $\mathcal A:=\{j:\tau\le s_j<2\tau\}$ of size $R\ll\tau^{-2}$, $0<\tau<1$.
+If $1\le8^R\le\sqrt N$ and $R>0$, a cube of side $1/8$ contains the simultaneous phases $(jn/N)_{j\in\mathcal A}$ of at least $N/8^R$ positions $n$.
+Call their set $D$. Positivity and Fourier inversion give
+\[
+ \tfrac12\sum_{\mathcal A}s_j\le\sum_j s_j|\E_{n\in D}e(jn/N)|^2
+ =\E_{x,y\in D} C_{x-y}\ll\log(2R).
+\]
+The diagonal costs $O(P/\sqrt N)$, and the difference density relative to uniform measure is at most $8^R$, so use H\"older with $k=\max(2,R)$.
+Otherwise $\log\log(10N)\ll\log(2R)$, hence $|C_b|\ll D_1:=\log(3/\tau)$ off zero.
+
+On one row retain a subset of magnitudes $b_j:=|a_r(j)|$ on the level, bounded by $w$, setting the others to zero.
+Put $B:=\sum b_j^2$, $Z(n):=\sum b_je(jn/N)$ and $E:=\E_n|Z|^{2t}$ for integer $t\ge2$, $\ell:=2t-2$.
+Then
+\begin{align}
+ B^{2t}&\ll P A_r^{2t-1} E,\label{projection}\\
+ \tau E&\ll w\left(D_1 B^{1/\ell} E^{1-1/\ell}
+                  +(P/N)Z(0)^{\ell+1}\right).\label{energy}
+\end{align}
+For \eqref{projection} pair $F_r$ with the retained Fourier projection and apply H\"older with exponents $2t/(2t-1),2t$. The projection's moment is bounded by $E$ on expanding and taking absolute values of the coefficients in each surviving additive relation.
+For \eqref{energy} the final index in that expansion of $E$ is determined by the others.
+Replace its magnitude by $ws_j/\tau$ and insert the Fourier formula for $s_j$.
+The remaining product has magnitude $|Z|^{2t-1}$. Separate zero and interpolate the other terms between moments $2$ and $2t$. All implied constants are independent of $t$.
+
+First take all magnitudes at most $w\le1$. The discarded contribution to $\tau\sum_{\mathcal A}s_j$ is $\ll\tau/w^2$ by \eqref{row}.
+Using $Z(0)\le\sqrt{RB}$, substituting each dominant term of \eqref{energy} in \eqref{projection} and averaging gives
+\begin{equation}\label{roots}
+ \tau\sum_{\mathcal A}s_j\ll D_1\left(\tau/w^2+
+ (P\tau w^{2t-2})^{1/(2t-1)}
+ +(P^2w\tau^{1/2-t}/N)^{1/(t+1/2)}\right).
+\end{equation}
+Indeed the two powers of $B$ left after division are $2t-1$ and $t+1/2$.
+The resulting powers of $A_r$ are $1$ and $(2t-1)/(t+1/2)<2$.
+The factor from $R^{t-1/2}$ has bounded constant after taking the root.
+
+For $N\ge P^4$ set $w:=\tau^{3/7}$, $a:=-\log\tau/\log P$.
+If $a\ge7/6$ then $\tau P\le\tau^{1/7}$.
+Otherwise the following conditions make each term at most $\tau^{1/7}$.
+\[
+\begin{array}{c|c}
+\text{term in \eqref{roots}}&\text{sufficient condition}\\ \hline
+1 & 1-2(3/7)=1/7\\
+2 & a\ge7/(4t+2)\\
+3 & a\le7/(4t-3)
+\end{array}
+\]
+These intervals overlap consecutively from $t=2$ onwards and cover $(0,7/6]$.
+This proves the estimate with exponent $1/7$ after dyadic summation.
+For $N\ge P^{79/20}$ use $\tau P$ when $a\ge5/4$.
+Otherwise set $w:=\tau^{3/8}$ and $t:=\lceil8/(5a)\rceil$.
+Before taking roots the savings in powers of $P$ for the last two terms are at least
+$1/5$ and $39/20-8/5-5/32$, respectively.
+These exceed $(16/5+5/4)/24$ and $(8/5+15/8)/24$, which bound $a$ times the root orders divided by $24$.
+The level thus costs $\ll D_1\tau^{1/24}$, summable even after multiplication by $\tau^{-1/48}$.
+Levels above one use the second moment.
+
+To sharpen the first estimate assume again $N\ge P^4$.
+Put $\lambda:=\tau/D_1$, $U_r:=\max(1,A_r)$ and $a_*:=\log P/\log(1/\lambda)$.
+For $a_*\le4/5$ use $\tau P\le D_1\lambda^{1/5}$.
+Otherwise discard magnitudes above $\lambda^{2/5}U_r$ at cost $\ll\tau\lambda^{-4/5}$.
+Group the rest by $zU_r<b_j\le2zU_r$, $z:=\lambda^{2/5}2^{-i-1}$, $i\ge0$.
+When $z<\lambda^{3/5}$ the trivial bound $\tau\E_r B\ll z^2/\tau$ sums to $O(D_1\lambda^{1/5})$.
+For the other groups write $z=\lambda^d$, $2/5\le d\le3/5$.
+Now $Z(0)\le B/(zU_r)$. With $w=2zU_r$, the two branches of \eqref{energy} yield respectively
+\[
+ \tau B\ll U_r^{(2\ell+1)/(\ell+1)}D_1(P\lambda z^\ell)^{1/(\ell+1)},
+ \qquad \tau B\ll U_r(P^2/N)z^{-\ell}.
+\]
+In the second branch $B^{\ell+1}$ cancels directly, so the factor two occurs only once.
+Set $\sigma:=1/5+(d-2/5)/4$. Choose even $\ell\ge2$ satisfying
+\[
+ (\ell d+\sigma)/2\le a_*\le1-\sigma+\ell(d-\sigma).
+\]
+The first left endpoint is at most $29/40$. The overlap with the next interval is
+$1-d-3\sigma/2+\ell(d/2-\sigma)\ge0$, by checking the two endpoints in $d$ at $\ell=2$ and the nonnegative slope in $\ell$.
+The right endpoints are unbounded.
+Both factors involving $P,z$ are thus at most $\lambda^\sigma$.
+Average over rows and sum using $\lambda^\sigma=\lambda^{1/5}2^{-(i+1)/4}$.
+This gives $\ll D_1\lambda^{1/5}$ per level and proves the lemma by geometric summation.
+\end{proof}
+
+\section{The Goldbach main term}\label{proofupper}
+\subsection{Moving windows and rational frequencies}
+Put $D:=QL\le2X$ for $L\ge2$. Choose a target center $H_c\in[X,2X]$ and fixed smooth compactly supported windows $\psi_i$ on $\R$.
+Write $G:=\psi_1*\psi_2$, $y_1:=y$, $y_2:=H_c-y$.
+With the input weights understood, put
+\[
+ S_{i,r,y_i}(\beta):=\sum_{p\equiv r\bmod Q}w_i(p)\log p\,f_i(p/X)
+ \psi_i((p-y_i)/D)e(\beta p/Q),\qquad r\in U.
+\]
+Use the norm squared summed over $U$ and integrated in $dy/D$.
+The reflected product
+\[
+ \mathcal B(\beta):=e(-\beta h/Q)\int\sum_{r\in U}
+ S_{1,r,y}(\beta)S_{2,h-r,H_c-y}(\beta)\,\frac{dy}{D}
+\]
+has integer frequencies. Its coefficient at $m$ is $R_{w_1,w_2}(H_m)G((H_m-H_c)/D)$ by substitution.
+All contributing primes exceed $Q$ for large $L$.
+Take $H_c=H_{m_0}$ and $G=1$ on $[0,1]$ by taking $\int\psi_1=1$ and $\psi_2=1$ on $[0,1]-\operatorname{supp}\psi_1$.
+
+Insert the window into both terms of $\mathcal E_q$ to obtain $\mathcal E_{q,y}$.
+Fourier inversion with $\widehat\psi(\xi):=\int\psi(t)e(-t\xi)dt$ and Plancherel in $y$ give
+\[
+ \int\|\mathcal E_{q,y}(\theta)\|^2\frac{dy}{D}
+ =D\int|\widehat\psi(D(\alpha-\theta))|^2\|\mathcal E_q(\alpha)\|^2d\alpha
+ \ll XJ^2(1+D|\theta|).
+\]
+Indeed on $D|\alpha-\theta|\le2^j$ use \eqref{band} at $|\theta|+2^j/D$ and sum with rapid decay.
+
+Let $P_0:=\lfloor\sqrt L\rfloor$. Assign each frequency to a reduced fraction $a/b$ with $b\le P_0$, $\beta=a/b+\theta$, $|\theta|\le1/(bP_0)$ modulo one.
+Dirichlet approximation supplies a cover. Assign first the disjoint cores of radii $1/(3bP_0)$, disjoint by rational spacing.
+At modulus $bQ\le2X/\sqrt L$ all supported primes are units.
+Multiply the lifted coordinates by $e(ap/(bQ))$ and sum over the $b$ lifts of each row.
+The rows have disjoint supports, so the squared operator norm is at most $b$.
+At frequency $\theta/Q$ this gives $S_i=P_i+E_i$ with
+\begin{equation}\label{lift}
+ \|E_i\|^2\ll XJ^2 b(1+L|\theta|)\ll XJ^2\sqrt L .
+\end{equation}
+For $(b,Q)>1$ the principal vector vanishes. Indeed in $p=r+Qj$ the unit restriction at a shared prime is independent of $j$, leaving a complete nontrivial additive sum on its prime-power component in $b$.
+Otherwise the Chinese remainder theorem and the unit sum $\mu(b)$ give
+\[
+ P_{i,r,y_i}=e(a\bar b r/Q)\frac{\mu(b)}{\varphi(b)}
+ \frac{D}{\varphi(Q)}e(\theta y_i/Q) I_{i,y_i}(L\theta),\qquad
+ I_{i,y}(u):=\int f_i((y+Ds)/X)\psi_i(s)e(us)\,ds .
+\]
+Bars denote inverses in the other modulus, with trivial phases modulo one.
+The transforms decay rapidly uniformly since $D/X\le2$.
+The centers occupy length $O_f(X)$, so for
+$s_i:=\|S_i\|^2/(XLT)$, $p_i:=\|P_i\|^2/(XLT)$, $e_i:=\|E_i\|^2/(XLT)$,
+\[
+ e_i\ll v,\qquad p_i\ll_A\varphi(b)^{-2}(1+L|\theta|)^{-A},
+ \qquad L\int_\T p_i^r\ll_r1\quad(r>1).
+\]
+The last assertion follows by summing $\varphi(b)^{1-2r}$.
+
+\subsection{Restriction and completion}
+For either input use rows $(r,y_i)$ uniform on $U$ and an interval of length $C_1X$ containing its centers.
+For $p=r+Qn$ in a row translate $n$ by an integer depending on the center to place its support in the first eighth of $\Z/N\Z$, where $N$ is a sufficiently large fixed multiple of $L$.
+Denote the translated coordinate by $n'$. At offset $0\le\xi<1$ take $F$ to be the row summand without its exponential, divided by $K$ and multiplied by $e(\xi n'/N)$.
+Then
+\[
+ s_i((j+\xi)/N)=C_1(N/L)^2s_j
+\]
+The right side uses the finite spectrum. The factor is $C_1X|U|K^2N^2/(DXLT)$.
+For $d$ distinct shifts the center measure available to a base prime is $O(D/X)$.
+Thus \eqref{sieve} with $Y=X$ cancels the denominator $|U|NK^d\asymp DTK^{d-2}$ after this measure factor.
+This gives the first moment of $A_r$ and the off-zero correlation bound, also with absolute weights.
+Averaging the latter over differences gives $\E A_r^2\ll1$ since the diagonal costs $O(P/N)$ with $P:=J/K$.
+
+The fourth moment in \eqref{row} expands into the average of products at
+$n,n+u,n+v',n+u+v'$ with two further normalized difference variables.
+There is no winding by the support restriction.
+Repeated positions satisfy $uv'(u-v')(u+v')=0$ and cost $O(P^3/N)$ by retaining one weight and using its first moment.
+For distinct positions apply \eqref{sieve} and H\"older to the six difference factors including repetitions. Each linear difference takes any value $O(N)$ times, and every fixed power of $g$ has bounded mean.
+This proves \eqref{row}. Since $v\le1$ gives $N\ge L\ge J^4/T^2\ge P^4$, integration in $\xi$ in Lemma~\ref{levels} gives
+\[
+ L\int_{s_i\le u}s_i^2\ll u^{1/5}\log^{4/5}(3/u),\qquad L\int s_i^2\ll1 .
+\]
+On $s_i>4p_i$ one has $s_i\le4e_i$ and $e_i\le9s_i/4$.
+Elsewhere $e_i\le9p_i$, so bound $e_i^2\ll v^{1/5}p_i^{9/5}$.
+Consequently $L\int e_i^2\ll v^{1/5}\log^{4/5}(3/v)$, using the full moments for $v\asymp1$.
+Let $\mathcal B_0$ be the product with both principal vectors.
+Cauchy's inequality in the joint norm bounds
+$|\mathcal B-\mathcal B_0|^2/(XLT)^2\ll e_1e_2+p_1e_2+e_1p_2$.
+In measure $L\,d\beta$ the first term costs at most the product of the two second norms, and each mixed term costs $O(v^{1/2})$ by H\"older with exponents $4/3,4$ and $\sup e_i\ll v$.
+Parseval transfers this estimate to the sum of squared coefficient errors divided by $X^2LT^2$.
+
+For coprime $b,Q$ use $\bar b/Q+\bar Q/b\equiv1/(bQ)\pmod1$ to obtain
+\[
+ \mathcal B_0=XLT\frac{\mu(b)^2}{\varphi(b)^2}
+ e(-a\bar Q h/b)e(\theta(H_c-h)/Q) I(L\theta),
+\quad I(u):=\int C((H_c+Dw)/X)G(w)e(uw)\,dw .
+\]
+Indeed $I=X^{-1}\int I_{1,y}I_{2,H_c-y}\,dy$ by setting $w=s_1+s_2$ and $t=(y+Ds_1)/X$.
+Above $B:=L^{1/4}$ the normalized squared integral costs $\ll\sum_{b>B}\varphi(b)^{-3}\ll B^{-2}$ by the bounded third mean of $g$.
+Below this cutoff each core contains $|L\theta|\le B/3$.
+Uniform rapid decay allows extension to the line with coefficient error $O_A(XT L^{-A})$ for every fixed $A$.
+Inversion with $d\theta=du/L$ gives $C(H_m/X)G((H_m-H_c)/D)$.
+The rational phases sum to the Ramanujan sum $c_b(H_m):=\sum_{a\bmod b}^*e(aH_m/b)$ since $m+\bar Q h\equiv\bar Q H_m\bmod b$.
+The remaining multiplier is
+\[
+ XT\sum_{\substack{b\le B\\(b,Q)=1}}\mu^2(b)c_b(H_m)/\varphi(b)^2.
+\]
+
+The infinite sum equals $\Sg(H_m)/T$ by its Euler factors.
+For squarefree $d$ coprime to $Q$ put $w_d:=|c_d(H_m)|/\varphi(d)^2$.
+The absolute product is $\ll\Sg(H_m)/T$ because all negative increments are summable and at odd primes.
+Every omitted term has a prime above $B$ or a partial divisor in $(B,B^2]$.
+Summing the remaining factors absolutely bounds the relative tail by a constant times
+\[
+ \sum_{p>B,\ p\nmid Q}w_p+\sum_{B<d\le B^2}^{\prime}w_d ,
+\]
+where the prime on the sum imposes the two restrictions on $d$.
+The first sum is $\ll J/(B\log B)+1/B$ since at most $\log(2X)/\log B$ large primes divide $H_m$.
+For the second, each pair of divisors has period $[d,d']\le B^4=L$ coprime to $Q$.
+Its nonnegative product averages to at most twice its period mean.
+The local means of $w_p,w_p^2$ are $2/(p(p-1)),1/(p-1)^3$ by separating the zero residue.
+Grouping by $g_0=(d,d')$ and dropping coprimalities bounds the mean square by
+\[
+ \ll\sum_{g_0\ge1}\frac{\mu^2(g_0)}{\varphi(g_0)^3}
+ \left(\sum_{a>B/g_0}\frac{\mu^2(a)2^{\omega(a)}}{a\varphi(a)}\right)^2
+ \ll B^{-2}\log^3(2B).
+\]
+Indeed $\sum_{a\le x}2^{\omega(a)}g(a)\ll x\log(2x)$ by majorizing $2^{\omega(a)}$ by the divisor function $\tau(a)$, expanding $g(a)=\sum_{d\mid a}\mu^2(d)/\varphi(d)$ and using $\tau(db)\le\tau(d)\tau(b)$ and $\sum_d\mu^2(d)\tau(d)/(d\varphi(d))<\infty$.
+Dyadic summation gives an inner tail $\ll\log(2t)/t$ for $t=B/g_0\ge1$, bounded otherwise. Sum with the third mean of $g$.
+Finally $J^2/(\sqrt L\log^2(2L))=vT/\log^2(2L)\ll v$ and $L^{-1/2}\log^3(2L)\ll v^{1/5}$.
+This completes the smooth estimate.
+
+\subsection{Ordinary representations and positive proportion}
+\begin{theorem}\label{upper}
+\upperstatement
+\end{theorem}
+\begin{proof}
+For the ordinary formula take smooth cutoffs between zero and one, supported in $(\delta/2,3)$, equal to one on $[\delta,2]$ for fixed $0<\delta<1/8$.
+Their convolution differs from $t$ by at most $2\delta$ on $[1,2]$.
+On the support the prime logarithms are $J+O_\delta(1)$.
+By \eqref{pair} the two omitted ends cost $O(\delta X\Sg(H)/J^2+X^{1/4})$ in ordinary counts.
+Thus the upper limit of the normalized mean square is $O(\delta^2)$, proving convergence.
+The same argument before removing logarithms gives relative convergence for the full logarithmic count.
+For $k=2,4$ one has
+\begin{equation}\label{mom}
+ \sum_m(\Sg(H_m)/T)^k\ll L+(J/K)^k .
+\end{equation}
+Expand $\prod_{p\mid H_m,\ p\nmid Q}(1-1/p)^{-k}$ by nonnegative increments $O_k(1/p)$.
+Each divisor contributes at most $L/d+1$ times. The first product converges, and the endpoint product omits all primes of $Q$ up to $2X$, giving \eqref{mom} by Mertens.
+The relative errors are uniformly bounded by \eqref{pair}, so their fourth mean tends to zero as well.
+Cauchy with $k=4$ therefore permits normalization of the full logarithmic error by $XT$.
+
+For positive proportion center $H_c$ at the midpoint and choose nonnegative windows supported in $(-1/16,1/16)$ of positive integral.
+All terms of $\mathcal B(0)$ then lie on the list.
+Choose nonnegative $f_i\le1$ equal to one on $[1/8,9/4]$, so $C$ is bounded below on $[3/4,9/4]$.
+At zero the principal value is $\gg XLT$ and \eqref{lift} at $b=1,\theta=0$ gives error $O(XJ\sqrt{LT}+XJ^2)$.
+Thus the sum is $\gg XLT$ under the stated condition.
+Each contribution is $O(J^2 r(H_m))\ll X\Sg(H_m)$ by \eqref{pair}.
+By \eqref{mom} with $k=2$ the singular squares sum to $O(LT^2)$.
+Removing terms with $r(H_m)<cX\Sg(H_m)/J^2$ costs $O(cXLT)$ by Cauchy.
+Applying Cauchy again to the survivors proves the claim.
+
+For complete lists one may omit the windows and the center integration throughout.
+Use $M$ in place of $L$, with $N$ a sufficiently large integer comparable to $M$.
+The row normalizer is now $|U|NK^d\asymp XTK^{d-2}$, and \eqref{point} at $u=M\theta$ gives \eqref{lift} directly.
+The principal entry replaces $D e(\theta y_i/Q)I_{i,y_i}$ by $X\int f_i(t)e(M\theta t)dt$.
+The product then has phase $e(-a\bar Qh/b-h\theta/Q)$ and inversion gives $C(H_m/X)$ directly.
+The period counts still cost $O(M/[d,d'])$.
+At zero use bumps supported in $(1/4,3/8)$ and $(1,5/4)$ with positive integrals, so every sum lies in range.
+These arguments also prove the weighted versions under the indicated residue estimates, with constants depending on the input bounds.
+\end{proof}
+
+\section{Simultaneous rotations}
+To construct the multipliers we need cancellation on all refinements of a residue class.
+Write $\|x\|_{\T}$ for distance to the nearest integer and
+$P_bV(x):=b^{-1}\sum_{a\bmod b}V(x+a/b)$.
+This projection retains exactly the frequencies divisible by $b$.
+
+\subsection{A maximal inequality}
+\begin{lemma}\label{max}
+Suppose $S\ge0$ is a trigonometric polynomial of degree at most $N$,
+$\|S\|_\infty\le C$ and $N\int S^{2-\delta}\le C$, $0<\delta<1$.
+Then $\int_\T\sup_{b\ge1}P_bS\ll_{C,\delta} N^{-1/2}$.
+\end{lemma}
+\begin{proof}
+We first show that for any $\eps>0$ there exists $\kappa_0>0$ such that a union $E$ of $R\le N^{\kappa_0}$ grid cells of length $1/N$ satisfies
+\begin{equation}\label{cells}
+ |\{\sup_bP_b\ind_E>\theta\}|\ll_\eps R^{1+\eps}/(N\theta^2).
+\end{equation}
+It suffices to take $\sqrt{R/N}<\theta<1$.
+Denominators $b\le4/\theta$ cost $O(R/(N\theta^2))$ by union over translates.
+For $b>B:=2R/\theta$ the bound $R(1/N+1/b)$ suffices.
+For the rest the hit count $l_b:=bP_b\ind_E$ must satisfy $l_b(l_b-1)\gg b^2\theta^2$.
+If $\mathcal I$ indexes the cells, then
+\[
+ \int l_b(l_b-1)\le\frac bN\sum_{i,j\in\mathcal I}
+ \sum_{a=1}^{b-1}\ind_{\|(i-j)/N-a/b\|_\T\le1/N}.
+\]
+Each nonzero difference occurs $b$ times and overlaps have length at most $1/N$.
+After division and summation, a reduced fraction $c/d$ receives weight
+$\sum_{4/\theta<b\le B,\ d\mid b}1/b\ll\log(2R)/d$
+apart from the common factor $1/(N\theta^2)$.
+
+Set $D:=\max(2,R)^2$.
+For $W<d\le2W$ rational spacing is at least $1/(4W^2)$.
+Thus the sum of weights $1/d$ above $D$ over all cell pairs is
+$\ll R^2(1/D+B/N)\ll R$ since $B\le2\sqrt{RN}$ and $\kappa_0<1/3$.
+Below $D$ let $A_{ij}$ sum $1/d$ over the eligible reduced fractions.
+The matrix is symmetric by negation.
+Choose $k$ with $1/(2k)<\eps/4$ and then $\kappa_0$ so small that $2kD^{2k}<N$ for large $N$.
+In a closed walk of length $2k$ the sum of the fractions is within $2k/N$ of an integer and has denominator at most $D^{2k}$, hence is integral.
+For fixed denominators the number of possible numerators is at most
+$\prod_i d_i/[d_1,\ldots,d_{2k}]$.
+Indeed allowing all residues, addition modulo one maps onto the group of order the least common multiple.
+Each step has at most three choices of next index once its fraction is fixed.
+Grouping by the least common multiple gives, for any $\sigma>0$,
+\[
+ \operatorname{tr}(A^{2k})\le R3^{2k}
+ \sum_{n\le D^{2k}}\tau(n)^{2k}/n\ll_{k,\sigma} RD^\sigma
+\]
+by the divisor bound. The sum of entries is at most $R(\operatorname{tr}(A^{2k}))^{1/(2k)}$.
+Taking $\sigma$ small and absorbing $\log(2R)$ proves \eqref{cells}.
+
+Put $p:=2-\delta$. The number of cells meeting $\{S>t\}$ is $O(t^{-p})$.
+Indeed $2F_{2N}-F_N$, with $F_n$ the Fej\'er kernel of multiplier $(1-|j|/n)_+$, reproduces $S$.
+Its absolute value is $\ll N(1+N\|x\|_\T)^{-2}$.
+H\"older in convolution and summing the cell suprema therefore bound the sum of the $p$th powers of the cell maxima by $O(N\int S^p)$.
+Choose $p(1+\eps)\le2-\delta/2$, then $\kappa>0$ so small that the cells at each dyadic level $t\ge N^{-\kappa}/2$ satisfy \eqref{cells}.
+For the part $t<S\le2t$, the event that its maximal average exceeds $u t^{\delta/8}/\sqrt N$ has measure
+$\ll u^{-2}t^{2-\delta/4-p(1+\eps)}\ll_C u^{-2}t^{\delta/4}$.
+Both thresholds and measures sum geometrically.
+
+For $g_1:=\min(S,N^{-\kappa})$, $\int g_1^2\ll N^{-1-\kappa\delta}$.
+Remove its mean once. Parseval gives
+\[
+ \sum_b\|P_bg_1-\textstyle\int g_1\|_2^2
+ =\sum_{j\ne0}\tau(|j|)|\widehat g_1(j)|^2\ll N^{-1}.
+\]
+Up to $N^4$ use $\tau(|j|)\ll N^{\kappa\delta/2}$.
+Beyond use $\tau(|j|)\ll |j|^{1/2}\le N^{-6}j^2$ and
+$\|g_1'\|_2\le\|S'\|_2\ll N$ for the weak derivative.
+The mean is $O(N^{-1/2})$. Chebyshev's inequality now gives a combined tail $\ll\min(1,u^{-2})$ at a constant times $u/\sqrt N$. Integration proves the lemma.
+\end{proof}
+
+\subsection{One rotation for all intervals}
+Hereafter $L\ll J^4$. Put $B:=\lfloor X^{1/8}\rfloor$.
+Take a power of two $n\asymp L$ with $T\sqrt n\ll J^2$.
+Consider one or two intervals of length at most $Y$, $B\le Y\le2X$, in $(B,2X]$, with a fixed finite number of choices of bounded coefficients $c_p$.
+\begin{lemma}\label{rotation}
+One irrational $\alpha$ works for all these choices, every $b\ge1$ and every disjoint family of subintervals $I_j$ of either interval of lengths at most $nQ$, in the estimate
+\[
+ \sum_{\nu\ne0}\nu^{-2}\sum_j
+ \sum_{\substack{a\bmod bQ\\a\bmod Q\in U}}
+ \left|\sum_{\substack{p\in I_j\\p\equiv a\bmod bQ}}
+ c_p\log p\,e(\nu\alpha\lfloor p/Q\rfloor)\right|^2\ll YJ^2 .
+\]
+\end{lemma}
+\begin{proof}
+Use half-open intervals. If $Y<Q$ all residues are distinct.
+Otherwise let $n'$ be the largest power of two at most $\min(n,Y/Q)$.
+Cover by aligned blocks of length $n'Q$ with zero padding to total length $Y'\asymp Y$.
+At depth $j$ subdivide into blocks $D'$ of length $mQ$, $m:=n'/2^j$, down to $m=1$.
+Put
+\[
+ V(x):=\sum_{D'}\sum_{r\in U}
+ \left|\sum_{\substack{p\in D'\\p\equiv r\bmod Q}}
+ c_p\log p\,e(x\lfloor p/Q\rfloor)\right|^2 .
+\]
+We claim
+\begin{equation}\label{depth}
+ \int\sup_b P_bV\ll YJ^2(m/n)^{1/4}.
+\end{equation}
+For $m\ge J^{79/20}$ use rows $(D',r)$ of length $m$ padded to $N:=8m$, with weights $c_p\log p/K$ and the offset phase of Section~\ref{proofupper}.
+On each offset grid $V/(Y'mT)$ equals $64s_j$ at frequency index $j$ by counting $Y'|U|/(mQ)$ rows.
+For $d$ distinct shifts the denominator is $8Y'TK^{d-2}$.
+Dropping the common block restriction after taking absolute values, \eqref{sieve} on the translated base interval proves \eqref{row} with height $J$ by the same difference expansion. Repetitions cost $O(J^3/m)$.
+The row second moment bounds the normalized polynomial uniformly since $|a_r(j)|\le A_r$.
+Its degree is at most $m$ and Lemma~\ref{levels} integrated in the offset gives the hypothesis of Lemma~\ref{max} with $\delta=1/48$.
+Hence the integral is $\ll YT\sqrt m$, sufficient for \eqref{depth}.
+
+For smaller $m$, the constant coefficient is $O(YJ)$ by \eqref{sieve} at $d=1$.
+At $0<|t|\le m$ the coefficient is $O(YTg(t))$ by $d=2$.
+Remove the constant once and sum squared norms of the other projections.
+The divisor bound and bounded mean of $g^2$ give
+\[
+ \int(\sup_b P_bV)^2
+ \ll Y^2(J^2+T^2m^{1+1/500})
+ \ll Y^2J^2T\sqrt m\ll Y^2J^4\sqrt{m/n}.
+\]
+Here $(79/20)(1/2+1/500)<2$ and $T\ll\log(2J)$.
+This proves \eqref{depth}.
+
+Integrate the sum of $2^{j/8}\nu^{-2}\sup_b P_bV(\nu\alpha)$ over all depths, nonzero integers $\nu$, intervals and coefficient choices.
+By \eqref{depth} the integral is $O(YJ^2)$, so choose an irrational point with this bound.
+Each test interval meets boundedly many top blocks since $n'=n$ or $Y<2n'Q$.
+Split into complete dyadic pieces, boundedly many per depth, and at most two partial bottom blocks.
+Cauchy with weights $2^{j/8}$ costs a bounded reciprocal sum.
+Within each residue $P_b$ retains precisely coincidences modulo $bQ$, and each complete block is used at most once by disjointness.
+The partial blocks have distinct residues internally and total squared weights $O(YJ^2)$.
+\end{proof}
+
+\section{Preserving both residue estimates}
+\subsection{Partition tests}
+For $d(p):=w(p)-1$ we shall ensure, for every $Y\ge2$, integer $q\ge1$, interval $I\subset[1,Y]$ and partition $\mathcal P$ of the integers into intervals of a common integer length with arbitrary integer offset,
+\begin{equation}\label{partition}
+ \sum_{D'\in\mathcal P}\sum_{a\bmod q}
+ \left|\sum_{\substack{p\in I\cap D'\\p\equiv a\bmod q}}d(p)\log p\right|^2
+ \ll Y\log^2(2Y).
+\end{equation}
+Write $b_p:=\ind_I(p)d(p)\log p\,\mathbf e_{p\bmod q}$ in the standard residue basis, and $F(\alpha):=\sum b_p e(p\alpha)$.
+For $0<R\le1/2$ put $h_0:=\lfloor1/(2R)\rfloor$.
+Plancherel gives
+\[
+ \int_\R\left|\frac{\sin(\pi h_0\alpha)}{\pi\alpha}\right|^2\|F(\alpha)\|^2d\alpha
+ =\int_\R\left\|\sum_{u<p\le u+h_0}b_p\right\|^2du
+ \ll h_0Y\log^2(2Y)
+\]
+by grouping $u$ modulo $h_0$ and applying \eqref{partition}.
+The multiplier has magnitude at least $2h_0/\pi$ on the band, and $h_0\ge1/(4R)$.
+For larger $R$ use periodic Parseval. Thus $\int_{-R}^R\|F\|^2\ll RY\log^2(2Y)$ for every $R$.
+A Schwartz kernel $Yk(Y\cdot)$ with $\widehat k=1$ on $[-1,1]$ reproduces $F$.
+Cauchy with its absolute value, splitting at distances $2^j/Y$ from $u/Y$, yields
+\[
+ \|F(u/Y)\|^2\ll\sum_{j\ge0}Y2^{-3j}(|u|+2^j)\log^2(2Y)
+ \ll Y(1+|u|)\log^2(2Y).
+\]
+This holds for all real $u$. Partial summation in each norm with $Y$ a fixed multiple of $X$ gives the changes in \eqref{point} and \eqref{band}.
+Adding the original vectors preserves their principal terms.
+
+\subsection{Simultaneous sign choices}
+A stage will involve $O(J)$ intervals called bands, each of length at most its assigned size $B\le Y\le2X$, possibly translated.
+At one choice of signs, each prime position belongs to at most one column, each column has $O(J^4)$ positions, and the coefficients including logarithms are $O(J)$.
+For every band and each partition test restricted to it, form a real matrix $A$ with rows (partition piece, residue) and entries the sums of the column coefficients in that row.
+
+\begin{lemma}\label{sign}
+If every such matrix satisfies $\|A\|_{\F}^2\ll YJ^2$ in squared Frobenius norm, the same signs $x$ can be chosen with $\|Ax\|\ll\sqrt Y J$ for every test.
+\end{lemma}
+\begin{proof}
+Only polynomially many tests in $X$ matter. Endpoints are integral on prime positions, moduli above $2X$ give distinct residues and lengths above $2X$ give at most two pieces.
+Column sums in absolute value are $O(J^5)$ and row sums are $O(J(1+\min(h_0,Y)/q))$ for partition length $h_0$.
+Their product bounds the squared operator norm, giving $O(Y/J^6)$ if $q\ge J^{14}$ or $h_0\le Y/J^{12}$.
+For all smaller moduli require homogeneous zero sums on each class on each of $\lceil J^{26}\rceil$ equal subdivisions of each band.
+There are $D_0=O(J^{55})$ constraints, with $D_0$ enlarged to at least one.
+On their common kernel remove complete subdivisions inside each test piece for the remaining matrices.
+At most two fragments per piece remain, giving squared Frobenius norm
+$\ll J^6(1+J^{12})(1+Y/J^{26})\ll Y/J^8$
+by multiplying the maximum column sum by the total absolute sum.
+Thus for each reduced or unchanged matrix we may take $R_A:=C\sqrt Y J$ with
+\[
+ \|A\|_{\F}\le R_A,\quad \|A\|_{\op}\le R_A/J^2,\quad
+ \max_i\|A_i\|\ll J^5
+\]
+for its columns $A_i$.
+
+Start $n_0\ll X$ coordinates at zero.
+While more than $4D_0$ are active, project onto the active coordinates satisfying the constraints by orthogonal projection $P$.
+Add $\gamma P\xi$ for independent fresh fair signs $\xi$, with $\gamma:=n_0^{-7/2}$.
+Freeze coordinates within $n_0^{-3}$ of a sign.
+The step length is at most $n_0^{-3}$, so the cube is preserved.
+If a block starts with $a$ active coordinates, stop its estimate at halving or termination.
+Until then the expected squared norm gain per step is $\gamma^2\operatorname{tr}P\ge\gamma^2a/4$.
+The total increase is at most $a$, hence a block of $\lceil32/\gamma^2\rceil$ steps fails with conditional probability at most $1/8$.
+By Markov's inequality on failures, $O(J)$ blocks suffice with probability at least $3/4$.
+
+For each matrix separately stop its estimate on first exceeding $\|Ax\|>2R_A$.
+Write $R:=R_A$, $U_0:=\|A\|_{\op}$ and $D_A:=A^\top A-\operatorname{diag}(\|A_i\|^2)$.
+The increment of $x^\top D_Ax$ is
+\[
+ 2\gamma\langle PD_Ax,\xi\rangle+\gamma^2\xi^\top PD_AP\xi .
+\]
+Its conditional mean is at most $\gamma^2D_0\max_i\|A_i\|^2$.
+Indeed the active coordinate projection has zero trace pairing with $D_A$, and removing a projection of rank at most $D_0$ subtracts a nonnegative Gram contribution.
+Total upward drift is polynomial in $J$.
+Before stopping $\|D_Ax\|\le3U_0R$ by $\sum_i\|A_i\|^4\le U_0^2R^2$.
+The linear term has conditional exponential moment at argument $t$ at most $\exp(O(t^2\gamma^2U_0^2R^2))$ by $\cosh s\le e^{s^2/2}$.
+The centered quadratic term is bounded by $4\gamma^2 n_0U_0^2$, so the same estimate follows by convexity and $\gamma n_0\le1$.
+Conditional Cauchy and iteration give total centered exponential moment $\le\exp(O(t^2JU_0^2R^2))$.
+At a crossing $x^\top D_Ax>3R^2$, and $R\gg X^{1/16}$.
+Optimizing the exponential bound gives probability $\le\exp(-cJ^3)$, with zero matrices immediate.
+A union bound leaves a common walk. On the kernel its images equal the original ones.
+Round in the original matrices, at cost $O((4D_0+n_0^{-2})J^5)$ per test.
+When $n_0\le4D_0$ choose arbitrary signs directly.
+\end{proof}
+
+\section{Prescribed failures}
+\subsection{Stages and reflection}
+Pass to a subsequence so that the preceding stage ends below $X^{1/10}$.
+At each stage assign new weights on $B<p\le2X$.
+On the intervening gaps fix default independent fair signs for $w-1$ at odd primes, and set $w(2):=1$.
+There is a realization satisfying \eqref{partition} on every dyadic band for all subintervals.
+Indeed the expected squared norm is $O(Y\log(2Y))$ by independence and Chebyshev's prime bound.
+Changing one sign changes the norm by at most $2\log p$.
+Exposing signs successively gives centered conditional increments bounded by these amounts, hence an exponential moment bounded by $\exp(O(t^2Y\log(2Y)))$ by convexity.
+A large multiple of $\sqrt Y\log(2Y)$ gives summable failure probabilities over the polynomially many tests and dyadic sizes.
+Enlarge the constant for finitely many initial bands and use these signs only on gaps.
+
+On the new primes set $w=0$ for divisors of $Q$, for primes $H-p'$ with $H$ on the list and $p'\le B$ prime, and for primes satisfying
+\[
+ 2p\equiv h\bmod Q,\qquad |p-H_*/2|\le QL .
+\]
+The middle set costs $O(BLJ)$ in total absolute log weight and lies above $X/2$.
+The other sets cost $O((J+L)J)$ since there are at most two fixed classes.
+These costs are negligible in the norm at every ambient endpoint meeting the respective sets.
+Every surviving pair now consists of new primes with residues in $U$.
+
+Orient the two classes of each nonfixed orbit of $r\mapsto h-r$ with opposite signs $\epsilon(p)$, as in Figure~\ref{fig:orbit}.
+In a fixed class take the sign of $p-H_*/2$.
+A same-side pair there would have both distances at most $Q|\Delta|$ for $H=H_*+Q\Delta$ and was excluded.
+Thus, putting $s_p:=\epsilon(p)(p-H_*/2)/Q$,
+\begin{equation}\label{reflect}
+ \epsilon(q)=-\epsilon(p),\qquad s_p-s_q=\epsilon(p)\Delta .
+\end{equation}
+This includes $Q=2$. In each orbit one orientation determines a class, so an interval of $s$-length $n$ holds at most $n+1$ positions per orientation.
+
+For a power of two $n\ge2$ put $b(p):=\lfloor s_p/n+1/2\rfloor$.
+If $|\Delta|\le\eta n$ for fixed $0<\eta<1/4$, a mismatch of these blocks forces
+$\operatorname{dist}(p-H_*/2,nQ(\Z+1/2))\le\eta nQ$.
+The number of surviving ordered pairs with a mismatch is
+\begin{equation}\label{cross}
+ \ll(\eta+1/n)X\Sg(H)/J^2 .
+\end{equation}
+For $nQ>8X$ there are none.
+For $\sqrt X<nQ\le8X$ apply \eqref{pair} on $O(1+X/(nQ))$ intervals of length $2\eta nQ$, absorbing endpoint errors for large $X$.
+Otherwise at most $(2\eta n+2)|U|$ classes modulo $nQ$ qualify, by counting lifts on a circle of length $n$.
+In each class sieve the two forms in the lift variable on length $O(X/(nQ))$ with sieve limit a small fixed power of $X$ below $B$.
+The primes of $nQ$ are exactly those of $Q$ and impose no roots.
+The other primes have two roots, or one at divisors of $H$.
+Thus the count per class is $\ll XK^2\Sg(H)/(nQJ^2T)$ by the sieve proof of \eqref{pair}, since the length is at least $\sqrt X$.
+Now use $K^2|U|=QT$.
+
+\subsection{Erasing a segment}
+Assume $LT\le AJ^2$.
+Choose $m=2k$ sufficiently large that
+$\pi:=2^{-m}\sum_{j>k}\binom mj\ge1/B_0$,
+possible since the central binomial mass tends to zero.
+Take a power of two $mL<n\le2mL$.
+At index $0\le i<m$ group positions in $U$ by orbit and
+$b_i(p):=\lfloor s_p/n+i/m\rfloor$.
+With one sign $\xi_{i,G}$ per group at that index put
+\[
+ z_i(p):=\epsilon(p)\xi_{i,G},\qquad
+ w(p):=\pi^{-1}\ind_{\#\{i:z_i(p)=1\}>k}.
+\]
+The combined boundaries have spacing $n/m>L$, so by \eqref{reflect} at most one index fails to match.
+Two sets of at least $k+1$ indices intersect at least twice.
+At a matched index signs are opposite, proving erasure for every choice.
+
+To ensure \eqref{partition}, expand $w-1$ on the sign cube in products of distinct signs.
+The constant vanishes by the definition of $\pi$.
+Collect terms at their last index and choose bits successively.
+Earlier signs are fixed, leaving bounded coefficients multiplying the current signs.
+Unforced primes outside $U$ receive their own independent columns with $w=1\pm1$ at the first index.
+Test on ordinary dyadic bands clipped to the stage.
+Split each column into orientations in the squared norm upper bound, at cost two.
+Within one part, distinct positions differ by $Qt$ with $0<|t|\le n$.
+The diagonal costs $O(YJ^2)$ and the absolute product sum at each difference costs $\ll YTg(t)$ by \eqref{sieve} on the band.
+Hence the squared Frobenius norm is $\ll Y(J^2+nT)\ll_{A,B_0}YJ^2$.
+Lemma~\ref{sign} at each index proves the required estimates.
+
+For a complete list, $M\asymp L$, so one can instead group only by orbit and take $w(p):=1+\epsilon(p)\xi_G$.
+There are $O(1+M)$ positions per column, and the identical difference estimate up to $2M+1$ applies. Every surviving pair has opposite signs.
+
+\subsection{Small counts at the fourth power}
+\begin{theorem}\label{lower}
+\lowerstatement
+\end{theorem}
+\begin{proof}
+It remains to construct the first multiplier and join the stages in both cases.
+Take $L\le n<2L$ a power of two.
+For $B<p<H_*-B$ put $a(p):=\min(p,H_*-p)$.
+Use the two reflected bands
+\[
+ Y_j/2<a(p)\le Y_j,\qquad Y_j:=2^{-j}H_*/2,\quad j\ge0,
+\]
+clipped at $B$. Only nonempty bands are used.
+For each pair choose $\alpha_j$ by Lemma~\ref{rotation} with the indicator weights of the unforced positions in $U$ of each orientation.
+Group these positions by $G:=(j,\text{orbit},b(p))$.
+Give every group an independent uniform shift $u_G$ in $\T$ and later a color $c_G\in\{0,1\}$.
+Set
+\begin{equation}\label{color}
+ w(p):=2\ind_{[0,1/2)}\big(\alpha_j(p-H_*/2)/Q-\epsilon(p)(u_G+c_G/2)\bmod1\big).
+\end{equation}
+Other unforced positions receive individual sign columns, with the outside high interval assigned size $2X$.
+With probability one no phase for either color is an endpoint.
+At $H_*$ the bands and blocks match by reflection and the phases sum to zero modulo one.
+Both cannot belong to the open half interval, so $r_w(H_*)=0$.
+
+For any partition test the change $w-1$ is linear in $(-1)^{c_G}$.
+Bound the squared Frobenius norm by splitting each column by orientation.
+Within an orientation a block condition is a common interval of length $nQ$ for all classes.
+Intersect these intervals with the test pieces and the band.
+Within each such piece and orientation, an orbit and a test residue modulo $q_0$ specify a residue modulo $bQ$ with $b=q_0/(q_0,Q)$.
+Parseval in $u_G$ for the translated half-interval sign function gives no constant and squared Fourier coefficients $O(\nu^{-2})$.
+Within a residue the fractional part of $p/Q$ is constant.
+Thus Lemma~\ref{rotation} bounds the expectation of the split sum by $O(Y_jJ^2)$.
+Individual columns cost at most this order.
+The independent group contributions are each $O(n^2J^2)=O(J^{10})$ and at most $O(Y_j)$ enter.
+The bounded-increment exponential estimate used above bounds the chance of excess $Y_j$ over the expectation by $\exp(-c_1Y_j/J^{20})$.
+This permits all tests simultaneously.
+
+We impose a second condition before choosing colors.
+Let $\delta_j:=\|\alpha_j\Delta\|_\T<1/8$.
+For a pair in a common group both phases can pass only if
+\[
+ \|2\alpha_j(p-H_*/2)/Q-2\epsilon(p)u_G\|_\T\le2\delta_j .
+\]
+Indeed their sum modulo one is $\alpha_j\Delta$, so both phases in the half interval must be near the same end.
+The necessary event has probability $4\delta_j$ and is independent of the eventual color.
+If $N_j(H)$ counts ordered pairs in common groups at this band pair, require at most $4\delta_j N_j(H)+X^{3/4}$ passing pairs.
+Each group contains $O(n)$ possibilities for the first prime, which determines the second.
+Independence across $O(X)$ groups gives failure probability at most $\exp(-c_2 X^{1/2}/n^2)$ per test.
+A union bound over all targets, bands and previous tests permits a common choice of shifts.
+Fix them and choose the colors by Lemma~\ref{sign}.
+
+For fixed positive integer $a$ and small fixed $\eta>0$ there are $\gg_{a,\eta}L$ targets with
+$|\Delta|\le\eta L$ and $\|\alpha_j\Delta\|_\T\le\eta$ for $0\le j<a$.
+Indeed use the longer side of $H_*$ and place the first $\lfloor\eta L\rfloor$ multiples of the rotation vector in boxes of side at most $\eta$.
+Cauchy gives $\gg_{a,\eta} L^2$ ordered pairs in common boxes and each absolute difference occurs at most $2L$ times.
+For these targets tail bands and positions outside the mirrored range place a prime within $O((2^{-a}+\eta)X)$ of zero or $H_*$.
+For mismatches among the leading bands, $a(p)$ lies within $Q|\Delta|\le2\eta X$ of a band endpoint because reflection preserves $a$ and it is $1$-Lipschitz.
+Apply \eqref{pair} on these intervals, \eqref{cross} for block mismatches, and the passing bounds for common groups.
+Since $\sum_j N_j(H)\ll X\Sg(H)/J^2$ and products are at most four,
+\[
+ r_w(H)\ll (2^{-a}+(1+a)\eta+1/n)X\Sg(H)/J^2+O(aX^{3/4}).
+\]
+Choose $a$ large and then $\eta$ small for the given $c$.
+The shifts and colors were fixed independently of $c$.
+
+Finally combine all band estimates by Minkowski in the same partition and residue coordinates.
+Lower bands meeting an ambient cutoff $Y$ sum geometrically in square root of size, using the subinterval tests at the cutoff.
+Reflected upper bands can enter only when $Y\ge H_*/2$, and their total norm is $O(\sqrt X J)$ by the same geometric sum.
+The forced changes satisfy the bounds proved at the start of the section.
+Separated stages and intervening gap fragments therefore sum to $O(\sqrt Y\log(2Y))$, since successive terminal scales grow at least geometrically and any dyadic gap band is cut only boundedly many times.
+This proves \eqref{partition} globally, hence both input estimates.
+No later stage changes any summand of an earlier selected list.
+The complete-list hypotheses transfer since $L=M+O(1)$.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{KC}
+C.~Karalis and R.~Cleveland,
+\emph{Two-sided deviations in Goldbach's formula on arithmetic progressions under GRH},
+Zenodo, version 5, 7 December 2026.
+\href{https://doi.org/10.5281/zenodo.24943007}{doi:10.5281/zenodo.24943007}.
+\end{thebibliography}
+\end{document}
