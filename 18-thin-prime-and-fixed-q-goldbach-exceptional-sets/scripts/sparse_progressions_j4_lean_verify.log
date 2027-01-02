@@ -1,0 +1,84 @@
++ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
++ lake build
+Build completed successfully (4610 jobs).
++ lake env leanchecker -v --fresh SparseProgressionsJ4
+fresh_exit=124
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasDensity
+replaying SparseProgressionsJ4.CoreLemmasDensity
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasDyadic
+replaying SparseProgressionsJ4.CoreLemmasDyadic
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasEnergy
+replaying SparseProgressionsJ4.CoreLemmasEnergy
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasFourier
+replaying SparseProgressionsJ4.CoreLemmasFourier
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasGrid
+replaying SparseProgressionsJ4.CoreLemmasGrid
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasLocal
+replaying SparseProgressionsJ4.CoreLemmasLocal
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasProjection
+replaying SparseProgressionsJ4.CoreLemmasProjection
++ lake env leanchecker -v SparseProgressionsJ4.CoreLemmasWeights
+replaying SparseProgressionsJ4.CoreLemmasWeights
++ lake env leanchecker -v SparseProgressionsJ4.Defs
+replaying SparseProgressionsJ4.Defs
++ lake env leanchecker -v SparseProgressionsJ4.Interfaces
+replaying SparseProgressionsJ4.Interfaces
++ lake env leanchecker -v SparseProgressionsJ4.MainAssembly
+replaying SparseProgressionsJ4.MainAssembly
++ lake env leanchecker -v GlueAssembly
+replaying GlueAssembly
++ python3 -
+49 theorems
++ lake env lean Audit.lean
+'SparseProgressionsJ4.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.decayBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.dyadicRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.weightedGeom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.groupSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.exponentCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.rateIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.rateLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.compareRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.parameterLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.convolutionBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.rateLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.uniqueCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.shiftedCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.castHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.countSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.rowsMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.primeRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.liftRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.localProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.examples30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.chooseMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.groupProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.levelFromProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.projectionBands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.meanSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.densityOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.positiveProportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.finiteSharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.reflectedZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.reflectedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.segmentBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.rotationBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.stageErasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.removeCutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.normalizeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.bandFromLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.fourthFromCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseProgressionsJ4.eraseSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
++ python3 -
+TCB PASS 49

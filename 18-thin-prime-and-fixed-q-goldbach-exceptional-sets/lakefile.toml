@@ -444,3 +444,10 @@ srcDir = "lean"
 roots = ["TensorCapPacking"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "SparseProgressionsJ4"
+srcDir = "lean"
+globs = ["SparseProgressionsJ4", "SparseProgressionsJ4.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

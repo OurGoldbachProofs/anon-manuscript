@@ -4,7 +4,7 @@
 
 ## The arithmetic result
 
-Assume Dirichlet GRH. Fix an even step \(Q>0\) and even residue \(0\le h<Q\). Write \(H_m=Qm+h\), \(M=X/Q\), \(J=\log X\). Take any \(L\) consecutive targets in \([X,2X]\). On the complete list \(L=M+O(1)\).
+Using Dirichlet GRH, fix an even step \(Q>0\) and even residue \(0\le h<Q\). Write \(H_m=Qm+h\), \(M=X/Q\), \(J=\log X\). Take any \(L\) consecutive targets in \([X,2X]\). On the complete list \(L=M+O(1)\).
 
 Let \(K=Q/\varphi(Q)\), \(U=\{r\bmod Q:(r(h-r),Q)=1\}\) and \(T=K^2|U|/Q\). The singular series \(\mathfrak S(H)\) has factor \(p/(p-1)\) for \(p\mid H\) and \(1-(p-1)^{-2}\) otherwise. The factors at primes dividing \(Q\) multiply to \(T\) for every target. For \(Q=30\) the residues \(0\) and \(2\) give \(15/4\) and \(45/32\), respectively.
 
