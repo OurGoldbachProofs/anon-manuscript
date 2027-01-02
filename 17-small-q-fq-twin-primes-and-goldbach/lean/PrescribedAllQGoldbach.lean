@@ -1,0 +1,11 @@
+module
+public import PrescribedAllQGoldbach.CoreLemmasCRT
+public import PrescribedAllQGoldbach.CoreLemmasReflection
+public import PrescribedAllQGoldbach.CoreLemmasClasses
+public import PrescribedAllQGoldbach.CoreLemmasJets
+public import PrescribedAllQGoldbach.MainAssembly
+public import PrescribedAllQGoldbach.GlueAssembly
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+set_option Elab.async false
+

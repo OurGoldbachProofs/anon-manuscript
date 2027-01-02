@@ -1,0 +1,92 @@
+✔ [4238/4260] Built PrescribedAllQGoldbach.Defs (1.4s)
+✔ [4240/4260] Built PrescribedAllQGoldbach.CoreLemmasClasses (1.6s)
+✔ [4242/4260] Built PrescribedAllQGoldbach.CoreLemmasReflection (1.8s)
+✔ [4244/4260] Built PrescribedAllQGoldbach.CoreLemmasCRT (1.9s)
+✔ [4246/4260] Built PrescribedAllQGoldbach.CoreLemmasJets (1.9s)
+✔ [4248/4260] Built PrescribedAllQGoldbach.CoreLemmasLabels (2.4s)
+✔ [4250/4260] Built PrescribedAllQGoldbach.CoreLemmasMarks (1.3s)
+✔ [4252/4260] Built PrescribedAllQGoldbach.Interfaces (1.3s)
+✔ [4254/4260] Built GlueAssembly (1.1s)
+✔ [4256/4260] Built PrescribedAllQGoldbach.MainAssembly (1.6s)
+✔ [4258/4260] Built PrescribedAllQGoldbach (1.0s)
+Build completed successfully (4260 jobs).
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Build completed successfully (4260 jobs).
+lake env leanchecker -v --fresh PrescribedAllQGoldbach
+Fresh replay exit=124
+lake env leanchecker -v PrescribedAllQGoldbach GlueAssembly
+Combined replay exit=139. Retry with a single worker exit=139.
+Separate leanchecker -v invocations, one per declaration-bearing module
+PrescribedAllQGoldbach.CoreLemmasClasses
+replaying PrescribedAllQGoldbach.CoreLemmasClasses
+exit=0
+PrescribedAllQGoldbach.CoreLemmasCRT
+replaying PrescribedAllQGoldbach.CoreLemmasCRT
+exit=0
+PrescribedAllQGoldbach.CoreLemmasJets
+replaying PrescribedAllQGoldbach.CoreLemmasJets
+exit=0
+PrescribedAllQGoldbach.CoreLemmasLabels
+replaying PrescribedAllQGoldbach.CoreLemmasLabels
+exit=0
+PrescribedAllQGoldbach.CoreLemmasMarks
+replaying PrescribedAllQGoldbach.CoreLemmasMarks
+exit=0
+PrescribedAllQGoldbach.CoreLemmasReflection
+replaying PrescribedAllQGoldbach.CoreLemmasReflection
+exit=0
+PrescribedAllQGoldbach.Defs
+replaying PrescribedAllQGoldbach.Defs
+exit=0
+PrescribedAllQGoldbach.Interfaces
+replaying PrescribedAllQGoldbach.Interfaces
+exit=0
+PrescribedAllQGoldbach.MainAssembly
+replaying PrescribedAllQGoldbach.MainAssembly
+exit=0
+GlueAssembly
+replaying GlueAssembly
+exit=0
+lake env lean Audit.lean
+Declared theorems: 40
+'PrescribedAllQGoldbach.mkRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.sizeMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.crtBijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.packBijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.admissibleClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.forbiddenRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.derivativeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.squareSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.logRatioSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.logRatioSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.jetSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.jetLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.jetFibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.jetMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.jetBijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.jetResidueCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.signedZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.signedFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.labelledHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.cutComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.labelledCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.halfCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.stripExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.labelledHalfAndOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.markOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.allowanceSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.allowanceGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.coeffConv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.convAssoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.complementaryDivisorReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.weightedInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.sumRectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.errorBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.alongSublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.uniformMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.linearThreeFifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.uniformSmallCharacteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrescribedAllQGoldbach.collectLocalInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom whitelist PASS

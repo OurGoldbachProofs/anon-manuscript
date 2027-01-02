@@ -70,3 +70,10 @@ srcDir = "lean"
 globs = ["HigherDivisibilityAudit", "ExactOddAsymptotic.HigherDivisibility.+"]
 allowNonModules = true
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
+
+[[lean_lib]]
+name = "PrescribedAllQGoldbach"
+srcDir = "lean"
+globs = ["PrescribedAllQGoldbach", "PrescribedAllQGoldbach.+"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }

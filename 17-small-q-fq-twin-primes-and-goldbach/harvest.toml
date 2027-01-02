@@ -1,0 +1,8 @@
+# goldbach-harvest configuration (v0.2.1) for Manuscript 17
+[harvest]
+api_base_url = "https://www.goldbach.tech"
+api_desks = ["goldbach"]
+task_id_prefixes = ["L-goldbach-allq-"]
+target_dir = "17-small-q-fq-twin-primes-and-goldbach/lean/Harvested"
+require_verified_index = true
+max_tasks_per_pr = 10
