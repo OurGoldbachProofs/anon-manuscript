@@ -1,0 +1,150 @@
++ nice -n 12 timeout 180 lake env lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
++ nice -n 12 timeout 180 lake build
+✔ [6872/6906] Built LogFreeHybridLargeSieve.Defs (2.1s)
+✔ [6874/6906] Built LogFreeHybridLargeSieve.Interfaces (2.3s)
+✔ [6876/6906] Built LogFreeHybridLargeSieve.CoreLemmas (2.6s)
+✔ [6878/6906] Built LogFreeHybridLargeSieve.CoreLemmasCharts (2.7s)
+✔ [6880/6906] Built LogFreeHybridLargeSieve.CoreLemmasMoment (2.7s)
+✔ [6882/6906] Built LogFreeHybridLargeSieve.CoreLemmasRecurrence (2.8s)
+✔ [6884/6906] Built LogFreeHybridLargeSieve.CoreLemmasGram (2.2s)
+✔ [6886/6906] Built LogFreeHybridLargeSieve.CoreLemmasLines (2.3s)
+✔ [6888/6906] Built LogFreeHybridLargeSieve.CoreLemmasPrime (3.1s)
+✔ [6890/6906] Built LogFreeHybridLargeSieve.CoreLemmasConductor (2.4s)
+✔ [6892/6906] Built LogFreeHybridLargeSieve.CoreLemmasAnalysis (2.7s)
+✔ [6894/6906] Built LogFreeHybridLargeSieve.CoreLemmasTest (2.0s)
+✔ [6896/6906] Built LogFreeHybridLargeSieve.CoreLemmasWitness (3.0s)
+✔ [6898/6906] Built LogFreeHybridLargeSieve.CoreLemmasPairs (3.3s)
+✔ [6900/6906] Built LogFreeHybridLargeSieve.CoreLemmasHybrid (2.9s)
+✔ [6902/6906] Built LogFreeHybridLargeSieve.MainAssembly (3.8s)
+✔ [6904/6906] Built LogFreeHybridLargeSieve (2.1s)
+Build completed successfully (6906 jobs).
++ set +e
++ nice -n 12 timeout 180 lake env leanchecker -v --fresh LogFreeHybridLargeSieve
++ status=124
++ echo 'fresh exit=124'
+fresh exit=124
++ set -e
++ '[' 124 '!=' 0 ']'
++ LEAN_NUM_THREADS=2
++ nice -n 12 timeout 180 lake env leanchecker -v LogFreeHybridLargeSieve
+Non-fresh concurrent run exited 139. Serial retry follows.
++ nice -n 12 timeout 180 lake env leanchecker -v LogFreeHybridLargeSieve
++ echo 'serial exit=139'
+serial exit=139
++ nice -n 12 timeout 180 lake env lean -DwarningAsError=true -o .lake/build/lib/lean/GlueAssembly.olean GlueAssembly.lean
++ nice -n 12 python3 -
++ nice -n 12 timeout 180 lake env lean -DwarningAsError=true Audit.lean
++ tee audit.out
+'LogFreeHybridLargeSieve.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.zeroColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.shift' depends on axioms: [propext, Quot.sound]
+'LogFreeHybridLargeSieve.windowMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.integrableWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.centerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.shiftInvariant' depends on axioms: [propext, Quot.sound]
+'LogFreeHybridLargeSieve.primitiveGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.conductorLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.gramEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.sumClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.primeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.unitCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.ratioEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.rayleighEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.multiplicativeRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.additiveRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.offConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.primeCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.cassiniOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.reflectOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.powerChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.consecutive' depends on axioms: [propext, Quot.sound]
+'LogFreeHybridLargeSieve.addition' depends on axioms: [propext, Quot.sound]
+'LogFreeHybridLargeSieve.strongGcd' depends on axioms: [propext, Quot.sound]
+'LogFreeHybridLargeSieve.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.residue' depends on axioms: [propext, Quot.sound]
+'LogFreeHybridLargeSieve.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.logSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.testLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.projectiveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.theoremOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.theoremTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.theoremThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.theoremFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.centeredCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.primeBlowup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.unboundedSlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.modulusRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.shortRangeSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.mertensLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.manuscriptWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.reducedShift' depends on axioms: [propext]
+'LogFreeHybridLargeSieve.shiftedSpacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogFreeHybridLargeSieve.fromCommunity' depends on axioms: [propext, Classical.choice, Quot.sound]
++ nice -n 12 python3 -
+TCB PASS 64
++ nice -n 12 python3 check_task_boundaries.py
+conductor PASS [1, 2, 3, 4, 5, 6, 8, 12]
+curvature PASS
+rounding PASS
+spacing PASS
+Mertens PASS
++ nice -n 12 timeout 180 lake env lean -DwarningAsError=true AllTheorems.lean
+Namespace TCB audit PASS (159 theorems)
++ nice -n 12 timeout 180 lake env lean -DwarningAsError=true --run ReplayUsed.lean
+187 names, 51679 constants including dependencies
+Dependency closure kernel replay PASS
++ lake env, each module individually with nice -n 12 timeout 180 leanchecker -v
+replaying LogFreeHybridLargeSieve.CoreLemmasAnalysis
+LogFreeHybridLargeSieve.CoreLemmasAnalysis exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasCharts
+LogFreeHybridLargeSieve.CoreLemmasCharts exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasConductor
+LogFreeHybridLargeSieve.CoreLemmasConductor exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasGram
+LogFreeHybridLargeSieve.CoreLemmasGram exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasHybrid
+LogFreeHybridLargeSieve.CoreLemmasHybrid exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmas
+LogFreeHybridLargeSieve.CoreLemmas exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasLines
+LogFreeHybridLargeSieve.CoreLemmasLines exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasMoment
+LogFreeHybridLargeSieve.CoreLemmasMoment exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasPairs
+LogFreeHybridLargeSieve.CoreLemmasPairs exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasPrime
+LogFreeHybridLargeSieve.CoreLemmasPrime exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasRecurrence
+LogFreeHybridLargeSieve.CoreLemmasRecurrence exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasTest
+LogFreeHybridLargeSieve.CoreLemmasTest exit=0
+replaying LogFreeHybridLargeSieve.CoreLemmasWitness
+LogFreeHybridLargeSieve.CoreLemmasWitness exit=0
+replaying LogFreeHybridLargeSieve.Defs
+LogFreeHybridLargeSieve.Defs exit=0
+replaying LogFreeHybridLargeSieve.Interfaces
+LogFreeHybridLargeSieve.Interfaces exit=0
+replaying LogFreeHybridLargeSieve.MainAssembly
+LogFreeHybridLargeSieve.MainAssembly exit=0
+replaying GlueAssembly
+GlueAssembly exit=0

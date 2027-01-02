@@ -1,0 +1,14 @@
+name = "logfree_hybrid_large_sieve"
+version = "0.1.0"
+defaultTargets = ["LogFreeHybridLargeSieve"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "LogFreeHybridLargeSieve"
+srcDir = "lean"
+globs = ["LogFreeHybridLargeSieve", "LogFreeHybridLargeSieve.+", "GlueAssembly"]
+allowNonModules = true
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, Elab.async = false, warningAsError = true }
